@@ -3,6 +3,7 @@
 ## [2026-12-03]
 
 ### Added
+- GEO 트래킹 리포트 `npm run geo:report` — 지난 7일의 AI 서비스 유입(GoatCounter), 구글 색인 수와 검색 실적(Search Console API), Bing 클릭·노출을 모아 `.geo-reports/<날짜>.md` 로 씀(git 무시). 키는 환경 변수와 저장소 밖 키 파일. 테스트 13개, 준비 절차 `docs/plans/2026-12-03_GEO-트래킹-도구.md`(PR #94, `b0c217f`)
 - GEO 기술 리서치 리포트 `docs/reports/2026-12-03_GEO-기술-리서치.md` — 11-04 이후 구글·OpenAI 공식 문서 변경, AI 검색 인용 연구 8편 초록 대조, 할 일 판정. 점검 리포트에 구글 색인 1쪽 발견과 사이트맵 제출 기록(PR #93, `0f3b6f7`, 사이트 변경 없음)
 
 ## [2026-11-12]
