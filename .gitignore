@@ -38,6 +38,9 @@ node_modules/
 __pycache__/
 indexnow-urls.json
 
+# GEO tracking reports (visit counts and search totals; kept out of the public repo)
+.geo-reports/
+
 # Playwright end-to-end run output
 test-results/
 playwright-report/
