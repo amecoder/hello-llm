@@ -9,6 +9,8 @@ import {
   bingSummary,
   parseBingDate,
   reportRange,
+  goatcounterQuery,
+  isMain,
   judge,
   sitemapUrls,
   missingSettings,
@@ -91,6 +93,19 @@ test('reportRange is the seven full days before today', () => {
   // local wall-clock time, so the result is the same in every time zone
   assert.deepEqual(reportRange(new Date(2026, 11, 4, 9)), { start: '2026-11-27', end: '2026-12-03' })
   assert.deepEqual(reportRange(new Date(2026, 0, 2, 0, 30)), { start: '2025-12-26', end: '2026-01-01' })
+})
+
+test('goatcounterQuery sends dates only, so GoatCounter counts whole days in the site time zone', () => {
+  // with UTC times GoatCounter returned 29 visits for 11-27~12-03; the dashboard and the date-only query say 26
+  assert.equal(goatcounterQuery({ start: '2026-11-27', end: '2026-12-03' }), 'start=2026-11-27&end=2026-12-03')
+})
+
+test('isMain is true only when the script itself is run, and never throws without a script path', () => {
+  const url = 'file:///repo/scripts/geo-report.mjs'
+  assert.equal(isMain(url, '/repo/scripts/geo-report.mjs'), true)
+  assert.equal(isMain(url, '/repo/tests/geo-report.test.ts'), false)
+  // node -e "import('./scripts/geo-report.mjs')" has no process.argv[1]
+  assert.equal(isMain(url, undefined), false)
 })
 
 test('judge compares each value with its target and leaves missing values unjudged', () => {
