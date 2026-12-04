@@ -17,7 +17,7 @@ const SITE_URL = 'https://amecoder.github.io/hello-llm/'
 const GOATCOUNTER_SITE = 'https://hello-ai.goatcounter.com'
 const DEFAULT_KEY_FILE = join(homedir(), '.config/hello-llm/gsc-service-account.json')
 const OUT_DIR = '.geo-reports'
-const INSPECT_CONCURRENCY = 4
+const INSPECT_CONCURRENCY = 8
 
 // 2026-12-31 goals decided on 2026-12-03 (docs/plans/2026-12-03_GEO-트래킹-도구.md)
 export const TARGETS = { indexed: 300, impressions: 100, aiVisits: 10 }
@@ -89,6 +89,15 @@ const localDay = (d) =>
 export function reportRange(today) {
   const day = (n) => localDay(new Date(today.getFullYear(), today.getMonth(), today.getDate() - n))
   return { start: day(7), end: day(1) }
+}
+
+// Dates only: GoatCounter then counts whole days in the site's own time zone, as its dashboard does
+export function goatcounterQuery(range) {
+  return `start=${range.start}&end=${range.end}`
+}
+
+export function isMain(moduleUrl, scriptPath) {
+  return scriptPath !== undefined && moduleUrl === pathToFileURL(scriptPath).href
 }
 
 export function judge(values) {
@@ -172,7 +181,7 @@ async function getJson(url, init) {
 }
 
 async function goatcounter(token, range) {
-  const q = `start=${range.start}T00:00:00Z&end=${range.end}T23:00:00Z`
+  const q = goatcounterQuery(range)
   const headers = { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' }
   const total = await getJson(`${GOATCOUNTER_SITE}/api/v0/stats/total?${q}`, { headers })
   const refs = await getJson(`${GOATCOUNTER_SITE}/api/v0/stats/toprefs?${q}&limit=100`, { headers })
@@ -255,4 +264,4 @@ async function main() {
   }
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) await main()
+if (isMain(import.meta.url, process.argv[1])) await main()
