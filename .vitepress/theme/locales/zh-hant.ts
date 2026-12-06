@@ -163,7 +163,7 @@ export const zhHantContent: Content = {
     claude: '第2階段 · Claude',
     gemini: '第2階段 · Gemini',
     'claude-code': '第3階段 · Claude Code',
-    'claude-code-cli': '第3階段 · Claude Code 終端',
+    'claude-code-cli': '第3階段 · Claude Code 終端機',
     codex: '第3階段 · Codex',
     antigravity: '第3階段 · Antigravity',
     'ai-sdlc': '第4階段 · AI-SDLC',
@@ -209,7 +209,7 @@ export const zhHantContent: Content = {
     expert: {
       label: '專家',
       audience: '開發、運營 AI 服務的人',
-      subjects: ['Transformer 與模型結構', '訓練、微調與最佳化', '檢索系統設計', 'LLM 應用的運營與評估', '安全、對齊與治理'],
+      subjects: ['Transformer 與模型結構', '訓練、微調與最佳化', '檢索系統設計', 'LLM 應用程式的運營與評估', '安全、對齊與治理'],
     },
   },
   levelBadge: {

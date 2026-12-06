@@ -5,7 +5,7 @@
 > **一句話總結**：對話攢多了，就用**搜尋**去找；不用的就**歸檔**或**刪除**。
 > 給別人看的時候用**分享連結**，不想留下記錄的時候用**臨時聊天**，怕旁邊的人看到的對話用**鎖定的對話**。
 
-介面以2026年10月的網頁版（Plus 方案）為準。免費方案或手機應用裡，選單的位置可能略有不同。
+介面以2026年10月的網頁版（Plus 方案）為準。免費方案或手機應用程式裡，選單的位置可能略有不同。
 
 ## 開始新聊天
 
@@ -218,5 +218,5 @@
 [^lock]: OpenAI 幫助，「Using locked chats in ChatGPT」。"You can find your locked chats under Projects > Locked chats." / "It does not: create end-to-end encryption or a separate encrypted vault" / "Resetting your account PIN permanently deletes all locked chats" / "Access ends automatically after 1 minute away" / "The Lock chat option is unavailable for some conversation types". https://help.openai.com/en/articles/20001411 （確認日期 2026-10-23）
 [^delete-server]: 歸檔的對話會原樣留在公司伺服器上。刪除的對話會被安排在30天內從公司伺服器上永久刪除。出處見前面的「Deleting and archiving chats in ChatGPT」。
 [^temp-history]: 以前沒有這個選項。如果介面和本指南不同，請以介面為準。
-[^lock-mobile]: 在手機應用裡，過1分鐘會重新鎖上。也就是離開鎖定的對話1分鐘，或者切到別的應用、1分鐘沒用 ChatGPT 應用的時候。出處見前面的「Using locked chats in ChatGPT」。
+[^lock-mobile]: 在手機應用程式裡，過1分鐘會重新鎖上。也就是離開鎖定的對話1分鐘，或者切到別的應用程式、1分鐘沒用 ChatGPT 應用程式的時候。出處見前面的「Using locked chats in ChatGPT」。
 [^screen-menu]: 親自確認了側邊選單裡對話的「聊天操作」（•••）選單和「刪除」確認視窗。截圖用的對話在拍完之後已刪除 （確認日期 2026-10-28，Plus 帳號網頁介面）

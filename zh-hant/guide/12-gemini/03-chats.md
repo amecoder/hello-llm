@@ -5,7 +5,7 @@
 > **一句話總結**：過去的對話，可以在側邊選單裡**查詢、置頂、改名、刪除。**
 > 要給別人看時，用**分享連結**；要搬到文件或郵件裡時，用**匯出**。只有一點一定要記住：分享連結是拿到連結的任何人都能讀。
 
-介面以 2026年10月的網頁版為準，截圖是付費方案（Google AI Pro）的韓語介面。手機應用裡選單的位置可能略有不同。
+介面以 2026年10月的網頁版為準，截圖是付費方案（Google AI Pro）的韓語介面。手機應用程式裡選單的位置可能略有不同。
 
 ## 查詢過去的對話
 
@@ -15,7 +15,7 @@
 比如上週問過醃泡菜的材料，就用「醃泡菜」來搜。搜尋欄會單獨在螢幕上方開啟。[^screen]
 
 **個人帳號必須開啟「儲存活動記錄（활동 기록 보관）」，才能使用對話的查詢·置頂·改名·刪除。**[^recent][^work]
-「儲存活動記錄」是把我的對話儲存在帳號裡的設定。年滿 18 週歲的話，一開始就是開著的。它在點「設定（설정）」→「活動（활동）」後開啟的「Gemini 應用活動（Gemini 앱 활동）」頁面裡。怎麼關、關了之後有什麼變化，在[第9章](09-privacy.md#開啟和關閉「保留活動記錄」)裡講。[^activity]
+「儲存活動記錄」是把我的對話儲存在帳號裡的設定。年滿 18 週歲的話，一開始就是開著的。它在點「設定（설정）」→「活動（활동）」後開啟的「Gemini 應用程式活動（Gemini 앱 활동）」頁面裡。怎麼關、關了之後有什麼變化，在[第9章](09-privacy.md#開啟和關閉「保留活動記錄」)裡講。[^activity]
 
 <Quiz id="ch303-find" />
 
@@ -47,10 +47,10 @@
 
 **刪除之前有兩點要知道。**[^recent]
 
-- **刪除對話，「Gemini 應用活動」裡也會一起被刪掉。** 它也會從我的對話記錄裡消失。
-- **在那場對話裡做出的東西也會一起被刪掉。** 用 Canvas 做的文件或應用這類成果會一起消失（Canvas 在[第4章](04-files-create.md)）。
+- **刪除對話，「Gemini 應用程式活動」裡也會一起被刪掉。** 它也會從我的對話記錄裡消失。
+- **在那場對話裡做出的東西也會一起被刪掉。** 用 Canvas 做的文件或應用程式這類成果會一起消失（Canvas 在[第4章](04-files-create.md)）。
 
-所以，如果那場對話裡做出的文件還要繼續用，請在刪除之前，先用[匯出](#匯出到其他應用)搬出來。
+所以，如果那場對話裡做出的文件還要繼續用，請在刪除之前，先用[匯出](#匯出到其他應用程式)搬出來。
 
 <Quiz id="ch303-manage" />
 
@@ -62,7 +62,7 @@
 
 ![點答案下方工具欄（①：「回答不錯」「回答不好」「重新執行」「複製」「更多選項」）裡的「更多選項」後開啟的選單。紅色編號標出：② 「在新聊天中建立分支」，③ 「匯出到 Docs」「在 Gmail 中起草」。此外還有「朗讀」「舉報法律問題」「顯示思考步驟」](../../../guide/12-gemini/assets/shot-10-answer-menu-marked.png)
 
-點答案下方工具欄最右邊的三個點，選單就會開啟。② 是分支，③ 會在下面的「匯出到其他應用」裡用到。[^screen]
+點答案下方工具欄最右邊的三個點，選單就會開啟。② 是分支，③ 會在下面的「匯出到其他應用程式」裡用到。[^screen]
 
 分支之後，原來的對話不會被旁枝末節的提問弄亂。這是在不丟失前面內容的情況下，實現[第1階段第6章](../00-common/06-conversation.md)裡學過的「話題變了就開新對話」的辦法。
 
@@ -104,7 +104,7 @@
 
 <Quiz id="ch303-share" />
 
-## 匯出到其他應用
+## 匯出到其他應用程式
 
 想把答案搬到文件或郵件裡時，請用**匯出**。不用自己複製貼上，新文件或郵件草稿就直接生成了。
 點答案下方的「更多選項」（三個點），裡面有「匯出到 Docs」和「在 Gmail 中起草（Gmail 초안 작성）」（上圖的 ③）。[^screen][^export]
@@ -128,7 +128,7 @@
 
 ```
 把下個月讀書會要準備的東西做成表格。列是準備物品、負責人、預計費用。
-不要用其他應用，就在這個聊天裡用表格展示給我。
+不要用其他應用程式，就在這個聊天裡用表格展示給我。
 ```
 
 第二行的意思是「先在這個聊天裡展示表格」。如果想先在對話裡確認表格，請像這樣講清楚。[^sheets-try]
@@ -194,7 +194,7 @@ Google 也明確說過，Gemini 可能出錯。下面三點尤其要小心。[^a
 | Pin | 置頂 | 把對話固定在列表最上面 |
 | Branch | 分支 | 從對話中間分叉出來的新對話。介面名稱「在新聊天中建立分支」 |
 | Public Link | 公開連結 | 拿到連結的任何人都能讀對話的地址 |
-| Export | 匯出 | 把答案搬到 Docs·Gmail·Sheets 這類其他應用 |
+| Export | 匯出 | 把答案搬到 Docs·Gmail·Sheets 這類其他應用程式 |
 | Regenerate | 重新生成 | 對同一個問題重新生成答案。介面名稱「重新執行」 |
 | Source | 來源 | 作為答案依據的網頁·檔案連結 |
 | Keep Activity | 儲存活動記錄 | 把我的 Gemini 對話儲存在帳號裡的設定 |
@@ -208,7 +208,7 @@ Google 也明確說過，Gemini 可能出錯。下面三點尤其要小心。[^a
 [^sheets-try]: 本指南只發第一行時，Gemini 沒有在對話裡展示表格。它轉而想連線 Google Sheets，然後停住了（見下面的介面確認腳註）。
 [^export-terms]: 匯出的文件和郵件，遵循那個服務（Docs·Gmail）的條款和政策。依據是下面的《Export responses from Gemini Apps》幫助文件。
 [^recent]: Google 幫助文件，《Find & manage your recent chats in Gemini Apps》（韓語版《Gemini 앱에서 최근 채팅 확인 및 관리하기》）。"You can pin, rename, and delete your chats so the important ones are easy to find." / "If you're using Gemini Apps with a personal account, the features below are only available if you have Keep Activity turned on." / "If you’re using Gemini Apps with a work or school account, your Gemini Apps Activity is controlled by your Google Workspace administrator and you can’t delete chats." / "In the text box, enter what you want to search." / "Click Pin. You can find your pinned chat at the top of the “Recent” section." / "On the side panel, hover over the chat you want to rename." / "You can create a new chat that branches off from a specific point in a conversation, then return to the main conversation to continue it." / "Tip: Deleting a branched chat doesn’t delete the original chat. Deleting the original chat doesn’t delete a branched chat." / "Important: When you delete a chat from your pinned and recent chats, it's also deleted from Gemini Apps Activity." / "If you delete a chat in pinned and recent chats, it also deletes any content created in that chat (like Canvas docs and apps) and the related activity from Gemini Apps Activity." 韓語介面名稱：「더보기」「고정」「고정 해제」「이름 변경」「삭제」「새 채팅에서 분기」。 https://support.google.com/gemini/answer/13666746 （確認日期 2026-10-31）
-[^activity]: Google 幫助文件，《Manage & delete your activity in Gemini Apps》。"If you’re 18 or over, Keep Activity is on by default." 介面名稱「儲存活動記錄（활동 기록 보관）」，是在點「設定（설정）」→「活動（활동）」後開啟的「Gemini 應用活動（Gemini 앱 활동）」頁面裡確認的（2026-10-30，`docs/reports/2026-10-30_Gemini-공식-자료.md` 「實際介面親自確認」）。 https://support.google.com/gemini/answer/13278892 （確認日期 2026-10-31）
+[^activity]: Google 幫助文件，《Manage & delete your activity in Gemini Apps》。"If you’re 18 or over, Keep Activity is on by default." 介面名稱「儲存活動記錄（활동 기록 보관）」，是在點「設定（설정）」→「活動（활동）」後開啟的「Gemini 應用程式活動（Gemini 앱 활동）」頁面裡確認的（2026-10-30，`docs/reports/2026-10-30_Gemini-공식-자료.md` 「實際介面親自確認」）。 https://support.google.com/gemini/answer/13278892 （確認日期 2026-10-31）
 [^share]: Google 幫助文件，《Share your chats from Gemini Apps》（韓語版《Gemini 앱의 채팅 공유하기》）。"Anyone with the link can read the chat, even if you didn’t share the link with them directly." / "To share the link: The g.co/gemini/share link is auto-copied." / "If you upload an image to a chat and then share the chat, the image is available and downloadable from the shared chat." / "We don’t add your name or account to the URL address or the shared chat page." / "If you edit or continue the chat after you create a public link, the content on the shared chat page won’t change." / "The shared chat will include any AI-generated artifacts from the conversation, including Canvas documents, images, and videos." / "Continue the chat with Gemini Apps on their own (except for a chat that was created with Gems or for users under the age of 18)." / "If the chat was created by a user with a Google AI subscription, you can continue it only if you have a Google AI subscription." / "anyone with the link can read the chat, reshare it with others" / "It doesn’t delete the chat from your Gemini Apps activity." / "Tip: To delete all your public links, click Delete all links." / "It doesn't delete any posts with the link that you've made on third-party sites. To delete the post, delete it from the third party site." / "Your links are publicly available for as long as the associated chat is saved in your Gemini Apps Activity." 韓語介面名稱：「공유」「대화 공유」「이 채팅 계속하기」「내 공개 링크」「모든 링크 삭제」。 https://support.google.com/gemini/answer/13743730 （確認日期 2026-10-31）
 [^export]: Google 幫助文件，《Export responses from Gemini Apps》（韓語版《Gemini 앱 대답 내보내기》）。"You can export responses from Gemini Apps to Google Workspace apps like Gmail and Google Docs. You can also export code to developer tools like Google Colab and Replit." / "If you export content or code from Gemini Apps, the terms and policies of the service you export to will apply to that content." / "Below the response, click Share & export   Export to Docs. This saves a new doc in Google Drive." / "Below the response, click Share & export   Draft in Gmail. This creates a new draft email in Gmail." / "Important: This feature is only available if you have a Gmail account." / "Important: This feature is only available for responses that have a table. Tables with images can’t be exported to Sheets." 韓語介面名稱：「공유 및 내보내기」「Docs로 내보내기」「Gmail 초안 작성」「Sheets로 내보내기」。 https://support.google.com/gemini/answer/14184041 （確認日期 2026-10-31）
 [^regen]: Google 幫助文件，《Regenerate or modify responses from Gemini Apps》（韓語版《Gemini 앱에서 대답 재생성 또는 수정하기》）。"Important: You can regenerate only the most recent response in a chat." / "To switch between response versions: Below the response, click the arrows to switch between versions." / "For example, you can adjust the length, simplify the language, and change the tone of a response." / "You can continue to chat with Gemini to modify a response. For example, you can ask Gemini to simplify the language or provide more details about your topic." 韓語介面名稱：「재생성」。 https://support.google.com/gemini/answer/14262426 （確認日期 2026-10-31）

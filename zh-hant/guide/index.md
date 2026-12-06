@@ -80,19 +80,19 @@ features:
     link: /zh-hant/guide/10-claude/
     linkText: 開始 Claude 指南
   - title: 第2階段 · Gemini 使用指南
-    details: 從開始使用、畫面、對話管理、檔案與創作、記憶、Deep Research、技能與已連線的應用、任務、個人資訊設定、語音到像專家一樣使用——以官方幫助和真實畫面確認為準，共 12 章
+    details: 從開始使用、畫面、對話管理、檔案與創作、記憶、Deep Research、技能與已連線的應用程式、任務、個人資訊設定、語音到像專家一樣使用——以官方幫助和真實畫面確認為準，共 12 章
     link: /zh-hant/guide/12-gemini/
     linkText: 開始 Gemini 指南
   - title: 第3階段 · Claude Code 使用指南
-    details: 在我電腦的資料夾裡直接讀取、修改檔案的 Claude——不用終端，從桌面應用開始，一邊做出按我的方式整理的工具一邊學習，共 12 章
+    details: 在我電腦的資料夾裡直接讀取、修改檔案的 Claude——不用終端機，從桌面應用程式開始，一邊做出按我的方式整理的工具一邊學習，共 12 章
     link: /zh-hant/guide/20-claude-code/
     linkText: 開始 Claude Code 指南
-  - title: 第3階段 · Claude Code 終端指南
-    details: 寫給第一次開啟終端的人的 14 章 — 從基礎命令到安裝、許可與撤銷、技能，再到一行命令就能執行的每週整理
+  - title: 第3階段 · Claude Code 終端機指南
+    details: 寫給第一次開啟終端機的人的 14 章 — 從基礎命令到安裝、許可與撤銷、技能，再到一行命令就能執行的每週整理
     link: /zh-hant/guide/23-claude-code-cli/
-    linkText: 開始終端指南
+    linkText: 開始終端機指南
   - title: 第3階段 · Codex 使用指南
-    details: ChatGPT 應用裡的 Codex——一邊搬運用 Claude Code 做的整理工具，一邊只學不同之處，共 8 章
+    details: ChatGPT 應用程式裡的 Codex——一邊搬運用 Claude Code 做的整理工具，一邊只學不同之處，共 8 章
     link: /zh-hant/guide/21-codex/
     linkText: 開始 Codex 指南
   - title: 第3階段 · Antigravity 使用指南
@@ -100,7 +100,7 @@ features:
     link: /zh-hant/guide/22-antigravity/
     linkText: 開始 Antigravity 指南
   - title: 第4階段 · AI-SDLC 指南
-    details: 和 AI 一起把一個小網頁從規劃做到釋出、改進——GitHub 倉庫、SPEC.md、確認手段、PR 與評審、GitHub Pages，直到安全，共 10 章
+    details: 和 AI 一起把一個小網頁從規劃做到釋出、改進——GitHub 儲存庫、SPEC.md、確認手段、PR 與審查、GitHub Pages，直到安全，共 10 章
     link: /zh-hant/guide/30-ai-sdlc/
     linkText: 開始 AI-SDLC 指南
   - title: AI 知識水平考試——從初級到專家
@@ -130,7 +130,7 @@ features:
 |---|---|---|
 | 1 | [通用指南](/zh-hant/guide/00-common/) | 在任何 LLM 裡都通用的原理和用法 |
 | 2 | [ChatGPT](/zh-hant/guide/11-chatgpt/) · [Claude](/zh-hant/guide/10-claude/) · [Gemini](/zh-hant/guide/12-gemini/) | 各服務的功能和使用方法 |
-| 3 | [Claude Code](/zh-hant/guide/20-claude-code/) · [Claude Code 終端](/zh-hant/guide/23-claude-code-cli/) · [Codex](/zh-hant/guide/21-codex/) · [Antigravity](/zh-hant/guide/22-antigravity/) | 在我電腦上工作的程式設計 AI 工具 |
+| 3 | [Claude Code](/zh-hant/guide/20-claude-code/) · [Claude Code 終端機](/zh-hant/guide/23-claude-code-cli/) · [Codex](/zh-hant/guide/21-codex/) · [Antigravity](/zh-hant/guide/22-antigravity/) | 在我電腦上工作的程式設計 AI 工具 |
 | 4 | [AI-SDLC](/zh-hant/guide/30-ai-sdlc/) | 和 AI 一起從規劃到釋出——軟體開發全過程（SDLC） |
 
 ## 適合我情況的路線

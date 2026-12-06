@@ -28,7 +28,7 @@ OpenAI 在 2022 年 11 月 30 日免費公開了 ChatGPT。[^2]
 
 反響非常熱烈。根據投資銀行瑞銀（UBS）的分析，ChatGPT 在公開約兩個月後的
 2023 年 1 月，月活躍使用者估計達到了約 1 億人。按當時的標準，
-它被認為是有史以來增長最快的消費級應用。[^3]
+它被認為是有史以來增長最快的消費級應用程式。[^3]
 
 之後，Anthropic 的 Claude、Google 的 Gemini 等多家公司推出了類似的服務，競爭就此開始。
 
@@ -54,7 +54,7 @@ LLM 只要這樣說就行。
 
 ### 3. 成本和易得性
 
-大部分服務都可以免費開始。用手機應用也能使用。
+大部分服務都可以免費開始。用手機應用程式也能使用。
 請助理或家教能做到的事，現在人人都可以試一試。
 
 <Quiz id="ch2-change" />
@@ -124,6 +124,6 @@ LLM 只要這樣說就行。
 
 ---
 
-[^1]: Vaswani 等，《Attention Is All You Need》，2017 年 6 月在 arXiv（預印本網站，論文在評審之前先公開放上去的網站）公開。https://arxiv.org/abs/1706.03762 （確認日期 2026-10-20）
+[^1]: Vaswani 等，《Attention Is All You Need》，2017 年 6 月在 arXiv（預印本網站，論文在審查之前先公開放上去的網站）公開。https://arxiv.org/abs/1706.03762 （確認日期 2026-10-20）
 [^2]: OpenAI，《Introducing ChatGPT》，2022-11-30。https://openai.com/index/chatgpt/ （確認日期 2026-10-20）
 [^3]: Reuters，《ChatGPT sets record for fastest-growing user base - analyst note》，2023-02-01。https://www.reuters.com/technology/chatgpt-sets-record-fastest-growing-user-base-analyst-note-2023-02-01/ （確認日期 2026-10-20）

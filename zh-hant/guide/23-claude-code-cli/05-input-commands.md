@@ -2,9 +2,9 @@
 
 <Badge type="tip" text="必讀" /> 想跟著這個階段學下去，一定要讀這一章。
 
-> **一句話總結**：輸入框最前面的一個字元會改變意思。`@` 是指定檔案，`!` 是直接執行終端命令，`/` 是命令。想換行，就用 `Ctrl + J`。
+> **一句話總結**：輸入框最前面的一個字元會改變意思。`@` 是指定檔案，`!` 是直接執行終端機命令，`/` 是命令。想換行，就用 `Ctrl + J`。
 
-快捷鍵在不同的終端裡可能不一樣。[^keys-vary] 不用一次全記住。在練習資料夾裡開啟 `claude`，一個一個試試看。
+快捷鍵在不同的終端機裡可能不一樣。[^keys-vary] 不用一次全記住。在練習資料夾裡開啟 `claude`，一個一個試試看。
 
 ## 分多行書寫
 
@@ -13,7 +13,7 @@
 - 按 `Ctrl + J`。
 - 在行尾輸入 `\`，緊接著按 Enter。在韓語鍵盤上，`\` 可能顯示成 `₩`。
 
-`Shift + Enter` 在不同終端裡表現不一樣。有的終端能用，有的不能用。[^shift-enter] 所以先學會不用設定就能用的 `Ctrl + J`。
+`Shift + Enter` 在不同終端機裡表現不一樣。有的終端機能用，有的不能用。[^shift-enter] 所以先學會不用設定就能用的 `Ctrl + J`。
 
 這樣分開寫，請求更容易回頭再讀。
 
@@ -50,9 +50,9 @@ Claude 會自己讀需要的檔案。[^reads] 不過檔案一多，由你來指�
 
 <Quiz id="ch805-at" />
 
-## 用 ! 直接執行終端命令
+## 用 ! 直接執行終端機命令
 
-有時你不想關掉會話，就想用一下終端命令。在輸入框最前面加上 `!`，就進入**Shell 模式**（shell mode）。Shell 是在終端裡接收命令並執行的程式。命令會被直接執行，結果會加進對話，Claude 再對這個結果作出回答。[^bang]
+有時你不想關掉工作階段，就想用一下終端機命令。在輸入框最前面加上 `!`，就進入**Shell 模式**（shell mode）。Shell 是在終端機裡接收命令並執行的程式。命令會被直接執行，結果會加進對話，Claude 再對這個結果作出回答。[^bang]
 
 ```text
 ! ls
@@ -64,7 +64,7 @@ Claude 會自己讀需要的檔案。[^reads] 不過檔案一多，由你來指�
 
 要退出 Shell 模式，先清空輸入框，再按 `Esc` 或 Backspace。[^bang-exit]
 
-**有一點要注意。** 用 `!` 輸入的命令不經過 Claude，會被直接執行。第13章會學到一種安全裝置叫沙箱（把命令能觸及的範圍圍起來的柵欄）。就算打開了沙箱，這些命令也在柵欄外面執行。[^bang-direct] 你可以把它看成和你自己在終端裡親手輸入一樣。
+**有一點要注意。** 用 `!` 輸入的命令不經過 Claude，會被直接執行。第13章會學到一種安全裝置叫沙箱（把命令能觸及的範圍圍起來的柵欄）。就算打開了沙箱，這些命令也在柵欄外面執行。[^bang-direct] 你可以把它看成和你自己在終端機裡親手輸入一樣。
 
 所以只把它用在 `ls`、`pwd` 這類只檢視的命令上。不知道作用的命令，或者 `rm` 這類刪除命令，都不要放進去。結果會進入對話，所以也不要用它開啟含有密碼的檔案。
 
@@ -155,7 +155,7 @@ Claude 會自己讀需要的檔案。[^reads] 不過檔案一多，由你來指�
 `Ctrl + C` 在沒有工作執行時連按兩次，Claude Code 就會退出。不用慌，用 `claude` 重新開啟就行。
 
 ::: details 詳細說明（點選展開）
-`Ctrl + Z` 不是撤銷。在 Mac·Linux 上按下它，Claude Code 會暫時掛起，回到終端。畫面消失了也不用慌。在終端裡輸入 `fg` 就能回來。[^suspend]
+`Ctrl + Z` 不是撤銷。在 Mac·Linux 上按下它，Claude Code 會暫時掛起，回到終端機。畫面消失了也不用慌。在終端機裡輸入 `fg` 就能回來。[^suspend]
 :::
 
 <Quiz id="ch805-keys" />
@@ -203,18 +203,18 @@ Claude 會自己讀需要的檔案。[^reads] 不過檔案一多，由你來指�
 
 | 術語 | 中文名稱 | 一句話解釋 |
 |---|---|---|
-| Shell | Shell（命令列直譯器） | 在終端裡接收命令並執行的程式 |
-| Shell mode | Shell 模式 | 用 `!` 直接執行終端命令的輸入方式 |
+| Shell | Shell（命令列直譯器） | 在終端機裡接收命令並執行的程式 |
+| Shell mode | Shell 模式 | 用 `!` 直接執行終端機命令的輸入方式 |
 | Slash command | 斜槓命令 | 以 `/` 開頭的 Claude Code 命令 |
 | `/btw` | 順便問一下（by the way） | 不加進對話的題外問題 |
 
 <ChapterDone :chapter="805" />
 
-下一章：[第6章 會話與上下文](06-sessions-context.md)
+下一章：[第6章 工作階段與上下文](06-sessions-context.md)
 
 [^keys-vary]: Claude Code 官方文件，「Interactive mode」。"Keyboard shortcuts may vary by platform and terminal." https://code.claude.com/docs/en/interactive-mode （確認日期 2026-11-06）
 [^newline]: Claude Code 官方文件，「Configure your terminal for Claude Code」。"Pressing Enter submits your message." / "To add a line break without submitting, press Ctrl+J, or type `\` and then press Enter." https://code.claude.com/docs/en/terminal-config （確認日期 2026-11-06）
-[^shift-enter]: 在 Apple 終端或 Windows Terminal 裡不用設定就能用，但在 Linux 的 gnome-terminal 裡用不了。Claude Code 官方文件，「Configure your terminal for Claude Code」。不用設定就能用的地方："Ghostty, Kitty, iTerm2, WezTerm, Warp, Apple Terminal, Windows Terminal" / 用不了的地方："gnome-terminal, JetBrains IDEs such as PyCharm and Android Studio" https://code.claude.com/docs/en/terminal-config （確認日期 2026-11-06）
+[^shift-enter]: 在 Apple 終端機或 Windows Terminal 裡不用設定就能用，但在 Linux 的 gnome-terminal 裡用不了。Claude Code 官方文件，「Configure your terminal for Claude Code」。不用設定就能用的地方："Ghostty, Kitty, iTerm2, WezTerm, Warp, Apple Terminal, Windows Terminal" / 用不了的地方："gnome-terminal, JetBrains IDEs such as PyCharm and Android Studio" https://code.claude.com/docs/en/terminal-config （確認日期 2026-11-06）
 [^reads]: Claude Code 官方文件，「Quickstart」。"Claude Code reads your project files as needed." https://code.claude.com/docs/en/quickstart （確認日期 2026-11-06）
 [^at]: Claude Code 官方文件，「Interactive mode」。"Trigger file path autocomplete." https://code.claude.com/docs/en/interactive-mode （確認日期 2026-11-06）
 [^bang]: Claude Code 官方文件，「Interactive mode」。"Run a command directly, add its output to the session, and have Claude respond to it" https://code.claude.com/docs/en/interactive-mode （確認日期 2026-11-06）

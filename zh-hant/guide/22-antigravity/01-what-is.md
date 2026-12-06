@@ -2,7 +2,7 @@
 
 <Badge type="tip" text="必讀" /> 想跟著這個階段學下去，一定要讀這一章。
 
-> **一句話總結**：Antigravity 是 Google 做的、**直接在我電腦的資料夾裡工作**的 AI 工具。有桌面應用和終端程式 `agy`。
+> **一句話總結**：Antigravity 是 Google 做的、**直接在我電腦的資料夾裡工作**的 AI 工具。有桌面應用程式和終端機程式 `agy`。
 > 它和前面兩個工具有兩點不同。**用免費的 Google 帳號也能使用全部功能**，並且它**原樣讀取在 Codex 階段做的 `AGENTS.md` 和 `.agents/skills`。**
 
 這一章依據2026年11月1日確認的 Antigravity 官方文件（antigravity.google/docs）編寫，並在2026年12月6日重新確認，改正了有變化的地方。功能和選單名稱經常變化。
@@ -14,15 +14,15 @@ Antigravity 按使用的地方，有四種形態。[^surfaces]
 | 形態 | 作用 | 本指南 |
 |---|---|---|
 | Antigravity App | 在桌面上把工作交給智慧體，並在旁邊看著 | 從第2章開始 |
-| Antigravity CLI（`agy`） | 在終端裡使用 | 第6章 |
+| Antigravity CLI（`agy`） | 在終端機裡使用 | 第6章 |
 | 編輯器擴充套件·Antigravity IDE | 在程式碼編輯器裡使用 | 不講 |
 | SDK | 用 Python 構建智慧體 | 不講 |
 
 出處：Antigravity 官方文件（本指南的整理）[^surfaces][^ide][^sdk]
 
-應用和 CLI 執行的是**同一個智慧體**，所以大部分功能在兩邊都能用。[^same] 在一個地方登入後，我電腦上的其他形態也使用同一個登入。[^auth]
+應用程式和 CLI 執行的是**同一個智慧體**，所以大部分功能在兩邊都能用。[^same] 在一個地方登入後，我電腦上的其他形態也使用同一個登入。[^auth]
 
-![Antigravity 的四種形態：應用（桌面）和 CLI agy（終端）運行同一個智慧體，在一個地方登入後就用同一個登入。編輯器擴充套件·Antigravity IDE 和 SDK 本指南不講](assets/ch601-surfaces.svg)
+![Antigravity 的四種形態：應用程式（桌面）和 CLI agy（終端機）運行同一個智慧體，在一個地方登入後就用同一個登入。編輯器擴充套件·Antigravity IDE 和 SDK 本指南不講](assets/ch601-surfaces.svg)
 
 <Quiz id="ch601-surfaces" />
 
@@ -75,7 +75,7 @@ Antigravity **在所有方案裡都提供全部功能**。定時任務和 CLI �
 如果是免費帳號，可以理解為**用 Gemini 4 Hydrogen 來實踐**。它是免費帳號的預設模型，不用特意去選。[^default-model] 一開始不用為選模型發愁。
 
 ::: details 詳細說明（點選展開）
-2026年11月1日確認時，本指南把 Gemini 3.8 Flash 當作免費帳號的基準模型來介紹。12月6日再看時，Gemini 3.8 Flash 和 Gemini 4 Argon **只留在企業版（Enterprise）方案裡**了。[^enterprise-only] 模型清單就是這樣經常變化。請以應用裡模型選擇選單顯示的名稱為準。
+2026年11月1日確認時，本指南把 Gemini 3.8 Flash 當作免費帳號的基準模型來介紹。12月6日再看時，Gemini 3.8 Flash 和 Gemini 4 Argon **只留在企業版（Enterprise）方案裡**了。[^enterprise-only] 模型清單就是這樣經常變化。請以應用程式裡模型選擇選單顯示的名稱為準。
 :::
 
 <Quiz id="ch601-models" />
@@ -84,11 +84,11 @@ Antigravity **在所有方案裡都提供全部功能**。定時任務和 CLI �
 
 | | Claude Code | Codex | Antigravity |
 |---|---|---|---|
-| 桌面端 | Claude 應用的 Code 標籤頁 | ChatGPT 應用的 Codex | 獨立應用 |
+| 桌面端 | Claude 應用程式的 Code 標籤頁 | ChatGPT 應用程式的 Codex | 獨立應用程式 |
 | 規則檔案 | `CLAUDE.md` | `AGENTS.md` | `AGENTS.md`·`GEMINI.md` |
 | 這個資料夾的技能 | `.claude/skills` | `.agents/skills` | `.agents/skills` |
 | 呼叫技能 | `/名稱` | `$名稱` | `/名稱` |
-| 終端 | `claude -p` | `codex exec` | `agy -p` |
+| 終端機 | `claude -p` | `codex exec` | `agy -p` |
 | 免費實踐 | 不行 | 有限 | 可以 |
 
 出處：本指南的整理（依據見各章的腳註）
@@ -111,15 +111,15 @@ Antigravity **在所有方案裡都提供全部功能**。定時任務和 CLI �
 
 把已經學完 Codex 第5章的整理工具資料夾，**原樣**用 Antigravity 開啟。如果你跳過了 Codex，可以在[第3階段 Antigravity 目錄](./)的「練習資料（연습 자료）」裡，拿到同樣的起點檔案。
 
-1. 第2章：安裝應用，把資料夾作為專案開啟，交辦第一次整理。
+1. 第2章：安裝應用程式，把資料夾作為專案開啟，交辦第一次整理。
 2. 第3章：測試不搬規則和技能，它會不會遵守。
 3. 第4~5章：一邊和 Claude Code、Codex 對比，一邊看許可權、撤銷、計劃、定時。
-4. 第6章：熟悉終端 `agy -p` 和它的陷阱。
+4. 第6章：熟悉終端機 `agy -p` 和它的陷阱。
 5. 第7章：整理成本、資料、安全，並決定怎樣一起使用這三個工具。
 
 ## 小結
 
-- Antigravity 有應用、CLI、編輯器、SDK 四種形態。應用和 CLI 是同一個智慧體。
+- Antigravity 有應用程式、CLI、編輯器、SDK 四種形態。應用程式和 CLI 是同一個智慧體。
 - 所有方案都有全部功能。不同的是用量和模型。免費版按周重新補充。
 - 滿18週歲以上、使用個人 Google 帳號，就可以免費開始。
 - 它按和 Codex 相同的名稱、位置，讀取 `AGENTS.md` 和 `.agents/skills`。
@@ -129,13 +129,13 @@ Antigravity **在所有方案裡都提供全部功能**。定時任務和 CLI �
 | 術語 | 中文名稱 | 一句話解釋 |
 |---|---|---|
 | Antigravity | Antigravity | Google 的程式設計智慧體工具 |
-| `agy` | agy | Antigravity 的終端程式 |
+| `agy` | agy | Antigravity 的終端機程式 |
 | Quota | 配額 | 在規定期間內可以使用的用量 |
 | GEMINI.md | GEMINI.md | Antigravity 讀取的另一個規則檔名稱 |
 
 <ChapterDone :chapter="601" />
 
-下一章：[第2章. 安裝應用與第一次整理](02-first-task.md)
+下一章：[第2章. 安裝應用程式與第一次整理](02-first-task.md)
 
 [^surfaces]: Antigravity 官方文件，「Choose your Antigravity」。"Evolved from the Agent Manager into a standalone desktop command center (Antigravity App) alongside native terminal, editor, and programmatic SDK interfaces, Antigravity supports both synchronous interactive pair-programming and asynchronous background agent workflows independent of a single IDE." https://antigravity.google/docs/overview （確認日期 2026-11-01）
 [^ide]: Antigravity 官方文件，「Get started」。"Install the official Google Antigravity extension for your preferred editor, or download the standalone **Antigravity IDE**:" https://antigravity.google/docs/getting-started （確認日期 2026-11-01）

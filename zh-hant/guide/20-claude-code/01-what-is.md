@@ -3,7 +3,7 @@
 <Badge type="tip" text="必讀" /> 想跟著這個階段學下去，一定要讀這一章。
 
 > **一句話總結**：Claude Code 是**直接讀取我電腦裡的資料夾、修改檔案、執行命令**（用文字指示電腦去做事）的 Claude。不用像聊天那樣拿到回答再複製貼上，而是把事情交給它，然後檢查結果。
-> 要使用，需要**付費訂閱**（Pro·Max·Ultra·Team·Enterprise）。這個階段從不需要終端（用文字輸入命令來操作電腦的視窗）的**桌面應用**開始。
+> 要使用，需要**付費訂閱**（Pro·Max·Ultra·Team·Enterprise）。這個階段從不需要終端機（用文字輸入命令來操作電腦的視窗）的**桌面應用程式**開始。
 
 這一章是根據 2026 年 10 月 31 日確認的 Claude Code 官方文件寫的。功能和選單名稱經常變化。
 
@@ -26,7 +26,7 @@
 
 這種方式叫作**代理**（Agent，自己推進多個步驟的 AI）。官方文件也把 Claude Code 稱為「代理式程式設計工具」（agentic coding tool）。[^overview]
 
-Claude 桌面應用裡同時包含聊天（Chat）、**Cowork** 和 Claude Code（**Code** 標籤）。[^linux] 這個階段講其中的 **Code** 標籤。
+Claude 桌面應用程式裡同時包含聊天（Chat）、**Cowork** 和 Claude Code（**Code** 標籤）。[^linux] 這個階段講其中的 **Code** 標籤。
 Cowork 也是把整件事交給 Claude 的功能。第2階段 Claude 指南裡講過它，沒讀過也不影響你跟上這個階段（[第2階段 Claude 第8章](../10-claude/08-cowork.md)）。
 
 <Quiz id="ch401-what" />
@@ -59,8 +59,8 @@ Claude Code 可以在多個地方使用。無論在哪裡用，運轉的都是**
 
 | 使用的地方 | 適合的時候 |
 |---|---|
-| **桌面應用**（Code 標籤） | 用眼睛檢查改動內容、並排做幾件事、設定簡單 |
-| 終端（CLI） | 在命令視窗裡工作、自動化 |
+| **桌面應用程式**（Code 標籤） | 用眼睛檢查改動內容、並排做幾件事、設定簡單 |
+| 終端機（CLI） | 在命令視窗裡工作、自動化 |
 | VS Code 之類的編輯器 | 直接在程式碼編輯器裡使用 |
 | 網頁（雲端） | 耗時很久的事、關掉我的電腦也要繼續的事 |
 | 手機 | 在外面開始任務並盯著它 |
@@ -69,9 +69,9 @@ Claude Code 可以在多個地方使用。無論在哪裡用，運轉的都是**
 
 程式碼編輯器是專門用來編寫和修改程式文字（程式碼）的程式。寫文件有 Word，寫程式碼就有 VS Code 這樣的編輯器，這樣理解就行。
 
-**這本指南從桌面應用開始。** 官方文件也介紹說，對不想用終端的人，桌面應用以圖形介面提供同一個引擎。[^platforms] 桌面應用裡已經包含 Claude Code，所以沒有需要另外安裝的程式。[^quickstart]
+**這本指南從桌面應用程式開始。** 官方文件也介紹說，對不想用終端機的人，桌面應用程式以圖形介面提供同一個引擎。[^platforms] 桌面應用程式裡已經包含 Claude Code，所以沒有需要另外安裝的程式。[^quickstart]
 
-同一件事在好幾個地方混著用也可以。[^platforms] 終端在第10章講，網頁·手機在第8章講。
+同一件事在好幾個地方混著用也可以。[^platforms] 終端機在第10章講，網頁·手機在第8章講。
 
 <Quiz id="ch401-where" />
 
@@ -79,7 +79,7 @@ Claude Code 可以在多個地方使用。無論在哪裡用，運轉的都是**
 
 **Claude Code 只能在付費訂閱下使用。** 需要 Pro、Max、Ultra、Team、Enterprise 訂閱，或者 Console（API）帳號（開發者在自己的程式裡呼叫 Claude 時用的帳號），**免費方案不能用。**[^setup] 個人訂閱（Pro·Max·Ultra）用 claude.ai 帳號登入。[^auth]
 
-- 價格和使用額度，在第2階段 Claude 指南裡整理好了。如果你第2階段讀的是 ChatGPT 指南，訂閱之前只打開那一節看看就行（[第2階段 Claude 第1章](../10-claude/01-getting-started.md#一眼看懂方案)）。[^availability]用量由桌面·終端等**所有使用 Claude Code 的地方一起**消耗。[^desktop] Team·Enterprise 還和聊天·Cowork 一起消耗。[^costs]
+- 價格和使用額度，在第2階段 Claude 指南裡整理好了。如果你第2階段讀的是 ChatGPT 指南，訂閱之前只打開那一節看看就行（[第2階段 Claude 第1章](../10-claude/01-getting-started.md#一眼看懂方案)）。[^availability]用量由桌面·終端機等**所有使用 Claude Code 的地方一起**消耗。[^desktop] Team·Enterprise 還和聊天·Cowork 一起消耗。[^costs]
 - 宣傳的使用額度，是以**一個人正常使用**為前提的。[^legal]
 
 哪個方案合適，可以邊用邊決定。檢視用量的方法在第9章講。
@@ -90,12 +90,12 @@ Claude Code 可以在多個地方使用。無論在哪裡用，運轉的都是**
 
 | 章 | 學什麼 |
 |---|---|
-| [第2章](02-install.md) | 安裝桌面應用並交出第一件事 |
+| [第2章](02-install.md) | 安裝桌面應用程式並交出第一件事 |
 | 第3章 | 逛一逛介面 |
 | 第 4~5 章 | 允許和撤銷的方法、把事情交代好的方法 |
 | 第 6~7 章 | 寫下專案規則、擴充套件功能 |
 | 第 8~9 章 | 同時做多件事·雲端·預約，費用和安全 |
-| 第10章 | 在終端裡使用 |
+| 第10章 | 在終端機裡使用 |
 | 第 11~12 章 | 實踐作業、像專家一樣使用 |
 
 不需要一開始就全部瞭解。在第2章交出一件小事試試，就足夠了。
@@ -122,7 +122,7 @@ Claude Code 可以在多個地方使用。無論在哪裡用，運轉的都是**
 
 - Claude Code 是直接讀取我電腦裡的資料夾、修改檔案、執行命令的代理式工具。
 - 聊天是拿到回答後由我來搬運，Claude Code 是把事情交給它，由我來檢查。
-- 在桌面應用·終端·編輯器·網頁·手機上使用同一個引擎。這個階段從桌面應用開始學。
+- 在桌面應用程式·終端機·編輯器·網頁·手機上使用同一個引擎。這個階段從桌面應用程式開始學。
 - 需要 Pro·Max·Ultra·Team·Enterprise 訂閱，免費方案不能用。
 
 ## 術語整理
@@ -131,13 +131,13 @@ Claude Code 可以在多個地方使用。無論在哪裡用，運轉的都是**
 |---|---|---|
 | Claude Code | Claude Code | 直接在我電腦的資料夾裡工作的 Claude |
 | Agent | 代理 | 自己銜接多個步驟來工作的 AI |
-| Code 標籤 | Code 標籤 | 在桌面應用裡使用 Claude Code 的地方 |
-| CLI | 命令列（CLI） | 透過輸入文字命令來使用的程式（終端） |
-| Surface | 使用介面 | 桌面·終端·網頁這樣使用 Claude Code 的介面 |
+| Code 標籤 | Code 標籤 | 在桌面應用程式裡使用 Claude Code 的地方 |
+| CLI | 命令列（CLI） | 透過輸入文字命令來使用的程式（終端機） |
+| Surface | 使用介面 | 桌面·終端機·網頁這樣使用 Claude Code 的介面 |
 
 <ChapterDone :chapter="401" />
 
-下一章：[第2章. 安裝桌面應用和第一次會話](02-install.md)
+下一章：[第2章. 安裝桌面應用程式和第一次工作階段](02-install.md)
 
 [^overview]: Claude Code 官方文件，《Overview》。"Claude Code is an agentic coding tool that reads your codebase, edits files, runs commands, and integrates with your development tools." / "Claude Code is an AI-powered coding assistant that helps you build features, fix bugs, and automate development tasks." / "Claude Code plans the approach, writes the code across multiple files, and verifies it works." / "For bugs, paste an error message or describe the symptom." / "Claude Code handles the tedious tasks that eat up your day: writing tests for untested code, fixing lint errors across a project, resolving merge conflicts, updating dependencies, and writing release notes." https://code.claude.com/docs/en/overview （確認日期 2026-10-31）
 [^platforms]: Claude Code 官方文件，《Platforms and integrations》。"Claude Code runs the same underlying engine everywhere, but each surface is tuned for a different way of working." / "Visual review, parallel sessions, managed setup" / "Terminal workflows, scripting, remote servers" / "Working inside VS Code without switching to a terminal" / "Long-running tasks that don't need much steering, or work that should continue when you're offline" / "Starting and monitoring tasks while away from your computer" / "gives you the same engine with a graphical interface." / "You can mix surfaces on the same project." https://code.claude.com/docs/en/platforms （確認日期 2026-10-31）

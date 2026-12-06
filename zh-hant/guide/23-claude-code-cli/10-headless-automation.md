@@ -8,7 +8,7 @@
 
 ## claude -p 與對話式的區別
 
-加上 `-p`（或 `--print`），就不進入對話，回答一次就結束。[^headless] 用 `/exit` 退出，在終端裡進入練習資料夾後輸入。
+加上 `-p`（或 `--print`），就不進入對話，回答一次就結束。[^headless] 用 `/exit` 退出，在終端機裡進入練習資料夾後輸入。
 
 ```bash
 claude -p "inbox 資料夾裡有幾個檔案？只用一行回答。"
@@ -76,7 +76,7 @@ claude -p "從 @inbox/檔名 裡只挑出待辦事項，寫成三行。"
 
 如果需要別的程式來讀取回答，就用[第8章](08-memory-settings.md)裡看到的 JSON 格式接收。[^headless] 寫法是 `claude -p "1+1等於幾？只要數字。" --output-format json`。會輸出很長的一行。回答在 `result` 這一項裡。
 
-`total_cost_usd` 這一項裡是美元金額。不用吃驚。這是程式算出的估算值，可能和實際賬單不同。[^headless] 對訂閱使用者來說，會話費用的數字在計費上沒有意義。[^costs]
+`total_cost_usd` 這一項裡是美元金額。不用吃驚。這是程式算出的估算值，可能和實際賬單不同。[^headless] 對訂閱使用者來說，工作階段費用的數字在計費上沒有意義。[^costs]
 
 <Quiz id="ch810-output" />
 
@@ -100,7 +100,7 @@ Error: Reached max turns (1)
 
 ## 製作 weekly-summary.sh
 
-現在把這些零件拼起來。**指令碼**（Script）就是把命令寫進檔案，一次性執行。需要有[第8章](08-memory-settings.md)的 `CLAUDE.md` 和 `notes` 資料夾，以及[第9章](09-skills-extensions.md)的技能。用 `/exit` 退出，在終端裡進入練習資料夾。Mac 和 Linux 把下面整段貼上進去（以檔案檢視：[ch10-weekly-summary.sh.txt](/practice/zh-hant/cli/results/ch10-weekly-summary.sh.txt)）。
+現在把這些零件拼起來。**指令碼**（Script）就是把命令寫進檔案，一次性執行。需要有[第8章](08-memory-settings.md)的 `CLAUDE.md` 和 `notes` 資料夾，以及[第9章](09-skills-extensions.md)的技能。用 `/exit` 退出，在終端機裡進入練習資料夾。Mac 和 Linux 把下面整段貼上進去（以檔案檢視：[ch10-weekly-summary.sh.txt](/practice/zh-hant/cli/results/ch10-weekly-summary.sh.txt)）。
 
 ```bash
 cat > weekly-summary.sh <<'EOF'
@@ -145,7 +145,7 @@ bash weekly-summary.sh
 
 **在 Windows 上**，這個指令碼不能在 PowerShell 裡直接執行。因為它是給 bash 用的。請用下面的 PowerShell 版。Mac 和 Linux 跳過這部分就行。
 
-同樣的工作用 PowerShell 寫是下面這樣。每次執行時，把這個框裡的內容貼上到視窗裡。這是沒有實際執行過的示例。如果你用 WSL，就在 WSL 終端裡執行上面的指令碼。[^wsl]
+同樣的工作用 PowerShell 寫是下面這樣。每次執行時，把這個框裡的內容貼上到視窗裡。這是沒有實際執行過的示例。如果你用 WSL，就在 WSL 終端機裡執行上面的指令碼。[^wsl]
 
 ```powershell
 foreach ($file in Get-ChildItem inbox/meeting-*.txt) {
@@ -162,7 +162,7 @@ foreach ($file in Get-ChildItem inbox/meeting-*.txt) {
 
 如果是訂閱帳號，只要記住兩點。
 
-- 執行指令碼前後各看一次用量。在會話裡輸入 `/usage`，會顯示用量條。[^costs]
+- 執行指令碼前後各看一次用量。在工作階段裡輸入 `/usage`，會顯示用量條。[^costs]
 - 就算別的文章推薦 `--bare` 這個選項，也不要加。
 
 `-p` 執行會怎樣從訂閱限額裡扣除，本指南確認過的官方文件裡沒有寫。所以不要猜，用 `/usage` 親眼看最可靠。
@@ -187,7 +187,7 @@ foreach ($file in Get-ChildItem inbox/meeting-*.txt) {
 
 ## 動手試一試
 
-1. 在終端裡用 `claude -p` 發一個讀取類的問題，再不加許可發一個寫入請求。用 `ls` 確認檔案沒有生成。
+1. 在終端機裡用 `claude -p` 發一個讀取類的問題，再不加許可發一個寫入請求。用 `ls` 確認檔案沒有生成。
 2. 加上 `--allowedTools "Read,Write"` 再發一次。
 3. 用管道挑出待辦事項並儲存。在 Windows 上如果回答不對勁，就用前面的 `@` 方法。
 

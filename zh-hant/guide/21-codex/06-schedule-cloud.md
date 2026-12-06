@@ -2,24 +2,24 @@
 
 <Badge type="info" text="選讀" /> 需要的時候再讀。跳過也能跟上後面的章節。
 
-> **一句話總結**：每週都一樣的事，用**預約**（Scheduled）來跑。用我的資料夾的預約，必須**電腦開著、應用在執行**才會執行。
-> 雲端是給有 GitHub 倉庫的人用的，手機則像遙控器一樣用來操控我的電腦。
+> **一句話總結**：每週都一樣的事，用**預約**（Scheduled）來跑。用我的資料夾的預約，必須**電腦開著、應用程式在執行**才會執行。
+> 雲端是給有 GitHub 儲存庫的人用的，手機則像遙控器一樣用來操控我的電腦。
 
 這一章是根據 2026 年 11 月 1 日確認的 Codex 官方文件寫的。這本指南沒有真的儲存預約。因為會暴露真實的工作內容，還會消耗用量（和 [Claude Code 第8章](../20-claude-code/08-parallel-cloud-schedule.md)是同樣的理由）。
 
 ## 用預約每週自動做週迴顧
 
-預約任務是先定好要重複的事，然後在後臺執行的功能。[^schedule] 在應用側邊欄的 **Scheduled** 裡，可以看到所有預約和執行記錄。[^inbox]
+預約任務是先定好要重複的事，然後在後臺執行的功能。[^schedule] 在應用程式側邊欄的 **Scheduled** 裡，可以看到所有預約和執行記錄。[^inbox]
 
-預約在桌面應用或網頁上，像平時一樣透過對話來建立。[^chat-create][^no-cli] 在預約裡，還可以用 `$技能名稱` 來呼叫技能。[^skill] 用第5章的技能，可以這樣拜託它。
+預約在桌面應用程式或網頁上，像平時一樣透過對話來建立。[^chat-create][^no-cli] 在預約裡，還可以用 `$技能名稱` 來呼叫技能。[^skill] 用第5章的技能，可以這樣拜託它。
 
 ```
 每週五下午 6 點，用 $weekly-review 在 notes 資料夾裡做出那一週的週迴顧。
 ```
 
-**有條件。** 用我電腦裡資料夾的預約，只有在電腦開著、應用正在執行時才會執行。[^awake] 要使用預約，請確認電腦的節能設定，看看到那個時間電腦是不是在睡眠。
+**有條件。** 用我電腦裡資料夾的預約，只有在電腦開著、應用程式正在執行時才會執行。[^awake] 要使用預約，請確認電腦的節能設定，看看到那個時間電腦是不是在睡眠。
 
-::: details 應用的「Prevent sleep while running」設定（點選展開）
+::: details 應用程式的「Prevent sleep while running」設定（點選展開）
 
 macOS·Linux 的 **Prevent sleep while running** 設定，會讓電腦在對話**執行期間**不進入睡眠，這樣人不在也能讓對話繼續。[^sleep] 它並不是讓電腦一直醒著等到預約時間的功能。所以要像上面說的那樣，另外確認電腦的節能設定。
 
@@ -55,20 +55,20 @@ macOS·Linux 的 **Prevent sleep while running** 設定，會讓電腦在對話*
 要使用雲端，有幾個條件。
 
 - 必須有事先準備好的雲端工作空間，也就是**已釋出環境**（published environment）。[^env]
-- 要建立這個工作空間，需要選擇並連線**GitHub 倉庫**。[^github]
+- 要建立這個工作空間，需要選擇並連線**GitHub 儲存庫**。[^github]
 - 我電腦裡的檔案、正在執行的程式、瀏覽器登入都不會轉到雲端。[^not-moved]
 
-![用我的資料夾的預約和雲端的比較：用我的資料夾的預約在我的電腦上執行，只在電腦開著、應用執行時執行，使用我電腦裡的資料夾，如果組織沒有禁止，就不徵求許可（圍欄之外的事會失敗）。雲端在網際網路另一端的工作空間裡執行，電腦睡著時也會繼續，使用用 GitHub 倉庫建立的已釋出環境，電腦裡的檔案、正在執行的程式、瀏覽器登入都不會轉過去](assets/ch506-schedule-vs-cloud.svg)
+![用我的資料夾的預約和雲端的比較：用我的資料夾的預約在我的電腦上執行，只在電腦開著、應用程式執行時執行，使用我電腦裡的資料夾，如果組織沒有禁止，就不徵求許可（圍欄之外的事會失敗）。雲端在網際網路另一端的工作空間裡執行，電腦睡著時也會繼續，使用用 GitHub 儲存庫建立的已釋出環境，電腦裡的檔案、正在執行的程式、瀏覽器登入都不會轉過去](assets/ch506-schedule-vs-cloud.svg)
 
 <Quiz id="ch506-cloud" />
 
 ## 用手機接著看
 
-在手機上，可以檢視進度、允許操作、傳送指示。實際的任務在雲端或**已連線的我的電腦**上執行。[^mobile] 要連線我的電腦，在應用的 **Settings → Connections → Control this Mac or PC** 裡點 **Set up**。[^connect]
+在手機上，可以檢視進度、允許操作、傳送指示。實際的任務在雲端或**已連線的我的電腦**上執行。[^mobile] 要連線我的電腦，在應用程式的 **Settings → Connections → Control this Mac or PC** 裡點 **Set up**。[^connect]
 
 連線透過二維碼完成。官方文件要求**只連線我自己擁有的、可信的裝置。**[^trust] 因為已連線的手機可以操控我電腦裡的 Codex。
 
-官方文件以 iOS 應用為準來說明。功能是按帳號依次開放的，所以我的手機上可能還沒有。[^rollout]
+官方文件以 iOS 應用程式為準來說明。功能是按帳號依次開放的，所以我的手機上可能還沒有。[^rollout]
 
 <Quiz id="ch506-mobile" />
 
@@ -78,14 +78,14 @@ macOS·Linux 的 **Prevent sleep while running** 設定，會讓電腦在對話*
 2. 把第5章的 `$weekly-review` 在平時的對話裡再跑一次，並確認結果。
 3. 如果要建立預約，先確認這件事在資料夾裡就能完成，再把第一次執行的結果和原件對一對。
 
-**連續任務**：第7章會在終端裡用 `codex exec` 一行命令來確認同一個整理工具。
+**連續任務**：第7章會在終端機裡用 `codex exec` 一行命令來確認同一個整理工具。
 
 ## 整理
 
 - 預約透過對話建立，在 Scheduled 裡檢視。在預約裡可以呼叫 `$技能`。
-- 用我的資料夾的預約，必須電腦開著、應用在執行。
+- 用我的資料夾的預約，必須電腦開著、應用程式在執行。
 - 預約是沒有人的情況下執行的，所以沿用預設許可權。Full access 很危險。
-- 雲端需要 GitHub 倉庫和已釋出環境。我的檔案不會轉過去。
+- 雲端需要 GitHub 儲存庫和已釋出環境。我的檔案不會轉過去。
 - 手機用來操控我的電腦或雲端。只連線可信的裝置。
 
 ## 術語整理
@@ -98,7 +98,7 @@ macOS·Linux 的 **Prevent sleep while running** 設定，會讓電腦在對話*
 
 <ChapterDone :chapter="506" />
 
-下一章：[第7章. 在終端裡使用](07-terminal.md)
+下一章：[第7章. 在終端機裡使用](07-terminal.md)
 
 [^schedule]: Codex 官方文件，《Scheduled tasks》。"Schedule recurring tasks to run in the background." https://learn.chatgpt.com/docs/automations （確認日期 2026-11-01）
 [^inbox]: Codex 官方文件，《Scheduled tasks》。"Find all scheduled tasks and their runs on **Scheduled** in the ChatGPT desktop app sidebar." https://learn.chatgpt.com/docs/automations （確認日期 2026-11-01）
@@ -119,4 +119,4 @@ macOS·Linux 的 **Prevent sleep while running** 設定，會讓電腦在對話*
 [^rollout]: Codex 官方文件，《Codex on mobile》。"Use the ChatGPT mobile app with Cloud or a connected Mac or Windows PC. Availability depends on rollout and your workspace settings." https://learn.chatgpt.com/docs/mobile （確認日期 2026-11-01）
 [^ask]: Codex 官方文件，《Permissions》。"For most work, start with **Ask for approval**. It lets ChatGPT work within the current workspace and pauses before reaching beyond that boundary." / "Changing who reviews a request doesn't expand the sandbox." https://learn.chatgpt.com/docs/permission-modes （確認日期 2026-11-01）
 [^readonly]: 「只讀」是在第4章的許可權選單裡可能不會單獨顯示的設定（這本指南的整理）。
-[^no-cli]: 終端（Codex CLI）裡沒有預約管理介面。Codex 官方文件，《Scheduled tasks》。"Codex CLI doesn't provide the Scheduled management interface." https://learn.chatgpt.com/docs/automations （確認日期 2026-11-01）
+[^no-cli]: 終端機（Codex CLI）裡沒有預約管理介面。Codex 官方文件，《Scheduled tasks》。"Codex CLI doesn't provide the Scheduled management interface." https://learn.chatgpt.com/docs/automations （確認日期 2026-11-01）

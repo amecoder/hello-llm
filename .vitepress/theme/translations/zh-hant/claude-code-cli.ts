@@ -3,14 +3,14 @@ import type { QuestionText } from '../types.ts'
 
 export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
   "ch801-terminal": {
-    prompt: "終端是做什麼用的視窗？",
+    prompt: "終端機是做什麼用的視窗？",
     choices: [
       "專門用來編輯照片和影片的視窗",
       "用文字輸入命令來操作電腦的視窗",
       "在網上買東西並付款的視窗",
       "只彙總顯示 AI 寫的回答的視窗",
     ],
-    explain: "終端是不用滑鼠、而是用文字輸入命令來操作電腦的視窗。不是雙擊資料夾，而是用文字輸入\"去這個資料夾\"。",
+    explain: "終端機是不用滑鼠、而是用文字輸入命令來操作電腦的視窗。不是雙擊資料夾，而是用文字輸入\"去這個資料夾\"。",
   },
   "ch801-diff": {
     prompt: "整理會議筆記時，和聊天視窗相比，Claude Code 最大的不同是什麼？",
@@ -45,7 +45,7 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
   "ch801-goal": {
     prompt: "這門課程結束時，你會做出什麼？",
     choices: [
-      "自己開發併發布的手機應用",
+      "自己開發併發布的手機應用程式",
       "用一行命令執行的每週筆記整理",
       "街角咖啡館的公司官網",
       "自己訓練出來的新 AI 模型",
@@ -53,24 +53,24 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
     explain: "課程的主線是用一行命令執行的每週整理。把筆記放進資料夾，執行一個指令碼，就會整理成會議記錄。",
   },
   "ch801-app": {
-    prompt: "覺得終端有負擔、想用視窗和按鈕來操作的人，該怎麼辦？",
+    prompt: "覺得終端機有負擔、想用視窗和按鈕來操作的人，該怎麼辦？",
     choices: [
       "用不了 Claude Code，只好放棄",
-      "必須先把終端全學會才能用應用",
+      "必須先把終端機全學會才能用應用程式",
       "換成免費套餐",
-      "去看講桌面應用的應用指南",
+      "去看講桌面應用程式的應用程式指南",
     ],
-    explain: "有給不想用終端的人準備的桌面應用，本網站的 Claude Code 應用指南講的就是這個應用。",
+    explain: "有給不想用終端機的人準備的桌面應用程式，本網站的 Claude Code 應用程式指南講的就是這個應用程式。",
   },
   "ch802-prompt": {
-    prompt: "終端最前面顯示的 seoyeon@macbook ~ % 這樣的字是什麼意思？",
+    prompt: "終端機最前面顯示的 seoyeon@macbook ~ % 這樣的字是什麼意思？",
     choices: [
       "表示正在等你輸入命令",
       "表示出錯了",
       "我每次都要輸入的字",
       "表示網路斷了",
     ],
-    explain: "這是提示符。它表示終端在等你輸入命令，最後的符號不是你要輸入的字。",
+    explain: "這是提示符。它表示終端機在等你輸入命令，最後的符號不是你要輸入的字。",
   },
   "ch802-where": {
     prompt: "想知道自己現在在哪個資料夾時，要輸入什麼命令？",
@@ -113,7 +113,7 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
     explain: "cp 按\"複製什麼、複製到哪裡\"的順序寫。意思是把 筆記.txt 複製到 inbox/。cd 是移動過去，mkdir 是新建資料夾。",
   },
   "ch802-keys": {
-    prompt: "想停下終端里正在執行的命令時，要按哪個鍵？",
+    prompt: "想停下終端機裡正在執行的命令時，要按哪個鍵？",
     choices: [
       "Tab",
       "向上的方向鍵",
@@ -147,10 +147,10 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
     choices: [
       "網頁瀏覽器位址列",
       "記事本",
-      "新的終端視窗",
+      "新的終端機視窗",
       "claude.ai 聊天視窗",
     ],
-    explain: "已經開啟的視窗還在用以前的設定。所以官方文件讓你開啟新的終端視窗來確認。",
+    explain: "已經開啟的視窗還在用以前的設定。所以官方文件讓你開啟新的終端機視窗來確認。",
   },
   "ch803-path": {
     prompt: "安裝完成了，卻出現 command not found: claude。這是什麼意思？",
@@ -160,14 +160,14 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
       "網路斷了，連不上伺服器",
       "電腦太舊了，需要換一臺",
     ],
-    explain: "終端會在一個叫 PATH 的資料夾列表裡找程式。安裝資料夾不在列表裡，程式就算裝好了也找不到。",
+    explain: "終端機會在一個叫 PATH 的資料夾列表裡找程式。安裝資料夾不在列表裡，程式就算裝好了也找不到。",
   },
   "ch803-login": {
     prompt: "claude 登入時瀏覽器沒有自動開啟，該怎麼辦？",
     choices: [
       "按 c 複製登入地址，貼上到瀏覽器裡",
       "把程式完全刪掉，從頭重新安裝",
-      "把帳號密碼直接輸入到終端裡",
+      "把帳號密碼直接輸入到終端機裡",
       "把訂閱套餐換成別的再試一次",
     ],
     explain: "瀏覽器沒開啟的話，按 c 複製登入地址，貼上到瀏覽器裡。登入一次就夠了。",
@@ -203,7 +203,7 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
     explain: "預設選項是 No, exit。如果是可以信任的資料夾，就用向下方向鍵選 Yes, I trust this folder，再按 Enter。",
   },
   "ch804-screen": {
-    prompt: "關於 claude 在終端裡啟動時的自動模式（auto），下面哪種說法是對的？",
+    prompt: "關於 claude 在終端機裡啟動時的自動模式（auto），下面哪種說法是對的？",
     choices: [
       "保證任何操作都是安全的",
       "能減少許可視窗，但不保證安全",
@@ -226,7 +226,7 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
     prompt: "Claude 正在工作時按下 Esc，會怎樣？",
     choices: [
       "到目前為止做的事會全部自動撤銷",
-      "程式會和終端視窗一起關掉",
+      "程式會和終端機視窗一起關掉",
       "停下來等下一個指示，做過的事會保留",
       "帳號會被登出，需要重新登入",
     ],
@@ -240,7 +240,7 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
       "/delete",
       "/save",
     ],
-    explain: "輸入 /exit 就會結束，回到終端的提示符。在空的輸入框裡按兩次 Ctrl+D 也可以。",
+    explain: "輸入 /exit 就會結束，回到終端機的提示符。在空的輸入框裡按兩次 Ctrl+D 也可以。",
   },
   "ch805-multiline": {
     prompt: "在 Claude Code 的輸入框裡，不傳送、只換行，要怎麼做？",
@@ -255,7 +255,7 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
   "ch805-at": {
     prompt: "在輸入框裡輸入 @，會發生什麼？",
     choices: [
-      "終端命令會被馬上執行",
+      "終端機命令會被馬上執行",
       "彈出檔案路徑自動補全",
       "程式會結束",
       "模型會被切換",
@@ -287,7 +287,7 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
     choices: [
       "會重新讀取資料夾裡的檔案來回答",
       "會刪掉到目前為止的所有對話",
-      "會替你執行終端命令",
+      "會替你執行終端機命令",
       "只根據對話裡已有的內容回答",
     ],
     explain: "/btw 是不加進對話的題外問題。它只根據對話裡已有的內容回答，所以需要重新讀檔案的事，一般還是用正常的請求來做。",
@@ -313,24 +313,24 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
     explain: "這只是為了方便使用輸入框而摺疊顯示，傳送後會完整傳過去。很長的內容，最好儲存成檔案再讓它讀。",
   },
   "ch806-session": {
-    prompt: "昨天在終端裡用 Claude Code 整理了筆記。今天直接重新啟動 `claude`，會怎樣？",
+    prompt: "昨天在終端機裡用 Claude Code 整理了筆記。今天直接重新啟動 `claude`，會怎樣？",
     choices: [
       "會自動接著記住昨天的對話",
       "會開始一段不知道昨天對話的新對話",
       "昨天的對話記錄會被自動刪除",
       "昨天寫的檔案會回到最初的狀態",
     ],
-    explain: "新會話不帶之前的對話開始。想接著昨天的對話，要用 `claude -c` 或 `claude -r` 自己開啟。",
+    explain: "新工作階段不帶之前的對話開始。想接著昨天的對話，要用 `claude -c` 或 `claude -r` 自己開啟。",
   },
   "ch806-resume": {
-    prompt: "幾天前給一段對話起了名字 `週會-整理`，想重新開啟它。在同一個資料夾的終端裡輸入什麼？",
+    prompt: "幾天前給一段對話起了名字 `週會-整理`，想重新開啟它。在同一個資料夾的終端機裡輸入什麼？",
     choices: [
       "claude -r 週會-整理",
       "claude -p 週會-整理",
       "/rename 週會-整理",
       "/clear 週會-整理",
     ],
-    explain: "在 `claude -r` 後面寫上名字，就會開啟那個會話。有兩個同名的會顯示列表。不寫名字只輸入 `claude -r`，可以從列表裡選。",
+    explain: "在 `claude -r` 後面寫上名字，就會開啟那個工作階段。有兩個同名的會顯示列表。不寫名字只輸入 `claude -r`，可以從列表裡選。",
   },
   "ch806-window": {
     prompt: "關於 Claude 現在拿在手裡的全部內容（上下文視窗），下面哪種說法是對的？",
@@ -363,7 +363,7 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
     explain: "記錄以明文儲存在 `~/.claude/projects/` 裡，預設儲存 30 天。工具讀過的檔案內容也會留下，所以秘密檔案最好不要讓它讀。",
   },
   "ch807-modes": {
-    prompt: "在終端裡啟動 `claude` 時，會以自動（auto）模式開始。關於這個模式，下面哪種說法是對的？",
+    prompt: "在終端機裡啟動 `claude` 時，會以自動（auto）模式開始。關於這個模式，下面哪種說法是對的？",
     choices: [
       "能減少許可視窗，但不保證安全",
       "有人替你審查所有操作，所以很安全",
@@ -376,7 +376,7 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
     prompt: "彈出了一個詢問能否修改檔案的許可視窗。最好的習慣是什麼？",
     choices: [
       "為了快點結束，不看就按 Enter",
-      "關掉終端，從頭重新開始",
+      "關掉終端機，從頭重新開始",
       "讀完檔名和要改的行再選擇",
       "一律選 No，讓它什麼都做不了",
     ],
@@ -506,7 +506,7 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
     prompt: "技能的設定好像沒被讀取。先檢查哪裡比較合適？",
     choices: [
       "現在用的網路連線速度快不快",
-      "終端介面的顏色主題是深色還是淺色",
+      "終端機介面的顏色主題是深色還是淺色",
       "我的訂閱套餐是哪一種",
       "SKILL.md 的第一行是不是 `---`",
     ],
@@ -525,12 +525,12 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
   "ch809-mcp": {
     prompt: "`claude mcp add` 命令要在哪裡輸入？",
     choices: [
-      "啟動 `claude` 之前的終端（shell）裡",
-      "啟動 `claude` 之後會話的輸入框裡",
+      "啟動 `claude` 之前的終端機（shell）裡",
+      "啟動 `claude` 之後工作階段的輸入框裡",
       "網頁瀏覽器的地址輸入欄裡",
       "寫進 `CLAUDE.md` 檔案裡",
     ],
-    explain: "新增、列表、刪除都是在 shell 裡輸入的命令。在會話裡用 `/mcp` 檢視和管理已經新增的伺服器。",
+    explain: "新增、列表、刪除都是在 shell 裡輸入的命令。在工作階段裡用 `/mcp` 檢視和管理已經新增的伺服器。",
   },
   "ch809-plugin": {
     prompt: "安裝外掛之前要記住什麼？",
@@ -597,7 +597,7 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
     choices: [
       "回答裡的字數",
       "退出碼（0 表示成功）",
-      "終端視窗的文字顏色",
+      "終端機視窗的文字顏色",
       "回答句子結尾的樣子",
     ],
     explain: "成功時退出碼是 0，失敗時是不為 0 的值。用 `--max-turns 1` 停下來的那次執行，退出碼是 1。",
@@ -606,7 +606,7 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
     prompt: "在腳本里把變數名寫成 `메모`，結果報錯了。該怎麼改？",
     choices: [
       "把檔名全部改成英文",
-      "重新開啟一個終端視窗",
+      "重新開啟一個終端機視窗",
       "變數名用 `memo` 這樣的英文寫",
       "把 `--max-turns` 調大",
     ],
@@ -648,7 +648,7 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
       "第一次啟動 Claude Code 時",
       "Claude 使用工具之前",
       "Claude 使用工具之後",
-      "關閉終端時",
+      "關閉終端機時",
     ],
     explain: "`PostToolUse` 是使用工具之後。所以它不能撤銷已經做完的事。在使用工具之前插進來的時機是 `PreToolUse`。",
   },
@@ -670,7 +670,7 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
       "只把資料夾名改成自己的名字，馬上開始用",
       "啟動 Claude 之前，先讀一讀 `.claude/settings.json`",
     ],
-    explain: "鉤子是 shell 命令，可以隨倉庫一起傳過來。`claude -p` 在從沒信任過的資料夾裡也會執行這些鉤子。所以建議啟動前先讀設定檔案。這條建議不是官方文件的原話，而是本指南的判斷。",
+    explain: "鉤子是 shell 命令，可以隨儲存庫一起傳過來。`claude -p` 在從沒信任過的資料夾裡也會執行這些鉤子。所以建議啟動前先讀設定檔案。這條建議不是官方文件的原話，而是本指南的判斷。",
   },
   "ch811-statusline": {
     prompt: "狀態列是空的。文件提到的一個原因是什麼？",
@@ -703,17 +703,17 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
     explain: "`.gitignore` 是寫著 Git 不要記錄哪些檔案的列表。它不會刪除或加密資料夾。",
   },
   "ch812-worktree": {
-    prompt: "要使用 `claude --worktree memo-fix`，倉庫裡必須有什麼？",
+    prompt: "要使用 `claude --worktree memo-fix`，儲存庫裡必須有什麼？",
     choices: [
       "至少一個提交",
       "付費外掛",
       "第二臺顯示器",
       "名為 `memo-fix` 的筆記檔案",
     ],
-    explain: "worktree 是從提交建立的，所以倉庫裡至少要有一個提交。沒進提交的檔案，在 worktree 裡看不到。",
+    explain: "worktree 是從提交建立的，所以儲存庫裡至少要有一個提交。沒進提交的檔案，在 worktree 裡看不到。",
   },
   "ch812-two-windows": {
-    prompt: "用兩個終端視窗同時交代兩件事時，哪種方法更好？",
+    prompt: "用兩個終端機視窗同時交代兩件事時，哪種方法更好？",
     choices: [
       "兩個視窗都在同一個資料夾啟動 `claude`",
       "每個視窗用不同名字的 worktree",
@@ -727,20 +727,20 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
     choices: [
       "在我的電腦上執行，電腦必須開著",
       "在手機裡執行，電腦可以關掉",
-      "在雲端執行，終端可以關掉",
+      "在雲端執行，終端機可以關掉",
       "在 Anthropic 伺服器上執行，不用安裝",
     ],
-    explain: "工作在你的電腦上繼續進行，手機只是檢視那個會話的視窗。關掉終端，會話就會離線。",
+    explain: "工作在你的電腦上繼續進行，手機只是檢視那個工作階段的視窗。關掉終端機，工作階段就會離線。",
   },
   "ch813-usage": {
-    prompt: "碰到了會話限額。下面哪種說法是對的？",
+    prompt: "碰到了工作階段限額。下面哪種說法是對的？",
     choices: [
       "換個模型就能馬上解除",
       "到提示的時間之前，請求會被攔下",
       "輸入 `/clear` 就能馬上解除",
-      "重新開啟終端就能解除",
+      "重新開啟終端機就能解除",
     ],
-    explain: "會話限額不是指一段對話，而是一段時間內能用的量。碰到後，到提示的時間之前都會被攔下。所有模型共用這個限額，所以換模型也解除不了。",
+    explain: "工作階段限額不是指一段對話，而是一段時間內能用的量。碰到後，到提示的時間之前都會被攔下。所有模型共用這個限額，所以換模型也解除不了。",
   },
   "ch813-model": {
     prompt: "只想讓這一次請求想得更深一些。怎麼做？",
@@ -793,14 +793,14 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
     explain: "允許的話是 5年，不允許的話是 30天。另外，你的電腦上也會以不加密的形式預設留下 30 天的對話記錄。",
   },
   "ch813-trouble": {
-    prompt: "`claude` 根本啟動不了。在終端裡先輸入什麼命令？",
+    prompt: "`claude` 根本啟動不了。在終端機裡先輸入什麼命令？",
     choices: [
       "`claude doctor`",
       "`/doctor`",
       "`claude --version --help`",
       "`git status --short`",
     ],
-    explain: "`claude doctor` 不開會話，在終端裡輸出診斷結果。`/doctor` 要在會話啟動後、在會話裡輸入。",
+    explain: "`claude doctor` 不開工作階段，在終端機裡輸出診斷結果。`/doctor` 要在工作階段啟動後、在工作階段裡輸入。",
   },
   "ch813-errors": {
     prompt: "出現了 `Repeated 529 Overloaded errors`。下面哪種說法是對的？",
@@ -837,7 +837,7 @@ export const CLAUDE_CODE_CLI: Record<string, QuestionText> = {
     choices: [
       "把同樣的話用更大的字，再重複說第三次",
       "不停地換模型",
-      "清空終端，重新安裝",
+      "清空終端機，重新安裝",
       "`/clear` 後寫一個更好的請求",
     ],
     explain: "糾正兩次還是錯，就不要再糾正第三次，而是 `/clear` 之後寫一個更好的請求。",

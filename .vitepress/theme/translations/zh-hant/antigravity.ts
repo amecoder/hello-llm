@@ -3,14 +3,14 @@ import type { QuestionText } from '../types.ts'
 
 export const ANTIGRAVITY: Record<string, QuestionText> = {
   "ch601-surfaces": {
-    prompt: "Antigravity 應用和終端程式 agy 的關係，哪項是對的？",
+    prompt: "Antigravity 應用程式和終端機程式 agy 的關係，哪項是對的？",
     choices: [
-      "應用只用 Gemini，agy 只用 Claude 模型",
+      "應用程式只用 Gemini，agy 只用 Claude 模型",
       "兩者執行的是同一個代理，所以大部分功能都是相同的",
-      "agy 是把應用的介面原樣複製過來顯示的工具",
-      "應用和 agy 是不同公司做的互不相干的產品",
+      "agy 是把應用程式的介面原樣複製過來顯示的工具",
+      "應用程式和 agy 是不同公司做的互不相干的產品",
     ],
-    explain: "官方文件說明，應用和 CLI 執行的是同一個代理，所以大部分功能在兩邊都能用。",
+    explain: "官方文件說明，應用程式和 CLI 執行的是同一個代理，所以大部分功能在兩邊都能用。",
   },
   "ch601-plans": {
     prompt: "用免費的 Google 帳號使用 Antigravity，會有什麼不同？",
@@ -43,20 +43,20 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
     explain: "Antigravity 會讀取 AGENTS.md 和 .agents/ 資料夾。檔名和位置都和 Codex 裡做的一樣。",
   },
   "ch602-install": {
-    prompt: "登入 Antigravity 應用的方法，哪項是對的？",
+    prompt: "登入 Antigravity 應用程式的方法，哪項是對的？",
     choices: [
       "不用登入，直接就能用",
-      "要在應用裡另外建立新的帳號和密碼，還要完成郵箱驗證之後才能夠用",
+      "要在應用程式裡另外建立新的帳號和密碼，還要完成郵箱驗證之後才能夠用",
       "用 ChatGPT 帳號登入",
       "點 Sign in，在瀏覽器裡用個人 Google 帳號登入",
     ],
     explain: "點 Sign in 後會開啟瀏覽器，用個人 Google 帳號（Free、Pro、Ultra）登入。",
   },
   "ch602-project": {
-    prompt: "在 Antigravity 應用裡開啟「整理工具」資料夾，怎麼做？",
+    prompt: "在 Antigravity 應用程式裡開啟「整理工具」資料夾，怎麼做？",
     choices: [
       "把資料夾壓縮後上傳到對話方塊",
-      "資料夾必須先做成 Git 倉庫，之後才能新增到 New Project 裡",
+      "資料夾必須先做成 Git 儲存庫，之後才能新增到 New Project 裡",
       "只要把資料夾名稱直接寫進對話方塊就行",
       "在 New Project 裡用 Add Folder 選擇資料夾",
     ],
@@ -110,17 +110,17 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
       "用同一份筆記，沒有 AGENTS.md 時執行一次，有時執行一次，來對比",
       "像會議筆記和學習筆記這樣，讓它各整理一份不同的筆記，然後再去對比這兩個結果",
     ],
-    explain: "按 Codex 階段評審指出的，用同一份筆記、同樣的請求運行了兩次，只在 AGENTS.md 裡才有的小節，沒有時是 0，有時是 1。",
+    explain: "按 Codex 階段審查指出的，用同一份筆記、同樣的請求運行了兩次，只在 AGENTS.md 裡才有的小節，沒有時是 0，有時是 1。",
   },
   "ch603-skills": {
-    prompt: "在 Antigravity 應用裡直接呼叫 weekly-review 技能，方法是什麼？",
+    prompt: "在 Antigravity 應用程式裡直接呼叫 weekly-review 技能，方法是什麼？",
     choices: [
       "$weekly-review",
       "輸入 /weekly-review",
       "輸入 @weekly-review 後回車",
       "#weekly-review",
     ],
-    explain: "在應用輸入框裡輸入 /技能名稱。它和 Codex 的 $名稱不同，和 Claude Code 的 /名稱相同。",
+    explain: "在應用程式輸入框裡輸入 /技能名稱。它和 Codex 的 $名稱不同，和 Claude Code 的 /名稱相同。",
   },
   "ch603-rules": {
     prompt: "在 .agents/rules/ 資料夾裡建立規則檔案時，必須遵守什麼？",
@@ -133,7 +133,7 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
     explain: "rules/ 裡的檔案，最前面必須寫 trigger。沒寫或寫錯，就會悄無聲息地被丟棄。",
   },
   "ch604-presets": {
-    prompt: "在 Antigravity 應用的許可權預設中，不受任何限制地執行所有命令的是哪個？",
+    prompt: "在 Antigravity 應用程式的許可權預設中，不受任何限制地執行所有命令的是哪個？",
     choices: [
       "Request Review",
       "Inherit Global",
@@ -143,14 +143,14 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
     explain: "Turbo 沒有圍欄，所有命令都不問就執行，並且能讀寫整臺電腦。整理筆記不需要它。",
   },
   "ch604-sandbox": {
-    prompt: "在應用的 Default 預設和 Request Review 預設裡，命令圍欄（沙盒）是怎樣的？",
+    prompt: "在應用程式的 Default 預設和 Request Review 預設裡，命令圍欄（沙盒）是怎樣的？",
     choices: [
       "兩個都是關閉的",
       "兩個都開著圍欄，並且命令被禁止連到網際網路",
       "Default 裡是開的，Request Review 裡是關的",
       "Default 裡是關的，Request Review 裡是開的",
     ],
-    explain: "應用的 Default 和 Auto 預設裡圍欄是開著的，並且禁止聯網。在 Request Review 和 Turbo 裡是關的。終端（agy）從 1.5.7 起，在預設的 auto 模式下會自動開啟圍欄。",
+    explain: "應用程式的 Default 和 Auto 預設裡圍欄是開著的，並且禁止聯網。在 Request Review 和 Turbo 裡是關的。終端機（agy）從 1.5.7 起，在預設的 auto 模式下會自動開啟圍欄。",
   },
   "ch604-undo": {
     prompt: "點選 Review 視窗裡的 Discard unstaged changes 時，為什麼要小心？",
@@ -176,11 +176,11 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
     prompt: "想讓每週五的每週回顧跨越對話持續執行。該用什麼？",
     choices: [
       "/schedule — 只在建立它的對話裡執行的計時器",
-      "Automations — 重啟應用後仍會保留的定時",
+      "Automations — 重啟應用程式後仍會保留的定時",
       "/goal — 不做完不停下的目標模式，每週都會自動重新開始",
       "/browser — 操控瀏覽器的子代理",
     ],
-    explain: "/schedule 屬於建立它的那個對話。要跨對話持續執行的事，用應用側邊欄裡的 Automations。",
+    explain: "/schedule 屬於建立它的那個對話。要跨對話持續執行的事，用應用程式側邊欄裡的 Automations。",
   },
   "ch605-browser-goal": {
     prompt: "使用 /goal 時，這份指南建議怎麼做？",
@@ -220,7 +220,7 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
       "檔案只讀，絕不修改",
       "工作資料夾裡的檔案修改自動進行，命令仍然會詢問",
     ],
-    explain: "accept-edits 會自動許可在工作資料夾裡建立、修改檔案，但在執行終端命令之前仍會詢問。",
+    explain: "accept-edits 會自動許可在工作資料夾裡建立、修改檔案，但在執行終端機命令之前仍會詢問。",
   },
   "ch606-headless": {
     prompt: "在 agy -p 裡遇到需要許可的操作，會怎樣？",

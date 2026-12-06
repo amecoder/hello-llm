@@ -2,7 +2,7 @@
 
 <Badge type="tip" text="必讀" /> 想跟著這個階段學下去，一定要讀這一章。
 
-> **一句話總結**：貼上官方文件裡的安裝命令，然後在**新的終端視窗**裡用 `claude --version` 確認。接著在練習資料夾裡執行 `claude`，在瀏覽器裡登入，準備就完成了。
+> **一句話總結**：貼上官方文件裡的安裝命令，然後在**新的終端機視窗**裡用 `claude --version` 確認。接著在練習資料夾裡執行 `claude`，在瀏覽器裡登入，準備就完成了。
 
 安裝只需要做一次。命令也只有一行。
 
@@ -14,16 +14,16 @@
 
 所以，**不要把陌生網站上的安裝命令直接貼上進去。** 本課程裡的命令也一樣。開啟官方文件「[Quickstart](https://code.claude.com/docs/en/quickstart)」，用眼睛核對一下是不是同一條命令。
 
-- **不太好的例子**：把部落格上找到的安裝命令直接貼上到終端裡。
+- **不太好的例子**：把部落格上找到的安裝命令直接貼上到終端機裡。
 - **更好的例子**：開啟官方文件，確認是同一條命令後再貼上。
 
-不管貼上到終端裡的是什麼命令，都要先看來源。安裝別的程式時，這個習慣也能保護你。
+不管貼上到終端機裡的是什麼命令，都要先看來源。安裝別的程式時，這個習慣也能保護你。
 
 <Quiz id="ch803-safe" />
 
 ## 各作業系統的安裝命令
 
-開啟終端，**只**貼上適合你電腦的**一條**命令，然後按 Enter。這是官方文件裡的命令。[^install]
+開啟終端機，**只**貼上適合你電腦的**一條**命令，然後按 Enter。這是官方文件裡的命令。[^install]
 
 Mac·Linux·WSL（在 Windows 裡使用 Linux 的功能）這樣輸入。
 
@@ -66,7 +66,7 @@ irm https://claude.ai/install.ps1 | iex
 
 ## 確認安裝
 
-安裝完成後，**開啟一個新的終端視窗**，輸入這條命令。[^check]
+安裝完成後，**開啟一個新的終端機視窗**，輸入這條命令。[^check]
 
 ```bash
 claude --version
@@ -93,13 +93,13 @@ zsh: command not found: claude
 bash: claude: command not found
 ```
 
-意思是已經安裝好了，但終端找不到這個程式。[^path-cause]
+意思是已經安裝好了，但終端機找不到這個程式。[^path-cause]
 
-終端會在一個叫 **PATH**（路徑變數）的資料夾列表裡找程式。把它想成電話簿就好懂了。程式就算存在，如果沒寫進列表，也找不到。安裝程式只會告訴你怎麼修復，不會直接修改 PATH。[^path-what]
+終端機會在一個叫 **PATH**（路徑變數）的資料夾列表裡找程式。把它想成電話簿就好懂了。程式就算存在，如果沒寫進列表，也找不到。安裝程式只會告訴你怎麼修復，不會直接修改 PATH。[^path-what]
 
 程式在 Mac·Linux 上位於 `~/.local/bin/claude`，在 Windows 上位於 `%USERPROFILE%\.local\bin\claude.exe`。[^path-where] 把這個資料夾加到列表裡就行。下面是官方文件裡的命令。**只用適合你電腦的那一條**。
 
-Mac 的預設 shell（在終端裡接收命令的程式）Zsh 這樣寫。
+Mac 的預設 shell（在終端機裡接收命令的程式）Zsh 這樣寫。
 
 ```bash
 echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.zshrc
@@ -125,11 +125,11 @@ $currentPath = [Environment]::GetEnvironmentVariable('PATH', 'User')
 - **`echo` 那一行**：把設定儲存到檔案裡。`>>` 是追加到檔案末尾的符號。所以設定檔案裡原有的內容不會被刪掉。
 - **`source` 那一行**：把儲存的設定應用到當前視窗。
 - **只輸入一次**：輸入兩次的話，同樣的一行會被加進去兩次。
-- **Windows**：輸入這兩行之後，需要重新啟動終端。[^path-apply]
+- **Windows**：輸入這兩行之後，需要重新啟動終端機。[^path-apply]
 
 然後再輸入一次 `claude --version`。顯示出版本號，就解決了。
 
-如果還是不行，請看官方文件「[Troubleshoot installation and login](https://code.claude.com/docs/en/troubleshoot-install)」。如果 `claude` 能執行，可以用 `claude doctor` 檢視安裝狀態。它不開啟會話，只顯示診斷結果。[^doctor]
+如果還是不行，請看官方文件「[Troubleshoot installation and login](https://code.claude.com/docs/en/troubleshoot-install)」。如果 `claude` 能執行，可以用 `claude doctor` 檢視安裝狀態。它不開啟工作階段，只顯示診斷結果。[^doctor]
 
 <Quiz id="ch803-path" />
 
@@ -152,8 +152,8 @@ claude
 第一次執行時，會提示你登入。個人訂閱使用者用 claude.ai 帳號登入。[^login] 步驟是這樣的。[^login-steps]
 
 1. 瀏覽器開啟後，登入。
-2. 如果瀏覽器沒有開啟，在終端裡按 `c`。登入地址會被複制下來，把它貼上到瀏覽器裡。
-3. 如果瀏覽器顯示了一段程式碼，把它貼上到終端裡 `Paste code here if prompted` 的位置。
+2. 如果瀏覽器沒有開啟，在終端機裡按 `c`。登入地址會被複制下來，把它貼上到瀏覽器裡。
+3. 如果瀏覽器顯示了一段程式碼，把它貼上到終端機裡 `Paste code here if prompted` 的位置。
 4. 出現 `Login successful` 後，按 Enter。
 
 登入一次就夠了。資訊會被儲存下來，不會再問。想換帳號的話，在執行中輸入 `/login`。[^login-once]
@@ -164,7 +164,7 @@ claude
 
 ## 更新和解除安裝
 
-**更新。** 如果你是用上面那一行安裝的，就不用另外做什麼。它會在後臺自動下載，下次開啟 Claude Code 時生效。[^auto-update] 想馬上更新的話，在終端裡輸入 `claude update`。如果已經是最新版，它會告訴你 `Claude Code is up to date`。[^update]
+**更新。** 如果你是用上面那一行安裝的，就不用另外做什麼。它會在後臺自動下載，下次開啟 Claude Code 時生效。[^auto-update] 想馬上更新的話，在終端機裡輸入 `claude update`。如果已經是最新版，它會告訴你 `Claude Code is up to date`。[^update]
 
 如果是用 Homebrew 或 WinGet 安裝的，就不會自動更新。需要隔一段時間用那個工具自己更新一下。[^manual-update]
 
@@ -205,7 +205,7 @@ rm -rf ~/.local/share/claude
 
 | 術語 | 中文名稱 | 一句話解釋 |
 |---|---|---|
-| PATH | 路徑變數 | 終端用來找程式的資料夾列表 |
+| PATH | 路徑變數 | 終端機用來找程式的資料夾列表 |
 | WSL | 適用於 Linux 的 Windows 子系統 | 在 Windows 裡使用 Linux 的功能 |
 | `curl` | 下載命令 | 從網際網路獲取內容的命令 |
 | `irm` | PowerShell 下載命令 | 在 PowerShell 裡從網際網路獲取內容的命令 |
@@ -213,7 +213,7 @@ rm -rf ~/.local/share/claude
 
 <ChapterDone :chapter="803" />
 
-下一章：[第4章 第一次會話](04-first-session.md)
+下一章：[第4章 第一次工作階段](04-first-session.md)
 
 [^install]: 本指南是在已經安裝、登入好的電腦上執行的，所以沒有親自走過安裝和登入的過程。本章的安裝·登入步驟來自官方文件的說明。Claude Code 官方文件，「Quickstart」. "curl -fsSL https://claude.ai/install.sh | bash" / "irm https://claude.ai/install.ps1 | iex" https://code.claude.com/docs/en/quickstart （確認日期 2026-11-06）
 [^progress]: Claude Code 官方文件，「Quickstart」. "The install command shows no progress while it downloads Claude Code." https://code.claude.com/docs/en/quickstart · 「Terminal guide for new users」. "When the installer finishes, you'll see "Claude Code successfully installed!"" https://code.claude.com/docs/en/terminal-guide （確認日期 2026-11-06）
