@@ -117,7 +117,7 @@ Como en la tabla de arriba, regenerar es el método para cuando la pregunta est�
 A veces, si alargas mucho una conversación, las respuestas empeoran. Esto pasa porque lo que se habló antes sigue influyendo.
 Por ejemplo, si en la misma conversación estuviste mucho tiempo creando frases publicitarias para una tienda y luego pides un currículum, en el currículum pueden colarse giros de publicidad.
 
-![Cuando no te gusta la respuesta: si la dirección es correcta, señala solo la parte a corregir y pide la modificación. Si la dirección es errónea y la conversación es larga o cambió de tema, pide un resumen y empieza una conversación nueva; si no, reescribe la petición e inténtalo en la misma conversación](../../../guide/00-common/assets/ch6-decide.svg)
+![Cuando no te gusta la respuesta: si la dirección es correcta, señala solo la parte a corregir y pide la modificación. Si la dirección es errónea y la conversación es larga o cambió de tema, pide un resumen y empieza una conversación nueva; si no, reescribe la petición e inténtalo en la misma conversación](assets/ch6-decide.svg)
 
 Empieza una conversación nueva si ves estas señales.
 

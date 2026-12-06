@@ -1,0 +1,160 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 0,
+   "width": 160,
+   "height": 60,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Pedir todo\nde una vez",
+    "fontSize": 20,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "a1",
+   "x": 180,
+   "y": 0,
+   "width": 200,
+   "height": 60,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Escribe un informe",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "a2",
+   "x": 480,
+   "y": 0,
+   "width": 230,
+   "height": 60,
+   "backgroundColor": "#ffc9c9",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Texto largo, pero\ndirección equivocada",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "a3",
+   "x": 810,
+   "y": 0,
+   "width": 200,
+   "height": 60,
+   "backgroundColor": "#ffc9c9",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Empezar de cero",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 380,
+   "y": 30,
+   "start": {
+    "id": "a1"
+   },
+   "end": {
+    "id": "a2"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 710,
+   "y": 30,
+   "start": {
+    "id": "a2"
+   },
+   "end": {
+    "id": "a3"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 130,
+   "width": 160,
+   "height": 60,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Pedir por\npasos",
+    "fontSize": 20,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b1",
+   "x": 180,
+   "y": 130,
+   "width": 200,
+   "height": 60,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Primero el índice",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b2",
+   "x": 480,
+   "y": 130,
+   "width": 230,
+   "height": 60,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Lo reviso y corrijo",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b3",
+   "x": 810,
+   "y": 130,
+   "width": 200,
+   "height": 60,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Escribe el cuerpo",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 380,
+   "y": 160,
+   "start": {
+    "id": "b1"
+   },
+   "end": {
+    "id": "b2"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 710,
+   "y": 160,
+   "start": {
+    "id": "b2"
+   },
+   "end": {
+    "id": "b3"
+   }
+  }
+ ]
+}

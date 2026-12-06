@@ -1,0 +1,123 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 0,
+   "width": 300,
+   "height": 40,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Petición de un tirón",
+    "fontSize": 20,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "blob",
+   "x": 0,
+   "y": 50,
+   "width": 300,
+   "height": 300,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Resume esta acta para\nmi jefe de equipo\nen tres líneas\nActa: en la reunión de hoy\nla fecha de lanzamiento...\n...(acta larga)...\nah, y marca aparte\nlo que se decidió",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 480,
+   "y": 0,
+   "width": 320,
+   "height": 40,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Petición en casillas",
+    "fontSize": 20,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b1",
+   "x": 480,
+   "y": 50,
+   "width": 320,
+   "height": 60,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "<context> Situación\nResumen para el jefe de equipo",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b2",
+   "x": 480,
+   "y": 125,
+   "width": 320,
+   "height": 75,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "label": {
+    "text": "<document> Material\n(acta larga)",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b3",
+   "x": 480,
+   "y": 215,
+   "width": 320,
+   "height": 60,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "<instructions> Qué hacer\nResumen en 3 líneas + decisiones",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b4",
+   "x": 480,
+   "y": 290,
+   "width": 320,
+   "height": 60,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "<format> Forma de la respuesta\n3 líneas + tabla de decisiones",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 310,
+   "y": 195,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     168,
+     0
+    ]
+   ],
+   "width": 168,
+   "height": 0,
+   "label": {
+    "text": "Ordenar",
+    "fontSize": 18
+   }
+  }
+ ]
+}

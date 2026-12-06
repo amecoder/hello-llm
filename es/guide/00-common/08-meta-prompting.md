@@ -15,7 +15,7 @@ Las empresas de IA también usan este método. OpenAI, la creadora de ChatGPT, t
 OpenAI ha explicado que el botón Generate (Generar) de esa pantalla funciona con un **metaprompt** (meta-prompt, un prompt que le indica a la IA que cree o mejore un buen prompt).[^openai-gen]
 También hay un estudio según el cual las instrucciones escritas por una IA funcionan igual de bien que las escritas por personas, y a veces mejor.[^ape]
 
-![Orden del metaprompting: mi petición escrita como se me ocurre → la IA la ordena en un prompt estructurado → yo la leo, la corrijo y relleno los huecos → la pego en una conversación nueva y la envío. A la IA solo le pido que la ordene, y la comprobación antes de enviar la hago yo](../../../guide/00-common/assets/ch8-meta.svg)
+![Orden del metaprompting: mi petición escrita como se me ocurre → la IA la ordena en un prompt estructurado → yo la leo, la corrijo y relleno los huecos → la pego en una conversación nueva y la envío. A la IA solo le pido que la ordene, y la comprobación antes de enviar la hago yo](assets/ch8-meta.svg)
 
 En este capítulo veremos cuatro métodos, según para qué los uses.
 

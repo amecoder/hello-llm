@@ -1,0 +1,200 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "x": -20,
+   "y": 40,
+   "width": 1100,
+   "height": 170,
+   "backgroundColor": "#e9ecef",
+   "strokeColor": "transparent"
+  },
+  {
+   "type": "rectangle",
+   "x": -20,
+   "y": 250,
+   "width": 1100,
+   "height": 150,
+   "backgroundColor": "#e9ecef",
+   "strokeColor": "transparent"
+  },
+  {
+   "type": "text",
+   "x": 0,
+   "y": 0,
+   "text": "P: «¿Qué tiempo hace hoy en Seúl?»",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "x": 0,
+   "y": 48,
+   "text": "Modelo — solo escribe la petición",
+   "fontSize": 16
+  },
+  {
+   "type": "text",
+   "x": 0,
+   "y": 300,
+   "text": "Servicio —\nlo ejecuta de verdad",
+   "fontSize": 18
+  },
+  {
+   "type": "rectangle",
+   "id": "t1",
+   "x": 0,
+   "y": 80,
+   "width": 230,
+   "height": 100,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "① Decidir\nNo lo aprendió:\nel tiempo de hoy",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "t2",
+   "x": 300,
+   "y": 80,
+   "width": 230,
+   "height": 100,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "② Escribir la petición\nbúsqueda web:\ntiempo de hoy en Seúl",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "t3",
+   "x": 420,
+   "y": 280,
+   "width": 230,
+   "height": 100,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "③ Ejecutar\nBusca de verdad",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "t4",
+   "x": 720,
+   "y": 280,
+   "width": 230,
+   "height": 100,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "④ Pegar el resultado\nLo pega en\nla conversación",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "t5",
+   "x": 860,
+   "y": 80,
+   "width": 230,
+   "height": 100,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "⑤ Responder\n«Hoy en Seúl está\ndespejado, 18 °C»",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 232,
+   "y": 130,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     66,
+     0
+    ]
+   ],
+   "width": 66,
+   "height": 0,
+   "start": {
+    "id": "t1"
+   },
+   "end": {
+    "id": "t2"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 415,
+   "y": 182,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     120,
+     96
+    ]
+   ],
+   "width": 120,
+   "height": 96,
+   "start": {
+    "id": "t2"
+   },
+   "end": {
+    "id": "t3"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 652,
+   "y": 330,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     66,
+     0
+    ]
+   ],
+   "width": 66,
+   "height": 0,
+   "start": {
+    "id": "t3"
+   },
+   "end": {
+    "id": "t4"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 835,
+   "y": 278,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     140,
+     -96
+    ]
+   ],
+   "width": 140,
+   "height": 96,
+   "start": {
+    "id": "t4"
+   },
+   "end": {
+    "id": "t5"
+   }
+  }
+ ]
+}

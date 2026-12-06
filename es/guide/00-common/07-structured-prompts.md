@@ -9,7 +9,7 @@ En el [capítulo 5](05-prompt-patterns.md) aprendiste a rodear el material con u
 Crea para cada parte de la petición una **casilla con su etiqueta**. Así la IA ve con claridad dónde acaba la situación y dónde empieza el material.
 A una petición escrita con este orden se le llama **prompt estructurado** (structured prompt).
 
-![Una petición escrita de un tirón mezcla instrucciones y material; una petición separada en casillas se divide en context (situación), document (material), instructions (qué hacer) y format (forma de la respuesta)](../../../guide/00-common/assets/ch7-structure.svg)
+![Una petición escrita de un tirón mezcla instrucciones y material; una petición separada en casillas se divide en context (situación), document (material), instructions (qué hacer) y format (forma de la respuesta)](assets/ch7-structure.svg)
 
 | Situación | Formato recomendado |
 |---|---|
@@ -41,7 +41,7 @@ Esta guía también está escrita en Markdown.
 
 `` ` `` es el símbolo (acento grave) de la tecla a la izquierda del número 1 del teclado. Rara vez tendrás que escribirlo tú.
 
-![A la izquierda, una petición con la situación, lo que hay que hacer, las condiciones y los datos de las empresas clientes mezclados en un solo bloque; a la derecha, la misma petición separada en 4 casillas: ## Situación, ## Qué hacer, ## Condiciones y ## Datos de las empresas clientes. Aunque el contenido sea el mismo, al separarlo en casillas es más fácil encontrar las condiciones que faltan](../../../guide/00-common/assets/ch7-markdown.svg)
+![A la izquierda, una petición con la situación, lo que hay que hacer, las condiciones y los datos de las empresas clientes mezclados en un solo bloque; a la derecha, la misma petición separada en 4 casillas: ## Situación, ## Qué hacer, ## Condiciones y ## Datos de las empresas clientes. Aunque el contenido sea el mismo, al separarlo en casillas es más fácil encontrar las condiciones que faltan](assets/ch7-markdown.svg)
 
 Una petición larga dividida con títulos de Markdown queda así.
 
