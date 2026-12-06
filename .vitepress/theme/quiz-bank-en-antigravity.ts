@@ -248,7 +248,7 @@ export const ANTIGRAVITY_QUESTION_TEXT_EN: Record<string, { prompt: string; choi
       "Immediately add --dangerously-skip-permissions",
       "Just wait around for the output file to show up on disk since the run succeeded",
     ],
-    explain: "In agy 1.4.12, when a shell command was denied, it sometimes exited with 0 without creating anything. Read the denial notice, then narrow the scope with the mode or your prompt.",
+    explain: "In both agy 1.4.12 and 1.5.25, when a shell command was denied, it exited with 0 without creating anything. Read the denial notice, then allow only the command it names and run again.",
   },
   "ch606-resume": {
     prompt: "How do you jump straight back into the last chat from this folder in agy?",

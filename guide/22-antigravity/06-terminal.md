@@ -7,7 +7,7 @@
 
 **터미널**은 명령어를 글자로 쳐서 컴퓨터를 다루는 창입니다. **터미널이 처음이라면 이 장은 건너뛰어도 됩니다.** 터미널을 더 알고 싶다면 [Claude Code 10장](../20-claude-code/10-terminal.md)을 보세요(선택).
 
-이 장의 결과는 이 가이드가 2026년 11월에 macOS에서 `agy` 1.4.12를 실제로 돌려 본 것입니다. 지금 버전은 기본 실행 모드가 달라서(아래 「실행 모드」) 결과가 다를 수 있습니다. 따라 할 때는 **터미널에서 `agy`를 직접** 실행하세요.[^howrun]
+이 장의 결과는 이 가이드가 2026년 11월에 macOS에서 `agy` 1.4.12로, 12월 6일에 Linux에서 `agy` 1.5.25로 실제로 돌려 본 것입니다. 12월에 쓴 컴퓨터는 auto 모드를 쓸 수 없어서, auto 모드의 결과는 없습니다(아래 「함정」 절). 내 컴퓨터에서는 결과가 다를 수 있습니다. 따라 할 때는 **터미널에서 `agy`를 직접** 실행하세요.[^howrun]
 
 ## 설치하고 시작하기
 
@@ -21,7 +21,7 @@ curl -fsSL https://antigravity.google/cli/install.sh | bash
 
 정리도구 폴더로 이동해 `agy`를 치면 대화 화면이 열립니다.[^tui] 아래 첫 줄의 `cd`는 그 폴더로 이동하는 명령입니다. 앱에서 이미 로그인했다면 브라우저 없이 바로 로그인됩니다.[^keyring]
 
-처음 실행할 때는 **이 폴더를 믿는지** 묻습니다(Workspace trust, 폴더를 믿는다고 등록하는 절차).[^trust] 정리도구 폴더는 내가 만든 폴더이니 믿는다고 답하면 됩니다. 이렇게 답해 두면 뒤에 나올 거절 함정 하나를 피할 수 있을 것입니다(이 가이드의 추정).
+처음 실행할 때는 **이 폴더를 믿는지** 묻습니다(Workspace trust, 폴더를 믿는다고 등록하는 절차).[^trust] 정리도구 폴더는 내가 만든 폴더이니 믿는다고 답하면 됩니다.
 
 ```bash
 cd ~/hello-ai-연습/정리도구
@@ -44,7 +44,7 @@ agy
 
 `agy` 1.5.7부터는 내 계정과 컴퓨터가 지원하면 **`auto` 모드로 시작합니다.**[^auto-default] auto 모드는 명령을 가두는 울타리를 자동으로 켭니다. 울타리 밖으로 나가야 하는 명령은 안전하고 되돌릴 수 있으면 묻지 않고, 그렇지 않으면 묻습니다.[^auto-row]
 
-auto를 쓸 수 없으면 `default` 모드로 시작합니다. 이때는 파일 쓰기·명령·웹 도구 전에 묻고, 울타리는 꺼져 있습니다([4장](04-permissions-undo.md)).
+auto를 쓸 수 없으면 `default` 모드로 시작합니다. 이때는 파일 쓰기·명령·웹 도구 전에 묻고, 울타리는 꺼져 있습니다([4장](04-permissions-undo.md)). 이 가이드가 12월에 쓴 Linux 컴퓨터도 울타리를 켤 수 없어 auto를 쓸 수 없었습니다.[^noauto]
 
 <Quiz id="ch606-modes" />
 
@@ -63,34 +63,42 @@ auto를 쓸 수 없으면 `default` 모드로 시작합니다. 이때는 파일 
 
 <Quiz id="ch606-headless" />
 
-## 이 가이드가 겪은 함정 네 가지
+## 이 가이드가 겪은 함정
 
-2026년 11월에 `agy` 1.4.12로 정리도구 폴더에서 `agy -p`를 여러 번 돌리며 실제로 겪은 일입니다. 그때는 기본 모드가 `default`였습니다. 지금 버전의 기본인 auto 모드에서는 안전한 명령이 울타리 안에서 그대로 돌아서, 1번 같은 거절이 덜 생길 수 있습니다(이 가이드는 다시 실측하지 않았습니다).
+이 가이드는 `agy -p`를 두 번 실제로 돌려 봤습니다. 2026년 11월에는 macOS에서 `agy` 1.4.12로, 2026년 12월 6일에는 Linux에서 `agy` 1.5.25로 돌렸습니다. 12월에는 정리도구 폴더와 같은 모양의 임시 폴더를 만들고, 실험마다 한 번씩 돌렸습니다.
 
-1. **빈 결과인데 성공.** 에이전트가 폴더 목록을 보려고 셸 명령(`ls`, 터미널에 치는 명령)을 쓰려다 거절당했습니다. 그러자 **아무것도 만들지 않고 끝났습니다.** 종료 코드는 0이었습니다. 이런 일이 세 번 있었습니다.
-   - 할 일: 결과 파일이 실제로 생겼는지 꼭 확인하세요.
-2. **믿지 않은 폴더에서는 읽기·쓰기도 거절.** 연습 폴더에서 파일 쓰기와 읽기까지 거절된 적이 있습니다. 이 폴더를 아직 "믿는 폴더"로 등록하지 않았던 것이 원인으로 보입니다(이 가이드의 추정).[^trusted]
-   - 할 일: 대화형 `agy`를 한 번 열어 폴더를 믿는다고 답하세요.[^trusted]
-3. **해결: 모드 하나 + 한 문장(1.4.12 기준).** 명령 끝에 `--mode accept-edits`를 붙이고, 요청 끝에 "셸 명령은 쓰지 말고 파일 읽기·쓰기만 해 줘"를 더하자 모두 성공했습니다.
-   - 지금 버전에서는 `--mode accept-edits`를 붙이면 기본인 auto보다 셸 명령이 오히려 더 막힐 수 있습니다. accept-edits는 명령 전에 묻는 모드라서, `-p`에서는 셸 명령이 조용히 거절되기 때문입니다.[^modes] 공식 문서는 자동으로 돌릴 때 `--mode`로 모드를 정해 두라고만 권합니다.[^pin]
+먼저 알아 둘 점이 있습니다. 12월에 쓴 Linux 컴퓨터에서는 auto 모드를 쓸 수 없어서 `default` 모드로 돌았습니다. `--mode`를 붙이지 않으면 화면에는 아무 알림도 없었습니다. `--mode auto`를 붙였을 때만 "auto를 쓸 수 없어 default 모드로 계속한다"는 경고가 stderr에 나왔습니다.[^noauto] 그래서 auto 모드에서 어떻게 되는지는 재지 못했습니다.
+
+1. **빈 결과인데 성공 — 지금도 나옴.** 폴더 목록을 보려는 셸 명령(`ls`, 터미널에 치는 명령)이 거절되자, 아무 답도 내지 않고 종료 코드 0으로 끝났습니다. 1.4.12에서 세 번, 1.5.25에서는 네 번 모두 그랬습니다. `--mode accept-edits`를 붙여도 같았습니다. 1.5.25는 stderr에 "셸 명령 허락이 필요했지만 물을 수 없어 거절했다"는 안내를 남겼습니다.[^denied]
+   - 할 일: 결과가 비면 stderr의 안내부터 읽으세요. 결과 파일이 실제로 생겼는지도 확인하세요.
+2. **옛 해결책이 안 통함 — 달라짐.** 1.4.12에서는 `--mode accept-edits`를 붙이고 "셸 명령은 쓰지 말고 파일 읽기만 해 줘"를 더하자 모두 성공했습니다. 1.5.25에서는 같은 명령에 표가 나오지 않았습니다. 대신 "셸 명령 없이는 폴더 목록을 볼 도구가 없다"며, 파일 이름을 알려 주거나 `ls`를 허락해 달라는 답이 왔습니다. 종료 코드는 0이었습니다.
+   - 할 일: 필요한 명령 하나만 이번 실행에 허락하세요(아래 명령).
    - 모든 것을 허락하는 `--dangerously-skip-permissions` 옵션은 쓰지 마세요.
-   - `--`로 시작하는 이런 글자를 **옵션**이라고 합니다. 명령 뒤에 붙여 실행 방식을 바꿉니다. `--mode accept-edits`는 위 표의 `accept-edits` 모드로 실행하라는 뜻입니다. 아래 명령의 맨 끝에서 볼 수 있습니다.
-4. **답이 빠뜨린 파일.** 읽기 전용으로 notes 폴더의 파일 목록을 표로 달라고 했습니다. 정리한 파일은 3개(주간회의 회의록·임시회의 회의록·주간 회고)였습니다. 그런데 표에는 **임시회의 회의록이 빠지고** 대신 빈 파일 `.gitkeep`이 들어갔습니다.
-   - 할 일: 확인 범위를 스스로 세어 보세요.
+3. **믿지 않은 폴더에서 읽기·쓰기 거절 — 이번엔 안 나옴.** 1.4.12에서는 연습 폴더에서 파일 읽기·쓰기까지 거절된 적이 있습니다. 1.5.25에서는 믿는 폴더로 등록하지 않은 임시 폴더에서도 파일을 읽고 새 파일을 쓰는 일이 성공했습니다(한 번 측정).
+   - 할 일: 그래도 내용을 모르는 폴더에서는 `agy`를 실행하지 마세요.
+4. **답이 빠뜨린 파일 — 이번엔 안 나옴.** 1.4.12에서는 notes 폴더의 정리한 파일 3개 중 임시회의 회의록이 표에서 빠지고, 대신 빈 파일 `.gitkeep`이 들어갔습니다. 1.5.25에서는 3개가 모두 맞게 나왔습니다(한 번 측정).
+   - 할 일: 한 번 맞았다고 늘 맞는 것은 아닙니다. 확인 범위는 스스로 세어 보세요.
+
+1.4.12와 1.5.25의 차이가 버전 때문인지, macOS와 Linux의 차이 때문인지는 가르지 못했습니다.
 
 ::: details 자세히 (눌러서 펼치기)
-- 2번: 공식 문서는 작업 폴더 안 파일을 자동 허락한다고 합니다. 그런데도 거절되어, 위처럼 믿는 폴더 등록을 원인으로 짐작했습니다.[^trusted]
-- 3번: 모든 것을 허락하는 `--dangerously-skip-permissions`는 쓰지 않았습니다. 공식 문서도 범위를 좁힌 허용 규칙을 권합니다.[^skip]
+- 공식 문서는 자동으로 돌릴 때 `--mode`로 모드를 정해 두라고 권합니다.[^pin] 다만 12월의 Linux 컴퓨터에서는 `--mode auto`를 정해도 경고와 함께 default 모드로 돌았습니다.[^noauto]
+- 1.5.25에서 `--mode default`를 붙이면 "모르는 값"이라는 경고가 나왔습니다. `--mode`에 쓸 수 있는 값은 `accept-edits`·`auto`·`plan`입니다.
+- 모든 것을 허락하는 `--dangerously-skip-permissions`는 쓰지 않았습니다. 공식 문서도 범위를 좁힌 허용 규칙을 권합니다.[^skip]
 :::
 
-실제로 쓴 명령은 이렇습니다(`agy` 1.4.12).
+따라 할 때는 이 명령을 쓰세요. 12월에는 같은 요청을 임시 폴더에서 `agy` 1.5.25로 실행했습니다.
 
 ```bash
 cd ~/hello-ai-연습/정리도구
-agy -p "notes 폴더의 파일 목록을 보여 주고, 각 파일이 어떤 양식(templates 중 무엇)으로 쓰였는지 한 줄씩 알려 줘. 파일은 고치지 마. 답은 짧게 표로만. 셸 명령은 쓰지 말고 파일 읽기만 해 줘." --mode accept-edits
+agy -p "notes 폴더의 파일 목록을 보여 주고, 각 파일이 어떤 양식(templates 중 무엇)으로 쓰였는지 한 줄씩 알려 줘. 파일은 고치지 마. 답은 짧게 표로만." --settings '{"permissions":{"allow":["command(ls)"]}}'
 ```
 
-결과: [agy -p 출력](/practice/notes/results/antigravity/6장-agy-p-출력.txt)(내 컴퓨터의 경로는 `~`로 바꿈)
+- `--`로 시작하는 이런 글자를 **옵션**이라고 합니다. 명령 뒤에 붙여 실행 방식을 바꿉니다.
+- `--settings '…'`는 이번 실행에만 쓸 설정을 붙이는 옵션입니다. 설정 파일에는 저장되지 않습니다.[^settings]
+- 그 안의 `"allow":["command(ls)"]`는 `ls` 명령 하나만 묻지 않고 허락한다는 뜻입니다.[^perm] 다른 셸 명령은 여전히 조용히 거절됩니다.
+
+결과: [agy -p 출력(1.5.25, Linux)](/practice/notes/results/antigravity/6장-agy-p-출력-1.5.25.txt)(임시 폴더 경로는 `<임시 폴더>`로 바꿈) · [11월 결과(1.4.12, macOS)](/practice/notes/results/antigravity/6장-agy-p-출력.txt)(`--mode accept-edits`와 "셸 명령은 쓰지 말고" 문장으로 실행, 내 컴퓨터의 경로는 `~`로 바꿈)
 
 | | Claude Code | Codex | Antigravity |
 |---|---|---|---|
@@ -124,7 +132,7 @@ agy -p "notes 폴더의 파일 목록을 보여 주고, 각 파일이 어떤 양
 
 1. 공식 문서의 설치 명령과 위 명령이 같은지 확인한 뒤 설치한다(이미 있으면 `agy --version`).
 2. 정리도구 폴더에서 대화형 `agy`를 한 번 열고, 폴더를 믿는지 묻으면 답한다.
-3. 위의 읽기 전용 `agy -p`를 실행하고, 표의 파일 수를 notes 폴더와 맞춰 센다.
+3. 위의 `agy -p`(`ls` 하나만 허락)를 실행하고, 표의 파일 수를 notes 폴더와 맞춰 센다.
 4. 결과가 비었으면 stderr의 거절 안내를 읽고, 무엇이 막혔는지 확인한다.
 
 **이어지는 과제**: 7장에서는 비용·데이터·안전을 정리하고, 세 도구를 어떻게 함께 쓸지 정합니다.
@@ -134,8 +142,8 @@ agy -p "notes 폴더의 파일 목록을 보여 주고, 각 파일이 어떤 양
 - `agy`는 대화형, `agy -p`는 한 번 실행하고 끝. 대화 기록은 폴더별.
 - `-p`에서 허락이 필요한 일은 조용히 거절되고 종료 코드는 0. 결과 파일을 직접 확인한다.
 - 1.5.7부터 기본 실행 모드는 auto다. 울타리가 자동으로 켜지고 안전한 명령은 묻지 않는다.
-- 1.4.12에서는 믿지 않은 폴더에서 파일 작업도 막혔다. 폴더를 믿는다고 등록해 둔다.
-- "셸 명령은 쓰지 말고" 한 문장이 거절로 멈추는 일을 줄였다. 답의 범위는 직접 센다.
+- auto를 쓸 수 없는 컴퓨터에서는 알림 없이 default 모드로 돈다. 1.5.25(Linux)에서 실제로 그랬다.
+- 셸 명령이 막히면 `--settings`로 필요한 명령 하나만 이번 실행에 허락한다. 답의 범위는 직접 센다.
 
 ## 용어 정리
 
@@ -150,7 +158,7 @@ agy -p "notes 폴더의 파일 목록을 보여 주고, 각 파일이 어떤 양
 
 다음 장: [7장. 비용·데이터·안전, 그리고 세 도구 고르기](07-safety-choose.md)
 
-[^howrun]: 이 장은 2026년 11월 1일에 확인한 Antigravity 공식 문서와, macOS에서 `agy` 1.4.12를 실행한 결과를 바탕으로 썼습니다. 2026년 12월 6일에 공식 문서를 다시 확인해 바뀐 곳을 고쳤습니다. 이 가이드는 실습용 다른 AI 도구 안에서 `agy`를 불러 실행했습니다. 2026년 11월 1일에는 공식 FAQ가 이런 사용을 개인 요금제에서 지원하지 않는다고 했지만, 12월 6일에 다시 보니 손대지 않은 `agy`를 다른 도구에서 부르는 것은 허용으로 바뀌었습니다([7장](07-safety-choose.md)).
+[^howrun]: 이 장은 2026년 11월 1일에 확인한 Antigravity 공식 문서와, macOS에서 `agy` 1.4.12를 실행한 결과를 바탕으로 썼습니다. 2026년 12월 6일에 공식 문서를 다시 확인해 바뀐 곳을 고쳤습니다. 이 가이드는 실습용 다른 AI 도구 안에서 `agy`를 불러 실행했습니다. 2026년 11월 1일에는 공식 FAQ가 이런 사용을 개인 요금제에서 지원하지 않는다고 했지만, 12월 6일에 다시 보니 손대지 않은 `agy`를 다른 도구에서 부르는 것은 허용으로 바뀌었습니다([7장](07-safety-choose.md)). 같은 날 Linux에서 `agy` 1.5.25로 「함정」 절의 실험을 다시 돌렸습니다.
 [^install]: Antigravity 공식 문서, 「Get started」. "curl -fsSL https://antigravity.google/cli/install.sh | bash" https://antigravity.google/docs/getting-started (확인일 2026-11-01)
 [^tui]: Antigravity 공식 문서, 「Get started」. "| `agy` | Launches the interactive TUI in the current directory. |" https://antigravity.google/docs/getting-started (확인일 2026-11-01)
 [^keyring]: Antigravity 공식 문서, 「Authenticate」. "If a valid token profile is found, the CLI authenticates your session silently without opening a browser." https://antigravity.google/docs/install (확인일 2026-11-01)
@@ -169,4 +177,7 @@ agy -p "notes 폴더의 파일 목록을 보여 주고, 각 파일이 어떤 양
 [^per-folder]: Antigravity 공식 문서, 「Managing conversations」. "When you launch `agy` from a specific directory, the agent only displays and resumes sessions associated with that specific local repository or subdirectory." https://antigravity.google/docs/cli/conversations (확인일 2026-11-01)
 [^resume]: Antigravity 공식 문서, 「Managing conversations」. "Antigravity CLI supports both an interactive **Session Picker** TUI overlay and direct command-line flags (`agy -c` / `agy --continue`) to resume threads instantly based on your active workspace." https://antigravity.google/docs/cli/conversations (확인일 2026-11-01)
 [^usage]: Antigravity 공식 문서, 「Model quotas (/usage)」. "Antigravity CLI provides the `/usage` command (alias `/quota`) to help you monitor your resource consumption." https://antigravity.google/docs/cli/commands/usage (확인일 2026-11-01)
-[^trusted]: Antigravity 공식 문서, 「CLI commands」. "| **`trustedWorkspaces`** | string\[\] | `[]` | Folders you chose to trust when the CLI asked. The CLI adds entries for you. |" https://antigravity.google/docs/cli/reference (확인일 2026-11-01)
+[^noauto]: 이 가이드가 2026년 12월 6일 Linux에서 `agy` 1.5.25를 실행한 결과입니다. `--mode auto`를 붙이자 stderr에 `warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (…); continuing in the default mode.`가 나왔습니다. `--mode`를 붙이지 않았을 때는 화면에 아무것도 나오지 않고, `agy`의 기록 파일에만 `auto mode is unavailable because the terminal sandbox is unavailable, falling back to default`가 남았습니다.
+[^denied]: 이 가이드가 2026년 12월 6일 Linux에서 `agy` 1.5.25를 실행한 결과입니다. stdout은 비어 있었고 stderr에는 `jetski: no output produced — a tool required the "command" permission that headless mode cannot prompt for, so it was auto-denied. Add an allow-rule under permissions.allow in settings.json (e.g. command(<target>)).`가 나왔습니다. 종료 코드는 0이었습니다.
+[^settings]: `agy --help`(1.5.25)의 `--settings` 설명. `Settings for this session only, never saved: a JSON object of settings.json keys, inline or as a file path` (확인일 2026-12-06)
+[^perm]: Antigravity 공식 문서, 「Permissions」. "Every sensitive operation the agent performs is represented as a **permission resource** formatted as `action(target)`." https://antigravity.google/docs/permissions (확인일 2026-11-01)

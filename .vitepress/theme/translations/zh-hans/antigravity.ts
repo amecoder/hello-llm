@@ -240,7 +240,7 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
       "直接加上 --dangerously-skip-permissions",
       "既然成功了，就等文件过一会儿生成",
     ],
-    explain: "在 agy 1.4.12 里曾经出现过：shell 命令被拒绝，什么都没创建，却以 0 结束。读拒绝提示，再通过模式或请求的措辞缩小范围来解决。",
+    explain: "在 agy 1.4.12 和 1.5.25 里都出现过：shell 命令被拒绝，什么都没创建，却以 0 结束。读拒绝提示，按提示只允许需要的那个命令，再运行一次。",
   },
   "ch606-resume": {
     prompt: "在 agy 里，直接接着这个文件夹里的最后一次对话，怎么做？",

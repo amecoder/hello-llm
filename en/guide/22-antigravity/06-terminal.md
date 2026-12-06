@@ -7,7 +7,7 @@
 
 The **terminal** is a window where you control the computer by typing commands as text. **If you are new to the terminal, you can skip this chapter.** If you want to learn more about the terminal, see [Claude Code Chapter 10](../20-claude-code/10-terminal.md) (optional).
 
-The results in this chapter come from this guide actually running `agy` 1.4.12 on macOS in November 2026. The current version uses a different default execution mode (see "Execution Modes" below), so your results may differ. When you follow along, run **`agy` directly in your terminal**.[^howrun]
+The results in this chapter come from this guide actually running `agy` 1.4.12 on macOS in November 2026 and `agy` 1.5.25 on Linux on December 6. The December computer could not use auto mode, so there are no auto-mode results (see "Pitfalls" below). Your results may differ on your computer. When you follow along, run **`agy` directly in your terminal**.[^howrun]
 
 ## Installing and Getting Started
 
@@ -21,7 +21,7 @@ This command downloads an installer from the internet and runs it right away. **
 
 Move into the organizer folder and type `agy` to open the chat screen.[^tui] The `cd` on the first line below is the command that moves into that folder. If you already signed in on the app, it signs you in right away without opening a browser.[^keyring]
 
-On your first run, it asks **whether you trust this folder** (Workspace trust, the step that registers a folder as trusted).[^trust] You made the organizer folder yourself, so you can answer that you trust it. Answering this way should help you avoid one of the denial pitfalls that come later (our estimate).
+On your first run, it asks **whether you trust this folder** (Workspace trust, the step that registers a folder as trusted).[^trust] You made the organizer folder yourself, so you can answer that you trust it.
 
 ```bash
 cd ~/hello-ai-practice/organizer
@@ -44,7 +44,7 @@ Source: Antigravity official docs (excerpted)[^modes]
 
 Starting with `agy` 1.5.7, it **starts in `auto` mode** if your account and computer support it.[^auto-default] Auto mode turns on the fence that contains commands automatically. Commands that need to step outside the fence run without asking if they are safe and reversible; otherwise, it asks.[^auto-row]
 
-If auto is not available, it starts in `default` mode. In that case, it asks before writing files, running commands, or using web tools, and the fence is off ([Chapter 4](04-permissions-undo.md)).
+If auto is not available, it starts in `default` mode. In that case, it asks before writing files, running commands, or using web tools, and the fence is off ([Chapter 4](04-permissions-undo.md)). The Linux computer this guide used in December could not turn on the fence either, so auto was not available.[^noauto]
 
 <Quiz id="ch606-modes" />
 
@@ -63,34 +63,42 @@ If you don't set a mode, `-p` also runs in auto mode from 1.5.7 on. It runs in d
 
 <Quiz id="ch606-headless" />
 
-## Four Pitfalls We Ran Into
+## Pitfalls We Ran Into
 
-Here is what actually happened while running `agy -p` several times in the organizer folder with `agy` 1.4.12 in November 2026. Back then, the default mode was `default`. In auto mode, the default in the current version, safe commands just run inside the fence, so denials like item 1 may happen less often (this guide has not measured it again).
+This guide has actually run `agy -p` twice. In November 2026 we used `agy` 1.4.12 on macOS, and on December 6, 2026 we used `agy` 1.5.25 on Linux. In December we made a temporary folder shaped like the organizer folder and ran each experiment once.
 
-1. **Empty result, yet success.** The agent tried to run a shell command (`ls`, a command you type in the terminal) to see the folder list and got denied. Then **it finished without creating anything.** The exit code was 0. This happened three times.
-   - What to do: Always check whether the output file was actually created.
-2. **Reading and writing also denied in an untrusted folder.** In the practice folder, even writing and reading files were denied at one point. The likely cause is that this folder had not yet been registered as a "trusted folder" (our estimate).[^trusted]
-   - What to do: Open interactive `agy` once and answer that you trust the folder.[^trusted]
-3. **The fix: one mode flag + one sentence (as of 1.4.12).** Adding `--mode accept-edits` at the end of the command and putting "Do not use shell commands; only read and write files" at the end of the request made every run succeed.
-   - In the current version, adding `--mode accept-edits` may actually block shell commands more than the default auto mode does. accept-edits asks before running commands, so in `-p` shell commands get quietly denied.[^modes] The official docs only recommend that you set the mode with `--mode` when you run it automatically.[^pin]
+One thing to know first. On the Linux computer we used in December, auto mode was not available, so `agy` ran in `default` mode. Without `--mode`, nothing on screen said so. Only when we added `--mode auto` did a warning appear on stderr saying auto was unavailable and it would continue in default mode.[^noauto] So we could not measure what happens in auto mode.
+
+1. **Empty result, yet success — still happens.** When a shell command (`ls`, a command you type in the terminal) for listing the folder was denied, `agy` gave no answer at all and ended with exit code 0. This happened three times on 1.4.12 and in all four tries on 1.5.25. Adding `--mode accept-edits` did not change it. On 1.5.25, stderr carried a notice saying a shell command needed permission it could not ask for, so it was denied.[^denied]
+   - What to do: If the result is empty, read the notice on stderr first. Also check whether the output file was actually created.
+2. **The old fix no longer works — changed.** On 1.4.12, adding `--mode accept-edits` and the sentence "Do not use shell commands; only read files" made every run succeed. On 1.5.25 the same command produced no table. Instead the answer said there was no tool for listing a folder without shell commands, and asked us to give the file names or allow `ls`. The exit code was 0.
+   - What to do: Allow just the one command you need, for this run only (command below).
    - Do not use the `--dangerously-skip-permissions` option, which approves everything.
-   - Text like this that starts with `--` is called an **option**. You add it after a command to change how it runs. `--mode accept-edits` means "run in the `accept-edits` mode from the table above." You can see it at the very end of the command below.
-4. **A file missing from the answer.** In read-only mode, we asked for a table of the files in the notes folder. There were 3 organized files (weekly meeting notes, ad-hoc meeting notes, weekly retrospective). But **the ad-hoc meeting notes were missing** from the table and the empty file `.gitkeep` was listed instead.
-   - What to do: Count the items yourself to verify the scope.
+3. **Reads and writes denied in an untrusted folder — not seen this time.** On 1.4.12, even reading and writing files in the practice folder were denied once. On 1.5.25, reading a file and writing a new one succeeded even in a temporary folder we had not registered as trusted (measured once).
+   - What to do: Still, don't run `agy` in a folder whose contents you don't know.
+4. **A file missing from the answer — not seen this time.** On 1.4.12, out of the 3 organized files in the notes folder, the ad-hoc meeting notes were missing from the table and the empty file `.gitkeep` was listed instead. On 1.5.25 all 3 came out correctly (measured once).
+   - What to do: Being right once doesn't mean it will always be right. Count the items yourself to verify the scope.
+
+We could not tell whether the differences between 1.4.12 and 1.5.25 come from the version or from macOS versus Linux.
 
 ::: details More details (click to expand)
-- Item 2: The official docs say files inside the working folder are allowed automatically. Yet they were denied, so we guessed, as above, that registering a trusted folder was the cause.[^trusted]
-- Item 3: We did not use `--dangerously-skip-permissions`, which approves everything. The official docs also recommend narrowly scoped allow rules.[^skip]
+- The official docs recommend setting the mode with `--mode` when you run it automatically.[^pin] But on the December Linux computer, even `--mode auto` ran in default mode, with a warning.[^noauto]
+- On 1.5.25, adding `--mode default` printed an "unrecognized value" warning. The values `--mode` accepts are `accept-edits`, `auto`, and `plan`.
+- We did not use `--dangerously-skip-permissions`, which approves everything. The official docs also recommend narrowly scoped allow rules.[^skip]
 :::
 
-Here is the actual command we ran (`agy` 1.4.12).
+Use this command when you follow along. In December we ran the same request in a temporary folder with `agy` 1.5.25.
 
 ```bash
 cd ~/hello-ai-practice/organizer
-agy -p "Show the list of files in the notes folder, and tell me in one line each which template (from templates) each file uses. Do not modify any files. Keep the answer short, as a table only. Do not use shell commands; only read files." --mode accept-edits
+agy -p "Show the list of files in the notes folder, and tell me in one line each which template (from templates) each file uses. Do not modify any files. Keep the answer short, as a table only." --settings '{"permissions":{"allow":["command(ls)"]}}'
 ```
 
-Result: [agy -p output](/practice/en/notes/results/antigravity/ch6-agy-p-output.txt) (paths on our computer replaced with `~`)
+- Text like this that starts with `--` is called an **option**. You add it after a command to change how it runs.
+- `--settings '…'` adds settings for this run only. They are not saved to the settings file.[^settings]
+- The `"allow":["command(ls)"]` inside it means "allow only the `ls` command without asking."[^perm] Other shell commands are still quietly denied.
+
+Result: [agy -p output (1.5.25, Linux)](/practice/en/notes/results/antigravity/ch6-agy-p-output-1.5.25.txt) (the temporary folder path replaced with `<temp folder>`) · [November result (1.4.12, macOS)](/practice/en/notes/results/antigravity/ch6-agy-p-output.txt) (run with `--mode accept-edits` and the "Do not use shell commands" sentence; paths on our computer replaced with `~`)
 
 | | Claude Code | Codex | Antigravity |
 |---|---|---|---|
@@ -124,7 +132,7 @@ These are official intro videos made by the company. The screens and feature nam
 
 1. Check that the install command above matches the official docs, then install it (or run `agy --version` if you already have it).
 2. Open interactive `agy` once in the organizer folder and confirm that you trust the folder when asked.
-3. Run the read-only `agy -p` command above and count whether the number of files in the table matches the notes folder.
+3. Run the `agy -p` command above (allowing only `ls`) and count whether the number of files in the table matches the notes folder.
 4. If the result is empty, read the denial notice in stderr to see what was blocked.
 
 **Up next**: In Chapter 7, we cover cost, data, and safety, and decide how to use the three tools together.
@@ -134,8 +142,8 @@ These are official intro videos made by the company. The screens and feature nam
 - `agy` is interactive; `agy -p` runs once and exits. Chat history is kept per folder.
 - In `-p`, actions that need permission are silently denied with exit code 0. Always check the output files yourself.
 - From 1.5.7 on, the default execution mode is auto. The fence turns on automatically, and safe commands run without asking.
-- In 1.4.12, file actions were also blocked in an untrusted folder. Register the folder as trusted ahead of time.
-- Adding the sentence "Do not use shell commands" reduced stops caused by denials. Count the scope of the answer yourself.
+- On a computer that can't use auto, `agy` runs in default mode without telling you. That actually happened on 1.5.25 (Linux).
+- If a shell command is blocked, use `--settings` to allow just the one command you need, for this run only. Count the scope of the answer yourself.
 
 ## Glossary
 
@@ -150,7 +158,7 @@ These are official intro videos made by the company. The screens and feature nam
 
 Next chapter: [Chapter 7. Cost, Data, Safety, and Choosing Among the Three Tools](07-safety-choose.md)
 
-[^howrun]: This chapter is based on the Antigravity official docs checked on November 1, 2026, and results from running `agy` 1.4.12 on macOS. It was updated after we checked the official docs again on December 6, 2026. For this guide's hands-on practice, `agy` was called from inside another AI tool. On November 1, 2026, the official FAQ said this kind of use was not supported on individual plans. When we checked again on December 6, calling an unmodified `agy` from another tool had become allowed ([Chapter 7](07-safety-choose.md)).
+[^howrun]: This chapter is based on the Antigravity official docs checked on November 1, 2026, and results from running `agy` 1.4.12 on macOS. It was updated after we checked the official docs again on December 6, 2026. For this guide's hands-on practice, `agy` was called from inside another AI tool. On November 1, 2026, the official FAQ said this kind of use was not supported on individual plans. When we checked again on December 6, calling an unmodified `agy` from another tool had become allowed ([Chapter 7](07-safety-choose.md)). The same day, we reran the experiments in the "Pitfalls" section with `agy` 1.5.25 on Linux.
 [^install]: Antigravity official docs, "Get started". "curl -fsSL https://antigravity.google/cli/install.sh | bash" https://antigravity.google/docs/getting-started (checked on 2026-11-01)
 [^tui]: Antigravity official docs, "Get started". "| `agy` | Launches the interactive TUI in the current directory. |" https://antigravity.google/docs/getting-started (checked on 2026-11-01)
 [^keyring]: Antigravity official docs, "Authenticate". "If a valid token profile is found, the CLI authenticates your session silently without opening a browser." https://antigravity.google/docs/install (checked on 2026-11-01)
@@ -169,4 +177,7 @@ Next chapter: [Chapter 7. Cost, Data, Safety, and Choosing Among the Three Tools
 [^per-folder]: Antigravity official docs, "Managing conversations". "When you launch `agy` from a specific directory, the agent only displays and resumes sessions associated with that specific local repository or subdirectory." https://antigravity.google/docs/cli/conversations (checked on 2026-11-01)
 [^resume]: Antigravity official docs, "Managing conversations". "Antigravity CLI supports both an interactive **Session Picker** TUI overlay and direct command-line flags (`agy -c` / `agy --continue`) to resume threads instantly based on your active workspace." https://antigravity.google/docs/cli/conversations (checked on 2026-11-01)
 [^usage]: Antigravity official docs, "Model quotas (/usage)". "Antigravity CLI provides the `/usage` command (alias `/quota`) to help you monitor your resource consumption." https://antigravity.google/docs/cli/commands/usage (checked on 2026-11-01)
-[^trusted]: Antigravity official docs, "CLI commands". "| **`trustedWorkspaces`** | string\[\] | `[]` | Folders you chose to trust when the CLI asked. The CLI adds entries for you. |" https://antigravity.google/docs/cli/reference (checked on 2026-11-01)
+[^noauto]: Result of this guide running `agy` 1.5.25 on Linux on December 6, 2026. With `--mode auto`, stderr showed `warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (…); continuing in the default mode.` Without `--mode`, nothing appeared on screen, and only `agy`'s log file recorded `auto mode is unavailable because the terminal sandbox is unavailable, falling back to default`.
+[^denied]: Result of this guide running `agy` 1.5.25 on Linux on December 6, 2026. stdout was empty and stderr showed `jetski: no output produced — a tool required the "command" permission that headless mode cannot prompt for, so it was auto-denied. Add an allow-rule under permissions.allow in settings.json (e.g. command(<target>)).` The exit code was 0.
+[^settings]: The `--settings` description in `agy --help` (1.5.25). `Settings for this session only, never saved: a JSON object of settings.json keys, inline or as a file path` (checked 2026-12-06)
+[^perm]: Antigravity official docs, "Permissions". "Every sensitive operation the agent performs is represented as a **permission resource** formatted as `action(target)`." https://antigravity.google/docs/permissions (checked 2026-11-01)
