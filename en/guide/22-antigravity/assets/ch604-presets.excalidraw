@@ -1,0 +1,224 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "x": 255,
+   "y": 0,
+   "width": 235,
+   "height": 34,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Selected at first",
+    "fontSize": 16,
+    "strokeColor": "#1971c2"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 40,
+   "width": 235,
+   "height": 60,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Request Review",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 255,
+   "y": 40,
+   "width": 235,
+   "height": 60,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Default",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 510,
+   "y": 40,
+   "width": 235,
+   "height": 60,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Auto",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 765,
+   "y": 40,
+   "width": 235,
+   "height": 60,
+   "backgroundColor": "#ffc9c9",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Turbo",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 110,
+   "width": 235,
+   "height": 100,
+   "backgroundColor": "#ffffff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Ask before\nevery command",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 255,
+   "y": 110,
+   "width": 235,
+   "height": 100,
+   "backgroundColor": "#ffffff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Don't ask inside\nthe fence; ask when\nstepping outside",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 510,
+   "y": 110,
+   "width": 235,
+   "height": 100,
+   "backgroundColor": "#ffffff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Run safe commands\non its own; ask only\nfor risky ones",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 765,
+   "y": 110,
+   "width": 235,
+   "height": 100,
+   "backgroundColor": "#ffffff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Run everything with\nno limits (no fence,\nentire computer)",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 218,
+   "width": 235,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "At first, careful tasks",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 255,
+   "y": 218,
+   "width": 235,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Once comfortable",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 510,
+   "y": 218,
+   "width": 235,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Once comfortable",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 765,
+   "y": 218,
+   "width": 235,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Almost never",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 0,
+   "y": 290,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     1000,
+     0
+    ]
+   ],
+   "width": 1000,
+   "height": 0,
+   "startArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 300,
+   "width": 400,
+   "height": 36,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "← Asks more (strict)",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 600,
+   "y": 300,
+   "width": 400,
+   "height": 36,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Asks nothing (relaxed) →",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  }
+ ]
+}

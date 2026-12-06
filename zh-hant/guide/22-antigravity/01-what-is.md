@@ -22,6 +22,8 @@ Antigravity 按使用的地方，有四種形態。[^surfaces]
 
 應用和 CLI 執行的是**同一個智慧體**，所以大部分功能在兩邊都能用。[^same] 在一個地方登入後，我電腦上的其他形態也使用同一個登入。[^auth]
 
+![Antigravity 的四種形態：應用（桌面）和 CLI agy（終端）運行同一個智慧體，在一個地方登入後就用同一個登入。編輯器擴充套件·Antigravity IDE 和 SDK 本指南不講](assets/ch601-surfaces.svg)
+
 <Quiz id="ch601-surfaces" />
 
 ## 免費也能用全部功能

@@ -20,6 +20,8 @@ Fuente: documentación oficial de Antigravity (traducida solo en parte)[^where][
 
 `CLAUDE.md` no está en la lista de archivos de reglas.[^names] Si tienes reglas que solo usabas en Claude Code, escríbelas también en `AGENTS.md` (por la misma razón que en el capítulo 3 de Codex).
 
+![Una sola carpeta Herramienta de orden contiene AGENTS.md, .agents/skills, CLAUDE.md y .claude/skills. Codex y Antigravity leen AGENTS.md y .agents/skills; CLAUDE.md y .claude/skills solo los lee Claude Code. CLAUDE.md no está en la lista de archivos de reglas de Antigravity](assets/ch603-where.svg)
+
 `AGENTS.md` se usa sin ajustes al principio y **todo su contenido está siempre activo.**[^always] Las reglas y los skills que corriges se aplican desde el mensaje siguiente.[^reread]
 
 <Quiz id="ch603-where" />

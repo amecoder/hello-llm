@@ -59,6 +59,8 @@ Antigravityアプリのエージェントは、**プロジェクト**（Projects
 
 仕事を終えると、エージェントが **まとめの報告**（Walkthrough）を作って、何が変わったかを要約します。[^walkthrough]
 
+![計画から受け取って進める流れ: 依頼 → Planning modeでまず計画 → Implementation plan（計画書）→ 計画を読んで承認（計画カードのProceed、ボタンがなければproceedと入力）→ 実行 → Walkthrough（まとめの報告）→ Reviewウィンドウで変更を見る](assets/ch602-plan-flow.svg)
+
 最初は **Request review**（自分の承認を待つ方式）にしておくのが安全です。エージェントは計画を作ると止まって、自分がProceedを押すまで待ちます。[^review-mode] 確認のしかたは、Settings → **General** の **Plan Review Policy** で選びます。設定画面では、Request reviewは **Always Ask** と表示されます。[^review-mode]
 
 ::: details 詳しく（クリックして開く）

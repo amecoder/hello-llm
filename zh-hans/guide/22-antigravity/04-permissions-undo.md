@@ -32,6 +32,8 @@ Auto 以前是显示为「Auto (Preview)」的试验功能。从应用 2.30.0 �
 
 项目默认跟随全局设置（**Inherit Global**），也可以给每个项目单独设定。[^inherit] 意思是，信得过的项目可以放宽，信不过的文件夹可以收紧。[^per-project] 一开始选中的是 **Default**。在不能用围栏的电脑上，会从 Request Review 开始。[^start]
 
+![四个权限预设从严到松：Request Review 所有命令都要许可；Default 在围栏内不问，要出围栏时才问（一开始选中）；Auto 安全的命令自动执行，只问有风险的命令；Turbo 没有围栏，不设限制，全部执行](assets/ch604-presets.svg)
+
 <Quiz id="ch604-presets" />
 
 ## 围栏与默认规则

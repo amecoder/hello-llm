@@ -32,6 +32,8 @@ You can change presets in three places.[^where]
 
 Projects follow your global setting by default (**Inherit Global**), and you can also set them one by one.[^inherit] This means you can keep a trusted project relaxed and an untrusted folder strict.[^per-project] **Default** is selected at first. On computers that cannot use the fence, it starts with Request Review instead.[^start]
 
+![The four permission presets from strict to relaxed: Request Review asks before every command; Default doesn't ask inside the fence and asks when stepping outside (selected at first); Auto runs safe commands on its own and asks only for risky ones; Turbo runs everything with no limits and no fence](assets/ch604-presets.svg)
+
 <Quiz id="ch604-presets" />
 
 ## The Fence and Basic Rules

@@ -35,6 +35,8 @@ Starting with app version 2.38.0 (December 3, 2026), you have one more choice. W
 
 `/schedule` sets a one-time timer or a repeating schedule, and it does not block your chat while waiting.[^schedule] However, because it belongs to that chat, use **Automations** for ongoing tasks like a **weekly review every Friday**.[^scoped]
 
+![Two kinds of schedules: /schedule lives inside the chat that created it, lasts only while that chat is open, and wakes up the same chat. Automations live outside chats (app sidebar), stay after restarting the app, and under Runs in you choose a fresh chat each run or the same conversation each run (from 2.38.0, for Automations on your computer)](assets/ch605-schedule.svg)
+
 Automations send messages to your agent on a set schedule even while you are away.[^automations] You open them from **Automations** in the app's left sidebar.[^sidebar]
 
 Creating a schedule and testing it are done separately.[^run-now]

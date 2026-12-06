@@ -32,6 +32,8 @@ Auto는 예전에 「Auto (Preview)」로 표시되던 시험 기능이었습니
 
 프로젝트는 기본으로 전체 설정을 따르고(**Inherit Global**), 프로젝트마다 따로 정할 수도 있습니다.[^inherit] 믿는 프로젝트는 느슨하게, 믿지 못하는 폴더는 엄격하게 둘 수 있다는 뜻입니다.[^per-project] 처음에는 **Default**가 골라져 있습니다. 울타리를 쓸 수 없는 컴퓨터에서는 Request Review로 시작합니다.[^start]
 
+![권한 프리셋 네 가지를 엄격한 쪽부터: Request Review는 모든 명령에 허락, Default는 울타리 안에서는 묻지 않고 밖으로 나갈 때 묻기(처음 골라져 있음), Auto는 안전한 명령은 알아서 하고 위험한 명령만 묻기, Turbo는 울타리 없이 제한 없이 모두 실행](assets/ch604-presets.svg)
+
 <Quiz id="ch604-presets" />
 
 ## 울타리와 기본 규칙

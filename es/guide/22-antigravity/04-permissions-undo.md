@@ -28,6 +28,8 @@ Hay tres sitios donde cambiarlo.[^where]
 
 Por defecto el proyecto sigue el ajuste global (**Inherit Global**), pero también puedes fijarlo por proyecto.[^inherit] Es decir, puedes dejar más flojo un proyecto de confianza y más estricto una carpeta en la que no confías.[^per-project] Al principio viene elegido **Default**. En una computadora que no admite el vallado, empieza con Request Review.[^start]
 
+![Los cuatro preajustes de permisos, de más estricto a más flojo: Request Review pide permiso para todos los comandos; Default no pregunta dentro del vallado y pregunta al salir fuera (elegido al principio); Auto hace solo los comandos seguros y pregunta solo por los peligrosos; Turbo ejecuta todo sin límites ni vallado](assets/ch604-presets.svg)
+
 <Quiz id="ch604-presets" />
 
 ## El vallado y las reglas básicas

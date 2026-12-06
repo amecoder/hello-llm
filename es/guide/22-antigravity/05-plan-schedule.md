@@ -33,6 +33,8 @@ Desde la versión 2.38.0 de la aplicación (3 de diciembre de 2026), al crear o 
 
 `/schedule` crea un temporizador que suena una vez o un calendario repetido, y no bloquea la conversación mientras espera.[^schedule] Pero como pertenece a esa conversación, para una tarea que debe seguir funcionando, como **el balance semanal de todos los viernes**, se usan las **Automations**.[^scoped]
 
+![Dos tipos de programación: /schedule vive dentro de la conversación en que se creó, solo dura mientras dure esa conversación y despierta la misma conversación. Las Automations viven fuera de la conversación (barra lateral de la app), se mantienen aunque vuelvas a abrir la app y en Runs in eliges empezar una conversación nueva cada vez o la misma conversación cada vez (desde 2.38.0, en Automations que se ejecutan en tu computadora)](assets/ch605-schedule.svg)
+
 Las Automations envían mensajes al agente según el calendario que hayas fijado, incluso cuando no estás.[^automations] Se abren en **Automations**, en la barra lateral izquierda de la app.[^sidebar] Ten en cuenta varias cosas.
 
 - En cada ejecución eliges el nivel de modelo (Flash Lite, Flash o Pro). Por defecto es Flash.[^tier]

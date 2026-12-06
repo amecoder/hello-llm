@@ -59,6 +59,8 @@ Antigravity 应用里的智能体（Agent），在**项目**（Projects）里干
 
 任务完成后，智能体会生成**整理报告**（Walkthrough），概括改了什么。[^walkthrough]
 
+![先拿计划再继续的流程：请求 → Planning mode 先做计划 → Implementation plan（计划书）→ 读完计划后批准（点计划卡片上的 Proceed，没有按钮就输入 proceed）→ 执行 → Walkthrough（整理报告）→ 在 Review 窗口查看改动](assets/ch602-plan-flow.svg)
+
 刚开始，设成 **Request review**（等我批准的方式）比较安全。智能体做出计划后会停下来，一直等到我点 Proceed。[^review-mode] 审阅方式在 Settings → **General** 的 **Plan Review Policy** 里选择。在设置界面里，Request review 显示为 **Always Ask**。[^review-mode]
 
 ::: details 详细说明（点击展开）

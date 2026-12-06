@@ -57,6 +57,8 @@ Aunque elijas la opción contraria, Always Proceed, el agente no se salta el pla
 
 Cuando termina el trabajo, el agente hace un **informe de lo ordenado** (Walkthrough) que resume lo que ha cambiado.[^walkthrough]
 
+![Recibir primero el plan y avanzar: petición → Planning mode hace primero el plan → Implementation plan (plan de trabajo) → lees el plan y lo apruebas (Proceed en la tarjeta del plan; sin botón, responde proceed) → ejecución → Walkthrough (informe de lo ordenado) → ver los cambios en la ventana Review](assets/ch602-plan-flow.svg)
+
 <Quiz id="ch602-plan" />
 
 ## Encargar el primer orden

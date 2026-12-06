@@ -22,6 +22,8 @@ Source: Antigravity official docs (summarized for this guide)[^surfaces][^ide][^
 
 The app and the CLI run the **same agent**, so most features work in both places.[^same] If you sign in on one surface, the other surfaces on your computer share that same login.[^auth]
 
+![Antigravity's four surfaces: the App (desktop) and the CLI agy (terminal) run the same agent, and signing in on one surface shares the same login. The editor extension and Antigravity IDE, and the SDK, are not covered in this guide](assets/ch601-surfaces.svg)
+
 <Quiz id="ch601-surfaces" />
 
 ## All Features, Even on the Free Plan

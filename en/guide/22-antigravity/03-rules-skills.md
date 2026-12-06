@@ -29,6 +29,8 @@ Source: Antigravity official docs (excerpted)[^where][^global][^global-skill]
 
 `CLAUDE.md` is not on the list of rule files.[^names] If you have rules that you only kept in Claude Code, write them in `AGENTS.md` too (for the same reason as in Codex Chapter 3).
 
+![One organizer folder holds AGENTS.md, .agents/skills, CLAUDE.md and .claude/skills. Codex and Antigravity read AGENTS.md and .agents/skills; only Claude Code reads CLAUDE.md and .claude/skills. CLAUDE.md is not on Antigravity's rule-file list](assets/ch603-where.svg)
+
 You write `AGENTS.md` as is, without adding any settings lines at the very top of the file. And **its entire content stays turned on at all times** (`always_on`).[^always] Edited rules and skills apply right away starting from your next message.[^reread]
 
 <Quiz id="ch603-where" />
