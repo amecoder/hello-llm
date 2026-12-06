@@ -35,9 +35,9 @@
   },
   {
    "type": "rectangle",
-   "x": 515,
+   "x": 615,
    "y": 58,
-   "width": 460,
+   "width": 260,
    "height": 112,
    "backgroundColor": "#ffffff",
    "fillStyle": "solid",
@@ -73,7 +73,7 @@
   },
   {
    "type": "rectangle",
-   "x": 530,
+   "x": 645,
    "y": 80,
    "width": 200,
    "height": 70,
@@ -84,20 +84,6 @@
     "fontSize": 20
    },
    "id": "f3"
-  },
-  {
-   "type": "rectangle",
-   "x": 760,
-   "y": 80,
-   "width": 200,
-   "height": 70,
-   "backgroundColor": "#ffec99",
-   "fillStyle": "solid",
-   "label": {
-    "text": ".claude/skills",
-    "fontSize": 20
-   },
-   "id": "f4"
   },
   {
    "type": "rectangle",
@@ -208,6 +194,10 @@
    },
    "end": {
     "id": "f3"
+   },
+   "label": {
+    "text": "Claude Codeで\n使っていたルール",
+    "fontSize": 16
    }
   },
   {
@@ -229,11 +219,11 @@
    "x": 500,
    "y": 385,
    "width": 500,
-   "height": 80,
+   "height": 60,
    "strokeColor": "transparent",
    "backgroundColor": "transparent",
    "label": {
-    "text": "Claude Codeだけが読む\n（CLAUDE.mdはAntigravityのルールファイル一覧にない）",
+    "text": "CLAUDE.mdはAntigravityの\nルールファイル一覧にない",
     "fontSize": 16,
     "strokeColor": "#1e1e1e"
    }

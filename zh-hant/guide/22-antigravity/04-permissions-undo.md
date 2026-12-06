@@ -32,7 +32,7 @@ Auto 以前是顯示為「Auto (Preview)」的試驗功能。從應用 2.30.0 �
 
 專案預設跟隨全域性設定（**Inherit Global**），也可以給每個專案單獨設定。[^inherit] 意思是，信得過的專案可以放寬，信不過的資料夾可以收緊。[^per-project] 一開始選中的是 **Default**。在不能用圍欄的電腦上，會從 Request Review 開始。[^start]
 
-![四個許可權預設從嚴到松：Request Review 所有命令都要許可；Default 在圍欄內不問，要出圍欄時才問（一開始選中）；Auto 安全的命令自動執行，只問有風險的命令；Turbo 沒有圍欄，不設限制，全部執行](assets/ch604-presets.svg)
+![四個許可權預設從嚴到鬆：Request Review 所有命令都要許可；Default 在圍欄內不問，要出圍欄時才問（一開始選中）；Auto 安全的命令自動執行，只問有風險的命令；Turbo 沒有圍欄，不設限制，全部執行](assets/ch604-presets.svg)
 
 <Quiz id="ch604-presets" />
 
@@ -51,7 +51,7 @@ Auto 以前是顯示為「Auto (Preview)」的試驗功能。從應用 2.30.0 �
 - **不能上網。**[^no-net]
 - `~/.ssh` 或 `.env` 這類敏感檔案（裝著密碼、金鑰的檔案）也被擋住。[^sensitive]
 
-比如在 Default 下，智慧體想用一條從網上下載東西的命令，就得走出圍欄。這時應用會自己判斷這條命令。安全、能撤回的命令不問就繼續；有風險或撤不回的命令會停下來，徵求我的許可。[^presets]
+比如，智慧體想用一條從網上下載東西的命令，就得走出圍欄。在 Default 下，這時會停下來，徵求我的許可。[^outside] 在 Auto 下，應用會自己判斷這條命令。安全、能撤回的命令不問就繼續。有風險或撤不回的命令會停下來，徵求我的許可。[^presets]
 
 不管哪個預設，也有一些預設規則。
 
@@ -120,7 +120,7 @@ Auto 以前是顯示為「Auto (Preview)」的試驗功能。從應用 2.30.0 �
 
 [^tested]: 本章依據 2026年11月1日確認的 Antigravity 官方文件寫成，並在 2026年12月6日重新確認，改正了有變化的地方。本指南還沒有在應用介面上實際練習過。公司、企業帳號的許可權介面不同。[^business]
 [^business]: Antigravity 官方文件，「Agent settings」。"Business and enterprise accounts use the following settings instead of the permission presets above." https://antigravity.google/docs/agent-settings （確認日期 2026-11-01）
-[^presets]: Antigravity 官方文件，「Agent settings」。"**Request Review** (_“Every command requires approval.”_): The sandbox is off and every terminal command requires approval." / "**Default** (_“Ask before sensitive operations.”_): Commands run without prompting inside the [Terminal sandbox](https://antigravity.google/docs/sandbox); running outside the sandbox requires approval." / "When a command needs to run outside the sandbox, Antigravity automatically evaluates it so safe, reversible commands proceed without prompting while risky or irreversible actions still pause for your approval." https://antigravity.google/docs/agent-settings （確認日期 2026-11-01）
+[^presets]: Antigravity 官方文件，「Agent settings」。"**Request Review** (_“Every command requires approval.”_): The sandbox is off and every terminal command requires approval." / "**Default** (_“Ask before sensitive operations.”_): Commands run without prompting inside the [Terminal sandbox](https://antigravity.google/docs/sandbox); running outside the sandbox requires approval." / **Auto**: "When a command needs to run outside the sandbox, Antigravity automatically evaluates it so safe, reversible commands proceed without prompting while risky or irreversible actions still pause for your approval." https://antigravity.google/docs/agent-settings （確認日期 2026-11-01）
 [^turbo]: Antigravity 官方文件，「Agent settings」。"**Turbo** (_“Run all commands without restrictions.”_): All commands run without prompting with no isolation or restrictions, and the agent has full read and write access to your filesystem." https://antigravity.google/docs/agent-settings （確認日期 2026-11-01）
 [^auto]: Antigravity 官方文件，「Agent settings」。"Auto (shown as Auto (Preview) in version 2.29.0 and earlier)" https://antigravity.google/docs/agent-settings /「Changelog」2.30.0。"The Auto permission preset is no longer marked Preview." https://antigravity.google/docs/changelog （確認日期 2026-12-06）
 [^auto-where]: Antigravity 官方文件，「Agent settings」。"Auto (shown as Auto (Preview) in version 2.29.0 and earlier) is available in v2.23.0+ on macOS and Linux" / "and v2.26.0+ on Windows when the sandbox is available." / "It isn’t currently available for business or enterprise accounts" https://antigravity.google/docs/agent-settings （確認日期 2026-12-06）
@@ -131,6 +131,7 @@ Auto 以前是顯示為「Auto (Preview)」的試驗功能。從應用 2.30.0 �
 [^sandbox]: Antigravity 官方文件，「Terminal sandbox」。"Antigravity includes a **terminal sandbox**, enabled by default, that isolates shell commands executed by agents." https://antigravity.google/docs/sandbox （確認日期 2026-11-01）
 [^no-net]: Antigravity 官方文件，「Agent permissions」。"**Default** (_“Ask before sensitive operations.”_): Terminal commands run inside the isolated **[Terminal sandbox](https://antigravity.google/docs/sandbox)** with access restricted to your workspace and temp directories and **no network access**." https://antigravity.google/docs/permissions （確認日期 2026-11-01）
 [^sensitive]: Antigravity 官方文件，「Terminal sandbox」。"Sensitive files such as `~/.ssh` and `.env` are blocked, anything not explicitly mounted is invisible inside the sandbox, and network access is limited to domains you’ve approved." https://antigravity.google/docs/sandbox （確認日期 2026-11-01）
+[^outside]: Antigravity 官方文件，「Terminal sandbox」。"**Default**: Requests to run outside the sandbox always pause for your approval" https://antigravity.google/docs/sandbox （確認日期 2026-12-06）
 [^files]: Antigravity 官方文件，「Agent permissions」。"**Workspace files**: Reading and writing files inside your active project directory is allowed without prompting, while non-workspace files require approval." https://antigravity.google/docs/permissions （確認日期 2026-11-01）
 [^web]: Antigravity 官方文件，「Agent permissions」。"**Web browsing defaults to Ask**: Actions for `read_url` and `execute_url` default to **Ask**." https://antigravity.google/docs/permissions （確認日期 2026-11-01）
 [^order]: Antigravity 官方文件，「Agent permissions」。"**Precedence rule**: Conflicting rules are strictly evaluated in priority order: **Deny > Ask > Allow**." https://antigravity.google/docs/permissions （確認日期 2026-11-01）
