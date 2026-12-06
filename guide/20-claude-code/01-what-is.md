@@ -22,6 +22,8 @@
 
 출처: 이 가이드의 정리(공식 문서는 채팅과 직접 비교하지 않음)[^overview]
 
+![채팅과 Claude Code 비교: 채팅은 메모를 올리고 물으면 대화창에 답이 나오고, 그 답을 내가 복사해 파일에 붙여 넣는다. Claude Code는 할 일을 맡기면 내 컴퓨터의 폴더에서 계획 → 작업 → 확인을 스스로 이어 가고, 나는 바뀐 내용을 검토한다](assets/ch401-chat-vs-code.svg)
+
 이런 방식을 **에이전트**(Agent, 스스로 여러 단계를 진행하는 AI)라고 부릅니다. 공식 문서도 Claude Code를 "에이전트형 코딩 도구"(agentic coding tool)라고 부릅니다.[^overview]
 
 Claude 데스크톱 앱 안에는 채팅(Chat), **Cowork**, Claude Code(**Code** 탭)가 함께 들어 있습니다.[^linux] 이 단계는 그중 **Code** 탭을 다룹니다.

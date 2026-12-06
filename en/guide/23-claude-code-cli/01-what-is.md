@@ -32,6 +32,8 @@ Putting the same task side by side shows the difference.
 | Result | A written answer | An answer and files |
 | Cleanup | You copy it over | Claude saves it |
 
+![Chat window compared with Claude Code: in the chat window you paste notes yourself, get a written answer, and copy it into a file. Claude Code gathers context by reading the folder on its own, takes action, checks the results, and saves the answer and files](assets/ch801-agent-steps.svg)
+
 Claude Code reads the files it needs on its own.[^reads] It can also read and organize files you already have.[^organize] So you can just say something like this.
 
 ```text

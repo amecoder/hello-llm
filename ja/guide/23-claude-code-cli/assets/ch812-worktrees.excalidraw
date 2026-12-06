@@ -1,0 +1,106 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "id": "main",
+   "x": 250,
+   "y": 0,
+   "width": 520,
+   "height": 90,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "~/hello-ai-practice/terminal\nリポジトリの記録（コミット）は一緒に使う",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w1",
+   "x": 0,
+   "y": 220,
+   "width": 470,
+   "height": 110,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "ウィンドウ1 · claude --worktree memo-fix\n.claude/worktrees/memo-fix\n議事録を直す",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w2",
+   "x": 550,
+   "y": 220,
+   "width": 470,
+   "height": 110,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "ウィンドウ2 · claude --worktree study-note\n.claude/worktrees/study-note\n勉強ノートを整理する",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 420,
+   "y": 90,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -185,
+     128
+    ]
+   ],
+   "width": 185,
+   "height": 128,
+   "start": {
+    "id": "main"
+   },
+   "end": {
+    "id": "w1"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 600,
+   "y": 90,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     185,
+     128
+    ]
+   ],
+   "width": 185,
+   "height": 128,
+   "start": {
+    "id": "main"
+   },
+   "end": {
+    "id": "w2"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 60,
+   "y": 345,
+   "width": 900,
+   "height": 70,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "ファイルとブランチはworktreeごとに別々 → ぶつからない\nコミットにないファイルはworktreeの中にない",
+    "fontSize": 17,
+    "strokeColor": "#1e1e1e"
+   }
+  }
+ ]
+}

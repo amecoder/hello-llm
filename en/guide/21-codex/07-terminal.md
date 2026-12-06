@@ -67,6 +67,8 @@ Source: Hands-on results from this guide (2026-11-01). Progress logs were discar
 
 This difference is useful when you want the result in a file. For example, try typing `codex exec "…" > result.md`. `>` is a symbol that means "put the standard output in this file instead of on the screen." Then only the progress passes by on the screen, and only the final answer is saved in `result.md`. If a file with the same name already exists, `>` erases its contents and writes it anew. So pick a new name you have not used before.
 
+![Type codex exec "…" followed by > result.md, and Codex runs once (read-only by default) and finishes. Progress goes to stderr and passes by on the screen, and the final answer goes to stdout and is saved only in result.md](assets/ch507-exec-flow.svg)
+
 **`codex exec` is read-only by default.** To let it edit files, add `--sandbox workspace-write`.[^readonly] We also ran the exercises in Chapters 2, 3, and 5 of this guide with this option.
 
 ```bash

@@ -56,6 +56,8 @@ $weekly-review
 
 Una vez terminada la copia, abrió **directamente** `.agents/skills/weekly-review/SKILL.md` sin buscar archivos. Y reunió las 3 notas de repaso para crear el resumen semanal.
 
+![Al llamar a $weekly-review, Codex mira si el skill está en .agents/skills. Si está, abre SKILL.md directamente y crea el resumen semanal. En la práctica anterior a la copia (con el skill aún en .claude/skills), no lo encontró en la lista de skills y encontró SKILL.md buscando en los archivos. Lo encontró, pero el lugar establecido es más seguro](assets/ch505-skill-call.svg)
+
 Resultado: [resumen semanal creado con el skill](/practice/notes/results/codex/5장-주간회고-스킬로.txt)
 
 Comparé los números y los hechos con las notas originales.

@@ -38,6 +38,8 @@ En el estado predeterminado, Codex trabaja **sin internet**, y la valla suele ll
 
 Hay **lugares protegidos aunque estén dentro de la carpeta**. Las carpetas `.git`, `.agents` y `.codex` de dentro de la carpeta de trabajo son, en el estado predeterminado, solo de lectura.[^protected] `.git` es donde se guarda el registro de Git, así que, si le dices a Codex en la conversación "haz un registro", puede pedir permiso o quedarse bloqueado. La carpeta `.agents`, donde meterás las habilidades en el capítulo 5, también está en este grupo.
 
+![La valla (sandbox) de Codex suele llegar hasta la carpeta de trabajo. Modifica sin preguntar los archivos de la carpeta, pero .git, .agents y .codex de dentro de la carpeta son solo de lectura. Para modificar archivos fuera de la carpeta o conectarse a internet (desactivado por defecto) hace falta permiso](assets/ch504-fence.svg)
+
 En esta guía se bloqueó de verdad. Cuando desde la terminal se pidió copiar las habilidades a `.agents/skills`, Codex respondió "la ruta `.agents` es de solo lectura y la copia quedó bloqueada" y me dio dos líneas de comandos para escribir yo. Como me explicó a la vez el motivo del bloqueo y la alternativa, pude juzgar yo qué permitir.
 
 <Quiz id="ch504-sandbox" />

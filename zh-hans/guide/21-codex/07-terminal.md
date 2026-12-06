@@ -67,6 +67,8 @@ codex exec "列出 notes 文件夹里的文件，并用一行告诉我每个文�
 
 想把结果存成文件时，这个区别就有用了。比如，试着输入 `codex exec "…" > result.md`。`>` 是“把正式输出装进这个文件，而不是显示在屏幕上”的符号。这样，屏幕上只会滚过进度，`result.md` 里只会装进最终回答。如果已经有同名文件，`>` 会清掉它的内容重新写。所以请选一个第一次用的新名字。
 
+![输入 codex exec "…" 后面加上 > result.md，Codex 就运行一次（默认只读）然后结束。进度走 stderr 在屏幕上滚过，最终回答走 stdout，只装进 result.md](assets/ch507-exec-flow.svg)
+
 **`codex exec` 默认是只读的。** 想让它修改文件，就加上 `--sandbox workspace-write`。[^readonly] 本指南第2、3、5章的练习，也是加了这个选项运行的。
 
 ```bash

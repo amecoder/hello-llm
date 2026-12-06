@@ -142,6 +142,8 @@ claude --worktree study-note
 창 2: ~/hello-ai-연습/터미널/.claude/worktrees/study-note   공부 노트 정리
 ```
 
+![저장소 ~/hello-ai-연습/터미널에서 창 1은 claude --worktree memo-fix로 .claude/worktrees/memo-fix에서 회의록을 고치고, 창 2는 claude --worktree study-note로 .claude/worktrees/study-note에서 공부 노트를 정리한다. 저장소 기록(커밋)은 함께 쓰고 파일과 가지는 따로라 서로 부딪히지 않는다. 커밋에 없는 파일은 worktree 안에 없다](assets/ch812-worktrees.svg)
+
 창 두 개를 동시에 돌리는 일은 이 가이드에서 실행해 보지 않았습니다. 끝나면 스스로 물어보세요. 두 작업이 서로 파일을 건드리지 않았나? 창을 늘리면 쓰는 양도 늘 수 있습니다. [13장](13-cost-safety-trouble.md)의 `/usage`로 살피면서 꼭 필요할 때만 쓰세요.
 
 <Quiz id="ch812-two-windows" />

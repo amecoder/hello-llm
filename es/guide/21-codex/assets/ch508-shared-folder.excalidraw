@@ -1,0 +1,204 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "id": "cc",
+   "x": 0,
+   "y": 135,
+   "width": 170,
+   "height": 70,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Claude Code",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "cx",
+   "x": 890,
+   "y": 135,
+   "width": 170,
+   "height": 70,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Codex",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "g",
+   "x": 230,
+   "y": 0,
+   "width": 600,
+   "height": 330,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid"
+  },
+  {
+   "type": "rectangle",
+   "x": 230,
+   "y": 8,
+   "width": 600,
+   "height": 44,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Carpeta de la herramienta de orden",
+    "fontSize": 19,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "left",
+   "x": 255,
+   "y": 65,
+   "width": 260,
+   "height": 85,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Reglas  CLAUDE.md\nSkills  .claude/skills/",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "right",
+   "x": 545,
+   "y": 65,
+   "width": 260,
+   "height": 85,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Reglas  AGENTS.md\nSkills  .agents/skills/",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "shared",
+   "x": 300,
+   "y": 215,
+   "width": 460,
+   "height": 90,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Notas, formularios y resultados (los mismos)\ninbox/ · templates/ · notes/",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 170,
+   "y": 155,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     83,
+     -50
+    ]
+   ],
+   "width": 83,
+   "height": 50,
+   "start": {
+    "id": "cc"
+   },
+   "end": {
+    "id": "left"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 170,
+   "y": 190,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     128,
+     65
+    ]
+   ],
+   "width": 128,
+   "height": 65,
+   "start": {
+    "id": "cc"
+   },
+   "end": {
+    "id": "shared"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 890,
+   "y": 155,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -83,
+     -50
+    ]
+   ],
+   "width": 83,
+   "height": 50,
+   "start": {
+    "id": "cx"
+   },
+   "end": {
+    "id": "right"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 890,
+   "y": 190,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -128,
+     65
+    ]
+   ],
+   "width": 128,
+   "height": 65,
+   "start": {
+    "id": "cx"
+   },
+   "end": {
+    "id": "shared"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 130,
+   "y": 342,
+   "width": 800,
+   "height": 40,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Cuando cambies las reglas y las skills, cámbialas en los dos sitios",
+    "fontSize": 17,
+    "strokeColor": "#c92a2a"
+   }
+  }
+ ]
+}

@@ -41,6 +41,8 @@ Las tareas en la nube se ejecutan en un espacio de trabajo al otro lado de inter
 - Para crear el entorno, eliges un **repositorio de GitHub** y lo conectas.[^github]
 - Los archivos de mi computadora, los programas en ejecución y los inicios de sesión del navegador no pasan a la nube.[^not-moved]
 
+![Comparación entre una programación que usa mi carpeta y la nube: una programación que usa mi carpeta se ejecuta en mi computadora solo con la computadora encendida y la aplicación en marcha, usa una carpeta de mi computadora y, si la organización no lo impide, no pide permiso (lo que queda fuera de la valla falla). La nube se ejecuta en un espacio de trabajo al otro lado de internet y sigue aunque la computadora esté dormida; usa un entorno publicado creado con un repositorio de GitHub, y mis archivos, programas en ejecución e inicios de sesión no pasan a la nube](assets/ch506-schedule-vs-cloud.svg)
+
 La carpeta de la herramienta de orden está solo en mi computadora, así que esta guía no usa la nube. Si en el trabajo usas GitHub, recuerda solo que los trabajos largos puedes mandarlos a la nube y apagar la computadora.
 
 <Quiz id="ch506-cloud" />

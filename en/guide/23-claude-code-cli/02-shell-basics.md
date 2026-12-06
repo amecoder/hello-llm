@@ -77,6 +77,8 @@ There are two ways to write a path.
 
 `..` means the folder one level up. `.` is the current folder.
 
+![Path diagram: inside the home folder (~, /Users/seoyeon on a Mac) is hello-ai-practice, inside it is terminal, and inside that is inbox. When you are in the terminal folder, . is the current folder, .. is one level up (hello-ai-practice), and inbox is a path based on where you are now. ~/hello-ai-practice/terminal is the full address that points to the same place wherever you type it](assets/ch802-path-tree.svg)
+
 If a name has a space in it, wrap it in quotes, like `"my notes"`. That is because the terminal reads a space as "the next word starts here." This is also why the folder names in this course have no spaces.
 
 <Quiz id="ch802-path" />

@@ -142,6 +142,8 @@ claude --worktree study-note
 窗口 2：~/hello-ai-practice/terminal/.claude/worktrees/study-note   整理学习笔记
 ```
 
+![从仓库 ~/hello-ai-practice/terminal 出发，窗口 1 用 claude --worktree memo-fix 在 .claude/worktrees/memo-fix 里修改会议记录，窗口 2 用 claude --worktree study-note 在 .claude/worktrees/study-note 里整理学习笔记。仓库的记录（提交）是共用的，文件和分支各自独立，所以不会互相冲突。不在提交里的文件，worktree 里也没有](assets/ch812-worktrees.svg)
+
 同时运行两个窗口，本指南没有实际试过。做完后问问自己：两项工作有没有碰到对方的文件？窗口多了，用量也可能增加。用[第13章](13-cost-safety-trouble.md)的 `/usage` 留意着，只在真正需要时使用。
 
 <Quiz id="ch812-two-windows" />

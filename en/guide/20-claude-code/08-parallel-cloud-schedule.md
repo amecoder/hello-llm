@@ -42,6 +42,8 @@ Source: Claude Code official docs[^compare]
 
 Cloud scheduled tasks run even when your computer is off. But they cannot see the files on your computer. Instead, they work by downloading a fresh copy, in the cloud, of a **repository** (a folder that keeps a record with Git) you uploaded to **GitHub** (a service for putting sets of files on the internet and sharing them).[^compare][^cloud] If you have never uploaded your `inbox` notes to GitHub, there are no notes for the cloud to read.
 
+![Where the three kinds of scheduled tasks run: Desktop scheduled tasks and /loop run on your computer while it is on and read your files (inbox notes); /loop also needs an open session. Cloud scheduled tasks run even with your computer off, but they work on a fresh copy of a GitHub repository and cannot see the files on your computer. Desktop scheduled tasks are the right fit for your organizer](assets/ch408-schedule-where.svg)
+
 Use `/loop` when you want to repeat a quick check inside an open session; it stops on its own after 7 days.[^loop]
 
 ::: details More details (click to expand) — How often can it run? (click to expand)

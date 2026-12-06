@@ -98,6 +98,8 @@ Source: Summary from this guide
 
 With this setup, you can pick whichever tool fits the plan you already pay for or the usage you have left that day. In return, **whenever you edit a rule or skill, you need to update both sides**. At first, it is safer to copy the files into both folders and update them together.
 
+![Both tools share one organizer folder: Claude Code reads CLAUDE.md and .claude/skills/, Codex reads AGENTS.md and .agents/skills/, and both use the same notes, templates, and results (inbox/, templates/, notes/). Whenever you edit a rule or skill, update both sides](assets/ch508-shared-folder.svg)
+
 ::: details How to link the skill folders into one (click to expand)
 
 You can also connect the skill folders with a symbolic link (a shortcut made with the terminal command `ln -s`). Codex follows linked skill folders and reads them too.[^symlink] Note that this is different from a macOS Alias or Windows Shortcut made with your mouse.

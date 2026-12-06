@@ -77,6 +77,8 @@ ls
 
 `..` 表示上一级文件夹。`.` 表示当前文件夹。
 
+![路径示意图：主文件夹（~，在 Mac 上是 /Users/seoyeon）里有 hello-ai-practice，它里面有 terminal，再里面有 inbox。在 terminal 文件夹里时，. 是当前文件夹，.. 是上一级（hello-ai-practice），inbox 是以当前位置为准的路径。~/hello-ai-practice/terminal 是在哪里输入都指向同一个地方的完整地址](assets/ch802-path-tree.svg)
+
 如果名字里有空格，要像 `"会议 笔记"` 这样用引号括起来。因为终端会把空格理解为"下一个词从这里开始"。本课程的文件夹名里不放空格，也是这个原因。
 
 <Quiz id="ch802-path" />

@@ -19,6 +19,8 @@ Fuente: documentación oficial de Codex (solo una parte)[^modes]
 
 Work y Codex se solapan en lo que pueden hacer. La diferencia es **cómo lo muestran**. Work oculta la información técnica, como Git o los comandos, y muestra el resultado terminado. Codex muestra incluso qué ha cambiado (diff).[^compare]
 
+![Tres modos en una sola aplicación de escritorio de ChatGPT: Chat sirve para preguntar y responder, Work oculta la información técnica, como Git o los comandos, y muestra el resultado terminado, y Codex trabaja directamente en una carpeta y muestra incluso qué ha cambiado (diff)](assets/ch501-three-modes.svg)
+
 Puedes usar Codex aunque no programes. La propia documentación oficial dice que, si Codex te resulta cómodo, puedes seguir usándolo para investigación, documentos, presentaciones y trabajos parecidos.[^prefer] Esta guía eligió Codex porque **permite comprobar directamente los cambios**. Si en los capítulos de Claude Code adquiriste el hábito de revisar si el resultado de organizar notas coincide con el original, puedes seguir con él en Codex.
 
 <Quiz id="ch501-modes" />

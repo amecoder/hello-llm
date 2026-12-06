@@ -1,0 +1,200 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "id": "h1",
+   "x": 230,
+   "y": 0,
+   "width": 380,
+   "height": 60,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Programación que usa mi carpeta",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "h2",
+   "x": 640,
+   "y": 0,
+   "width": 380,
+   "height": 60,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Nube",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r0",
+   "x": 0,
+   "y": 80,
+   "width": 200,
+   "height": 90,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Dónde se ejecuta",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s0",
+   "x": 230,
+   "y": 80,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Mi computadora",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c0",
+   "x": 640,
+   "y": 80,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Un espacio de trabajo al\notro lado de internet",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r1",
+   "x": 0,
+   "y": 185,
+   "width": 200,
+   "height": 90,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Cuándo se ejecuta",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s1",
+   "x": 230,
+   "y": 185,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Solo con la computadora encendida\ny la aplicación en marcha",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c1",
+   "x": 640,
+   "y": 185,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Sigue aunque la\ncomputadora esté dormida",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r2",
+   "x": 0,
+   "y": 290,
+   "width": 200,
+   "height": 90,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Con qué trabaja",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s2",
+   "x": 230,
+   "y": 290,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Una carpeta de mi computadora",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c2",
+   "x": 640,
+   "y": 290,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Entorno publicado creado\ncon un repositorio de GitHub",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r3",
+   "x": 0,
+   "y": 395,
+   "width": 200,
+   "height": 90,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Cuidado",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s3",
+   "x": 230,
+   "y": 395,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Si la organización no lo impide,\nno pide permiso\n(lo que queda fuera de la valla falla)",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c3",
+   "x": 640,
+   "y": 395,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Mis archivos, programas en ejecución\ne inicios de sesión no pasan a la nube",
+    "fontSize": 17
+   }
+  }
+ ]
+}

@@ -111,6 +111,8 @@ If you're unsure which of the two to use, ask yourself this.
 - Am I continuing the same work? Then `/compact`.
 - Am I moving on to other work? Then `/clear`.
 
+![When the answers seem fuzzy, check how full the context is with /context. If you are continuing the same work, summarize to shrink it with /compact; if you are moving on to other work, clear it and start fresh with /clear. You can go back to the previous conversation with /resume](assets/ch806-compact-or-clear.svg)
+
 ::: details More details (click to expand)
 If you use `/clear`, you may end up with two sessions with the same name. In that case, `claude -r name` shows a list of sessions with that name. Pick one by looking at the time and size.
 :::

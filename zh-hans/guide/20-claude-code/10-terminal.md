@@ -115,6 +115,8 @@ CLAUDE.md 和技能，官方文档说明是终端和应用**共用的**。[^same
 - 想把在终端里进行的对话转到应用里，就在终端里输入 `/desktop`（macOS·Windows x64，订阅登录）。[^to-desktop]
 - 也可以从应用这边导入。点应用首页的 **「导入 Claude Code CLI 会话」**（第2章首页的提示卡片），就能把在终端里进行过的会话导入应用。这里的 CLI 是“终端版 Claude Code”的意思。
 
+![桌面应用和终端：两边共用同一个文件夹、设置和 CLAUDE.md，会话列表各自独立。终端里的对话可以用 /desktop，或者用应用里的「导入 Claude Code CLI 会话」转到应用里](assets/ch410-app-terminal.svg)
+
 <Quiz id="ch410-switch" />
 
 ## 亲手试一试

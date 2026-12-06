@@ -1,0 +1,235 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "id": "fence",
+   "x": 0,
+   "y": 0,
+   "width": 660,
+   "height": 340,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 8,
+   "width": 660,
+   "height": 44,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Valla (sandbox) = normalmente hasta la carpeta de trabajo",
+    "fontSize": 18,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "codex",
+   "x": 30,
+   "y": 135,
+   "width": 150,
+   "height": 100,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Codex",
+    "fontSize": 22
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "in",
+   "x": 330,
+   "y": 65,
+   "width": 290,
+   "height": 85,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Archivos de la carpeta:\nlos modifica sin preguntar",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "prot",
+   "x": 330,
+   "y": 220,
+   "width": 290,
+   "height": 90,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": ".git · .agents · .codex\nsolo de lectura",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 180,
+   "y": 150,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     148,
+     -42
+    ]
+   ],
+   "width": 148,
+   "height": 42,
+   "start": {
+    "id": "codex"
+   },
+   "end": {
+    "id": "in"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 180,
+   "y": 220,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     148,
+     45
+    ]
+   ],
+   "width": 148,
+   "height": 45,
+   "start": {
+    "id": "codex"
+   },
+   "end": {
+    "id": "prot"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "out",
+   "x": 920,
+   "y": 70,
+   "width": 220,
+   "height": 80,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Archivos fuera\nde la carpeta",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "net",
+   "x": 920,
+   "y": 220,
+   "width": 220,
+   "height": 90,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Internet\n(desactivado\npor defecto)",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 180,
+   "y": 178,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     540,
+     0
+    ],
+    [
+     540,
+     -68
+    ],
+    [
+     738,
+     -68
+    ]
+   ],
+   "width": 738,
+   "height": 68,
+   "start": {
+    "id": "codex"
+   },
+   "end": {
+    "id": "out"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 180,
+   "y": 194,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     560,
+     0
+    ],
+    [
+     560,
+     71
+    ],
+    [
+     738,
+     71
+    ]
+   ],
+   "width": 738,
+   "height": 71,
+   "start": {
+    "id": "codex"
+   },
+   "end": {
+    "id": "net"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 735,
+   "y": 68,
+   "width": 180,
+   "height": 36,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Hace falta permiso",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 750,
+   "y": 226,
+   "width": 170,
+   "height": 36,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Hace falta permiso",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  }
+ ]
+}

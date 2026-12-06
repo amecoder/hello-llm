@@ -142,6 +142,8 @@ Window 1: ~/hello-ai-practice/terminal/.claude/worktrees/memo-fix     fixing mee
 Window 2: ~/hello-ai-practice/terminal/.claude/worktrees/study-note   organizing study notes
 ```
 
+![From the repository ~/hello-ai-practice/terminal, window 1 runs claude --worktree memo-fix and fixes meeting minutes in .claude/worktrees/memo-fix, and window 2 runs claude --worktree study-note and organizes study notes in .claude/worktrees/study-note. They share the repository history (commits) but each has its own files and branch, so they do not collide. Files that are not in a commit are not in the worktree](assets/ch812-worktrees.svg)
+
 This guide did not try running two windows at the same time. When they finish, ask yourself: Did the two tasks stay out of each other's files? More windows can also mean more usage. Keep an eye on it with `/usage` from [Chapter 13](13-cost-safety-trouble.md), and use this only when you really need it.
 
 <Quiz id="ch812-two-windows" />

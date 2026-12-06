@@ -63,6 +63,8 @@ $weekly-review
 
 After the copy was done, Codex opened `.agents/skills/weekly-review/SKILL.md` **right away** without searching files. Then it gathered the three reflection notes and created a weekly review.
 
+![When you call $weekly-review, Codex checks whether the skill is in .agents/skills. If it is, it opens SKILL.md right away and creates the weekly review. In the exercise before the move (skill still in .claude/skills), Codex did not find it in the skill list and found SKILL.md by searching files. It found it, but the expected place is more reliable](assets/ch505-skill-call.svg)
+
 Result: [Weekly review made with a skill](/practice/en/notes/results/codex/ch5-weekly-review-with-skill.txt)
 
 We checked the numbers and facts against the original notes.

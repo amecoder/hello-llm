@@ -98,6 +98,8 @@
 
 這樣放著，就可以根據已經在付的方案，或者當天剩餘的用量來選擇工具。作為代價，**修改規則和技能時，兩邊要一起改。** 剛開始，在兩個資料夾裡各複製一份並一起修改會更保險。
 
+![兩個工具共用一個整理工具資料夾：Claude Code 讀 CLAUDE.md 和 .claude/skills/，Codex 讀 AGENTS.md 和 .agents/skills/，備忘·模板·結果（inbox/·templates/·notes/）用同樣的。修改規則和技能時，兩邊要一起改](assets/ch508-shared-folder.svg)
+
 ::: details 把技能資料夾連成一個的方法（點選展開）
 
 技能資料夾也可以用符號連結（用終端命令 `ln -s` 建立的快捷方式）連起來。Codex 也會順著連結的技能資料夾去讀取。[^symlink] 它和用滑鼠建立的 macOS 替身（別名）或 Windows 快捷方式是不同的東西。

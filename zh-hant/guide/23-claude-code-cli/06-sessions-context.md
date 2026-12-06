@@ -111,6 +111,8 @@ cd ~/hello-ai-practice/terminal
 - 還在做同一件事嗎？那就用 `/compact`。
 - 要換做別的事嗎？那就用 `/clear`。
 
+![覺得回答變含糊時，用 /context 看看上下文佔了多少。還在做同一件事，就用 /compact 做成摘要來縮短；要換做別的事，就用 /clear 清空後重新開始。以前的對話可以用 /resume 回去](assets/ch806-compact-or-clear.svg)
+
 ::: details 詳細說明（點選展開）
 用了 `/clear` 之後，可能會出現兩個同名的會話。這時 `claude -r 名字` 會顯示叫這個名字的列表。看時間和大小來選就行。
 :::

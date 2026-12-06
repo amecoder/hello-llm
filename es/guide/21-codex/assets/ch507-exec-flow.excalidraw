@@ -1,0 +1,157 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "id": "cmd",
+   "x": 0,
+   "y": 110,
+   "width": 260,
+   "height": 80,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "label": {
+    "text": "codex exec \"…\"\n> resultado.md",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "run",
+   "x": 340,
+   "y": 110,
+   "width": 260,
+   "height": 80,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Codex se ejecuta una vez\n(solo lectura por defecto)",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "screen",
+   "x": 840,
+   "y": 0,
+   "width": 230,
+   "height": 80,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Pantalla\npasa el progreso",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "file",
+   "x": 840,
+   "y": 220,
+   "width": 230,
+   "height": 80,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "resultado.md\nsolo la respuesta final",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 260,
+   "y": 150,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     78,
+     0
+    ]
+   ],
+   "width": 78,
+   "height": 0,
+   "start": {
+    "id": "cmd"
+   },
+   "end": {
+    "id": "run"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 600,
+   "y": 130,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     238,
+     -90
+    ]
+   ],
+   "width": 238,
+   "height": 90,
+   "start": {
+    "id": "run"
+   },
+   "end": {
+    "id": "screen"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 600,
+   "y": 170,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     238,
+     90
+    ]
+   ],
+   "width": 238,
+   "height": 90,
+   "start": {
+    "id": "run"
+   },
+   "end": {
+    "id": "file"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 560,
+   "y": 10,
+   "width": 230,
+   "height": 56,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Progreso\n(stderr)",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 560,
+   "y": 236,
+   "width": 230,
+   "height": 56,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Respuesta final\n(stdout)",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  }
+ ]
+}

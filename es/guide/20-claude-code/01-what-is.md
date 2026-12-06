@@ -20,6 +20,8 @@ El chat de Claude que usaste en la etapa 2 era un sitio para **preguntar y recib
 
 Fuente: resumen de esta guía (la documentación oficial no lo compara directamente con el chat)[^overview]
 
+![Comparación entre el chat y Claude Code: en el chat subo archivos y pregunto, la respuesta sale en la ventana de conversación y yo la copio y la pego en un archivo. Con Claude Code encargo la tarea, Claude encadena por sí solo planificar → trabajar → comprobar en una carpeta de mi computadora, y yo reviso los cambios](assets/ch401-chat-vs-code.svg)
+
 A esta forma de trabajar se le llama **agente** (Agent, una IA que avanza por sí sola a través de varios pasos). La documentación oficial también llama a Claude Code «herramienta de programación agéntica» (agentic coding tool).[^overview]
 
 **Cowork**, de la guía de Claude de la etapa 2, también era una función para encargar un trabajo entero ([capítulo 8 de la etapa 2, Claude](../10-claude/08-cowork.md)). La aplicación de escritorio incluye juntos el chat (Chat), Cowork y Claude Code (la pestaña **Code**).[^linux] Esta etapa trata de la pestaña **Code.**

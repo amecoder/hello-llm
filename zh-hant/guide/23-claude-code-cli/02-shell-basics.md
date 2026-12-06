@@ -77,6 +77,8 @@ ls
 
 `..` 表示上一級資料夾。`.` 表示當前資料夾。
 
+![路徑示意圖：主資料夾（~，在 Mac 上是 /Users/seoyeon）裡有 hello-ai-practice，它裡面有 terminal，再裡面有 inbox。在 terminal 資料夾裡時，. 是當前資料夾，.. 是上一級（hello-ai-practice），inbox 是以當前位置為準的路徑。~/hello-ai-practice/terminal 是在哪裡輸入都指向同一個地方的完整地址](assets/ch802-path-tree.svg)
+
 如果名字裡有空格，要像 `"會議 筆記"` 這樣用引號括起來。因為終端會把空格理解為"下一個詞從這裡開始"。本課程的資料夾名裡不放空格，也是這個原因。
 
 <Quiz id="ch802-path" />

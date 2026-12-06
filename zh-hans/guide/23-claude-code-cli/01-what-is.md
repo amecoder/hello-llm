@@ -32,6 +32,8 @@ Claude Code 是在终端里运行的**代理型助手**。[^agentic] 代理（Ag
 | 结果 | 文字回答 | 回答和文件 |
 | 收尾 | 我来抄过去 | Claude 来保存 |
 
+![聊天窗口和 Claude Code 的比较：聊天窗口是自己粘贴笔记，拿到文字回答，再由我抄到文件里。Claude Code 自己从文件夹里读取来收集上下文，采取行动，确认结果，然后保存回答和文件](assets/ch801-agent-steps.svg)
+
 Claude Code 会自己读需要的文件。[^reads] 它也能读取并整理已有的文件。[^organize] 所以你可以这样说。
 
 ```text
