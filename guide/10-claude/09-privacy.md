@@ -204,13 +204,14 @@ Claude에는 해로운 내용을 걸러 내는 장치가 있습니다.[^safety]
 
 ## 힘들 때 도움 받기
 
-**지금 몸이 다쳤거나 위험한 상황이라면, Claude가 아니라 응급 서비스에 바로 연락하세요.** 가까운 응급실로 가도 됩니다. 예를 들어 미국·캐나다는 911, 유럽 많은 나라는 112로 연락합니다.[^crisis]
+**지금 몸이 다쳤거나 위험한 상황이라면, Claude가 아니라 응급 서비스에 바로 연락하세요.** 가까운 응급실로 가도 됩니다. 한국에서는 119로 연락합니다.[^kr-119] 미국·캐나다는 911, 유럽 많은 나라는 112입니다.[^crisis]
 
 대화가 마음의 고통이나 자해 같은 주제에 닿으면, 화면에 **상담 전화와 안전 계획을 알려 주는 배너**가 뜰 수 있습니다. 이 배너는 Claude가 아니라 별도의 감지 장치가 띄웁니다.[^crisis]
 
 - 배너를 쓸지는 내가 정합니다. 쓰든 안 쓰든 **계정에 불이익은 없습니다.**
 - 배너는 한 번 뜨면 약 2시간 동안 다시 뜨지 않습니다.
 - 상담 기관은 언제든 **claude.findahelpline.com** 에서 찾을 수 있습니다. 내 위치에 맞는 곳을 골라 보여 줍니다.
+- 한국에서는 보건복지부 자살예방 상담 전화 **109**로 전화할 수 있습니다.[^kr-109]
 - Anthropic은 내 대화를 상담 기관에 **보내지 않습니다.**[^crisis]
 
 배너에는 Koko라는 비영리 단체의 **안전 계획** 도구가 함께 나올 수 있습니다. 힘들 때 꺼내 볼 짧은 계획을 함께 만드는 도구입니다. 약 5분이 걸리고, 무료이며, 이름을 밝히지 않아도 됩니다.[^crisis]
@@ -298,4 +299,6 @@ Claude에는 해로운 내용을 걸러 내는 장치가 있습니다.[^safety]
 [^appeal]: Anthropic 도움말, 「Safeguards warnings and appeals」. "we warn users if we believe their prompts are violating our Usage Policy." / "Account creation from an unsupported location" / "If you feel your account has been wrongly suspended or terminated, please go to claude.ai, log in with your banned account, and fill out the appeal form linked below." / "Important: You must be logged in to access the appeal form." / "you can still log in at claude.ai to export your data or delete your account." https://support.claude.com/en/articles/8241253 (확인일 2026-10-26)
 [^report]: Anthropic 도움말, 「Report, block, and remove content from Claude」. "Use the “report” button on the shared content." / "If you believe content violates Anthropic’s usage policies or local laws and should be removed or restricted, you can report it through this form." / "We will provide a warning before suspension." https://support.claude.com/en/articles/10684638 (확인일 2026-10-26)
 [^crisis]: Anthropic 도움말, 「Crisis Helpline Support in Claude」. "please contact emergency services (such as 911 in the US and Canada, or 112 in much of Europe) or go to your nearest emergency room." / "This banner is surfaced by a separate detection system, not from Claude directly." / "there are no consequences for your account based on your decision to access resources." / "After you see the banner, it won’t appear again for about two hours" / "The resources shown are selected based on your location to provide relevant, local support options." / "Anthropic doesn’t send your conversations to helplines or to Koko." / "It takes about five minutes. You’re guided one step at a time, and you decide what goes in it." https://support.claude.com/en/articles/13171706 (확인일 2026-10-26)
+[^kr-119]: 소방청, 「119 구급신고 요령」. "환자가 발생했을 때는 이렇게 신고하세요!" https://www.nfa.go.kr/nfa/safetyinfo/emergencyservice/119emergencydeclaration (확인일 2026-12-06)
+[^kr-109]: 한국생명존중희망재단 누리집. "보건복지부 자살예방 상담 전화 109" https://www.kfsp.or.kr/ (확인일 2026-12-06)
 [^improve-name]: 한국어 도움말에서는 「AI 모델 개선 지원」이라고 부릅니다.
