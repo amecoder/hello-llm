@@ -25,7 +25,7 @@ que más rápido había crecido en la historia hasta entonces.[^3]
 
 Después, varias empresas, como Claude de Anthropic y Gemini de Google, lanzaron servicios parecidos y empezó la competencia.
 
-![2017, artículo del transformer → noviembre de 2022, ChatGPT abre gratis → enero de 2023, unos 100.000.000 de usuarios al mes (estimado) → después, empieza la competencia con Claude, Gemini y otros. Pasaron 5 años desde el punto de inflexión técnico hasta que lo usó todo el mundo](../../../guide/00-common/assets/ch2-timeline.svg)
+![2017, artículo del transformer → noviembre de 2022, ChatGPT abre gratis → enero de 2023, unos 100.000.000 de usuarios al mes (estimado) → después, empieza la competencia con Claude, Gemini y otros. Pasaron 5 años desde el punto de inflexión técnico hasta que lo usó todo el mundo](assets/ch2-timeline.svg)
 
 <Quiz id="ch2-chatgpt" />
 

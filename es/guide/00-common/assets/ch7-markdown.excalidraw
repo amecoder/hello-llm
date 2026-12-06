@@ -1,0 +1,142 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 0,
+   "width": 400,
+   "height": 36,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Petición en un solo bloque",
+    "fontSize": 18,
+    "strokeColor": "#495057"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 40,
+   "width": 400,
+   "height": 200,
+   "backgroundColor": "#ffc9c9",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Reuniones con 3 clientes la semana próxima\n3 años en ventas, haz listas de preguntas\n5 por empresa, el precio al final\nA canceló el año pasado, B es nueva\nC estudia renovar, trato formal",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 410,
+   "y": 140,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     138,
+     0
+    ]
+   ],
+   "width": 138,
+   "height": 0
+  },
+  {
+   "type": "rectangle",
+   "x": 418,
+   "y": 72,
+   "width": 124,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Dividir con\ntítulos",
+    "fontSize": 15,
+    "strokeColor": "#495057"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 550,
+   "y": 0,
+   "width": 510,
+   "height": 36,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Dividida con títulos de Markdown",
+    "fontSize": 18,
+    "strokeColor": "#495057"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 550,
+   "y": 40,
+   "width": 510,
+   "height": 44,
+   "backgroundColor": "#d0ebff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "## Situación — 3 reuniones con clientes, 3 años en ventas",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 550,
+   "y": 92,
+   "width": 510,
+   "height": 44,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "## Qué hacer — lista de preguntas por reunión",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 550,
+   "y": 144,
+   "width": 510,
+   "height": 44,
+   "backgroundColor": "#e5dbff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "## Condiciones — 5 por empresa, precio al final, formal",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 550,
+   "y": 196,
+   "width": 510,
+   "height": 56,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "## Datos de las empresas clientes —\nA canceló / B nueva / C ¿renueva?",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 265,
+   "width": 1060,
+   "height": 36,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "El contenido es el mismo, pero con apartados es más fácil, para ti y para la IA, ver lo que falta",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  }
+ ]
+}

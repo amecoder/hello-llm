@@ -1,0 +1,171 @@
+{
+ "skeleton": [
+  {
+   "type": "text",
+   "x": 0,
+   "y": 0,
+   "text": "Vuelta de entrenamiento: adivinar la palabra siguiente",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "s1",
+   "x": 0,
+   "y": 60,
+   "width": 230,
+   "height": 110,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "① Plantear el problema\nSe tapa el final\n«se ___ la carne»",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s2",
+   "x": 300,
+   "y": 60,
+   "width": 230,
+   "height": 110,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "② Intentar acertar\nlava 40 %\nsaltea 30 %",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s3",
+   "x": 600,
+   "y": 60,
+   "width": 230,
+   "height": 110,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "③ Corregir\nEn el original:\n«saltea»",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s4",
+   "x": 900,
+   "y": 60,
+   "width": 230,
+   "height": 110,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "④ Retocar\nque «saltea» salga\nun poco más",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 232,
+   "y": 115,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     66,
+     0
+    ]
+   ],
+   "width": 66,
+   "height": 0,
+   "start": {
+    "id": "s1"
+   },
+   "end": {
+    "id": "s2"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 532,
+   "y": 115,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     66,
+     0
+    ]
+   ],
+   "width": 66,
+   "height": 0,
+   "start": {
+    "id": "s2"
+   },
+   "end": {
+    "id": "s3"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 832,
+   "y": 115,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     66,
+     0
+    ]
+   ],
+   "width": 66,
+   "height": 0,
+   "start": {
+    "id": "s3"
+   },
+   "end": {
+    "id": "s4"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 1015,
+   "y": 172,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     50
+    ],
+    [
+     -900,
+     50
+    ],
+    [
+     -900,
+     0
+    ]
+   ],
+   "width": 900,
+   "height": 50
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 232,
+   "width": 1130,
+   "height": 60,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Se repite billones de veces\nLa respuesta ya está en el propio texto, así que nadie tiene que ponerla",
+    "fontSize": 18,
+    "strokeColor": "#1e1e1e"
+   }
+  }
+ ]
+}

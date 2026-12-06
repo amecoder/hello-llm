@@ -34,7 +34,7 @@ B recibe unas frases que puede usar enseguida. Y después pide que le cambien lo
 **La diferencia entre las dos personas no estaba en la IA, sino en la petición.** A no dio ningún dato. B explicó su experiencia, adónde se presenta y qué formato quiere.
 A este texto de la petición se le llama **prompt (prompt)**, o instrucción. Cómo escribir bien un prompt lo aprenderás a partir del [capítulo 4](04-prompt-basics.md).
 
-![A solo escribió «Escríbeme un currículum» y recibió una plantilla con muchos huecos. B contó su experiencia, la empresa a la que se presenta y el formato que quería, y recibió un borrador listo para retocar. Aunque la IA sea la misma, el resultado cambia según lo que le cuentes](../../../guide/00-common/assets/ch3-same-tool.svg)
+![A solo escribió «Escríbeme un currículum» y recibió una plantilla con muchos huecos. B contó su experiencia, la empresa a la que se presenta y el formato que quería, y recibió un borrador listo para retocar. Aunque la IA sea la misma, el resultado cambia según lo que le cuentes](assets/ch3-same-tool.svg)
 
 <Quiz id="ch3-same-tool" />
 

@@ -35,7 +35,7 @@ Cada ejercicio funciona así.
 3. **Corregir**: se compara con la palabra que había de verdad en el texto original. En el original ponía «saltea».
 4. **Retocar**: se cambian muy ligeramente los números del modelo para que la próxima vez «saltea» salga con una probabilidad algo mayor.
 
-![Una vuelta de entrenamiento: ① se tapa el final del texto → ② el modelo da candidatos para la palabra siguiente con su probabilidad → ③ se compara con la palabra siguiente real del texto original → ④ se retocan un poco los números del modelo para que suba la probabilidad de la respuesta correcta. Esta vuelta se repite billones de veces](../../../guide/00-common/assets/ch1-training-loop.svg)
+![Una vuelta de entrenamiento: ① se tapa el final del texto → ② el modelo da candidatos para la palabra siguiente con su probabilidad → ③ se compara con la palabra siguiente real del texto original → ④ se retocan un poco los números del modelo para que suba la probabilidad de la respuesta correcta. Esta vuelta se repite billones de veces](assets/ch1-training-loop.svg)
 
 Se da esta vuelta billones de veces. Como la respuesta correcta ya está dentro del texto original, nadie tiene que ponerle solución a cada ejercicio. Por eso se puede entrenar con tanto texto.
 Esta etapa se llama **preentrenamiento** (pre-training).[^academy-pretrain] Los «números» que se retocan son los parámetros de los que se habla más abajo, en «El tamaño del modelo».
@@ -83,7 +83,7 @@ Lo esencial de lo que hace un LLM es sorprendentemente sencillo. **Mira el texto
 Piensa en el autocompletado del teclado del teléfono. Si escribes «hoy para comer», te sugiere «qué».
 Un LLM hace lo mismo. Solo que mira un contexto mucho más largo y lo hace a una escala mucho mayor.
 
-![Entre los candidatos para la palabra que sigue a «hoy para comer» y su probabilidad (ejemplo: «qué» 62 %, «¿vamos?» 25 %, otros candidatos), se elige uno para formar «hoy para comer qué». Se repite añadir la palabra elegida y escoger la siguiente, hasta que la respuesta está completa](../../../guide/00-common/assets/ch1-next-word.svg)
+![Entre los candidatos para la palabra que sigue a «hoy para comer» y su probabilidad (ejemplo: «qué» 62 %, «¿vamos?» 25 %, otros candidatos), se elige uno para formar «hoy para comer qué». Se repite añadir la palabra elegida y escoger la siguiente, hasta que la respuesta está completa](assets/ch1-next-word.svg)
 
 Por ejemplo, si preguntas así
 
@@ -165,7 +165,7 @@ Supón que preguntas: «¿Qué tiempo hace hoy en Seúl?».
 4. **Pegar el resultado**: el resultado de la búsqueda se pega en la conversación. Ahora el contexto contiene el tiempo de hoy.
 5. **Responder**: el modelo mira el contexto ya ampliado y continúa con la palabra siguiente. Sale una respuesta como «Hoy en Seúl está despejado y la máxima de mediodía es de 18 grados». Si falta información, a veces repite varias veces los pasos 2 a 4.
 
-![Pregunta «¿Qué tiempo hace hoy en Seúl?» → ① el modelo mira la lista de herramientas y decide buscar → ② escribe el texto de petición «búsqueda web: tiempo de hoy en Seúl» → ③ el servicio busca de verdad → ④ el resultado de la búsqueda se pega en la conversación → ⑤ el modelo lee el resultado y responde. El modelo solo escribe la petición y el servicio la ejecuta](../../../guide/00-common/assets/ch1-tool-calling.svg)
+![Pregunta «¿Qué tiempo hace hoy en Seúl?» → ① el modelo mira la lista de herramientas y decide buscar → ② escribe el texto de petición «búsqueda web: tiempo de hoy en Seúl» → ③ el servicio busca de verdad → ④ el resultado de la búsqueda se pega en la conversación → ⑤ el modelo lee el resultado y responde. El modelo solo escribe la petición y el servicio la ejecuta](assets/ch1-tool-calling.svg)
 
 A este método se le llama **llamada a herramientas** (tool calling) o **llamada a funciones** (function calling). Tanto OpenAI, creadora de ChatGPT, como Anthropic, creadora de Claude, describen el mismo orden en su documentación para desarrolladores.[^tool-use][^openai-tools]
 Piensa en alguien que solo trabaja en su mesa. Como no puede salir, escribe en una nota «averigua el tiempo de hoy» y se la da a un recadero. Lee la nota que trae el recadero y escribe la respuesta. El modelo es esa persona y el servicio es el recadero.
@@ -210,7 +210,7 @@ Dentro de un LLM hay muchísimos números. Esos números calculan «qué palabra
 **Entrenar** es ir retocando poco a poco esos números para que acierte mejor la palabra siguiente. Se parece a girar la rueda de frecuencia de una radio hasta sintonizar la emisora que quieres.
 Cuando termina el entrenamiento, el valor de las perillas queda fijo. Lo que queda así terminado es el modelo que usamos.
 
-![La entrada «La capital de Corea del Sur es» pasa por un modelo con muchísimas perillas de ajuste (parámetros) y se convierte en «Seúl». Entrenar es girar poco a poco las perillas para acertar mejor la palabra siguiente, y cuantas más perillas, más grande se dice que es el modelo](../../../guide/00-common/assets/ch1-parameters.svg)
+![La entrada «La capital de Corea del Sur es» pasa por un modelo con muchísimas perillas de ajuste (parámetros) y se convierte en «Seúl». Entrenar es girar poco a poco las perillas para acertar mejor la palabra siguiente, y cuantas más perillas, más grande se dice que es el modelo](assets/ch1-parameters.svg)
 
 ### Cómo se leen los números
 
@@ -270,7 +270,7 @@ Al preguntarle «¿Cuál es la capital del estado donde está Dallas?», dentro 
 1. Recordó «Dallas está en el estado de Texas, en EE. UU.»
 2. Y le añadió «La capital de Texas (algo así como la sede del gobierno de una provincia en Corea) es Austin».
 
-![Pregunta «¿Cuál es la capital del estado donde está Dallas?» → ① Dallas está en Texas → ② la capital de Texas es Austin → respuesta: Austin. No sacó una respuesta memorizada: unió dos hechos uno tras otro](../../../guide/00-common/assets/ch1-two-hop.svg)
+![Pregunta «¿Cuál es la capital del estado donde está Dallas?» → ① Dallas está en Texas → ② la capital de Texas es Austin → respuesta: Austin. No sacó una respuesta memorizada: unió dos hechos uno tras otro](assets/ch1-two-hop.svg)
 
 No sacó una respuesta memorizada: construyó la respuesta **uniendo dos hechos**.
 Al escribir poemas, a veces decidía de antemano la palabra con la que iba a acabar el verso, antes de escribirlo. Y luego escribía la frase hacia esa palabra. **Miraba hacia delante.**
@@ -358,7 +358,7 @@ Como vimos antes, el LLM corta el texto en pequeños fragmentos llamados tokens.
 A las fotos las trata igual. Corta la foto en casillas pequeñas, como un tablero, y trata cada casilla como si fuera una palabra.
 El título del artículo de 2020 que difundió esta idea por primera vez es «Una imagen vale 16×16 palabras».[^vit]
 
-![Si se corta una foto en casillas como un tablero, cada casilla se convierte en un fragmento como una palabra, se une en una sola línea con los fragmentos del texto de la pregunta y entra en el LLM. El LLM predice lo que viene después y responde «Es un gato durmiendo en el sofá»](../../../guide/00-common/assets/ch1-image-tokens.svg)
+![Si se corta una foto en casillas como un tablero, cada casilla se convierte en un fragmento como una palabra, se une en una sola línea con los fragmentos del texto de la pregunta y entra en el LLM. El LLM predice lo que viene después y responde «Es un gato durmiendo en el sofá»](assets/ch1-image-tokens.svg)
 
 Después se entrena con **material en el que cada foto va emparejada con una descripción**.
 

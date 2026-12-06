@@ -28,7 +28,7 @@ No hace falta incluir todos los elementos cada vez. Úsalos como una lista de re
 | **4. Formato** | ¿Con qué forma? | "Máximo cinco frases, en tono formal y cortés" |
 | **5. Condiciones** | ¿Qué hay que respetar o evitar? | "Deja abierta la puerta a futuras operaciones. No te disculpes en exceso" |
 
-![Los cinco elementos (objetivo: qué quieres; contexto: cuál es la situación; destinatario: quién lo lee; formato: con qué forma; condiciones: qué respetar o evitar) forman juntos un buen prompt. No hace falta incluirlos todos cada vez: úsalos como lista de revisión cuando la respuesta te deje insatisfecho](../../../guide/00-common/assets/ch4-five-elements.svg)
+![Los cinco elementos (objetivo: qué quieres; contexto: cuál es la situación; destinatario: quién lo lee; formato: con qué forma; condiciones: qué respetar o evitar) forman juntos un buen prompt. No hace falta incluirlos todos cada vez: úsalos como lista de revisión cuando la respuesta te deje insatisfecho](assets/ch4-five-elements.svg)
 
 Si incluyes los cinco elementos, queda así.
 

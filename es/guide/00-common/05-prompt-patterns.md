@@ -23,7 +23,7 @@ Conocerlo te ayudará cuando busques y leas material más avanzado.
 | 7. Hacer que se revise a sí misma | Self-Critique · Fact Check List | Cuando un error sería un problema | "Marca lo que haya que comprobar" |
 | 8. Hacer que piense paso a paso | Cadena de pensamiento (Chain-of-Thought, CoT) | Cuando hay que calcular, comparar o juzgar | "Piensa paso a paso y responde" |
 
-![Qué patrón usar: si empiezas, los patrones básicos: para ajustar tono y formato, 1. mostrar ejemplos; si necesitas un punto de vista concreto, 2. asignar un papel; para textos largos o tareas grandes, 3. dividir en pasos; si no sabes qué información darle, 4. hacer que te pregunte. Patrones según la situación, para cuando los necesites: si pegas un material largo, 5. delimitadores; si no hay una única respuesta, 6. pedir varias opciones; si un error sería un problema, 7. hacer que se revise a sí misma; si hay que calcular, comparar o juzgar, 8. pensar paso a paso](../../../guide/00-common/assets/ch5-pattern-map.svg)
+![Qué patrón usar: si empiezas, los patrones básicos: para ajustar tono y formato, 1. mostrar ejemplos; si necesitas un punto de vista concreto, 2. asignar un papel; para textos largos o tareas grandes, 3. dividir en pasos; si no sabes qué información darle, 4. hacer que te pregunte. Patrones según la situación, para cuando los necesites: si pegas un material largo, 5. delimitadores; si no hay una única respuesta, 6. pedir varias opciones; si un error sería un problema, 7. hacer que se revise a sí misma; si hay que calcular, comparar o juzgar, 8. pensar paso a paso](assets/ch5-pattern-map.svg)
 
 <Quiz id="ch5-what" />
 
@@ -95,7 +95,7 @@ Por eso, **recibe primero el esqueleto, compruébalo y después pide el cuerpo.*
 Es un método que usa el resultado de un paso como material para la siguiente petición. Por eso se llama **encadenamiento de prompts** (Prompt Chaining, unir como los eslabones de una cadena).
 En tareas con muchos pasos, un error pequeño al principio puede ir acumulándose.[^academy-drift] Si te detienes a mitad para comprobar, lo corriges a tiempo.
 
-![Si lo pides todo de una vez, sale un texto largo, la dirección no es la que querías y hay que empezar de cero; si lo divides en pasos, recibes primero el índice, lo compruebas y lo corriges, y después recibes el cuerpo](../../../guide/00-common/assets/ch5-steps.svg)
+![Si lo pides todo de una vez, sale un texto largo, la dirección no es la que querías y hay que empezar de cero; si lo divides en pasos, recibes primero el índice, lo compruebas y lo corriges, y después recibes el cuerpo](assets/ch5-steps.svg)
 
 **Paso 1: recibir solo el esqueleto**
 

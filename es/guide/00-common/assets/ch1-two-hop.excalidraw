@@ -1,0 +1,121 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 40,
+   "width": 230,
+   "height": 80,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "label": {
+    "text": "¿Capital del estado\ndonde está Dallas?",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 230,
+   "y": 80,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     58,
+     0
+    ]
+   ],
+   "width": 58,
+   "height": 0
+  },
+  {
+   "type": "rectangle",
+   "x": 290,
+   "y": 40,
+   "width": 230,
+   "height": 80,
+   "backgroundColor": "#fff3bf",
+   "fillStyle": "solid",
+   "label": {
+    "text": "① Dallas está\nen Texas",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 520,
+   "y": 80,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     58,
+     0
+    ]
+   ],
+   "width": 58,
+   "height": 0
+  },
+  {
+   "type": "rectangle",
+   "x": 580,
+   "y": 40,
+   "width": 230,
+   "height": 80,
+   "backgroundColor": "#fff3bf",
+   "fillStyle": "solid",
+   "label": {
+    "text": "② La capital de\nTexas es Austin",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 810,
+   "y": 80,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     58,
+     0
+    ]
+   ],
+   "width": 58,
+   "height": 0
+  },
+  {
+   "type": "rectangle",
+   "x": 870,
+   "y": 40,
+   "width": 190,
+   "height": 80,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Respuesta: Austin",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 140,
+   "width": 1060,
+   "height": 40,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "No es una respuesta memorizada: dentro del modelo se unieron dos hechos en orden (Anthropic, 2025)",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  }
+ ]
+}
