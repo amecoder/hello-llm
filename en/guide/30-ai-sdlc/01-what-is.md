@@ -24,6 +24,8 @@ Source: GitHub official docs (summarized by this guide)[^six]
 
 The order of chapter numbers in the table is a little different. This guide covers Test (Chapter 5) before Review (Chapter 6). That way, you can look at the test results while reviewing.[^operate]
 
+![The six SDLC stages form a loop: Plan (Chapter 3) → Create (Chapter 4) → Test (Chapter 5) → Review (Chapter 6) → Deploy (Chapter 7) → Operate (Chapters 8 & 9) → back to Plan. This guide covers Test before Review](assets/ch701-sdlc-cycle.svg)
+
 **You do not need to use every stage from day one.** GitHub also notes that many people start with one repository and a few tasks, then expand as their project grows.[^start-small] In this guide, you will also go through all six stages once with a single small web page.
 
 <Quiz id="ch701-sdlc" />
@@ -40,6 +42,8 @@ The official best practices docs point out two common reasons why work does not 
 - **It said it was done, but it was not quite finished.** This happens when it had no way to check its own work. → Covered in Chapter 5, "Verification and Testing".
 
 You can reduce both cases by handing AI **the right information and a way to check the work**. That is why Stage 4 focuses less on how to write code and more on **what to hand to AI, and what to get back and verify**.
+
+![Claude Code goes around gather context → take action → verify results, then back to gather context. A person hands information (SPEC.md, Chapter 3) to the gather-context step and a way to check the work (Chapter 5) to the verify-results step](assets/ch701-ai-loop.svg)
 
 <Quiz id="ch701-ai" />
 

@@ -1,0 +1,219 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "id": "fix",
+   "x": 0,
+   "y": 20,
+   "width": 160,
+   "height": 70,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Change · fix",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "run",
+   "x": 240,
+   "y": 20,
+   "width": 200,
+   "height": 70,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Run the\ncheck",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "diamond",
+   "id": "ok",
+   "x": 520,
+   "y": 0,
+   "width": 170,
+   "height": 110,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Pass?",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "ev",
+   "x": 780,
+   "y": 20,
+   "width": 220,
+   "height": 80,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Evidence\ncommand + output",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "me",
+   "x": 780,
+   "y": 210,
+   "width": 220,
+   "height": 70,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "You read\nthe output",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 160,
+   "y": 55,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     78,
+     0
+    ]
+   ],
+   "width": 78,
+   "height": 0,
+   "start": {
+    "id": "fix"
+   },
+   "end": {
+    "id": "run"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 440,
+   "y": 55,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     78,
+     0
+    ]
+   ],
+   "width": 78,
+   "height": 0,
+   "start": {
+    "id": "run"
+   },
+   "end": {
+    "id": "ok"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 690,
+   "y": 55,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     88,
+     0
+    ]
+   ],
+   "width": 88,
+   "height": 0,
+   "start": {
+    "id": "ok"
+   },
+   "end": {
+    "id": "ev"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 695,
+   "y": 5,
+   "width": 80,
+   "height": 30,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Yes",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 890,
+   "y": 100,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     108
+    ]
+   ],
+   "width": 0,
+   "height": 108,
+   "start": {
+    "id": "ev"
+   },
+   "end": {
+    "id": "me"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 605,
+   "y": 110,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     70
+    ],
+    [
+     -525,
+     70
+    ],
+    [
+     -525,
+     -18
+    ]
+   ],
+   "width": 525,
+   "height": 88
+  },
+  {
+   "type": "rectangle",
+   "x": 100,
+   "y": 190,
+   "width": 480,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "No (it broke) → read the output, fix, run again",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "id": "n0",
+   "x": 0,
+   "y": 0,
+   "width": 220,
+   "height": 70,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "계획(Plan)\n3장",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n1",
+   "x": 390,
+   "y": 0,
+   "width": 220,
+   "height": 70,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "만들기(Create)\n4장",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n2",
+   "x": 780,
+   "y": 0,
+   "width": 220,
+   "height": 70,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "확인(Test)\n5장",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n3",
+   "x": 780,
+   "y": 200,
+   "width": 220,
+   "height": 70,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "리뷰(Review)\n6장",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n4",
+   "x": 390,
+   "y": 200,
+   "width": 220,
+   "height": 70,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "배포(Deploy)\n7장",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n5",
+   "x": 0,
+   "y": 200,
+   "width": 220,
+   "height": 70,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "운영(Operate)\n8·9장",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 220,
+   "y": 35,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     168,
+     0
+    ]
+   ],
+   "width": 168,
+   "height": 0,
+   "start": {
+    "id": "n0"
+   },
+   "end": {
+    "id": "n1"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 610,
+   "y": 35,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     168,
+     0
+    ]
+   ],
+   "width": 168,
+   "height": 0,
+   "start": {
+    "id": "n1"
+   },
+   "end": {
+    "id": "n2"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 890,
+   "y": 70,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     128
+    ]
+   ],
+   "width": 0,
+   "height": 128,
+   "start": {
+    "id": "n2"
+   },
+   "end": {
+    "id": "n3"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 780,
+   "y": 235,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -168,
+     0
+    ]
+   ],
+   "width": 168,
+   "height": 0,
+   "start": {
+    "id": "n3"
+   },
+   "end": {
+    "id": "n4"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 390,
+   "y": 235,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -168,
+     0
+    ]
+   ],
+   "width": 168,
+   "height": 0,
+   "start": {
+    "id": "n4"
+   },
+   "end": {
+    "id": "n5"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 110,
+   "y": 200,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     -128
+    ]
+   ],
+   "width": 0,
+   "height": 128,
+   "start": {
+    "id": "n5"
+   },
+   "end": {
+    "id": "n0"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 330,
+   "y": 110,
+   "width": 340,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "여섯 단계를 한 바퀴",
+    "fontSize": 18,
+    "strokeColor": "#1e1e1e"
+   }
+  }
+ ]
+}

@@ -59,6 +59,8 @@ Cuando importes un repositorio que ya tiene historial de Git, no elijas ninguna 
 
 Traer a tu computadora un repositorio de GitHub se llama **clonar** (clone). La copia clonada se queda **conectada** con el original de GitHub, así que puedes volver a subir lo que hayas registrado.[^clone]
 
+![Al clonar (clone) el repositorio de GitHub (el original) lo traes a una carpeta de tu computadora con su historial de Git, y lo que registras lo vuelves a subir al repositorio de GitHub. La copia clonada se queda conectada con el original](assets/ch702-clone.svg)
+
 Hay varias formas de traerlo.
 
 | Forma | Cuándo conviene |

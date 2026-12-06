@@ -1,0 +1,120 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "id": "gh",
+   "x": 0,
+   "y": 0,
+   "width": 270,
+   "height": 110,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "label": {
+    "text": "GitHubのリポジトリ\n（元のリポジトリ）",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "pc",
+   "x": 730,
+   "y": 0,
+   "width": 270,
+   "height": 110,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "自分のコンピューターの\nフォルダ + Gitの記録",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 270,
+   "y": 30,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     458,
+     0
+    ]
+   ],
+   "width": 458,
+   "height": 0,
+   "start": {
+    "id": "gh"
+   },
+   "end": {
+    "id": "pc"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 290,
+   "y": -30,
+   "width": 420,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "クローン（clone）— 自分のコンピューターに持ってくる",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 730,
+   "y": 80,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -458,
+     0
+    ]
+   ],
+   "width": 458,
+   "height": 0,
+   "start": {
+    "id": "pc"
+   },
+   "end": {
+    "id": "gh"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 290,
+   "y": 90,
+   "width": 420,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "自分が記録したものをもう一度アップロード",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 150,
+   "width": 1000,
+   "height": 40,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "クローンしたコピーは、GitHubの元のリポジトリとつながったまま",
+    "fontSize": 18,
+    "strokeColor": "#1e1e1e"
+   }
+  }
+ ]
+}

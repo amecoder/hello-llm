@@ -29,6 +29,8 @@ Estas son las vías por las que suelen filtrarse.[^paths]
 
 Fuente: resumen de esta guía (el fundamento, en cada nota al pie)
 
+![Para llegar a un repositorio público, un valor secreto tiene que pasar 1. No ponerlo (apuntarlo en .gitignore, una regla de denegación de Read, dejarlo fuera de la carpeta del repositorio) y 2. Que se bloquee (la protección de push de GitHub). Si aun así se filtra, 3. Cambiarlo (anularlo y sustituirlo al instante)](assets/ch709-three-layers.svg)
+
 **1. No ponerlo.** Los archivos que contienen valores secretos se apuntan en `.gitignore` desde el principio (capítulo 2). Un archivo al que ya se le hizo commit no se ignora solo por apuntarlo en la lista, así que el orden importa. Para que las herramientas de archivos de Claude Code no puedan leer archivos como `.env`, añade una regla de denegación de `Read` (por ejemplo, `Read(./.env)`).[^deny] Pero esta regla no bloquea los comandos que leen sin nombrar el archivo ni otros programas.[^deny-limit] Por eso lo más seguro es dejar los archivos con valores secretos fuera de la carpeta del repositorio desde el principio. Dónde se ponen las reglas de permisos se explicó en el [capítulo 4 de Claude Code](../20-claude-code/04-permissions-undo.md). Si un trabajo automático necesita valores secretos, no los pongas en un archivo del repositorio, sino en los Secrets de GitHub.[^actions-secret][^gh-secrets]
 
 **2. Que se bloquee.** La **protección de push** de GitHub bloquea un push que contiene valores secretos **antes** de que llegue al repositorio.[^push] En tu cuenta viene activada por defecto la protección que impide subir valores secretos a un repositorio público.[^push] Aun así, es solo la última red. No garantiza que atrape todos los tipos, así que cumple primero el paso 1.

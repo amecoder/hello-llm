@@ -37,6 +37,8 @@ Cuando exista SPEC.md, haz que se cree en una **sesión nueva** a partir de ese 
 
 **Cuando termines de crearlo, compruébalo contrastándolo con SPEC.md.** De esto volvemos a hablar en la revisión del capítulo 6.
 
+![Cuentas tu idea, Claude te pregunta lo que no has decidido con preguntas de opción múltiple y tú respondes. Cuando la entrevista termina, se escribe SPEC.md, se crea a partir de SPEC.md en una sesión nueva y, al terminar, se contrasta el resultado con SPEC.md](assets/ch703-interview.svg)
+
 <Quiz id="ch703-interview" />
 
 ## Cómo es una buena especificación

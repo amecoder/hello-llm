@@ -45,6 +45,8 @@ Fuente: ejemplo de esta guía (el consejo es de la documentación oficial)[^spec
 
 Uses el mecanismo que uses, pide **pruebas**: el comando que se ha ejecutado y su salida, o una captura de pantalla.[^evidence] Con solo la frase «ya han pasado todas» se sabe casi nada, y leer la salida es más rápido que volver a ejecutarlo tú mismo.[^evidence]
 
+![Cambiar o corregir → pasar la comprobación → ¿pasa? Si no (se rompió), se lee la salida, se corrige y se vuelve a pasar. Si sí, se reciben pruebas (el comando y su salida) y una persona lee esa salida](assets/ch705-evidence.svg)
+
 ```
 Enséñame tal cual el comando de comprobación que acabas de ejecutar y su salida. Y también cuántas han pasado y cuántas han fallado.
 ```

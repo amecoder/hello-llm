@@ -73,6 +73,8 @@ Si en la etapa 3 aprendiste a «separar a quien escribe de quien comprueba», au
 
 Cuando termina la revisión y pasa el mecanismo de comprobación, **fusionas** el PR (Merge). El último paso del GitHub flow es borrar la rama. Aunque borres la rama, **el PR y el historial de commits no se borran**, así que no hay que preocuparse.[^delete]
 
+![Rama → abrir un PR → pruebas automáticas (Checks) y revisión (yo, IA). Si hay que cambiar algo (Request changes), se corrige y se vuelve a pasar por las pruebas y la revisión. Si pasa, se fusiona (Merge) y se borra la rama. Aunque se borre la rama, el PR y el historial de commits no se borran](assets/ch706-pr-flow.svg)
+
 Más adelante, cuando haya más gente, puedes poner **reglas de protección** como «solo se puede fusionar con una aprobación». Por defecto, las reglas de protección impiden sobrescribir a la fuerza y borrar la rama.[^protect]
 
 <Quiz id="ch706-merge" />

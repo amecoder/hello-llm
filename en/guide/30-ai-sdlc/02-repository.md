@@ -71,6 +71,8 @@ If you are importing an existing repository that already has a Git history, do n
 
 Bringing a repository from GitHub onto your computer is called **cloning** (clone). The cloned copy **stays connected** to the original on GitHub, so you can upload the changes you record right back to it.[^clone]
 
+![Cloning (clone) brings the GitHub repository (the original) onto a folder on your computer with its Git history, and you upload the changes you record right back to the GitHub repository. The cloned copy stays connected to the original](assets/ch702-clone.svg)
+
 There are a few ways to do this.
 
 | Method | Best when |

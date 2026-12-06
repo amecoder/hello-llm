@@ -57,6 +57,8 @@ Source: Example from this guide (tip from official docs)[^specific-test]
 
 Whichever check you use, ask for **evidence**. That means the command it ran and its output, or a screen.[^evidence] Hearing "everything passed" tells you almost nothing, and reading the output is faster than running the check again yourself.[^evidence]
 
+![Change or fix → run the check → did it pass? If no (it broke), read the output, fix it, and run it again. If yes, get evidence (the command and its output), and a person reads that output](assets/ch705-evidence.svg)
+
 ```
 Show me the exact check command you just ran and its output. Also tell me how many passed and how many failed.
 ```

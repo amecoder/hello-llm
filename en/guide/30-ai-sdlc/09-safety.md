@@ -31,6 +31,8 @@ Here are common ways secrets leak:[^paths]
 
 Source: Summary by this guide (see footnotes for basis)
 
+![To reach a public repository, a secret has to get past 1. Keep it out (add it to .gitignore first, a Read deny rule, keep it outside the repository) and 2. Get blocked (GitHub push protection). If it leaks anyway, 3. Replace it (revoke and rotate immediately)](assets/ch709-three-layers.svg)
+
 **1. Keep it out.** There are three things to do. Do them in order, from the top.
 
 - **Add it to `.gitignore` first**: Put any file containing secrets into `.gitignore` (the list of files Git ignores) from the very start (Chapter 2). The order matters. If you already committed a file, simply adding it to the list will not make Git ignore it.

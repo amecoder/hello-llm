@@ -52,6 +52,8 @@ Un **sitio de práctica que imita un servicio real** tiene condiciones. Copiarlo
 
 El rebobinado (checkpoint) de Claude Code, que aprendiste en la etapa 3, es **para recuperarse rápido dentro de la sesión**. El registro permanente lo lleva Git.[^checkpoint] Y las acciones que afectan a sistemas externos, como bases de datos, servicios externos y los **despliegues**, no se pueden deshacer con un checkpoint.[^remote]
 
+![El rebobinado (checkpoint) solo llega a los archivos que Claude modificó dentro de la sesión, y el registro permanente lo lleva Git. El despliegue es un sistema externo: al subir a main, GitHub Pages publica el sitio en https://tu-usuario.github.io/nombre-del-repositorio/ en internet, y el rebobinado no lo puede deshacer](assets/ch707-deploy-boundary.svg)
+
 Por eso una persona lo comprueba justo antes de desplegar. La documentación oficial también dice que **la responsabilidad de revisar antes de aprobar** si los comandos propuestos son seguros es del usuario.[^responsible]
 
 Antes de desplegar, hazte estas preguntas.

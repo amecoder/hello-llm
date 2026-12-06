@@ -1,0 +1,265 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "id": "idea",
+   "x": 0,
+   "y": 50,
+   "width": 180,
+   "height": 80,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "내 아이디어",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "grp",
+   "x": 260,
+   "y": 0,
+   "width": 740,
+   "height": 160,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "rectangle",
+   "x": 270,
+   "y": 2,
+   "width": 300,
+   "height": 36,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "인터뷰",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "q",
+   "x": 290,
+   "y": 50,
+   "width": 280,
+   "height": 90,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Claude가 정하지 않은\n부분을 객관식으로 질문",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "ans",
+   "x": 700,
+   "y": 50,
+   "width": 280,
+   "height": 90,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "보기 중 하나를 고르거나\n내 말로 답하기",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 570,
+   "y": 80,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     128,
+     0
+    ]
+   ],
+   "width": 128,
+   "height": 0,
+   "start": {
+    "id": "q"
+   },
+   "end": {
+    "id": "ans"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 700,
+   "y": 112,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -128,
+     0
+    ]
+   ],
+   "width": 128,
+   "height": 0,
+   "start": {
+    "id": "ans"
+   },
+   "end": {
+    "id": "q"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 180,
+   "y": 90,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     78,
+     0
+    ]
+   ],
+   "width": 78,
+   "height": 0,
+   "start": {
+    "id": "idea"
+   },
+   "end": {
+    "id": "grp"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "spec",
+   "x": 720,
+   "y": 300,
+   "width": 260,
+   "height": 80,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "SPEC.md",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 850,
+   "y": 160,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     138
+    ]
+   ],
+   "width": 0,
+   "height": 138,
+   "start": {
+    "id": "grp"
+   },
+   "end": {
+    "id": "spec"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 860,
+   "y": 200,
+   "width": 140,
+   "height": 60,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "다 되면\nSPEC.md에 쓰기",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "new",
+   "x": 350,
+   "y": 300,
+   "width": 280,
+   "height": 80,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "새 세션에서\nSPEC.md를 보고 만들기",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 720,
+   "y": 340,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -88,
+     0
+    ]
+   ],
+   "width": 88,
+   "height": 0,
+   "start": {
+    "id": "spec"
+   },
+   "end": {
+    "id": "new"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "cmp",
+   "x": 0,
+   "y": 300,
+   "width": 260,
+   "height": 80,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "다 만든 뒤\nSPEC.md와 대조해 확인",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 350,
+   "y": 340,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -88,
+     0
+    ]
+   ],
+   "width": 88,
+   "height": 0,
+   "start": {
+    "id": "new"
+   },
+   "end": {
+    "id": "cmp"
+   }
+  }
+ ]
+}

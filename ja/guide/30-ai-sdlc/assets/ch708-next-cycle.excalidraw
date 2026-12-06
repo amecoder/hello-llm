@@ -1,0 +1,240 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "id": "n0",
+   "x": 0,
+   "y": 0,
+   "width": 250,
+   "height": 80,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "新しいイシュー",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n1",
+   "x": 375,
+   "y": 0,
+   "width": 250,
+   "height": 80,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "1. 計画\nイシューに変えることを書く",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n2",
+   "x": 750,
+   "y": 0,
+   "width": 250,
+   "height": 80,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "2. 作る\n新しいブランチで\n計画をもらう",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n3",
+   "x": 750,
+   "y": 210,
+   "width": 250,
+   "height": 80,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "3. 確認\n仕組みを動かして\n証拠をもらう",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n4",
+   "x": 375,
+   "y": 210,
+   "width": 250,
+   "height": 80,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "4. レビュー\nPRに fixes #番号",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n5",
+   "x": 0,
+   "y": 210,
+   "width": 250,
+   "height": 80,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "5. 公開\nマージするとPagesに再公開",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 250,
+   "y": 40,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     123,
+     0
+    ]
+   ],
+   "width": 123,
+   "height": 0,
+   "start": {
+    "id": "n0"
+   },
+   "end": {
+    "id": "n1"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 625,
+   "y": 40,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     123,
+     0
+    ]
+   ],
+   "width": 123,
+   "height": 0,
+   "start": {
+    "id": "n1"
+   },
+   "end": {
+    "id": "n2"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 875,
+   "y": 80,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     128
+    ]
+   ],
+   "width": 0,
+   "height": 128,
+   "start": {
+    "id": "n2"
+   },
+   "end": {
+    "id": "n3"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 750,
+   "y": 250,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -123,
+     0
+    ]
+   ],
+   "width": 123,
+   "height": 0,
+   "start": {
+    "id": "n3"
+   },
+   "end": {
+    "id": "n4"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 375,
+   "y": 250,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -123,
+     0
+    ]
+   ],
+   "width": 123,
+   "height": 0,
+   "start": {
+    "id": "n4"
+   },
+   "end": {
+    "id": "n5"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 125,
+   "y": 210,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     -128
+    ]
+   ],
+   "width": 0,
+   "height": 128,
+   "start": {
+    "id": "n5"
+   },
+   "end": {
+    "id": "n0"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 135,
+   "y": 120,
+   "width": 300,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "次の機能は\n新しいイシューで",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  }
+ ]
+}

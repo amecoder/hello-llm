@@ -41,6 +41,8 @@ Once SPEC.md is created, have Claude build from that file in a **new session**. 
 
 **After building, you check the result against SPEC.md.** We will come back to this in Chapter 6 on review.
 
+![You share your idea, Claude asks multiple-choice questions about the parts you have not decided, and you pick one of the options or answer in your own words. When the interview is done, Claude writes SPEC.md, you build from SPEC.md in a new session, and after building you check the result against SPEC.md](assets/ch703-interview.svg)
+
 <Quiz id="ch703-interview" />
 
 ## What a Good Spec Looks Like

@@ -1,0 +1,180 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "id": "sec",
+   "x": 0,
+   "y": 70,
+   "width": 130,
+   "height": 70,
+   "backgroundColor": "#ffc9c9",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Valor\nsecreto",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "g1",
+   "x": 200,
+   "y": 0,
+   "width": 290,
+   "height": 210,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "1. No ponerlo\n\nApuntarlo en .gitignore\nRegla de denegación\nde Read\nFuera de la carpeta\ndel repositorio",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "g2",
+   "x": 560,
+   "y": 60,
+   "width": 200,
+   "height": 90,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "2. Que se bloquee\nProtección de push\nde GitHub",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "pub",
+   "x": 840,
+   "y": 70,
+   "width": 160,
+   "height": 70,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Repositorio\npúblico",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "g3",
+   "x": 800,
+   "y": 250,
+   "width": 200,
+   "height": 90,
+   "backgroundColor": "#ffc9c9",
+   "fillStyle": "solid",
+   "label": {
+    "text": "3. Cambiarlo\nanularlo y sustituirlo\nal instante",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 130,
+   "y": 105,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     68,
+     0
+    ]
+   ],
+   "width": 68,
+   "height": 0,
+   "start": {
+    "id": "sec"
+   },
+   "end": {
+    "id": "g1"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 490,
+   "y": 105,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     68,
+     0
+    ]
+   ],
+   "width": 68,
+   "height": 0,
+   "start": {
+    "id": "g1"
+   },
+   "end": {
+    "id": "g2"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 760,
+   "y": 105,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     78,
+     0
+    ]
+   ],
+   "width": 78,
+   "height": 0,
+   "start": {
+    "id": "g2"
+   },
+   "end": {
+    "id": "pub"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 920,
+   "y": 140,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     108
+    ]
+   ],
+   "width": 0,
+   "height": 108,
+   "start": {
+    "id": "pub"
+   },
+   "end": {
+    "id": "g3"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 650,
+   "y": 170,
+   "width": 260,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Si se filtra",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  }
+ ]
+}
