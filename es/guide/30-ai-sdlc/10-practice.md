@@ -74,6 +74,26 @@ Cuando termines los ejercicios, comprueba lo siguiente una por una. Si todo es �
 
 Fuente: resumen de esta guía
 
+### Ponte nota tú mismo
+
+La lista de comprobación mira si hiciste cada paso. La tabla de abajo mira lo bien que quedó la página que creaste. «Muy bien» es «Bien» más una cosa.
+
+| Criterio | Todavía no | Bien | Muy bien |
+|---|---|---|---|
+| ¿Funciona según SPEC.md? | Alguna línea falla | Todas las líneas son «sí» | Cada línea tiene su prueba |
+| ¿Falta algo? | Hay líneas de SPEC.md sin hacer | Todas las líneas de SPEC.md están en la página | También respeta «lo que no se hará» |
+| ¿Le sirve a quien la usa? | Solo tú sabes usarla | Se abre y funciona en el teléfono | Alguien nuevo la usa sin ayuda |
+| ¿Puedes mostrar cómo lo comprobaste? | Te fiaste de lo que dijo la IA | Recibiste los comandos y la salida | La prueba y la revisión están en el PR |
+
+Primero ponte nota tú. Después abre una sesión nueva, pide a la IA que la puntúe con la misma tabla y compara. Donde las notas no coincidan, abre tú la página o vuelve a ejecutar la prueba.
+
+```
+Puntúa el resultado de este repositorio con la tabla de abajo. Básate en SPEC.md y en los resultados de las pruebas. Para cada criterio, elige «Todavía no», «Bien» o «Muy bien» y da el motivo en una línea. No corrijas nada: solo puntúa.
+[Pega aquí la tabla]
+```
+
+Una sesión nueva ayuda por lo mismo que la revisión del [capítulo 6](06-review.md): no la arrastra el contexto de la conversación en la que creaste la página. Anota cada «Todavía no» como incidencia, como en el [capítulo 8](08-operate.md). Será tu lista de tareas para la siguiente vuelta.
+
 ## Probarlo con otras herramientas
 
 También en Codex y Antigravity, que usaste en la etapa 3, hay funciones equivalentes y se puede seguir el mismo flujo.

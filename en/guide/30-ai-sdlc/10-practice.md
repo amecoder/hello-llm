@@ -76,6 +76,26 @@ When you finish an exercise, check each item below one by one. If every answer i
 
 Source: Summary from this guide
 
+### Score Your Own Work
+
+The checklist asks whether you did each step. The rubric below asks how good the page you built is. "Very good" means "Good" plus one thing more.
+
+| Criterion | Not yet | Good | Very good |
+|---|---|---|---|
+| Does it follow `SPEC.md`? | Some lines fail | Every line is "yes" | Every line has a check |
+| Is anything missing? | Some `SPEC.md` lines were not built | Every `SPEC.md` line is on the page | "What we will not do" respected too |
+| Does it suit its users? | Only you can use it | Opens and works on a phone | A newcomer uses it without help |
+| Can you show how you checked? | You took the AI's word for it | You got the commands and output | Evidence and review are in the PR |
+
+Score it yourself first. Then open a new session, ask the AI to score it with the same rubric, and compare. Where your scores differ, open the page yourself or run the check again.
+
+```
+Score this repository's result using the rubric below. Base it on SPEC.md and the check results. For each criterion, pick one of "Not yet," "Good," or "Very good," and give a one-line reason. Do not fix anything. Just score it.
+[Paste the rubric]
+```
+
+A new session helps for the same reason as the review in [Chapter 6](06-review.md): it is not pulled along by the conversation where you built the page. Write each "Not yet" down as an issue, as in [Chapter 8](08-operate.md). It becomes your to-do list for the next round.
+
 ## Try It with Other Tools
 
 This section is optional. If you used only Claude Code in Stage 3, you can skip it.
