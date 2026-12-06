@@ -43,15 +43,15 @@ export const ANTIGRAVITY_QUESTIONS: readonly Question[] = [
   {
     id: 'ch601-models',
     chapter: 601,
-    prompt: "무료 계정에서 2026년 11월 2일 이후 실습에 쓸 모델로 이 가이드가 안내하는 것은 무엇일까요?",
+    prompt: "무료 계정에서 실습에 쓸 모델로 이 가이드가 안내하는 것은 무엇일까요(2026년 12월 확인 기준)?",
     choices: [
-      "Gemini 3.8 Flash",
+      "Gemini 4 Hydrogen",
       "Gemini 4 Argon",
-      "Claude Opus 4.6",
+      "Gemini 3.8 Flash",
       "Claude Sonnet 5.5",
     ],
     answer: 0,
-    explain: "무료로 고를 수 있던 Claude 4.6 계열은 11월 2일에 빠지고, Gemini 4 Argon·Claude Sonnet 5.5는 Pro 이상입니다.",
+    explain: "Gemini 4 Hydrogen은 무료 계정의 기본 모델입니다. Gemini 4 Argon·Gemini 3.8 Flash는 기업용 요금제에만 있고, Claude Sonnet 5.5는 Pro 이상입니다.",
   },
   {
     id: 'ch601-compare',
@@ -99,7 +99,7 @@ export const ANTIGRAVITY_QUESTIONS: readonly Question[] = [
     prompt: "처음 맡기는 일에 이 가이드가 권하는 방식은 무엇일까요?",
     choices: [
       "Planning mode로 계획을 먼저 받고 읽은 뒤 Proceed를 누른다",
-      "Always proceed로 바꿔 두고, 계획서 없이 멈추지 않고 끝까지 실행하게 한다",
+      "계획서는 읽지 않고, 에이전트가 일을 끝낸 뒤 정리 보고만 확인한다",
       "Fast mode로 계획 없이 바로 실행하게 한다",
       "권한을 Turbo로 바꿔 모든 명령을 허락한다",
     ],
@@ -202,15 +202,15 @@ export const ANTIGRAVITY_QUESTIONS: readonly Question[] = [
   {
     id: 'ch604-sandbox',
     chapter: 604,
-    prompt: "앱의 Default 프리셋과 터미널(agy)에서 명령 울타리(샌드박스)는 기본으로 어떻게 될까요?",
+    prompt: "앱의 Default 프리셋과 Request Review 프리셋에서 명령 울타리(샌드박스)는 어떻게 될까요?",
     choices: [
-      "둘 다 기본으로 꺼져 있다",
-      "앱과 터미널 모두 울타리가 기본으로 켜져 있고, 둘 다 인터넷이 막혀 있다",
-      "앱의 Default에서는 켜지고, 터미널은 기본으로 꺼져 있다",
-      "앱의 Default에서는 꺼지고, 터미널은 켜져 있다",
+      "둘 다 꺼져 있다",
+      "둘 다 울타리가 켜져 있고, 명령이 인터넷에 나가지 못하게 막혀 있다",
+      "Default에서는 켜지고, Request Review에서는 꺼진다",
+      "Default에서는 꺼지고, Request Review에서는 켜진다",
     ],
     answer: 2,
-    explain: "앱의 Default·Auto 프리셋에서는 울타리가 켜지고 인터넷이 막힙니다(Request Review·Turbo에서는 꺼짐). 터미널(agy)은 기본으로 꺼져 있습니다.",
+    explain: "앱의 Default·Auto 프리셋에서는 울타리가 켜지고 인터넷이 막힙니다. Request Review·Turbo에서는 꺼집니다. 터미널(agy)은 1.5.7부터 기본인 auto 모드에서 울타리가 자동으로 켜집니다.",
   },
   {
     id: 'ch604-undo',
@@ -247,7 +247,7 @@ export const ANTIGRAVITY_QUESTIONS: readonly Question[] = [
       "/schedule — 만든 대화 안에서만 도는 타이머",
       "Automations — 앱을 다시 켜도 유지되는 예약",
       "/goal — 다 될 때까지 멈추지 않고 일하는 목표 모드로, 매주 저절로 다시 시작된다",
-      "/browser — Chrome을 움직이는 서브에이전트",
+      "/browser — 브라우저를 움직이는 서브에이전트",
     ],
     answer: 1,
     explain: "/schedule은 만든 대화에 속합니다. 대화를 넘어 계속 도는 일은 앱 사이드바의 Automations를 씁니다.",
@@ -329,7 +329,7 @@ export const ANTIGRAVITY_QUESTIONS: readonly Question[] = [
       "성공했으니 파일이 곧 생길 때까지 기다린다",
     ],
     answer: 0,
-    explain: "셸 명령이 거절되면 아무것도 만들지 않고 0으로 끝난 적이 있었습니다. 거절 안내를 읽고, 모드나 요청 문장으로 범위를 좁혀 해결합니다.",
+    explain: "agy 1.4.12에서 셸 명령이 거절되자 아무것도 만들지 않고 0으로 끝난 적이 있었습니다. 거절 안내를 읽고, 모드나 요청 문장으로 범위를 좁혀 해결합니다.",
   },
   {
     id: 'ch606-resume',

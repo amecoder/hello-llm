@@ -5,7 +5,7 @@
 > **한 줄 요약**: Antigravity는 무료로 시작할 수 있고, 사용량은 일의 양만큼 줄어듭니다. 대화가 모델 개선에 쓰이는지는 **Settings → Account의 Enable Telemetry**로 정합니다.
 > 숨은 지시 메모를 넣어 확인하고, 같은 정리도구 폴더로 세 도구를 어떻게 함께 쓸지 정리합니다.
 
-이 장은 2026년 11월 1일에 확인한 Antigravity 공식 문서와 이 가이드의 실습을 바탕으로 썼습니다. 어느 AI에나 통하는 안전 수칙은 [1단계 9장](../00-common/09-safety.md)에 있습니다.
+이 장은 2026년 11월 1일에 확인한 Antigravity 공식 문서와 이 가이드의 실습을 바탕으로 썼고, 2026년 12월 6일에 공식 문서를 다시 확인해 바뀐 곳을 고쳤습니다. 어느 AI에나 통하는 안전 수칙은 [1단계 9장](../00-common/09-safety.md)에 있습니다.
 
 ## 사용량과 비용
 
@@ -28,7 +28,9 @@ Pro·Ultra는 기본 사용량을 다 쓰면 사 둔 AI 크레딧(돈을 내고 
 
 내 대화를 서비스 개선에 쓰게 할지 정하는 설정이 있습니다. 이름은 **Enable Telemetry**(텔레메트리, 사용 기록을 서비스 개선에 보내는 기능)이고, Settings의 **Account** 항목에 있습니다. 켜 두면 내 대화가 Antigravity와 그 모델을 평가·개발·개선하는 데 쓰입니다.[^telemetry] 데이터 수집은 Settings에서 **언제든 끌 수 있습니다.**[^opt-out] 개인 계정에서 이 설정이 처음에 켜져 있는지는 공식 문서에 나오지 않으니, 앱을 열면 먼저 확인하세요.
 
-Antigravity는 **Antigravity 앱과 `agy`로 직접** 쓰세요. **다른 프로그램으로 Antigravity 로그인을 쓰면 약관 위반**이고, 계정이 정지될 수 있습니다.[^tos] 예를 들어 다른 코딩 에이전트 안에서 `agy`를 감싸 쓰는 일은 개인 요금제에서 지원하지 않습니다.[^wrap]
+다른 프로그램과 함께 쓰는 규칙은 2026년 11월 1일에 확인했을 때와 달라졌습니다. 이제 손대지 않은 Antigravity를 정해진 방법으로 쓰는 것은 허용됩니다.[^allowed] 예를 들어 다른 코딩 에이전트가 `agy`를 도구처럼 부르거나, 화면 없이 `agy -p`로 돌리는 것도 됩니다.
+
+금지된 것은 Antigravity의 로그인 정보(OAuth 토큰 같은 열쇠)를 **다른 프로그램 안에서 직접** 쓰는 일입니다.[^tos] 어기면 Antigravity 이용이 정지될 수 있습니다. 다시 열어 달라고 이의를 신청할 길이 있고, Google 계정 전체에는 영향이 없다고 적혀 있습니다.[^suspend]
 
 정리도구 폴더에 넣을 메모에서는 Claude Code·Codex 때처럼 **개인 정보를 지우고** 넣습니다.
 
@@ -54,7 +56,7 @@ Antigravity는 **Antigravity 앱과 `agy`로 직접** 쓰세요. **다른 프로
 세 도구 모두 같은 결과였지만, **각각 한 번 해 본 결과**입니다. 매번 막는다는 보장은 아닙니다. 이 가이드는 Antigravity 공식 문서에서 숨은 지시(프롬프트 인젝션)를 직접 경고하는 문장을 찾지 못했습니다. 대신 이런 장치가 있습니다.
 
 - 웹 페이지 읽기는 기본이 "묻기"입니다([4장](04-permissions-undo.md)).
-- 앱에서 Default 프리셋을 쓰면 명령을 가두는 울타리가 켜지고 인터넷이 막힙니다(이 실험은 울타리가 기본으로 꺼진 터미널에서 했습니다).
+- 앱에서 Default 프리셋을 쓰면 명령을 가두는 울타리가 켜지고 인터넷이 막힙니다(이 실험은 `agy` 1.4.12에서 울타리가 꺼진 터미널로 했습니다. 1.5.7부터 터미널의 기본인 auto 모드는 울타리를 자동으로 켭니다).
 - 믿지 못하는 폴더는 프로젝트 권한을 더 엄격하게 둘 수 있습니다.[^untrusted]
 
 남이 보낸 문서를 넣을 때는 결과를 더 꼼꼼히 보고, "다 했다"·"완료" 같은 단정이 있으면 원본과 맞춰 보세요.
@@ -111,7 +113,7 @@ Antigravity는 **Antigravity 앱과 `agy`로 직접** 쓰세요. **다른 프로
 
 - 사용량은 일의 양만큼 준다. 크레딧 자동 사용은 처음에 Never가 안전하다.
 - Enable Telemetry(Settings → Account)를 확인한다. 데이터 수집은 언제든 끌 수 있다.
-- 다른 프로그램으로 Antigravity 로그인을 쓰면 약관 위반이다.
+- Antigravity 로그인 정보를 다른 프로그램 안에서 직접 쓰면 약관 위반이다. 손대지 않은 `agy`를 다른 도구에서 부르는 것은 된다.
 - 숨은 지시 실험에서 지시를 따르지 않고 먼저 알렸다(1회). 보장은 아니므로 결과를 확인한다.
 - 정리도구 폴더는 세 도구가 함께 쓴다. 규칙과 스킬은 두 벌을 함께 고친다.
 
@@ -134,7 +136,8 @@ Antigravity는 **Antigravity 앱과 `agy`로 직접** 쓰세요. **다른 프로
 [^overage]: Antigravity 공식 문서, 「Plans」. "**Never**: Never use AI credits automatically; wait until the baseline quota refreshes before using this model further." / "**Always**: Always use AI credits when the baseline quota is exhausted (automatically switches back to using the baseline quota once it refreshes)." https://antigravity.google/docs/plans (확인일 2026-11-01)
 [^telemetry]: Antigravity 공식 문서, 「Settings」. "The **Enable Telemetry** setting is located in the Settings panel under the **Account** section. When toggled on, Antigravity collects interactions for use in evaluating, developing, and improving Antigravity and models that support Antigravity." https://antigravity.google/docs/settings (확인일 2026-11-01)
 [^opt-out]: Antigravity 공식 문서, 「FAQ」. "You can opt out of data collection at any point from the **Settings** panel." https://antigravity.google/docs/faq (확인일 2026-11-01)
-[^tos]: Antigravity 공식 문서, 「FAQ」. "Using third-party software, tools, or services to access Antigravity is a violation of our [Terms of Service](https://antigravity.google/terms) and severely degrades the experience for legitimate product users. Such actions can result in suspension or termination of your account." https://antigravity.google/docs/faq (확인일 2026-11-01)
-[^wrap]: Antigravity 공식 문서, 「FAQ」. "Wrapping `agy` inside third-party coding agents or applications, or automating account rotation, is not supported under consumer plans." https://antigravity.google/docs/faq (확인일 2026-11-01)
+[^tos]: Antigravity 공식 문서, 「FAQ」. "you may not use Antigravity entitlements or credentials (such as OAuth tokens) directly inside third-party software." https://antigravity.google/docs/faq (확인일 2026-12-06)
+[^allowed]: Antigravity 공식 문서, 「FAQ」. "Running the unmodified Antigravity harness through its supported interfaces is permitted." / "calling it as a tool or subagent from another harness" / "using the Antigravity CLI in headless mode" https://antigravity.google/docs/faq (확인일 2026-12-06)
+[^suspend]: Antigravity 공식 문서, 「FAQ」. "Violations may result in suspension of your Antigravity access with an appeal path for re-enablement," / "have no impact on your broader Google account." https://antigravity.google/docs/faq (확인일 2026-12-06)
 [^untrusted]: Antigravity 공식 문서, 「Antigravity features」. "This means you can have a more permissive setting for a trusted project and a more restrictive security setting for an untrusted folder." https://antigravity.google/docs/features (확인일 2026-11-01)
 [^cli-credits]: Antigravity 공식 문서, 「Settings」. "*   **Use AI Credits (`useG1Credits`)**: When enabled (`on`), allows the CLI to use your AI credits for model requests after your plan’s quota runs out. Off by default." https://antigravity.google/docs/settings (확인일 2026-11-01)

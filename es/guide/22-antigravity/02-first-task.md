@@ -3,7 +3,7 @@
 > **En una línea**: instala la aplicación Antigravity, inicia sesión con tu cuenta de Google y abre la carpeta de la herramienta de orden como **proyecto**.
 > Al principio encárgalo con **Planning mode** (primero el plan), y después de leer el plan avanza con **Proceed**.
 
-Este capítulo se escribió a partir de la documentación oficial de Antigravity consultada el 1 de noviembre de 2026. **Esta guía todavía no ha podido practicar con la pantalla de la aplicación.** Los nombres de las pantallas se han puesto tal como están en inglés en la documentación oficial, y si tu pantalla es distinta, sigue tu pantalla. El resultado de una ejecución real está en el capítulo 3 (ejecutar desde el terminal).
+Este capítulo se escribió a partir de la documentación oficial de Antigravity consultada el 1 de noviembre de 2026, y se revisó de nuevo el 6 de diciembre de 2026 para corregir lo que había cambiado. **Esta guía todavía no ha podido practicar con la pantalla de la aplicación.** Los nombres de las pantallas se han puesto tal como están en inglés en la documentación oficial, y si tu pantalla es distinta, sigue tu pantalla. El resultado de una ejecución real está en el capítulo 3 (ejecutar desde el terminal).
 
 ## Instalar e iniciar sesión
 
@@ -34,6 +34,8 @@ Para la herramienta de orden basta con **Local mode**. New worktree mode es una 
 
 Un proyecto nuevo empieza con el permiso **Inherit Global** y puede leer y escribir en todas las carpetas del proyecto.[^inherit] Los permisos se tratan en el capítulo 4.
 
+En una cuenta personal, la distribución de la pantalla depende de la profesión que elijas la primera vez que abres la aplicación.[^layout] Con la distribución **Knowledge Work** no aparece el selector de Local o New worktree, y el agente trabaja directamente en la carpeta actual.[^knowledge] Tampoco aparece la ventana Review, que muestra lo que ha cambiado.[^knowledge-review] Para seguir este capítulo tal cual, cámbiala a Software Engineering en Settings → General → **Interface Layout**.[^layout]
+
 <Quiz id="ch602-project" />
 
 ## Recibir primero el plan y después avanzar
@@ -47,9 +49,11 @@ Al empezar una conversación nueva eliges uno de dos modos.[^planning]
 
 Fuente: documentación oficial de Antigravity (solo una parte)[^planning]
 
-Al principio recomiendo **Planning mode**. Cuando salga el plan de trabajo (Implementation plan), léelo y, si te parece bien, pulsa **Proceed**, en la conversación o en la parte de arriba del plan, para avanzar.[^proceed] Cumple la misma función que el modo «plan» del capítulo 5 de Claude Code y el `/plan` del capítulo 4 de Codex.
+Al principio recomiendo **Planning mode**. Cuando salga el plan de trabajo (Implementation plan), léelo y, si te parece bien, pulsa **Proceed** en la tarjeta del plan que aparece en la conversación para avanzar.[^proceed] Cumple la misma función que el modo «plan» del capítulo 5 de Claude Code y el `/plan` del capítulo 4 de Codex.
 
-En la pestaña **Agent** de los ajustes puedes elegir el modo de revisión. **Request review** se detiene cuando ha hecho el plan o los cambios y espera mi aprobación.[^review-mode] En cambio, Always proceed no se detiene y ejecuta enseguida.[^always] Al principio, Request review es lo más seguro.
+Al principio, lo más seguro es dejar **Request review** (esperar tu aprobación). Cuando el agente hace el plan, se detiene y espera hasta que pulses Proceed.[^review-mode] El modo de revisión se elige en **Plan Review Policy**, dentro de Settings → **General**. En la pantalla de ajustes, Request review aparece como **Always Ask**.[^review-mode]
+
+Aunque elijas la opción contraria, Always Proceed, el agente no se salta el plan para ejecutar. Puede que la tarjeta del plan no tenga el botón Proceed; en ese caso, responde proceed en el cuadro de mensaje y avanzará.[^always]
 
 Cuando termina el trabajo, el agente hace un **informe de lo ordenado** (Walkthrough) que resume lo que ha cambiado.[^walkthrough]
 
@@ -116,9 +120,12 @@ Siguiente capítulo: [Capítulo 3. Reglas y skills — no hace falta trasladarla
 [^worktree]: Documentación oficial de Antigravity, «Projects». "**New worktree mode**: Creates a new Git worktree for the conversation. Best for complex tasks, keeping your active working folder untouched and preventing parallel subagents from conflicting." https://antigravity.google/docs/projects (consultado el 2026-11-01)
 [^inherit]: Documentación oficial de Antigravity, «Projects». "**Settings**: When a project is created, it starts with the **Inherit Global** permission preset, following your global permission settings, with read and write access to all of your project’s folders." https://antigravity.google/docs/projects (consultado el 2026-11-01)
 [^planning]: Documentación oficial de Antigravity, «Artifact review». "**Planning mode**: The agent plans thoroughly before executing tasks." / "**Fast mode**: The agent executes tasks directly without a dedicated planning phase." https://antigravity.google/docs/artifact-review (consultado el 2026-11-01)
-[^proceed]: Documentación oficial de Antigravity, «Implementation plan». "You can click **Proceed** either in the conversation or in the artifact header to immediately continue with the agent’s plan." https://antigravity.google/docs/implementation-plan (consultado el 2026-11-01)
-[^review-mode]: Documentación oficial de Antigravity, «Artifact review». "You can customize the review workflow in the **Agent** tab of the **Settings** pane." / "The agent always halts and requests your explicit approval before proceeding with proposed changes:" https://antigravity.google/docs/artifact-review (consultado el 2026-11-01)
-[^always]: Documentación oficial de Antigravity, «Artifact review». "The agent never halts for manual review and immediately proceeds with executing its plans:" https://antigravity.google/docs/artifact-review (consultado el 2026-11-01)
+[^proceed]: Documentación oficial de Antigravity, «Implementation plan». "Click **Proceed** on the plan’s card in the conversation to immediately continue with the agent’s plan." https://antigravity.google/docs/implementation-plan (consultado el 2026-12-06)
+[^review-mode]: Documentación oficial de Antigravity, «Artifact review». "You can customize the review workflow with Plan Review Policy in Settings > General." / "Shown as Always Ask in Settings." / "The agent always halts and requests your explicit approval before proceeding with proposed changes:" https://antigravity.google/docs/artifact-review (consultado el 2026-12-06)
+[^always]: Documentación oficial de Antigravity, «Artifact review». "This setting doesn’t make the agent continue past a plan." / "To approve the plan, reply in the message box, for example with proceed." https://antigravity.google/docs/artifact-review (consultado el 2026-12-06)
+[^layout]: Documentación oficial de Antigravity, «Settings». "Antigravity picks an initial layout based on the role you select" / "Switching layouts updates open and new conversations immediately without restarting the app." https://antigravity.google/docs/settings (consultado el 2026-12-06)
+[^knowledge]: Documentación oficial de Antigravity, «Projects». "new conversations run directly in your project's folders without showing the worktree selector." https://antigravity.google/docs/projects (consultado el 2026-12-06)
+[^knowledge-review]: Documentación oficial de Antigravity, «Settings». "Overview stays hidden until the conversation produces output, omits Review, Terminal, and Customize Sections" https://antigravity.google/docs/settings (consultado el 2026-12-06)
 [^walkthrough]: Documentación oficial de Antigravity, «Walkthrough». "The agent creates walkthrough artifacts when it completes task implementation. This type of artifact includes a concise summary of the changes made to remind you of what happened in the active conversation." https://antigravity.google/docs/walkthrough (consultado el 2026-11-01)
 [^mention]: Documentación oficial de Antigravity, «Mentions and quoting». "Mentioning a file or folder doesn’t paste its contents into your prompt." / "| A file or folder | Its full path. The agent reads it when it needs to. |" https://antigravity.google/docs/at-mentions (consultado el 2026-11-01)
 [^review]: Documentación oficial de Antigravity, «Review changes». "In the Antigravity App, the **Review** pane shows the changes in your project’s Git repository, including the agent’s edits." https://antigravity.google/docs/review-changes (consultado el 2026-11-01)

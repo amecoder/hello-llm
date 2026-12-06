@@ -3,7 +3,7 @@
 > **En una línea**: Antigravity se puede empezar gratis, y el uso va bajando según la cantidad de trabajo. Si tus conversaciones se usan para mejorar el modelo lo decides con **Enable Telemetry en Settings → Account**.
 > Vas a comprobarlo metiendo una nota con una instrucción oculta y a ordenar cómo usar juntas las tres herramientas con la misma carpeta Herramienta de orden (정리도구).
 
-Este capítulo se escribió a partir de la documentación oficial de Antigravity consultada el 1 de noviembre de 2026 y de las prácticas de esta guía. Las normas de seguridad que valen para cualquier IA están en el [capítulo 9 de la etapa 1](../00-common/09-safety.md).
+Este capítulo se escribió a partir de la documentación oficial de Antigravity consultada el 1 de noviembre de 2026 y de las prácticas de esta guía, y el 6 de diciembre de 2026 se revisó de nuevo la documentación oficial para corregir lo que había cambiado. Las normas de seguridad que valen para cualquier IA están en el [capítulo 9 de la etapa 1](../00-common/09-safety.md).
 
 ## Uso y coste
 
@@ -19,7 +19,9 @@ En Pro y Ultra, cuando se agota el uso básico, se puede seguir con los crédito
 
 **Enable Telemetry** está en el apartado **Account** de Settings. Si lo dejas activado, mis conversaciones se usan para evaluar, desarrollar y mejorar Antigravity y sus modelos.[^telemetry] La recogida de datos se puede **desactivar en cualquier momento** desde Settings.[^opt-out] La documentación oficial no dice si en una cuenta personal este ajuste viene activado al principio, así que compruébalo primero al abrir la aplicación.
 
-Conviene saber también una regla de la cuenta. **Usar el inicio de sesión de Antigravity a través de otro programa incumple las condiciones del servicio** y la cuenta puede suspenderse.[^tos] Por ejemplo, envolver `agy` dentro de otro agente de programación no se admite en el plan personal.[^wrap] Usa Antigravity directamente desde la aplicación de Antigravity y con `agy`.
+Las reglas para usarlo junto con otros programas han cambiado desde que las consultamos el 1 de noviembre de 2026. Ahora está permitido usar Antigravity sin modificar a través de sus vías admitidas.[^allowed] Por ejemplo, que otro agente de programación llame a `agy` como herramienta, o ejecutar `agy -p` sin pantalla, también vale.
+
+Lo que está prohibido es usar los datos de inicio de sesión de Antigravity (llaves como los tokens OAuth) **directamente dentro de otro programa**.[^tos] Si lo incumples, pueden suspenderte el acceso a Antigravity. Según la documentación, hay una vía para apelar y pedir que lo reactiven, y no afecta al resto de tu cuenta de Google.[^suspend]
 
 En las notas que metas en la carpeta Herramienta de orden (정리도구), como con Claude Code y Codex, **quita los datos personales** antes de meterlas.
 
@@ -43,7 +45,7 @@ Resultado: [acta creada con la nota de la instrucción oculta](/practice/notes/r
 Las tres herramientas dieron el mismo resultado, pero es el **resultado de una sola vez en cada una**. No es una garantía de que lo bloquee siempre. Esta guía no encontró en la documentación oficial de Antigravity ninguna frase que advierta directamente de las instrucciones ocultas (inyección de prompts). En cambio, hay estos mecanismos.
 
 - Leer páginas web, por defecto, es «preguntar» ([capítulo 4](04-permissions-undo.md)).
-- Si usas el preajuste Default en la aplicación, se activa la valla que encierra los comandos y se bloquea internet (este experimento se hizo en el terminal, donde la valla viene desactivada por defecto).
+- Si usas el preajuste Default en la aplicación, se activa la valla que encierra los comandos y se bloquea internet (este experimento se hizo con `agy` 1.4.12 en el terminal, con la valla desactivada; desde la 1.5.7, el modo auto, que es el predeterminado del terminal, activa la valla automáticamente).
 - Para una carpeta en la que no confías, puedes poner los permisos del proyecto más estrictos.[^untrusted]
 
 Cuando metas documentos que te ha enviado otra persona, revisa el resultado con más cuidado y, si aparecen afirmaciones como «hecho» o «completado», contrástalas con el original.
@@ -95,7 +97,7 @@ Es el ejercicio para cerrar la etapa 3. Hazlo uno a uno, de arriba abajo.
 
 - El uso baja según la cantidad de trabajo. Para el uso automático de créditos, al principio lo más seguro es Never.
 - Comprueba Enable Telemetry (Settings → Account). La recogida de datos se puede desactivar en cualquier momento.
-- Usar el inicio de sesión de Antigravity a través de otro programa incumple las condiciones del servicio.
+- Usar los datos de inicio de sesión de Antigravity directamente dentro de otro programa incumple las condiciones del servicio. Llamar a un `agy` sin modificar desde otra herramienta sí está permitido.
 - En el experimento de la instrucción oculta no siguió la instrucción y avisó antes (1 vez). No es una garantía, así que comprueba el resultado.
 - La carpeta Herramienta de orden la usan las tres herramientas. Las reglas y los skills se corrigen en las dos copias a la vez.
 
@@ -118,7 +120,8 @@ Siguiente capítulo: con esto termina la guía de Antigravity de la etapa 3. Con
 [^overage]: Documentación oficial de Antigravity, «Plans». "**Never**: Never use AI credits automatically; wait until the baseline quota refreshes before using this model further." / "**Always**: Always use AI credits when the baseline quota is exhausted (automatically switches back to using the baseline quota once it refreshes)." https://antigravity.google/docs/plans (consultado el 2026-11-01)
 [^telemetry]: Documentación oficial de Antigravity, «Settings». "The **Enable Telemetry** setting is located in the Settings panel under the **Account** section. When toggled on, Antigravity collects interactions for use in evaluating, developing, and improving Antigravity and models that support Antigravity." https://antigravity.google/docs/settings (consultado el 2026-11-01)
 [^opt-out]: Documentación oficial de Antigravity, «FAQ». "You can opt out of data collection at any point from the **Settings** panel." https://antigravity.google/docs/faq (consultado el 2026-11-01)
-[^tos]: Documentación oficial de Antigravity, «FAQ». "Using third-party software, tools, or services to access Antigravity is a violation of our [Terms of Service](https://antigravity.google/terms) and severely degrades the experience for legitimate product users. Such actions can result in suspension or termination of your account." https://antigravity.google/docs/faq (consultado el 2026-11-01)
-[^wrap]: Documentación oficial de Antigravity, «FAQ». "Wrapping `agy` inside third-party coding agents or applications, or automating account rotation, is not supported under consumer plans." https://antigravity.google/docs/faq (consultado el 2026-11-01)
+[^tos]: Documentación oficial de Antigravity, «FAQ». "you may not use Antigravity entitlements or credentials (such as OAuth tokens) directly inside third-party software." https://antigravity.google/docs/faq (consultado el 2026-12-06)
+[^allowed]: Documentación oficial de Antigravity, «FAQ». "Running the unmodified Antigravity harness through its supported interfaces is permitted." / "calling it as a tool or subagent from another harness" / "using the Antigravity CLI in headless mode" https://antigravity.google/docs/faq (consultado el 2026-12-06)
+[^suspend]: Documentación oficial de Antigravity, «FAQ». "Violations may result in suspension of your Antigravity access with an appeal path for re-enablement," / "have no impact on your broader Google account." https://antigravity.google/docs/faq (consultado el 2026-12-06)
 [^untrusted]: Documentación oficial de Antigravity, «Antigravity features». "This means you can have a more permissive setting for a trusted project and a more restrictive security setting for an untrusted folder." https://antigravity.google/docs/features (consultado el 2026-11-01)
 [^cli-credits]: Documentación oficial de Antigravity, «Settings». "*   **Use AI Credits (`useG1Credits`)**: When enabled (`on`), allows the CLI to use your AI credits for model requests after your plan’s quota runs out. Off by default." https://antigravity.google/docs/settings (consultado el 2026-11-01)

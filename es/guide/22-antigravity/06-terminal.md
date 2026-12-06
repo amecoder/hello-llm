@@ -3,7 +3,7 @@
 > **En una línea**: `agy` es el programa de terminal de Antigravity, y `agy -p "tarea"` se ejecuta una vez y termina.
 > Con `-p`, lo que necesita permiso **se rechaza en silencio.** Y aun así, el **código de salida es 0 (éxito)**, así que es fácil confundir un resultado vacío con un éxito.
 
-Este capítulo está escrito a partir de la documentación oficial de Antigravity consultada el 1 de noviembre de 2026 y del resultado de ejecutar `agy` 1.4.12 en macOS. Esta guía llamó y ejecutó `agy` desde dentro de otra herramienta de IA de práctica. Como las preguntas frecuentes oficiales dicen que ese uso no está admitido en los planes personales ([capítulo 7](07-safety-choose.md)), cuando lo sigas tú, ejecuta **`agy` directamente en la terminal.** **Si es la primera vez que usas la terminal, puedes saltarte este capítulo.** Qué es la terminal se explicó en el [capítulo 10 de Claude Code](../20-claude-code/10-terminal.md).
+Este capítulo está escrito a partir de la documentación oficial de Antigravity consultada el 1 de noviembre de 2026 y del resultado de ejecutar `agy` 1.4.12 en macOS en noviembre de 2026. El 6 de diciembre de 2026 se revisó de nuevo la documentación oficial para corregir lo que había cambiado. La versión actual arranca en otro modo de ejecución por defecto (ver «Modos de ejecución» más abajo), así que tus resultados pueden ser distintos. Esta guía llamó y ejecutó `agy` desde dentro de otra herramienta de IA de práctica. El 1 de noviembre, las preguntas frecuentes oficiales decían que ese uso no estaba admitido en los planes personales; al revisarlas el 6 de diciembre, llamar a un `agy` sin modificar desde otra herramienta había pasado a estar permitido ([capítulo 7](07-safety-choose.md)). Cuando lo sigas tú, ejecuta **`agy` directamente en la terminal.** **Si es la primera vez que usas la terminal, puedes saltarte este capítulo.** Qué es la terminal se explicó en el [capítulo 10 de Claude Code](../20-claude-code/10-terminal.md).
 
 ## Instalar y empezar
 
@@ -32,10 +32,13 @@ En el `agy` interactivo, cambias de modo de ejecución con Shift+Tab.[^cycle]
 |---|---|---|
 | `default` | Muestra los cambios y pide confirmación | Pregunta |
 | `accept-edits` | Automático dentro de la carpeta de trabajo | Pregunta |
+| `auto` | Automático dentro de la carpeta de trabajo | Automático dentro de la valla; fuera, decide por su cuenta |
 
 Fuente: documentación oficial de Antigravity (solo una parte)[^modes]
 
-El permiso básico de la terminal es más prudente que el de la aplicación. Pregunta antes de escribir archivos, ejecutar comandos o usar herramientas web, y la valla que encierra los comandos viene desactivada por defecto ([capítulo 4](04-permissions-undo.md)).
+Desde `agy` 1.5.7, si tu cuenta y tu computadora lo admiten, **arranca en el modo `auto`.**[^auto-default] El modo auto activa automáticamente la valla que encierra los comandos. Si un comando tiene que salir de la valla, no pregunta cuando es seguro y reversible, y pregunta cuando no lo es.[^auto-row]
+
+Si no puedes usar auto, arranca en el modo `default`. En ese caso pregunta antes de escribir archivos, ejecutar comandos o usar herramientas web, y la valla está desactivada ([capítulo 4](04-permissions-undo.md)).
 
 <Quiz id="ch606-modes" />
 
@@ -43,20 +46,20 @@ El permiso básico de la terminal es más prudente que el de la aplicación. Pre
 
 `-p` es un método que envía una petición, recibe la respuesta y termina. Como no hay ventana que pregunte, lo que necesita permiso se trata según las reglas que hayas fijado.[^headless] La respuesta sale por la salida estándar (stdout), y el progreso y los errores salen por el canal lateral (stderr).[^stdout]
 
-La documentación oficial explica que leer y escribir archivos dentro de la carpeta de trabajo se permite automáticamente, y que los comandos de shell tienen por defecto «preguntar», así que se **rechazan en silencio** (soft-deny).[^policy] El rechazo silencioso no detiene la ejecución: termina con **código de salida 0** y solo avisa por stderr de qué se ha bloqueado.[^soft]
+Si no fijas un modo, desde la 1.5.7 `-p` también funciona en modo auto, y solo usa el modo default cuando auto no está disponible.[^headless-auto] En cualquier modo, una acción que necesita permiso y no puede obtenerlo se **rechaza en silencio** (soft-deny). En el modo default, los comandos de shell tienen por defecto «preguntar», así que se rechazan de esta forma.[^policy] El rechazo silencioso no detiene la ejecución: termina con **código de salida 0** y solo avisa por stderr de qué se ha bloqueado.[^soft]
 
 <Quiz id="ch606-headless" />
 
 ## Las cuatro trampas que encontró esta guía
 
-Es lo que se encontró de verdad al ejecutar varias veces `agy -p` en la carpeta de la herramienta de orden.
+Es lo que se encontró de verdad en noviembre de 2026 al ejecutar varias veces `agy -p` con `agy` 1.4.12 en la carpeta de la herramienta de orden. Entonces el modo por defecto era `default`. En el modo auto, que es el predeterminado de la versión actual, los comandos seguros se ejecutan tal cual dentro de la valla, así que puede haber menos rechazos como el del punto 1 (esta guía no lo ha vuelto a medir).
 
 1. **Resultado vacío, pero éxito.** Cuando el agente quiso usar un comando de shell (`ls`) para ver la lista de la carpeta y se lo rechazaron, **terminó sin crear nada.** El código de salida fue 0. Esto pasó tres veces. Comprueba siempre que el archivo de resultado se haya creado de verdad.
 2. **En una carpeta en la que no se confía, se rechaza incluso leer y escribir.** La documentación oficial dice que los archivos de la carpeta de trabajo se permiten automáticamente, pero en la carpeta de práctica de esta guía también se rechazaron la escritura y la lectura. Parece que la causa es que esa carpeta todavía no estaba registrada como «carpeta de confianza» (es una suposición de esta guía). Se registra abriendo una vez el `agy` interactivo y respondiendo que confías en la carpeta.[^trusted]
-3. **Solución: un modo y una frase.** Al añadir `--mode accept-edits` y poner al final de la petición «no uses comandos de shell; solo lee y escribe archivos», todo salió bien. No se usó `--dangerously-skip-permissions`, que lo permite todo. La documentación oficial también recomienda reglas de permiso con un alcance reducido.[^skip]
+3. **Solución: un modo y una frase (con la 1.4.12).** Al añadir `--mode accept-edits` y poner al final de la petición «no uses comandos de shell; solo lee y escribe archivos», todo salió bien. Con la versión actual, añadir `--mode accept-edits` puede bloquear los comandos de shell incluso más que el modo auto predeterminado. accept-edits pregunta antes de cada comando, y en `-p` eso hace que los comandos de shell se rechacen en silencio.[^modes] La documentación oficial solo recomienda fijar el modo con `--mode` cuando se ejecuta de forma automática.[^pin] No se usó `--dangerously-skip-permissions`, que lo permite todo. La documentación oficial también recomienda reglas de permiso con un alcance reducido.[^skip]
 4. **La respuesta se saltó un archivo.** Se le pidió, en solo lectura, una tabla con la lista de archivos de la carpeta notes. Los archivos ordenados eran 3 (el acta de la reunión semanal, el acta de la reunión improvisada y la reflexión semanal), pero en la tabla **faltaba el acta de la reunión improvisada** y en su lugar aparecía el archivo vacío `.gitkeep`. Cuenta tú mismo el alcance de la comprobación.
 
-El comando que se usó de verdad es este.
+El comando que se usó de verdad es este (`agy` 1.4.12).
 
 ```bash
 cd ~/hello-ai-연습/정리도구
@@ -106,7 +109,8 @@ Son vídeos de presentación hechos por la propia empresa. Las pantallas y los n
 
 - `agy` es interactivo, y `agy -p` se ejecuta una vez y termina. El historial de conversaciones es por carpeta.
 - Con `-p`, lo que necesita permiso se rechaza en silencio y el código de salida es 0. El archivo de resultado se comprueba directamente.
-- En una carpeta en la que no se confía, también pueden bloquearse las operaciones con archivos. Registra que confías en la carpeta o usa `--mode accept-edits`.
+- Desde la 1.5.7, el modo de ejecución por defecto es auto. La valla se activa sola y no pregunta por los comandos seguros.
+- Con la 1.4.12, en una carpeta en la que no se confiaba, también se bloquearon las operaciones con archivos. Registra que confías en la carpeta.
 - La frase «no uses comandos de shell» redujo las paradas por rechazo. El alcance de la respuesta lo cuentas tú.
 
 ## Glosario
@@ -128,10 +132,14 @@ Siguiente capítulo: [Capítulo 7. Costes, datos y seguridad, y cómo elegir ent
 [^trust]: Documentación oficial de Antigravity, «Get started». "**Workspace trust**: Confirm that you trust the repository directory before the agent begins file indexing." https://antigravity.google/docs/getting-started (consultado el 2026-11-01)
 [^cycle]: Documentación oficial de Antigravity, «Choose an execution mode». "Press Shift + Tab inside the prompt box to cycle through the active sequence: `default` > `accept-edits` > `auto` > `plan` > `default`." https://antigravity.google/docs/cli/modes (consultado el 2026-11-01)
 [^modes]: Documentación oficial de Antigravity, «Choose an execution mode». "| `default` | Pauses for interactive diff review before modifying or creating files, and asks before running terminal commands. | Standard development, reviewing sensitive code changes, and careful refactoring. |" / "| `accept-edits` | Automatically approves file creations and edits inside your workspace, but still asks before running terminal commands. | Rapid prototyping, iterating on trusted code, and reducing file-edit interruptions. |" https://antigravity.google/docs/cli/modes (consultado el 2026-11-01)
+[^auto-default]: Documentación oficial de Antigravity, «Choose an execution mode». "Since `v1.5.7`, `agy` starts in `auto` mode where `auto` mode is available for your account and platform" https://antigravity.google/docs/cli/modes (consultado el 2026-12-06)
+[^auto-row]: Documentación oficial de Antigravity, «Choose an execution mode». "Automatically approves workspace file edits" / "`auto` mode enables the terminal sandbox automatically" https://antigravity.google/docs/cli/modes (consultado el 2026-12-06)
 [^headless]: Documentación oficial de Antigravity, «Headless mode». "Headless mode (also called print mode) sends a single prompt to the agent, streams or returns the response, and exits." / "There is no interactive prompt in headless mode, so tools that would normally ask for confirmation are handled by policy." https://antigravity.google/docs/cli/headless (consultado el 2026-11-01)
 [^stdout]: Documentación oficial de Antigravity, «Headless mode». "Diagnostics—errors, authentication prompts, progress, and permission notices—go to `stderr`." https://antigravity.google/docs/cli/headless (consultado el 2026-11-01)
-[^policy]: Documentación oficial de Antigravity, «Headless mode». "Reading and writing files inside your active workspace is auto-allowed; actions such as shell commands default to **Ask** and are soft-denied in headless mode unless you grant them." https://antigravity.google/docs/cli/headless (consultado el 2026-11-01)
-[^soft]: Documentación oficial de Antigravity, «Headless mode». "A tool that requires approval it can’t obtain is soft-denied: the run continues, exits `0`, and prints a notice to `stderr` naming the tool and how to allow it." https://antigravity.google/docs/cli/headless (consultado el 2026-11-01)
+[^policy]: Documentación oficial de Antigravity, «Headless mode». "In `default` mode, actions such as shell commands default to **Ask**" https://antigravity.google/docs/cli/headless (consultado el 2026-12-06)
+[^headless-auto]: Documentación oficial de Antigravity, «Headless mode». "if `agentMode` isn't set, `agy -p` runs in `auto` mode where `auto` mode is available, and in `default` mode otherwise" https://antigravity.google/docs/cli/headless (consultado el 2026-12-06)
+[^pin]: Documentación oficial de Antigravity, «Headless mode». "pass `--mode` or set `agentMode` to pin a mode in CI pipelines." https://antigravity.google/docs/cli/headless (consultado el 2026-12-06)
+[^soft]: Documentación oficial de Antigravity, «Headless mode». "Any tool action that requires approval it can't obtain in headless mode is soft-denied" / "the run continues, exits `0`, and prints a notice to `stderr`" https://antigravity.google/docs/cli/headless (consultado el 2026-12-06)
 [^skip]: Documentación oficial de Antigravity, «Headless mode». "**Warning:** `--dangerously-skip-permissions` approves all tool calls, including file writes and command execution. Prefer scoped `permissions.allow` rules unless you fully trust the prompt and environment." https://antigravity.google/docs/cli/headless (consultado el 2026-11-01)
 [^per-folder]: Documentación oficial de Antigravity, «Managing conversations». "When you launch `agy` from a specific directory, the agent only displays and resumes sessions associated with that specific local repository or subdirectory." https://antigravity.google/docs/cli/conversations (consultado el 2026-11-01)
 [^resume]: Documentación oficial de Antigravity, «Managing conversations». "Antigravity CLI supports both an interactive **Session Picker** TUI overlay and direct command-line flags (`agy -c` / `agy --continue`) to resume threads instantly based on your active workspace." https://antigravity.google/docs/cli/conversations (consultado el 2026-11-01)

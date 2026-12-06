@@ -5,7 +5,7 @@
 > **一句话总结**：Antigravity 是 Google 做的、**直接在我电脑的文件夹里工作**的 AI 工具。有桌面应用和终端程序 `agy`。
 > 它和前面两个工具有两点不同。**用免费的 Google 账号也能使用全部功能**，并且它**原样读取在 Codex 阶段做的 `AGENTS.md` 和 `.agents/skills`。**
 
-这一章依据2026年11月1日确认的 Antigravity 官方文档（antigravity.google/docs）编写。功能和菜单名称经常变化。
+这一章依据2026年11月1日确认的 Antigravity 官方文档（antigravity.google/docs）编写，并在2026年12月6日重新确认，改正了有变化的地方。功能和菜单名称经常变化。
 
 ## 四种形态
 
@@ -58,22 +58,22 @@ Antigravity **在所有套餐里都提供全部功能**。定时任务和 CLI �
 
 在 Antigravity 里，除了 Gemini，也可以选其他公司的模型。
 
-还可以决定思考级别（Low·Medium·High）。思考级别是决定 AI 在回答之前要想得多深的值。Low 回答得快，适合简单的修改；High 想得久，适合好几个步骤交织在一起的难事。[^models]
+还可以决定思考级别（Low·Medium·High）。默认是 Medium。思考级别是决定 AI 在回答之前要想得多深的值。Low 回答得快，适合简单的修改；High 想得久，适合好几个步骤交织在一起的难事。[^models]
 
 可以选择的模型因套餐而异。
 
 | 模型 | 免费 | Pro | Ultra |
 |---|---|---|---|
-| Gemini 3.8 Flash | ✅ | ✅ | ✅ |
-| Gemini 4 Argon | ❌ | ✅ | ✅ |
+| Gemini 4 Hydrogen | ✅ | ✅ | ✅ |
+| Gemini 4 Neon | ❌ | ✅ | ✅ |
 | Claude Sonnet 5.5 | ❌ | ✅ | ✅ |
 
-出处：Antigravity 官方文档（只摘取了一部分，Pro 的 Claude 不含试用版）[^model-table]
+出处：Antigravity 官方文档（只摘取了一部分，Pro 的 Gemini 4 Neon 仅限付费订阅或部分设备的试用，Pro 的 Claude 不含试用版，免费一栏也包括 Google AI Plus）[^model-table]
 
-如果是免费账号，可以理解为**用 Gemini 3.8 Flash 来实践**。一开始不用为选模型发愁。
+如果是免费账号，可以理解为**用 Gemini 4 Hydrogen 来实践**。它是免费账号的默认模型，不用特意去选。[^default-model] 一开始不用为选模型发愁。
 
 ::: details 详细说明（点击展开）
-文档写明，免费时可以选的 Claude 4.6 系列**预计在2026年11月2日下架**（以2026-11-01的确认为准）。[^removed] 所以免费账号能选的模型，以 Gemini 3.8 Flash 为准。
+2026年11月1日确认时，本指南把 Gemini 3.8 Flash 当作免费账号的基准模型来介绍。12月6日再看时，Gemini 3.8 Flash 和 Gemini 4 Argon **只留在企业版（Enterprise）套餐里**了。[^enterprise-only] 模型列表就是这样经常变化。请以应用里模型选择菜单显示的名称为准。
 :::
 
 <Quiz id="ch601-models" />
@@ -94,6 +94,16 @@ Antigravity **在所有套餐里都提供全部功能**。定时任务和 CLI �
 **最大的区别是“不需要搬”。** Antigravity 会读取文件夹里的 `AGENTS.md`、`GEMINI.md` 和 `.agents/` 文件夹。[^discovery] 文件名称和位置，与你在 Codex 阶段做的相同。在第3章里会实际测试。
 
 <Quiz id="ch601-compare" />
+
+## 通过视频了解更多
+
+这是公司自己制作的介绍视频。画面和功能名称，可能和这一章的说明不同。
+
+> 下面的视频全部是**英文**。在 YouTube 视频的设置（齿轮）→字幕→**自动翻译→中文（简体）**，就能看到中文字幕。视频会直接在这个页面里播放。
+
+**[Google Antigravity, Redesigned](https://www.youtube.com/watch?v=jYWQtG8BBSY)** · Google Antigravity · 适合想先通过官方介绍视频了解 Antigravity 是什么工具的人（2026年11月，4分钟）
+
+<YouTube id="jYWQtG8BBSY" title="Google Antigravity, Redesigned" />
 
 ## 这个阶段要做的事
 
@@ -136,8 +146,9 @@ Antigravity **在所有套餐里都提供全部功能**。定时任务和 CLI �
 [^personal]: Antigravity 官方文档，「FAQ」。"Personal Google Accounts (such as `@gmail.com` addresses) can use Google Antigravity on any plan, including the free tier." https://antigravity.google/docs/faq （确认日期 2026-11-01）
 [^age]: Antigravity 官方文档，「FAQ」。"Currently, Antigravity is unavailable to users under 18." https://antigravity.google/docs/faq （确认日期 2026-11-01）
 [^workspace]: Antigravity 官方文档，「FAQ」。"Work or school accounts managed by an organization, such as Google Workspace accounts, aren’t personal Google Accounts." https://antigravity.google/docs/faq （确认日期 2026-11-01）
-[^models]: Antigravity 官方文档，「Choose a model」。"You can switch models at any time and choose a thinking level (`Low`, `Medium`, or `High`) to balance response speed for quick edits against deeper multi-step reasoning for complex architecture and debugging tasks." https://antigravity.google/docs/models （确认日期 2026-11-01）
-[^model-table]: Antigravity 官方文档，「Choose a model」。模型表中 Gemini 3.8 Flash·Gemini 4 Argon·Claude Sonnet 5.5 各行，以及 "\*\* Available on Google AI Pro for non-trial subscriptions only." https://antigravity.google/docs/models （确认日期 2026-11-01）
-[^removed]: Antigravity 官方文档，「Choose a model」。"\* Will be removed on November 2, 2026." https://antigravity.google/docs/models （确认日期 2026-11-01）
+[^models]: Antigravity 官方文档，「Choose a model」。"Most adjustable Gemini models offer `Low`, `Medium` (default), and `High` thinking levels." https://antigravity.google/docs/models （确认日期 2026-12-06）
+[^model-table]: Antigravity 官方文档，「Choose a model」。"| Model | Free & Google AI Plus | Google AI Pro | Google AI Ultra | Enterprise |" / "| Gemini 4 Hydrogen | ✅ | ✅ | ✅ | ✅ |" / "| Gemini 4 Neon | ❌ | ✅† | ✅ | ✅ |" / "† Available with paid Google AI Pro plans or on trial with eligible premium devices." / "\*\* Available on Google AI Pro for non-trial subscriptions only." https://antigravity.google/docs/models （确认日期 2026-12-06）
+[^default-model]: Antigravity 官方文档，「Choose a model」。Gemini 4 Hydrogen "is the default model for Free, Google AI Plus, and standard Google AI Pro trial accounts." https://antigravity.google/docs/models （确认日期 2026-12-06）
+[^enterprise-only]: Antigravity 官方文档，「Choose a model」。"| Gemini 3.8 Flash | ❌ | ❌ | ❌ | ✅ |" / "| Gemini 4 Argon | ❌ | ❌ | ❌ | ✅ |" https://antigravity.google/docs/models （确认日期 2026-12-06）
 [^discovery]: Antigravity 官方文档，「Customization discovery」。"**Workspace**: the `.agents/` folder in your project, plus `AGENTS.md` and `GEMINI.md` files." https://antigravity.google/docs/customization-discovery （确认日期 2026-11-01）
 [^country]: Antigravity 官方文档，「FAQ」。"Google Antigravity is available in the following countries and territories." / "South Korea" https://antigravity.google/docs/faq （确认日期 2026-11-01）

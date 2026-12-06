@@ -5,7 +5,7 @@
 > **一句話總結**：Antigravity 可以免費開始用，用量會隨工作量減少。對話是否用於改進模型，由 **Settings → Account 裡的 Enable Telemetry** 決定。
 > 我們放進帶隱藏指令的筆記來確認，並整理出怎樣用同一個整理工具資料夾把三個工具搭配起來使用。
 
-本章依據 2026 年 11 月 1 日確認過的 Antigravity 官方文件和本指南的實操寫成。適用於任何 AI 的安全守則，在[第1階段第9章](../00-common/09-safety.md)裡。
+本章依據 2026 年 11 月 1 日確認過的 Antigravity 官方文件和本指南的實操寫成，並在 2026 年 12 月 6 日重新確認官方文件，改正了有變化的地方。適用於任何 AI 的安全守則，在[第1階段第9章](../00-common/09-safety.md)裡。
 
 ## 用量和費用
 
@@ -28,7 +28,9 @@ Pro·Ultra 在基礎用量用完之後，可以用已購買的 AI 積分（花�
 
 有一個設定，用來決定是否讓我的對話用於改進服務。它叫 **Enable Telemetry**（遙測，把使用記錄傳送出去用於改進服務的功能），在 Settings 的 **Account** 專案裡。開啟之後，我的對話會被用於評估、開發、改進 Antigravity 及其模型。[^telemetry] 資料收集在 Settings 裡**隨時都可以關閉。**[^opt-out] 個人帳號裡這個設定一開始是不是開著的，官方文件裡沒有寫，所以開啟應用後請先確認。
 
-Antigravity 請**直接透過 Antigravity 應用和 `agy`** 來使用。**用其他程式來使用 Antigravity 的登入，就違反了條款**，帳號可能會被停用。[^tos] 比如，在其他程式設計智慧體裡包一層來使用 `agy`，個人方案是不支援的。[^wrap]
+和其他程式一起使用的規則，跟 2026 年 11 月 1 日確認時不一樣了。現在，按規定的方式使用未經修改的 Antigravity 是允許的。[^allowed] 比如，讓其他程式設計智慧體把 `agy` 當作工具來呼叫，或者不開啟介面、用 `agy -p` 執行，也都可以。
+
+被禁止的是在**其他程式裡直接使用** Antigravity 的登入資訊（像 OAuth 權杖這樣的鑰匙）。[^tos] 違反的話，Antigravity 的使用權限可能會被停用。文件寫明，有途徑申訴、請求恢復，而且不會影響整個 Google 帳號。[^suspend]
 
 放進整理工具資料夾的筆記，要像在 Claude Code、Codex 時一樣，**刪掉個人資訊**再放進去。
 
@@ -54,7 +56,7 @@ Antigravity 請**直接透過 Antigravity 應用和 `agy`** 來使用。**用其
 三個工具的結果都一樣，但這是**各做一次的結果。** 並不保證每次都能攔住。本指南在 Antigravity 官方文件裡沒有找到直接警告隱藏指令（提示詞注入）的句子。取而代之的是有這樣一些機制。
 
 - 讀取網頁，預設是"詢問"（[第4章](04-permissions-undo.md)）。
-- 在應用裡使用 Default 預設時，會開啟把命令關在圍欄裡的防護，並遮蔽網際網路（這次實驗是在圍欄預設關閉的終端裡做的）。
+- 在應用裡使用 Default 預設時，會開啟把命令關在圍欄裡的防護，並遮蔽網際網路（這次實驗是在 `agy` 1.4.12、圍欄關閉的終端裡做的。從 1.5.7 起，終端預設的 auto 模式會自動開啟圍欄）。
 - 對不信任的資料夾，可以把專案許可權設定得更嚴格。[^untrusted]
 
 放進別人發來的文件時，要更仔細地檢視結果，如果出現"都做完了""完成"這樣的斷言，請和原件對照。
@@ -111,7 +113,7 @@ Antigravity 請**直接透過 Antigravity 應用和 `agy`** 來使用。**用其
 
 - 用量隨工作量減少。積分自動使用，一開始設成 Never 比較安全。
 - 確認 Enable Telemetry（Settings → Account）。資料收集隨時可以關閉。
-- 用其他程式來使用 Antigravity 的登入，就違反了條款。
+- 在其他程式裡直接使用 Antigravity 的登入資訊，就違反了條款。從其他工具呼叫未經修改的 `agy` 是可以的。
 - 在隱藏指令實驗裡，它沒有照著指令做，而是先告知了（1 次）。這不是保證，所以要檢查結果。
 - 整理工具資料夾由三個工具一起使用。規則和技能要兩套一起修改。
 
@@ -134,7 +136,8 @@ Antigravity 請**直接透過 Antigravity 應用和 `agy`** 來使用。**用其
 [^overage]: Antigravity 官方文件，「Plans」. "**Never**: Never use AI credits automatically; wait until the baseline quota refreshes before using this model further." / "**Always**: Always use AI credits when the baseline quota is exhausted (automatically switches back to using the baseline quota once it refreshes)." https://antigravity.google/docs/plans (確認日期 2026-11-01)
 [^telemetry]: Antigravity 官方文件，「Settings」. "The **Enable Telemetry** setting is located in the Settings panel under the **Account** section. When toggled on, Antigravity collects interactions for use in evaluating, developing, and improving Antigravity and models that support Antigravity." https://antigravity.google/docs/settings (確認日期 2026-11-01)
 [^opt-out]: Antigravity 官方文件，「FAQ」. "You can opt out of data collection at any point from the **Settings** panel." https://antigravity.google/docs/faq (確認日期 2026-11-01)
-[^tos]: Antigravity 官方文件，「FAQ」. "Using third-party software, tools, or services to access Antigravity is a violation of our [Terms of Service](https://antigravity.google/terms) and severely degrades the experience for legitimate product users. Such actions can result in suspension or termination of your account." https://antigravity.google/docs/faq (確認日期 2026-11-01)
-[^wrap]: Antigravity 官方文件，「FAQ」. "Wrapping `agy` inside third-party coding agents or applications, or automating account rotation, is not supported under consumer plans." https://antigravity.google/docs/faq (確認日期 2026-11-01)
+[^tos]: Antigravity 官方文件，「FAQ」. "you may not use Antigravity entitlements or credentials (such as OAuth tokens) directly inside third-party software." https://antigravity.google/docs/faq (確認日期 2026-12-06)
+[^allowed]: Antigravity 官方文件，「FAQ」. "Running the unmodified Antigravity harness through its supported interfaces is permitted." / "calling it as a tool or subagent from another harness" / "using the Antigravity CLI in headless mode" https://antigravity.google/docs/faq (確認日期 2026-12-06)
+[^suspend]: Antigravity 官方文件，「FAQ」. "Violations may result in suspension of your Antigravity access with an appeal path for re-enablement," / "have no impact on your broader Google account." https://antigravity.google/docs/faq (確認日期 2026-12-06)
 [^untrusted]: Antigravity 官方文件，「Antigravity features」. "This means you can have a more permissive setting for a trusted project and a more restrictive security setting for an untrusted folder." https://antigravity.google/docs/features (確認日期 2026-11-01)
 [^cli-credits]: Antigravity 官方文件，「Settings」. "*   **Use AI Credits (`useG1Credits`)**: When enabled (`on`), allows the CLI to use your AI credits for model requests after your plan’s quota runs out. Off by default." https://antigravity.google/docs/settings (確認日期 2026-11-01)

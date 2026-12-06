@@ -23,14 +23,14 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
     explain: "所有套餐都能使用全部功能。免费账号的用量按周重新补满。",
   },
   "ch601-models": {
-    prompt: "2026 年 11 月 2 日之后，免费账号做实操时，这份指南介绍用哪个模型？",
+    prompt: "免费账号做实操时，这份指南介绍用哪个模型？（以 2026 年 12 月的确认为准）",
     choices: [
-      "Gemini 3.8 Flash",
+      "Gemini 4 Hydrogen",
       "Gemini 4 Argon",
-      "Claude Opus 4.6",
+      "Gemini 3.8 Flash",
       "Claude Sonnet 5.5",
     ],
-    explain: "原来免费账号可以选的 Claude 4.6 系列在 11 月 2 日下架，Gemini 4 Argon 和 Claude Sonnet 5.5 需要 Pro 以上。",
+    explain: "Gemini 4 Hydrogen 是免费账号的默认模型。Gemini 4 Argon 和 Gemini 3.8 Flash 只在企业版套餐里提供，Claude Sonnet 5.5 需要 Pro 以上。",
   },
   "ch601-compare": {
     prompt: "把在 Codex 阶段做好的“整理工具”文件夹用 Antigravity 打开时，需要搬动什么？",
@@ -66,7 +66,7 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
     prompt: "第一次交给它的事，这份指南建议用哪种方式？",
     choices: [
       "用 Planning mode 拿计划，读完点 Proceed",
-      "改成 Always proceed，不要计划书，不停地一路执行到底",
+      "计划书先不读，等代理把所有事情都做完以后，只确认它最后写的整理报告",
       "用 Fast mode，不做计划直接执行",
       "把权限改成 Turbo，许可所有命令",
     ],
@@ -143,14 +143,14 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
     explain: "Turbo 没有围栏，所有命令都不问就运行，并且能读写整台电脑。整理笔记不需要它。",
   },
   "ch604-sandbox": {
-    prompt: "在应用的 Default 预设和终端（agy）里，命令围栏（沙盒）默认是怎样的？",
+    prompt: "在应用的 Default 预设和 Request Review 预设里，命令围栏（沙盒）是怎样的？",
     choices: [
-      "两边默认都是关闭的",
-      "应用和终端默认都开着围栏，并且都被禁止联网",
-      "应用的 Default 里是开的，终端默认是关的",
-      "应用的 Default 里是关的，而终端默认是开着的",
+      "两个都是关闭的",
+      "两个都开着围栏，并且命令被禁止连到互联网",
+      "Default 里是开的，Request Review 里是关的",
+      "Default 里是关的，Request Review 里是开的",
     ],
-    explain: "应用的 Default 和 Auto 预设里围栏是开着的，并且禁止联网（在 Request Review 和 Turbo 里是关的）。终端（agy）默认是关的。",
+    explain: "应用的 Default 和 Auto 预设里围栏是开着的，并且禁止联网。在 Request Review 和 Turbo 里是关的。终端（agy）从 1.5.7 起，在默认的 auto 模式下会自动打开围栏。",
   },
   "ch604-undo": {
     prompt: "点击 Review 窗口里的 Discard unstaged changes 时，为什么要小心？",
@@ -178,7 +178,7 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
       "/schedule — 只在创建它的对话里运行的计时器",
       "Automations — 重启应用后仍会保留的定时",
       "/goal — 不做完不停下的目标模式，每周都会自动重新开始",
-      "/browser — 操控 Chrome 的子代理",
+      "/browser — 操控浏览器的子代理",
     ],
     explain: "/schedule 属于创建它的那个对话。要跨对话持续运行的事，用应用侧边栏里的 Automations。",
   },
@@ -240,7 +240,7 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
       "直接加上 --dangerously-skip-permissions",
       "既然成功了，就等文件过一会儿生成",
     ],
-    explain: "曾经出现过：shell 命令被拒绝，什么都没创建，却以 0 结束。读拒绝提示，再通过模式或请求的措辞缩小范围来解决。",
+    explain: "在 agy 1.4.12 里曾经出现过：shell 命令被拒绝，什么都没创建，却以 0 结束。读拒绝提示，再通过模式或请求的措辞缩小范围来解决。",
   },
   "ch606-resume": {
     prompt: "在 agy 里，直接接着这个文件夹里的最后一次对话，怎么做？",

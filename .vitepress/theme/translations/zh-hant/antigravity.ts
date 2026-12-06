@@ -23,14 +23,14 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
     explain: "所有套餐都能使用全部功能。免費帳號的用量按周重新補滿。",
   },
   "ch601-models": {
-    prompt: "2026 年 11 月 2 日之後，免費帳號做實操時，這份指南介紹用哪個模型？",
+    prompt: "免費帳號做實操時，這份指南介紹用哪個模型？（以 2026 年 12 月的確認為準）",
     choices: [
-      "Gemini 3.8 Flash",
+      "Gemini 4 Hydrogen",
       "Gemini 4 Argon",
-      "Claude Opus 4.6",
+      "Gemini 3.8 Flash",
       "Claude Sonnet 5.5",
     ],
-    explain: "原來免費帳號可以選的 Claude 4.6 系列在 11 月 2 日下架，Gemini 4 Argon 和 Claude Sonnet 5.5 需要 Pro 以上。",
+    explain: "Gemini 4 Hydrogen 是免費帳號的預設模型。Gemini 4 Argon 和 Gemini 3.8 Flash 只在企業版方案裡提供，Claude Sonnet 5.5 需要 Pro 以上。",
   },
   "ch601-compare": {
     prompt: "把在 Codex 階段做好的「整理工具」資料夾用 Antigravity 開啟時，需要搬動什麼？",
@@ -66,7 +66,7 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
     prompt: "第一次交給它的事，這份指南建議用哪種方式？",
     choices: [
       "用 Planning mode 拿計劃，讀完點 Proceed",
-      "改成 Always proceed，不要計劃書，不停地一路執行到底",
+      "計劃書先不讀，等代理把所有事情都做完以後，只確認它最後寫的整理報告",
       "用 Fast mode，不做計劃直接執行",
       "把許可權改成 Turbo，許可所有命令",
     ],
@@ -143,14 +143,14 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
     explain: "Turbo 沒有圍欄，所有命令都不問就執行，並且能讀寫整臺電腦。整理筆記不需要它。",
   },
   "ch604-sandbox": {
-    prompt: "在應用的 Default 預設和終端（agy）裡，命令圍欄（沙盒）預設是怎樣的？",
+    prompt: "在應用的 Default 預設和 Request Review 預設裡，命令圍欄（沙盒）是怎樣的？",
     choices: [
-      "兩邊預設都是關閉的",
-      "應用和終端預設都開著圍欄，並且都被禁止聯網",
-      "應用的 Default 裡是開的，終端預設是關的",
-      "應用的 Default 裡是關的，而終端預設是開著的",
+      "兩個都是關閉的",
+      "兩個都開著圍欄，並且命令被禁止連到網際網路",
+      "Default 裡是開的，Request Review 裡是關的",
+      "Default 裡是關的，Request Review 裡是開的",
     ],
-    explain: "應用的 Default 和 Auto 預設裡圍欄是開著的，並且禁止聯網（在 Request Review 和 Turbo 裡是關的）。終端（agy）預設是關的。",
+    explain: "應用的 Default 和 Auto 預設裡圍欄是開著的，並且禁止聯網。在 Request Review 和 Turbo 裡是關的。終端（agy）從 1.5.7 起，在預設的 auto 模式下會自動開啟圍欄。",
   },
   "ch604-undo": {
     prompt: "點選 Review 視窗裡的 Discard unstaged changes 時，為什麼要小心？",
@@ -178,7 +178,7 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
       "/schedule — 只在建立它的對話裡執行的計時器",
       "Automations — 重啟應用後仍會保留的定時",
       "/goal — 不做完不停下的目標模式，每週都會自動重新開始",
-      "/browser — 操控 Chrome 的子代理",
+      "/browser — 操控瀏覽器的子代理",
     ],
     explain: "/schedule 屬於建立它的那個對話。要跨對話持續執行的事，用應用側邊欄裡的 Automations。",
   },
@@ -240,7 +240,7 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
       "直接加上 --dangerously-skip-permissions",
       "既然成功了，就等檔案過一會兒生成",
     ],
-    explain: "曾經出現過：shell 命令被拒絕，什麼都沒建立，卻以 0 結束。讀拒絕提示，再透過模式或請求的措辭縮小範圍來解決。",
+    explain: "在 agy 1.4.12 裡曾經出現過：shell 命令被拒絕，什麼都沒建立，卻以 0 結束。讀拒絕提示，再透過模式或請求的措辭縮小範圍來解決。",
   },
   "ch606-resume": {
     prompt: "在 agy 裡，直接接著這個資料夾裡的最後一次對話，怎麼做？",

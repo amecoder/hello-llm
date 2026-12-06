@@ -39,6 +39,7 @@ Antigravity 앱의 에이전트는 **프로젝트**(Projects) 안에서 일합�
 ::: details 자세히 (눌러서 펼치기)
 - New worktree mode는 Git 저장소에서만 쓰는 방식입니다. 복잡한 일을 지금 폴더와 떼어 놓고 시킬 때 씁니다.[^worktree]
 - 새 프로젝트는 처음에 **Inherit Global** 권한으로 시작합니다. 프로젝트 폴더 전부를 읽고 쓸 수 있는 상태입니다.[^inherit]
+- 개인 계정은 처음 실행할 때 고른 직업에 따라 화면 배치가 정해집니다.[^layout] **Knowledge Work** 배치에서는 Local·New worktree를 고르는 칸이 보이지 않고, 지금 폴더에서 바로 일합니다.[^knowledge] 바뀐 내용을 보여 주는 Review 창도 보이지 않습니다.[^knowledge-review] 이 장대로 따라 하려면 Settings → General → **Interface Layout**에서 Software Engineering으로 바꾸세요.[^layout]
 :::
 
 <Quiz id="ch602-project" />
@@ -54,14 +55,14 @@ Antigravity 앱의 에이전트는 **프로젝트**(Projects) 안에서 일합�
 
 출처: Antigravity 공식 문서(일부만 옮김)[^planning]
 
-처음에는 **Planning mode**를 권합니다. 계획서(Implementation plan)가 나오면 읽어 보고, 괜찮으면 대화나 계획서 위쪽의 **Proceed**를 눌러 진행합니다.[^proceed] Claude Code 5장의 「계획」 모드, Codex 4장의 `/plan`과 같은 역할입니다.
+처음에는 **Planning mode**를 권합니다. 계획서(Implementation plan)가 나오면 읽어 보고, 괜찮으면 대화에 뜬 계획 카드의 **Proceed**를 눌러 진행합니다.[^proceed] Claude Code 5장의 「계획」 모드, Codex 4장의 `/plan`과 같은 역할입니다.
 
 일을 마치면 에이전트가 **정리 보고**(Walkthrough)를 만들어 무엇이 바뀌었는지 요약합니다.[^walkthrough]
 
-처음에는 **Request review**(내 승인을 기다리는 방식)로 두는 것이 안전합니다. 에이전트가 계획을 만들면 멈추고 내가 Proceed를 누를 때까지 기다립니다.[^review-mode] 검토 방식은 설정의 **Agent** 탭에서 고릅니다.[^review-mode]
+처음에는 **Request review**(내 승인을 기다리는 방식)로 두는 것이 안전합니다. 에이전트가 계획을 만들면 멈추고 내가 Proceed를 누를 때까지 기다립니다.[^review-mode] 검토 방식은 Settings → **General**의 **Plan Review Policy**에서 고릅니다. 설정 화면에는 Request review가 **Always Ask**로 보입니다.[^review-mode]
 
 ::: details 자세히 (눌러서 펼치기)
-반대쪽 끝인 Always proceed는 멈추지 않고 바로 실행합니다.[^always] 익숙해지기 전에는 고르지 않는 편이 좋습니다.
+반대쪽인 Always Proceed를 골라도 에이전트가 계획을 건너뛰고 실행하지는 않습니다. 계획 카드에 Proceed 버튼이 없을 수 있는데, 그때는 입력창에 proceed라고 답하면 진행합니다.[^always]
 :::
 
 <Quiz id="ch602-plan" />
@@ -124,7 +125,7 @@ Git이 아닌 폴더에서 Review 창이 어떻게 보이는지는 공식 문서
 
 다음 장: [3장. 규칙과 스킬 — 옮기지 않아도 된다](03-rules-skills.md)
 
-[^tested]: 이 장은 2026년 11월 1일에 확인한 Antigravity 공식 문서를 바탕으로 썼습니다. 이 가이드는 아직 앱 화면으로 실습하지 못했습니다.
+[^tested]: 이 장은 2026년 11월 1일에 확인한 Antigravity 공식 문서를 바탕으로 썼고, 2026년 12월 6일에 다시 확인해 바뀐 곳을 고쳤습니다. 이 가이드는 아직 앱 화면으로 실습하지 못했습니다.
 [^dmg]: Antigravity 공식 문서, 「Get started」. "Open the downloaded `Antigravity.dmg` disk image and drag **Antigravity** into your **Applications** folder." https://antigravity.google/docs/getting-started (확인일 2026-11-01)
 [^signin]: Antigravity 공식 문서, 「Authenticate」. "Click **Sign in** to open the browser authentication flow." / "Complete the browser-based OAuth flow using your personal Google Account (Free, Pro, or Ultra plan)." https://antigravity.google/docs/install (확인일 2026-11-01)
 [^projects]: Antigravity 공식 문서, 「Get started」. "Agents operate within **Projects**, which define the repository boundaries, file scopes, and security permissions for your workspaces." https://antigravity.google/docs/getting-started (확인일 2026-11-01)
@@ -133,9 +134,12 @@ Git이 아닌 폴더에서 Review 창이 어떻게 보이는지는 공식 문서
 [^worktree]: Antigravity 공식 문서, 「Projects」. "**New worktree mode**: Creates a new Git worktree for the conversation. Best for complex tasks, keeping your active working folder untouched and preventing parallel subagents from conflicting." https://antigravity.google/docs/projects (확인일 2026-11-01)
 [^inherit]: Antigravity 공식 문서, 「Projects」. "**Settings**: When a project is created, it starts with the **Inherit Global** permission preset, following your global permission settings, with read and write access to all of your project’s folders." https://antigravity.google/docs/projects (확인일 2026-11-01)
 [^planning]: Antigravity 공식 문서, 「Artifact review」. "**Planning mode**: The agent plans thoroughly before executing tasks." / "**Fast mode**: The agent executes tasks directly without a dedicated planning phase." https://antigravity.google/docs/artifact-review (확인일 2026-11-01)
-[^proceed]: Antigravity 공식 문서, 「Implementation plan」. "You can click **Proceed** either in the conversation or in the artifact header to immediately continue with the agent’s plan." https://antigravity.google/docs/implementation-plan (확인일 2026-11-01)
-[^review-mode]: Antigravity 공식 문서, 「Artifact review」. "You can customize the review workflow in the **Agent** tab of the **Settings** pane." / "The agent always halts and requests your explicit approval before proceeding with proposed changes:" https://antigravity.google/docs/artifact-review (확인일 2026-11-01)
-[^always]: Antigravity 공식 문서, 「Artifact review」. "The agent never halts for manual review and immediately proceeds with executing its plans:" https://antigravity.google/docs/artifact-review (확인일 2026-11-01)
+[^proceed]: Antigravity 공식 문서, 「Implementation plan」. "Click **Proceed** on the plan’s card in the conversation to immediately continue with the agent’s plan." https://antigravity.google/docs/implementation-plan (확인일 2026-12-06)
+[^review-mode]: Antigravity 공식 문서, 「Artifact review」. "You can customize the review workflow with Plan Review Policy in Settings > General." / "Shown as Always Ask in Settings." / "The agent always halts and requests your explicit approval before proceeding with proposed changes:" https://antigravity.google/docs/artifact-review (확인일 2026-12-06)
+[^always]: Antigravity 공식 문서, 「Artifact review」. "This setting doesn’t make the agent continue past a plan." / "To approve the plan, reply in the message box, for example with proceed." https://antigravity.google/docs/artifact-review (확인일 2026-12-06)
+[^layout]: Antigravity 공식 문서, 「Settings」. "Antigravity picks an initial layout based on the role you select" / "Switching layouts updates open and new conversations immediately without restarting the app." https://antigravity.google/docs/settings (확인일 2026-12-06)
+[^knowledge]: Antigravity 공식 문서, 「Projects」. "new conversations run directly in your project's folders without showing the worktree selector." https://antigravity.google/docs/projects (확인일 2026-12-06)
+[^knowledge-review]: Antigravity 공식 문서, 「Settings」. "Overview stays hidden until the conversation produces output, omits Review, Terminal, and Customize Sections" https://antigravity.google/docs/settings (확인일 2026-12-06)
 [^walkthrough]: Antigravity 공식 문서, 「Walkthrough」. "The agent creates walkthrough artifacts when it completes task implementation. This type of artifact includes a concise summary of the changes made to remind you of what happened in the active conversation." https://antigravity.google/docs/walkthrough (확인일 2026-11-01)
 [^mention]: Antigravity 공식 문서, 「Mentions and quoting」. "Mentioning a file or folder doesn’t paste its contents into your prompt." / "| A file or folder | Its full path. The agent reads it when it needs to. |" https://antigravity.google/docs/at-mentions (확인일 2026-11-01)
 [^review]: Antigravity 공식 문서, 「Review changes」. "In the Antigravity App, the **Review** pane shows the changes in your project’s Git repository, including the agent’s edits." https://antigravity.google/docs/review-changes (확인일 2026-11-01)

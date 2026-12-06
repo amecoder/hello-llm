@@ -1,9 +1,9 @@
 # Capítulo 5. Plan, programación, navegador y objetivo: encargar tareas con comandos de barra
 
 > **En una línea**: `/plan` pide primero un plan antes de modificar nada, `/schedule` es un temporizador que funciona **solo dentro de esta conversación**, y la programación que sigue funcionando más allá de la conversación son las **Automations**.
-> `/browser` maneja Chrome para hacer tareas web, y `/goal` no se detiene hasta que todo esté hecho. Los dos pueden gastar mucho uso.
+> `/browser` maneja un navegador para hacer tareas web, y `/goal` no se detiene hasta que todo esté hecho. Los dos pueden gastar mucho uso.
 
-Este capítulo se ha escrito a partir de la documentación oficial de Antigravity consultada el 1 de noviembre de 2026. **Esta guía todavía no ha podido practicar con la pantalla de la aplicación.** Si tu pantalla es distinta, sigue tu pantalla. Esta guía no llegó a guardar ninguna programación de verdad, porque se mostraría el contenido real del trabajo y gastaría uso (por la misma razón que en el [capítulo 8 de Claude Code](../20-claude-code/08-parallel-cloud-schedule.md)).
+Este capítulo se ha escrito a partir de la documentación oficial de Antigravity consultada el 1 de noviembre de 2026, y se revisó de nuevo el 6 de diciembre de 2026 para corregir lo que había cambiado. **Esta guía todavía no ha podido practicar con la pantalla de la aplicación.** Si tu pantalla es distinta, sigue tu pantalla. Esta guía no llegó a guardar ninguna programación de verdad, porque se mostraría el contenido real del trabajo y gastaría uso (por la misma razón que en el [capítulo 8 de Claude Code](../20-claude-code/08-parallel-cloud-schedule.md)).
 
 ## Recibir primero el plan: `/plan`
 
@@ -29,9 +29,11 @@ En Antigravity hay **dos tipos** de programación.
 
 Fuente: documentación oficial de Antigravity (solo una parte)[^compare]
 
+Desde la versión 2.38.0 de la aplicación (3 de diciembre de 2026), al crear o editar una Automation también puedes elegir «Same conversation each run» (la misma conversación cada vez) en **Runs in**.[^runs-in] Así, el «empieza una conversación nueva» de la tabla ha pasado a ser una de las opciones.
+
 `/schedule` crea un temporizador que suena una vez o un calendario repetido, y no bloquea la conversación mientras espera.[^schedule] Pero como pertenece a esa conversación, para una tarea que debe seguir funcionando, como **el balance semanal de todos los viernes**, se usan las **Automations**.[^scoped]
 
-Las Automations envían mensajes al agente según el calendario que hayas fijado, incluso cuando no estás.[^automations] Se abren en **Automations**, en la barra lateral de la app. Ten en cuenta varias cosas.
+Las Automations envían mensajes al agente según el calendario que hayas fijado, incluso cuando no estás.[^automations] Se abren en **Automations**, en la barra lateral izquierda de la app.[^sidebar] Ten en cuenta varias cosas.
 
 - En cada ejecución eliges el nivel de modelo (Flash Lite, Flash o Pro). Por defecto es Flash.[^tier]
 - No se ejecutan en el minuto exacto. Se reparten hasta el 10 % del intervalo, con un máximo de 15 minutos.[^jitter]
@@ -45,7 +47,14 @@ Antes de crear una programación, prueba primero la misma petición en una conve
 
 ## Navegador y objetivo: `/browser` y `/goal`
 
-`/browser` encarga las tareas web a un **subagente de navegador**. Este subagente maneja Google Chrome para abrir páginas, hacer clic y tomar capturas de pantalla.[^browser] Todas las sesiones de navegador se **graban en vídeo** y quedan en los resultados.[^recorded] Ejecutar scripts en la página pide permiso por defecto.[^js]
+`/browser` encarga las tareas web a un **subagente de navegador**. Este subagente maneja un navegador para abrir páginas, hacer clic y tomar capturas de pantalla.[^browser]
+
+Qué navegador usa depende de dónde lo uses.[^engine]
+
+- La app con una cuenta personal (2.30.0 o posterior): el **navegador integrado** del panel lateral de la app
+- El terminal (`agy`), el IDE y la app con una cuenta de empresa: el **Google Chrome** que tengas abierto en tu computadora
+
+También hay una función opcional que graba la sesión cuando maneja una página.[^recorded] Cuando usa Chrome, ejecutar scripts en la página pide permiso por defecto.[^js]
 
 `/goal` hace que trabaje sin detenerse a mitad hasta cumplir el objetivo.[^goal] No tiene un límite de repeticiones, así que sigue hasta que considere que ha terminado o hasta que tú lo pares.[^no-cap] Como puede gastar mucho uso, escribe con claridad **el criterio de "ya está hecho"**. Por ejemplo, así.
 
@@ -79,7 +88,7 @@ Aunque lo uses en remoto, el trabajo se hace con los archivos, las herramientas 
 - `/plan` pide primero el plan, y `/grill-me` saca los requisitos con una pregunta cada vez.
 - `/schedule` solo dentro de esa conversación; lo que debe seguir funcionando, en Automations.
 - La documentación no dice si las Automations funcionan con la app cerrada. Es más seguro dejar la app abierta y la computadora despierta.
-- `/browser` maneja Chrome y lo graba. `/goal` no se detiene, así que dale un criterio de terminado.
+- `/browser` maneja un navegador (en la app de una cuenta personal, el navegador integrado). `/goal` no se detiene, así que dale un criterio de terminado.
 - El control remoto se usa con la misma cuenta, y el trabajo se hace en tu computadora.
 
 ## Glosario
@@ -97,7 +106,9 @@ Siguiente capítulo: [Capítulo 6. Usarlo desde el terminal](06-terminal.md)
 [^plan]: Documentación oficial de Antigravity, «Plan (/plan)». "While standard prompts immediately begin modifying files, `/plan` introduces an intentional planning phase that explores the workspace, identifies dependencies, and surfaces architectural decisions for your review." https://antigravity.google/docs/plan (consultado el 2026-11-01)
 [^proceed]: Documentación oficial de Antigravity, «Plan (/plan)». "**Proceed**: Click **Proceed** to transition the agent into execution mode." https://antigravity.google/docs/plan (consultado el 2026-11-01)
 [^grill]: Documentación oficial de Antigravity, «Slash commands overview». "The agent asks one question at a time and recommends an answer for each." https://antigravity.google/docs/slash-commands (consultado el 2026-11-01)
-[^compare]: Documentación oficial de Antigravity, «Schedule command (/schedule)». "| **Lifetime** | Current conversation | Persists across sessions and restarts |" / "| **Context** | Wakes the existing agent with its full conversation history | Starts a fresh agent conversation on each run |" https://antigravity.google/docs/commands/schedule (consultado el 2026-11-01)
+[^compare]: Documentación oficial de Antigravity, «Automation command (/automation)». "| **Lifetime** | Persists across sessions and restarts until you turn it off | Current conversation |" / "| **Context** | Starts a fresh agent conversation on each run | Wakes the existing agent with its full conversation history |" https://antigravity.google/docs/commands/automation (consultado el 2026-12-06)
+[^runs-in]: Documentación oficial de Antigravity, «Changelog» 2.38.0. "Enabled scheduled automations on your computer to continue in the same conversation across runs" / "Choose Same conversation each run or New conversation each run in the Runs in dropdown" https://antigravity.google/docs/changelog (consultado el 2026-12-06)
+[^sidebar]: Documentación oficial de Antigravity, «Antigravity features». "Open them from **Automations** in the left sidebar:" https://antigravity.google/docs/features (consultado el 2026-12-06)
 [^schedule]: Documentación oficial de Antigravity, «Schedule command (/schedule)». "Set a one-time timer or a recurring cron schedule that wakes the agent with an instruction, without blocking the conversation while it waits." https://antigravity.google/docs/commands/schedule (consultado el 2026-11-01)
 [^scoped]: Documentación oficial de Antigravity, «Schedule command (/schedule)». "**Conversation-scoped**: timers and schedules belong to the conversation that created them. For standing jobs that outlive a session, use a persistent [sidecar or Automation](https://antigravity.google/docs/sidecars) instead." https://antigravity.google/docs/commands/schedule (consultado el 2026-11-01)
 [^automations]: Documentación oficial de Antigravity, «Antigravity features». "Automations (previously called scheduled tasks) let you plan ahead with your projects by sending messages to your agents on a schedule, even while you’re away." https://antigravity.google/docs/features (consultado el 2026-11-01)
@@ -105,9 +116,10 @@ Siguiente capítulo: [Capítulo 6. Usarlo desde el terminal](06-terminal.md)
 [^jitter]: Documentación oficial de Antigravity, «Antigravity features». "Antigravity spreads them out by up to 10% of the interval, and by no more than 15 minutes." https://antigravity.google/docs/features (consultado el 2026-11-01)
 [^run-now]: Documentación oficial de Antigravity, «Antigravity features». "**Run on demand**: Run an automation right away with **Run Now** from its menu, or select **Create with Prompt** to have the agent walk you through setting up a new one." https://antigravity.google/docs/features (consultado el 2026-11-01)
 [^sleep]: Documentación oficial de Antigravity, «FAQ». "If an agent is running, Antigravity prevents your computer from sleeping." https://antigravity.google/docs/faq (consultado el 2026-11-01)
-[^browser]: Documentación oficial de Antigravity, «Browser command (/browser)». "Hand a web task to the **`browser` subagent**, which drives Google Chrome to navigate pages, interact with your running app, inspect the console and network, and capture screenshots and recordings." https://antigravity.google/docs/commands/browser (consultado el 2026-11-01)
-[^recorded]: Documentación oficial de Antigravity, «Browser command (/browser)». "**Recorded sessions**: every browser session is recorded and saved to the conversation’s artifacts as a WebM video." https://antigravity.google/docs/commands/browser (consultado el 2026-11-01)
-[^js]: Documentación oficial de Antigravity, «Browser command (/browser)». "Running JavaScript in the page (`evaluate_script`) prompts for your approval by default." https://antigravity.google/docs/commands/browser (consultado el 2026-11-01)
+[^browser]: Documentación oficial de Antigravity, «Browser command (/browser)». "Hand a web task directly to the browser subagent to open pages, interact with your running app," https://antigravity.google/docs/commands/browser (consultado el 2026-12-06)
+[^engine]: Documentación oficial de Antigravity, «Browser command (/browser)». "Runs directly inside the App’s built-in side-panel browser with zero external browser setup," / "Antigravity CLI, Antigravity IDE (`v2.6.0+`), and business/enterprise accounts in the Antigravity App" https://antigravity.google/docs/commands/browser (consultado el 2026-12-06)
+[^recorded]: Documentación oficial de Antigravity, «Browser command (/browser)». "and optional session recordings when interacting with a page" https://antigravity.google/docs/commands/browser (consultado el 2026-12-06)
+[^js]: Documentación oficial de Antigravity, «Browser command (/browser)». "Choose whether the Chrome-based subagent can run custom JavaScript (`evaluate_script`) in the page." Este ajuste aparece marcado como «Chrome DevTools MCP only» y su valor predeterminado es "Request Review". https://antigravity.google/docs/commands/browser (consultado el 2026-12-06)
 [^goal]: Documentación oficial de Antigravity, «Goal command (/goal)». "The agent keeps working, verifying, and fixing until it’s confident the goal is completely fulfilled, instead of yielding back to you after each intermediate step." https://antigravity.google/docs/commands/goal (consultado el 2026-11-01)
 [^no-cap]: Documentación oficial de Antigravity, «Goal command (/goal)». "**Runs until done or cancelled**: there’s no iteration cap." https://antigravity.google/docs/commands/goal (consultado el 2026-11-01)
 [^goal-perm]: Documentación oficial de Antigravity, «Goal command (/goal)». "Goal mode changes only the agent’s stopping behavior. It doesn’t change your [tool permissions](https://antigravity.google/docs/permissions) or [artifact review policies](https://antigravity.google/docs/artifact-review), so any approvals you’d normally be asked for still apply." https://antigravity.google/docs/commands/goal (consultado el 2026-11-01)
