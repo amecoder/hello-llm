@@ -18,7 +18,7 @@ The course divides this judgment into four skills. It calls them the "4Ds" after
 - **Discernment**: Evaluate whether the result you got is accurate and useful.
 - **Diligence**: Use AI responsibly, be open about having used AI, and take responsibility for the outcome.
 
-You have already practiced many of these. [Chapter 4, "The 5 Elements of a Good Prompt"](04-prompt-basics.md#the-5-elements-of-a-good-prompt) is "Description." [Chapter 9, "Four Habits for Checking"](09-safety.md#four-habits-for-checking) covers "Discernment" and "Diligence."
+You have already practiced many of these. [Chapter 4, "The 5 Elements of a Good Prompt"](04-prompt-basics.md#the-5-elements-of-a-good-prompt) is "Description." [Chapter 9, "Four Habits for Checking"](09-safety.md#four-habits-for-checking) covers "Discernment" and "Diligence." [The loop you went around in Chapter 4](04-prompt-basics.md#it-doesn-t-have-to-be-done-in-one-go-—-send-check-refine) works the same way. Sending is "Description," and checking is "Discernment."
 
 An OpenAI article analyzing how people use ChatGPT at work shows a similar pattern. When people handed off **work outside their own field**, they gave more examples and background, and they asked the AI to verify the results more often.[^ways] The less familiar the task, the more reference material you should include—and the more you should ask for a check.
 

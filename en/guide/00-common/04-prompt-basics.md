@@ -111,6 +111,38 @@ The good prompt adds four things: context (neighborhood and business type), audi
 
 <Quiz id="ch4-compare" />
 
+## It Doesn't Have to Be Done in One Go — Send, Check, Refine
+
+Even with all five elements, the first answer may not be quite what you wanted. That's fine. People who use AI well don't finish in one try either. Instead, they go around three steps.
+
+1. **Send**: Check the five elements and send your prompt.
+2. **Check**: Don't use the answer right away. Ask yourself:
+   - Did it do everything I asked?
+   - Is it correct? Should I check numbers, names, and dates separately?
+   - Does it fit my situation? Can I send or use it as is?
+3. **Refine**: If something falls short, don't rewrite from scratch. Ask for changes in the same conversation. Fix one thing at a time. That way you can tell what made the difference.
+
+Let's go around once with the article summary from Example 1. You sent the good prompt and got a three-line summary. When you check it, two things fall short. It includes a number that isn't in the article, and the added takeaway has nothing to do with your team's work.
+
+Fix the more important one, the number, first.
+
+```
+I can't find the "40% increase" in the second line anywhere in the article.
+Use only what's in the article, and leave out any number you're not sure about.
+```
+
+Check the revised answer again, then fix the remaining one.
+
+```
+Change the last line into something our team (online marketing) can try this week.
+```
+
+Most of the time, one or two rounds are enough. If a few rounds don't help, go back to the five elements table above and see if anything is missing.
+
+You'll learn this loop in more detail later. How to ask for revisions well is in [Chapter 6](06-conversation.md#how-to-ask-for-revisions-well), and habits for checking facts are in [Chapter 9](09-safety.md#four-habits-for-checking). In [Chapter 11](11-expert.md#what-makes-a-pro-different), sending gets the name "Description," and checking gets the name "Discernment."
+
+<Quiz id="ch4-loop" />
+
 ## Three Habits You Can Use Right Away
 
 1. **Start with "I am ___, and I'm trying to ___."** That single sentence already packs in both context and goal.
@@ -138,7 +170,7 @@ Then compare the result with what you get when you ask in a single line without 
 
 - The core of a prompt is telling the AI about your situation—the part it doesn't know.
 - Use the five elements—Goal, Context, Audience, Format, and Constraints—as a checklist.
-- It doesn't have to be perfect on the first try. Keep the conversation going and refine the answer.
+- It doesn't have to be perfect on the first try. Go around the loop: send, check, refine.
 
 ## Glossary
 

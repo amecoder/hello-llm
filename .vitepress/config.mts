@@ -2,6 +2,7 @@ import { defineConfig } from 'vitepress'
 import footnote from 'markdown-it-footnote'
 import { foldFootnotes, langOfPath } from './footnotes'
 import { slugify } from './slugify'
+import { addReadingTime, isChapterPath, readingMinutes } from './reading-time'
 import { readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import type { SiteConfig } from 'vitepress'
@@ -1226,7 +1227,13 @@ export default defineConfig({
       md.use(footnote)
       // fold the footnote list and hide long source quotes (see .vitepress/footnotes.ts)
       const render = md.render.bind(md)
-      md.render = (src, env) => foldFootnotes(render(src, env), langOfPath(env?.relativePath ?? ''))
+      // chapter pages also get "about N minutes" under the title (see .vitepress/reading-time.ts)
+      md.render = (src, env) => {
+        const path = env?.relativePath ?? ''
+        const lang = langOfPath(path)
+        const html = foldFootnotes(render(src, env), lang)
+        return isChapterPath(path) ? addReadingTime(html, readingMinutes(src, lang), lang) : html
+      }
     },
   },
   themeConfig: {

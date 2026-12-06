@@ -252,6 +252,16 @@ export const QUESTION_TEXT_EN: Record<string, QuestionText> = {
     ],
     explain: "Using numbers—like \"in 3 lines\" instead of \"short,\" or \"10 items\" instead of \"a lot\"—gets you the exact length you want.",
   },
+  "ch4-loop": {
+    prompt: "You asked for a three-line summary of a company notice, but the summary includes a date that isn't in the notice. What should you do?",
+    choices: [
+      "It's information the AI found on its own, so paste it in as is",
+      "Rewrite the prompt from scratch and send it in a new chat",
+      "Point out the date and ask, in the same chat, to use only the notice",
+      "Summaries aren't a job for AI, so redo the summary yourself",
+    ],
+    explain: "If you find a problem while checking an answer, point out what to fix in the same conversation. You don't have to start over.",
+  },
   "ch5-what": {
     prompt: "If it's your first time trying proven \"tips for asking AI to do work,\" what is the best way to start?",
     choices: [

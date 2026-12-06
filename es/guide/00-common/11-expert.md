@@ -16,7 +16,7 @@ El curso divide esa decisión en cuatro capacidades. Por las iniciales en inglé
 - **Discernir — Discernment**: examinas si el resultado recibido es correcto y utilizable.
 - **Responsabilidad — Diligence**: la usas con responsabilidad, no escondes que usaste IA y te haces cargo del resultado.
 
-Varias de ellas ya las has practicado. Los [«5 elementos de una buena instrucción» del capítulo 4](04-prompt-basics.md#los-5-elementos-de-un-buen-prompt) son «describir». Los [«Cuatro hábitos para comprobar» del capítulo 9](09-safety.md#cuatro-habitos-para-comprobar) corresponden a «discernir» y «responsabilidad».
+Varias de ellas ya las has practicado. Los [«5 elementos de una buena instrucción» del capítulo 4](04-prompt-basics.md#los-5-elementos-de-un-buen-prompt) son «describir». Los [«Cuatro hábitos para comprobar» del capítulo 9](09-safety.md#cuatro-habitos-para-comprobar) corresponden a «discernir» y «responsabilidad». La [vuelta que diste en el capítulo 4](04-prompt-basics.md#no-hace-falta-terminar-a-la-primera-—-enviar-comprobar-corregir) funciona igual: enviar es «describir» y comprobar es «discernir».
 
 También en el artículo en que OpenAI analiza cómo usa la gente ChatGPT en el trabajo se ve algo parecido. Cuando encargaban **tareas fuera de su especialidad**, las personas daban más ejemplos y contexto y pedían con más frecuencia que se comprobara el resultado.[^ways] Cuanto menos conoces una tarea, más conviene dar material junto con la petición y pedir que se compruebe.
 
