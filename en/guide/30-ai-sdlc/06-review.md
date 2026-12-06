@@ -93,6 +93,16 @@ Later, as more people join, you can set **branch protection rules** such as "req
 
 <Quiz id="ch706-merge" />
 
+## Watch and Learn More
+
+These are official intro videos made by the company. The screens and feature names may differ from the explanations in this chapter.
+
+> All the videos below are in **English**. If you need subtitles in another language, click Settings (gear icon) on the YouTube video → Subtitles/CC → **Auto-translate**. The videos play right inside this page.
+
+**[How to create a pull request in 4 min | GitHub for Beginners](https://www.youtube.com/watch?v=nCKdihvneS0)** · GitHub · For those who want to see on screen how a PR is created and reviewed (August 2024, 4 min)
+
+<YouTube id="nCKdihvneS0" title="How to create a pull request in 4 min | GitHub for Beginners" />
+
 ## Try It Yourself
 
 1. Check that the `first-board` branch is pushed to GitHub (Chapter 4). On the main page of your repository, click **Pull requests** → **New pull request**, select `first-board` as the branch to compare, and click **Create pull request**.[^create-pr] Write what you changed and why in the title and description.

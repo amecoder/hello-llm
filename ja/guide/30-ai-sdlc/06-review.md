@@ -93,6 +93,16 @@ Claude Codeには、レビュー用のコマンド `/code-review` がありま�
 
 <Quiz id="ch706-merge" />
 
+## 動画でさらに見る
+
+会社が自分で作った紹介動画です。画面や機能の名前は、この章の説明と異なる場合があります。
+
+> 以下の動画はすべて**英語**です。YouTube動画の設定（歯車）→字幕→**自動翻訳→日本語**を選ぶと、日本語の字幕で見られます。動画はこのページの中でそのまま再生されます。
+
+**[How to create a pull request in 4 min | GitHub for Beginners](https://www.youtube.com/watch?v=nCKdihvneS0)** · GitHub · PRを作ってレビューを受ける流れを画面で見たい方（2024年8月、4分）
+
+<YouTube id="nCKdihvneS0" title="How to create a pull request in 4 min | GitHub for Beginners" />
+
 ## 自分でやってみよう
 
 1. `first-board` ブランチがGitHubに上がっているか確認する（第4章）。リポジトリのトップ画面で **Pull requests** → **New pull request** を押し、比較するブランチに `first-board` を選んで **Create pull request** を押す。[^create-pr] タイトルと説明に、何をなぜ変えたのかを書く。

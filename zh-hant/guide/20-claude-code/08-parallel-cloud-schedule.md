@@ -94,6 +94,20 @@ Claude Code 會在我的電腦上放一個所有資料夾共用的設定檔案�
 
 <Quiz id="ch408-cloud" />
 
+## 透過影片瞭解更多
+
+這是公司自己製作的介紹影片。畫面和功能名稱，可能和這一章的說明不同。
+
+> 下面的影片全部是**英文**。在 YouTube 影片的設定（齒輪）→字幕→**自動翻譯→中文（繁體）**，就能看到中文字幕。影片會直接在這個頁面裡播放。
+
+**[The new Claude Code desktop app, redesigned for parallel agents](https://www.youtube.com/watch?v=rWaQSQEm_aY)** · Claude · 適合想看看在桌面應用程式裡並排執行多個工作階段的人（2026年4月，37秒）
+
+<YouTube id="rWaQSQEm_aY" title="The new Claude Code desktop app, redesigned for parallel agents" />
+
+**[Coding on the go with Claude Code](https://www.youtube.com/watch?v=-OH1y7CjIew)** · Claude · 適合想看看從手機啟動雲端工作階段、連接 GitHub 的過程的人（2026年10月，4分鐘）
+
+<YouTube id="-OH1y7CjIew" title="Coding on the go with Claude Code" />
+
 ## 親自試一試
 
 1. 開啟兩個會話，一邊執行 `/study-notes`，另一邊執行 `/weekly-review`。確認兩個結果有沒有儲存到不同的檔案裡。

@@ -111,6 +111,16 @@ Windows에는 PowerShell과 CMD라는 두 가지 창이 있습니다. 쓰는 명
 
 <Quiz id="ch801-app" />
 
+## 영상으로 더 보기
+
+회사가 직접 만든 소개 영상입니다. 화면과 기능 이름은 이 장의 설명과 다를 수 있습니다.
+
+> 아래 영상은 모두 **영어**입니다. YouTube 영상의 설정(톱니바퀴) → 자막 → **자동 번역 → 한국어**를 고르면 한국어 자막으로 볼 수 있습니다. 영상은 이 페이지 안에서 바로 재생됩니다.
+
+**[What is Claude Code?](https://www.youtube.com/watch?v=fl1DSmwQKKY)** · Claude · 터미널에서 Claude Code가 파일을 읽고 고치고 명령을 실행하는 모습을 미리 보고 싶은 분 (2026년 5월, 3분)
+
+<YouTube id="fl1DSmwQKKY" title="What is Claude Code?" />
+
 ## 직접 해 보기
 
 1. 위 방법으로 내 컴퓨터의 터미널을 엽니다.

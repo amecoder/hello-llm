@@ -93,6 +93,16 @@ Claude Code에는 리뷰 명령 `/code-review`가 있습니다. 작업 중인 �
 
 <Quiz id="ch706-merge" />
 
+## 영상으로 더 보기
+
+회사가 직접 만든 소개 영상입니다. 화면과 기능 이름은 이 장의 설명과 다를 수 있습니다.
+
+> 아래 영상은 모두 **영어**입니다. YouTube 영상의 설정(톱니바퀴) → 자막 → **자동 번역 → 한국어**를 고르면 한국어 자막으로 볼 수 있습니다. 영상은 이 페이지 안에서 바로 재생됩니다.
+
+**[How to create a pull request in 4 min | GitHub for Beginners](https://www.youtube.com/watch?v=nCKdihvneS0)** · GitHub · PR을 만들고 리뷰받는 과정을 화면으로 보고 싶은 분 (2024년 8월, 4분)
+
+<YouTube id="nCKdihvneS0" title="How to create a pull request in 4 min | GitHub for Beginners" />
+
 ## 직접 해 보기
 
 1. `first-board` 브랜치가 GitHub에 올라가 있는지 확인한다(4장). 저장소 첫 화면에서 **Pull requests** → **New pull request**를 누르고, 비교할 브랜치로 `first-board`를 고른 뒤 **Create pull request**를 누른다.[^create-pr] 제목과 설명에 무엇을 왜 바꿨는지 적는다.

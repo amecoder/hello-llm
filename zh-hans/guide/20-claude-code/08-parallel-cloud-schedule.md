@@ -94,6 +94,20 @@ Claude Code 会在我的电脑上放一个所有文件夹共用的设置文件�
 
 <Quiz id="ch408-cloud" />
 
+## 通过视频了解更多
+
+这是公司自己制作的介绍视频。画面和功能名称，可能和这一章的说明不同。
+
+> 下面的视频全部是**英文**。在 YouTube 视频的设置（齿轮）→字幕→**自动翻译→中文（简体）**，就能看到中文字幕。视频会直接在这个页面里播放。
+
+**[The new Claude Code desktop app, redesigned for parallel agents](https://www.youtube.com/watch?v=rWaQSQEm_aY)** · Claude · 适合想看看在桌面应用里并排运行多个会话的人（2026年4月，37秒）
+
+<YouTube id="rWaQSQEm_aY" title="The new Claude Code desktop app, redesigned for parallel agents" />
+
+**[Coding on the go with Claude Code](https://www.youtube.com/watch?v=-OH1y7CjIew)** · Claude · 适合想看看从手机启动云端会话、连接 GitHub 的过程的人（2026年10月，4分钟）
+
+<YouTube id="-OH1y7CjIew" title="Coding on the go with Claude Code" />
+
 ## 亲自试一试
 
 1. 打开两个会话，一边运行 `/study-notes`，另一边运行 `/weekly-review`。确认两个结果有没有保存到不同的文件里。

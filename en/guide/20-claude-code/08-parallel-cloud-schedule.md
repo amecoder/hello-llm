@@ -94,6 +94,20 @@ Cloud sessions **keep working even if you turn off your computer.**[^cloud-run] 
 
 <Quiz id="ch408-cloud" />
 
+## Watch and Learn More
+
+These are official intro videos made by the company. The screens and feature names may differ from the explanations in this chapter.
+
+> All the videos below are in **English**. If you need subtitles in another language, click Settings (gear icon) on the YouTube video → Subtitles/CC → **Auto-translate**. The videos play right inside this page.
+
+**[The new Claude Code desktop app, redesigned for parallel agents](https://www.youtube.com/watch?v=rWaQSQEm_aY)** · Claude · For those who want to see several sessions running side by side in the desktop app (April 2026, 37 sec)
+
+<YouTube id="rWaQSQEm_aY" title="The new Claude Code desktop app, redesigned for parallel agents" />
+
+**[Coding on the go with Claude Code](https://www.youtube.com/watch?v=-OH1y7CjIew)** · Claude · For those who want to see a cloud session started from a phone and connected to GitHub (October 2026, 4 min)
+
+<YouTube id="-OH1y7CjIew" title="Coding on the go with Claude Code" />
+
 ## Try It Yourself
 
 1. Open two sessions and run `/study-notes` in one and `/weekly-review` in the other. Check that the two results are saved in different files.

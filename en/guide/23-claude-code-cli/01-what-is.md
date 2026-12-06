@@ -111,6 +111,16 @@ This course assumes you have not read the app guide. You can follow it on your o
 
 <Quiz id="ch801-app" />
 
+## Watch and Learn More
+
+These are official intro videos made by the company. The screens and feature names may differ from the explanations in this chapter.
+
+> All the videos below are in **English**. If you need subtitles in another language, click Settings (gear icon) on the YouTube video → Subtitles/CC → **Auto-translate**. The videos play right inside this page.
+
+**[What is Claude Code?](https://www.youtube.com/watch?v=fl1DSmwQKKY)** · Claude · For those who want a preview of Claude Code reading files, editing them, and running commands in the terminal (May 2026, 3 min)
+
+<YouTube id="fl1DSmwQKKY" title="What is Claude Code?" />
+
 ## Try It Yourself
 
 1. Open the terminal on your computer using the method above.

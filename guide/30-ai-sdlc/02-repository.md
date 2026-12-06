@@ -90,6 +90,20 @@ Claude Code에게는 이렇게 부탁할 수 있습니다. 저장소 주소는 G
 
 <Quiz id="ch702-clone" />
 
+## 영상으로 더 보기
+
+회사가 직접 만든 소개 영상입니다. 화면과 기능 이름은 이 장의 설명과 다를 수 있습니다.
+
+> 아래 영상은 모두 **영어**입니다. YouTube 영상의 설정(톱니바퀴) → 자막 → **자동 번역 → 한국어**를 고르면 한국어 자막으로 볼 수 있습니다. 영상은 이 페이지 안에서 바로 재생됩니다.
+
+**[What is GitHub?](https://www.youtube.com/watch?v=pBy1zgt0XPc)** · GitHub · GitHub가 무엇을 하는 곳인지 먼저 감을 잡고 싶은 분 (2022년 11월, 3분)
+
+<YouTube id="pBy1zgt0XPc" title="What is GitHub?" />
+
+**[A brief introduction to Git for beginners | GitHub](https://www.youtube.com/watch?v=r8jQ9hVA2qs)** · GitHub · 커밋·브랜치 같은 Git의 기본 개념을 보고 싶은 분. 이 가이드에서는 이런 명령을 AI가 대신 실행하니 외울 필요는 없습니다 (2024년 5월, 9분)
+
+<YouTube id="r8jQ9hVA2qs" title="A brief introduction to Git for beginners | GitHub" />
+
 ## 직접 해 보기
 
 1. [github.com](https://github.com)에 가입하거나 로그인한다(무료 계정이면 된다).
