@@ -188,6 +188,20 @@ Because we could not verify this section on screen for this guide, it is based s
 
 <Quiz id="ch308-chrome" />
 
+## Watch and Learn More
+
+These are official intro videos made by the company. The screens and feature names may differ from the explanations in this chapter.
+
+> All the videos below are in **English**. If you need subtitles in another language, click Settings (gear icon) on the YouTube video → Subtitles/CC → **Auto-translate**. The videos play right inside this page.
+
+**[Go From Chaos to Calm with Tasks in Gemini](https://www.youtube.com/watch?v=BcSGxlw6dSg)** · Google Gemini · For those who want a quick look at when to use Chat and when to use Tasks. The video shows the English screen and says Korea is among the countries where it is free (November 2026, 52 sec)
+
+<YouTube id="BcSGxlw6dSg" title="Go From Chaos to Calm with Tasks in Gemini" />
+
+**[Keep Projects Moving in the Background with Tasks in Gemini](https://www.youtube.com/watch?v=u2Ct6j7_Fvk)** · Google Gemini · For those who want examples of what you can hand off to Tasks: checking car sites, tracking apartment listings and sorting school emails. The video shows the English screen, and the examples are based on life in the U.S. (November 2026, 1 min)
+
+<YouTube id="u2Ct6j7_Fvk" title="Keep Projects Moving in the Background with Tasks in Gemini" />
+
 ## Try It Yourself
 
 1. Click Task (작업) below the input box and send "interview me" (물어봐 줘) to see what tasks Gemini suggests (paid plan).

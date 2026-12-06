@@ -188,6 +188,20 @@ Geminiが気に入らないことをしていたら、すぐに止めましょ�
 
 <Quiz id="ch308-chrome" />
 
+## 動画でさらに見る
+
+会社が自分で作った紹介動画です。画面や機能の名前は、この章の説明と異なる場合があります。
+
+> 以下の動画はすべて**英語**です。YouTube動画の設定（歯車）→字幕→**自動翻訳→日本語**を選ぶと、日本語の字幕で見られます。動画はこのページの中でそのまま再生されます。
+
+**[Go From Chaos to Calm with Tasks in Gemini](https://www.youtube.com/watch?v=BcSGxlw6dSg)** · Google Gemini · 「チャット」と「タスク」をいつ使い分けるのかを手短に見たい方。動画は英語の画面で、韓国も無料で使える国に入っていると説明しています（2026年11月、52秒）
+
+<YouTube id="BcSGxlw6dSg" title="Go From Chaos to Calm with Tasks in Gemini" />
+
+**[Keep Projects Moving in the Background with Tasks in Gemini](https://www.youtube.com/watch?v=u2Ct6j7_Fvk)** · Google Gemini · タスクにどんな仕事を任せられるのかを例で見たい方。車のサイトの確認、アパートの物件探し、学校からのメールの整理が出てきます。動画は英語の画面で、例もアメリカの暮らしが前提です（2026年11月、1分）
+
+<YouTube id="u2Ct6j7_Fvk" title="Keep Projects Moving in the Background with Tasks in Gemini" />
+
 ## 実際にやってみよう
 
 1. 入力欄の下の「タスク」を押して「물어봐 줘」と送り、Geminiがどんなタスクを提案するか見る（有料プラン）。

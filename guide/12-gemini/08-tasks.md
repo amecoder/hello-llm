@@ -188,6 +188,20 @@ Gemini가 마음에 들지 않는 일을 하면 바로 멈추세요. 채팅에�
 
 <Quiz id="ch308-chrome" />
 
+## 영상으로 더 보기
+
+회사가 직접 만든 소개 영상입니다. 화면과 기능 이름은 이 장의 설명과 다를 수 있습니다.
+
+> 아래 영상은 모두 **영어**입니다. YouTube 영상의 설정(톱니바퀴) → 자막 → **자동 번역 → 한국어**를 고르면 한국어 자막으로 볼 수 있습니다. 영상은 이 페이지 안에서 바로 재생됩니다.
+
+**[Go From Chaos to Calm with Tasks in Gemini](https://www.youtube.com/watch?v=BcSGxlw6dSg)** · Google Gemini · 「채팅」과 「작업」을 언제 나눠 쓰는지 짧게 보고 싶은 분. 영상은 영어 화면이고, 한국이 무료 제공 국가에 들어 있다고 설명합니다 (2026년 11월, 52초)
+
+<YouTube id="BcSGxlw6dSg" title="Go From Chaos to Calm with Tasks in Gemini" />
+
+**[Keep Projects Moving in the Background with Tasks in Gemini](https://www.youtube.com/watch?v=u2Ct6j7_Fvk)** · Google Gemini · 작업에 어떤 일을 맡길 수 있는지 예시로 보고 싶은 분. 자동차 사이트 확인, 아파트 매물 살피기, 학교 메일 정리가 나옵니다. 영상은 영어 화면이고 예시도 미국 생활 기준입니다 (2026년 11월, 1분)
+
+<YouTube id="u2Ct6j7_Fvk" title="Keep Projects Moving in the Background with Tasks in Gemini" />
+
 ## 직접 해 보기
 
 1. 입력창 아래 「작업」을 누르고 '물어봐 줘'라고 보내, Gemini가 어떤 작업을 제안하는지 본다(유료 요금제).

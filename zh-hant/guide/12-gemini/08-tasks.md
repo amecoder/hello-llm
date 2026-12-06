@@ -188,6 +188,20 @@ Gemini 在使用瀏覽器、修改應用裡的內容，或傳送可能敏感的�
 
 <Quiz id="ch308-chrome" />
 
+## 透過影片瞭解更多
+
+這是公司自己製作的介紹影片。畫面和功能名稱，可能和這一章的說明不同。
+
+> 下面的影片全部是**英文**。在 YouTube 影片的設定（齒輪）→字幕→**自動翻譯→中文（繁體）**，就能看到中文字幕。影片會直接在這個頁面裡播放。
+
+**[Go From Chaos to Calm with Tasks in Gemini](https://www.youtube.com/watch?v=BcSGxlw6dSg)** · Google Gemini · 適合想快速瞭解什麼時候用「聊天」、什麼時候用「任務」的人。影片是英文畫面，並說明韓國在免費提供的國家之列（2026年11月，52秒）
+
+<YouTube id="BcSGxlw6dSg" title="Go From Chaos to Calm with Tasks in Gemini" />
+
+**[Keep Projects Moving in the Background with Tasks in Gemini](https://www.youtube.com/watch?v=u2Ct6j7_Fvk)** · Google Gemini · 適合想透過例子看看能把哪些事交給任務的人。影片裡有查看汽車網站、留意公寓房源、整理學校郵件。影片是英文畫面，例子也以美國生活為準（2026年11月，1分鐘）
+
+<YouTube id="u2Ct6j7_Fvk" title="Keep Projects Moving in the Background with Tasks in Gemini" />
+
 ## 親自試一試
 
 1. 點輸入框下面的「任務」，傳送「採訪我」，看看 Gemini 會建議什麼任務（付費方案）。

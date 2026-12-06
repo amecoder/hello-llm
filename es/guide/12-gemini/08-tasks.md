@@ -175,6 +175,20 @@ Esta guía no pudo comprobar esta sección en pantalla, así que la escribió ba
 
 <Quiz id="ch308-chrome" />
 
+## Ver más en vídeo
+
+Son vídeos de presentación hechos por la propia empresa. Las pantallas y los nombres de las funciones pueden ser distintos de los de la explicación de este capítulo.
+
+> Todos los vídeos de abajo están en **inglés**. En YouTube, ve a la configuración del vídeo (la rueda dentada) → Subtítulos → **Traducción automática → Español** y podrás verlos con subtítulos en español. Los vídeos se reproducen directamente en esta página.
+
+**[Go From Chaos to Calm with Tasks in Gemini](https://www.youtube.com/watch?v=BcSGxlw6dSg)** · Google Gemini · Para quien quiere ver en poco tiempo cuándo usar Chat y cuándo usar Tareas. El vídeo muestra la pantalla en inglés y dice que Corea está entre los países donde es gratis (noviembre de 2026, 52 s)
+
+<YouTube id="BcSGxlw6dSg" title="Go From Chaos to Calm with Tasks in Gemini" />
+
+**[Keep Projects Moving in the Background with Tasks in Gemini](https://www.youtube.com/watch?v=u2Ct6j7_Fvk)** · Google Gemini · Para quien quiere ver con ejemplos qué se puede encargar a Tareas: revisar webs de coches, seguir anuncios de pisos y ordenar correos del colegio. El vídeo muestra la pantalla en inglés y los ejemplos son de la vida en EE. UU. (noviembre de 2026, 1 min)
+
+<YouTube id="u2Ct6j7_Fvk" title="Keep Projects Moving in the Background with Tasks in Gemini" />
+
 ## Pruébalo tú
 
 1. Pulsa «Tareas» bajo el cuadro de texto y envía «pregúntame» (물어봐 줘) para ver qué tareas te propone Gemini (plan de pago).
