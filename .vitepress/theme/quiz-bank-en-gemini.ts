@@ -403,7 +403,7 @@ export const GEMINI_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
       "You can set unlimited chat schedules, so just set several of them",
       "Schedules can only be set inside Gmail",
     ],
-    explain: "Watch schedules are not meant for fast-changing info or urgent tasks, and their run times are approximate. You can keep up to 10 chat schedules and 50 task schedules active.",
+    explain: "Watch schedules are not meant for fast-changing info or urgent tasks, and their run times are approximate. You can keep up to 10 chat schedules active, and up to 10 task schedules on free or Plus or 50 on Pro or Ultra.",
   },
   "ch308-permission": {
     prompt: "During a task, Gemini asks for permission: \"Can I access this website?\" It is your first time delegating this, so you want to be careful. Which choice is best?",

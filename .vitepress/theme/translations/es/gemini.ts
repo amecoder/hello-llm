@@ -390,7 +390,7 @@ export const GEMINI: Record<string, QuestionText> = {
       "Las programaciones de chat son ilimitadas, así que puedes crear varias",
       "Las programaciones solo se pueden crear desde Gmail",
     ],
-    explain: "Las programaciones de vigilancia no son adecuadas para información que cambia rápido o para algo muy urgente, y la hora de ejecución es aproximada. Puedes tener activas hasta 10 programaciones de chat y 50 de tareas.",
+    explain: "Las programaciones de vigilancia no son adecuadas para información que cambia rápido o para algo muy urgente, y la hora de ejecución es aproximada. Puedes tener activas hasta 10 programaciones de chat, y de tareas 10 con cuenta gratuita o Plus y 50 con Pro o Ultra.",
   },
   "ch308-permission": {
     prompt: "Durante una tarea, Gemini te pregunta “¿puedo acceder a este sitio web?”. Es la primera vez que le encargas algo y quieres ir con cuidado. ¿Qué respuesta es la más adecuada?",

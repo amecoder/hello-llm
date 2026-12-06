@@ -531,7 +531,7 @@ export const GEMINI_QUESTIONS: readonly Question[] = [
       '일정은 Gmail에서만 걸 수 있다',
     ],
     answer: 1,
-    explain: '지켜보기 일정은 빨리 바뀌는 정보나 아주 급한 일에는 맞지 않고, 실행 시각도 대략적입니다. 채팅 일정은 10개, 작업 일정은 50개까지 켜 둘 수 있습니다.',
+    explain: '지켜보기 일정은 빨리 바뀌는 정보나 아주 급한 일에는 맞지 않고, 실행 시각도 대략적입니다. 채팅 일정은 10개, 작업 일정은 무료·Plus 10개, Pro·Ultra 50개까지 켜 둘 수 있습니다.',
   },
   {
     id: 'ch308-permission',
