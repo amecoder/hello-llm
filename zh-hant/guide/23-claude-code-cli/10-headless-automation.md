@@ -76,7 +76,7 @@ claude -p "從 @inbox/檔名 裡只挑出待辦事項，寫成三行。"
 
 如果需要別的程式來讀取回答，就用[第8章](08-memory-settings.md)裡看到的 JSON 格式接收。[^headless] 寫法是 `claude -p "1+1等於幾？只要數字。" --output-format json`。會輸出很長的一行。回答在 `result` 這一項裡。
 
-`total_cost_usd` 這一項裡是美元金額。不用吃驚。這是程式算出的估算值，可能和實際賬單不同。[^headless] 對訂閱使用者來說，工作階段費用的數字在計費上沒有意義。[^costs]
+`total_cost_usd` 這一項裡是美元金額。不用吃驚。這是程式算出的估算值，可能和實際帳單不同。[^headless] 對訂閱使用者來說，工作階段費用的數字在計費上沒有意義。[^costs]
 
 <Quiz id="ch810-output" />
 

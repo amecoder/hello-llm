@@ -32,21 +32,21 @@ Claude 有三個功能，可以省去這份辛苦。
 開啟的位置如下。[^personal]
 
 1. 點左下角我的名字。
-2. 選擇「設定（설정）」→「賬戶（계정）」。[^screen]
+2. 選擇「設定（설정）」→「帳戶（계정）」。[^screen]
 3. 寫在 ②「Claude 指令（Claude 지침）」這一欄裡。[^screen]
 
-![設定裡的「賬戶」介面。紅色編號標出：①「姓名（성명）」和「希望 Claude 怎麼稱呼你？」，②「Claude 指令」輸入欄，③「退出所有裝置的登入」，④「刪除賬戶」](../../../guide/10-claude/assets/shot-09-settings-account-marked.png)
+![設定裡的「帳戶」介面。紅色編號標出：①「姓名（성명）」和「希望 Claude 怎麼稱呼你？」，②「Claude 指令」輸入欄，③「退出所有裝置的登入」，④「刪除帳戶」](../../../guide/10-claude/assets/shot-09-settings-account-marked.png)
 
 姓名和電子郵件是改成示例的介面（免費方案）。**紅色編號和下面列表裡的編號是同一個位置。**
 
 - ①「姓名（성명）」·「希望 Claude 怎麼稱呼你？（Claude가 어떻게 불러드릴까요?）」 — Claude 稱呼我用的名字
 - ②「Claude 指令（Claude 지침）」 — 寫下適用於所有對話的規則的欄
 - ③「退出所有裝置的登入（모든 기기에서 로그아웃）」
-- ④「刪除賬戶（계정 삭제）」
+- ④「刪除帳戶（계정 삭제）」
 
 ② 欄的上方有一段提示，說明這份指令會在聊天和 Cowork（把由多個步驟組成的工作整個交給它做的功能，[第8章](08-cowork.md)）的整體範圍內被記在心裡。[^screen] 空白處用淺色字寫著「例：保持說明簡單明瞭」。[^screen]
 
-::: details 如果設定裡看到的不是「賬戶」而是「Your Claude」（點選展開）
+::: details 如果設定裡看到的不是「帳戶」而是「Your Claude」（點選展開）
 在幫助文件裡，這一欄出現在「設定（설정）」→「Your Claude」的「指令（지침）」裡。[^personal] 收到新設定介面的帳號，可能會看到這樣的樣子。請以螢幕上看到的名稱為準。
 :::
 
@@ -70,7 +70,7 @@ Claude 有三個功能，可以省去這份辛苦。
 
 指令不用在第一天就填滿。用著用著，你會發現自己**總是在要求改同一件事**。比如「請先說結論」「表格最多三列」。這些話，正是該抄進指令裡的句子。[^academy-context] 寫下一次，從下次對話開始就不用再說了。
 
-只在特定事情上用的規則，放在**專案指令**裡，比放在賬戶全域性的指令裡更合適。專案指令只適用於該專案裡的聊天。[^personal] 專案會在[第7章](07-projects-tools.md)裡講。
+只在特定事情上用的規則，放在**專案指令**裡，比放在帳戶全域性的指令裡更合適。專案指令只適用於該專案裡的聊天。[^personal] 專案會在[第7章](07-projects-tools.md)裡講。
 
 <Quiz id="ch205-instructions" />
 
@@ -110,7 +110,7 @@ Claude 也會自己決定儲存。如果有一定要留下的內容，直接說�
 健康、種族、宗教、政治、性取向這類**敏感話題**，預設不儲存。[^sensitive]
 如果不想每次都重新解釋，可以在「設定（설정）」→「記憶（메모리）」裡，開啟「在記憶中包含敏感話題（민감한 주제를 메모리에 포함）」。[^screen][^sensitive][^your-claude] 一開始是關閉的。[^screen]
 
-身份證號碼、犯罪記錄、金融賬戶號碼、居留身份，**即使你拜託它也不會儲存。**[^sensitive]
+身份證號碼、犯罪記錄、金融帳戶號碼、居留身份，**即使你拜託它也不會儲存。**[^sensitive]
 但這並不意味著可以把這類資訊寫進聊天裡。輸入之前，請先回想一下[第1階段第9章](../00-common/09-safety.md#不要放進去的東西)。
 
 > 在專案裡，會單獨積累屬於該專案的記憶。不會使用其他專案的記憶。[^memory] 詳細內容在[第7章](07-projects-tools.md)裡看。
@@ -263,7 +263,7 @@ Claude 一旦去查詢過往對話，當前聊天裡就會出現**使用了工�
 ## 親手試一試
 
 1. 開啟「設定（설정）」→「記憶（메모리）」裡的列表，讀一讀 Claude 記住了關於我的什麼。如果有錯的內容，就修改或刪除。
-2. 在「設定（설정）」→「賬戶（계정）」的「Claude 指令」裡，像上面的示例那樣，寫下一行關於我的背景資訊和三行規則。
+2. 在「設定（설정）」→「帳戶（계정）」的「Claude 指令」裡，像上面的示例那樣，寫下一行關於我的背景資訊和三行規則。
 3. 在新聊天裡只發一句「推薦三件週末可以做的事」。看看語氣和格式是不是按指令來的。
 4. 再開一個新聊天，在發第一條訊息前把「+」→「記憶」關掉，再發同樣的問題。比較一下兩個答案有什麼不同。
 
@@ -271,9 +271,9 @@ Claude 一旦去查詢過往對話，當前聊天裡就會出現**使用了工�
 
 ## 小結
 
-- 指令是我寫的規則，適用於所有對話。寫在「設定」→「賬戶」→「Claude 指令」裡。只在特定事情上用的規則，放在專案指令裡。
+- 指令是我寫的規則，適用於所有對話。寫在「設定」→「帳戶」→「Claude 指令」裡。只在特定事情上用的規則，放在專案指令裡。
 - 記憶是 Claude 在對話過程中按主題儲存的。Free·Pro·Max 一開始就是開著的。
-- 敏感話題預設不儲存，身份證號碼、賬戶號碼之類，即使拜託也不會儲存。
+- 敏感話題預設不儲存，身份證號碼、帳戶號碼之類，即使拜託也不會儲存。
 - 在「設定」→「記憶」裡檢視和修改。刪了對話，記憶也還在，所以要另外刪除。
 - 關閉記憶時，暫停會保留記憶，重置會全部刪除。只想關一個聊天，就在第一條訊息之前關「+」→「記憶」。
 - 在付費方案裡，可以查詢過往對話並接著用。
@@ -297,7 +297,7 @@ Claude 一旦去查詢過往對話，當前聊天裡就會出現**使用了工�
 
 下一章：[第6章. 搜尋與調研](06-search.md)
 
-[^screen]: 在 Claude 網頁介面（免費方案，韓語）中親自確認。「設定（설정）」→「賬戶（계정）」的「Claude 指令（Claude 지침）」："Claude는 Anthropic의 가이드라인 범위 내에서 이 계정 및 연결된 모든 계정의 채팅과 Cowork 전반에 걸쳐 이 지침을 염두에 둡니다."（意思是：Claude 會在 Anthropic 準則的範圍內，把這份指令記在心裡，用於這個帳號及所有關聯帳號的聊天和 Cowork 整體。） / 「設定」→「記憶（메모리）」：「從聊天中生成記憶（채팅에서 메모리 생성）」、「在記憶中包含敏感話題（민감한 주제를 메모리에 포함）」、「從其他 AI 提供商匯入記憶（다른 AI 제공업체에서 메모리 가져오기）」、「匯出記憶（메모리 내보내기）」（"把記憶下載為裝有 Markdown 檔案的 .zip 檔案。"） / 「+」選單裡的「記憶」 / 「設定」→「時間與專注（시간 및 집중）」：「休息提醒（휴식 알림）」、「免打擾時間（방해 금지 시간）」（確認日期 2026-10-26）
+[^screen]: 在 Claude 網頁介面（免費方案，韓語）中親自確認。「設定（설정）」→「帳戶（계정）」的「Claude 指令（Claude 지침）」："Claude는 Anthropic의 가이드라인 범위 내에서 이 계정 및 연결된 모든 계정의 채팅과 Cowork 전반에 걸쳐 이 지침을 염두에 둡니다."（意思是：Claude 會在 Anthropic 準則的範圍內，把這份指令記在心裡，用於這個帳號及所有關聯帳號的聊天和 Cowork 整體。） / 「設定」→「記憶（메모리）」：「從聊天中生成記憶（채팅에서 메모리 생성）」、「在記憶中包含敏感話題（민감한 주제를 메모리에 포함）」、「從其他 AI 提供商匯入記憶（다른 AI 제공업체에서 메모리 가져오기）」、「匯出記憶（메모리 내보내기）」（"把記憶下載為裝有 Markdown 檔案的 .zip 檔案。"） / 「+」選單裡的「記憶」 / 「設定」→「時間與專注（시간 및 집중）」：「休息提醒（휴식 알림）」、「免打擾時間（방해 금지 시간）」（確認日期 2026-10-26）
 [^personal]: Anthropic 幫助文件，《Understanding Claude's personalization features》。"Any instructions you add here will be applied to all of your conversations with Claude." / "Select "Settings," then "Your Claude" (or "Account" in the older Settings layout)." / "These instructions only apply to chats within that project." https://support.claude.com/en/articles/10185728 （確認日期 2026-10-26）
 [^memory]: Anthropic 幫助文件，《Use Claude’s chat search and memory to build on previous context》。"Memory is on by default for Free, Pro, and Max plans on the web, Claude Desktop, and Claude Mobile" / "On Team and Enterprise plans, owners control whether memory is available, and it's off for each member until they turn it on." / "Claude saves memory as a set of individual topics as you chat, rather than summarizing conversations after they end." / "Your role, projects, and professional context" / "Claude uses the project's memory alongside your memory from chats outside of projects, but not memory from other projects." https://support.claude.com/en/articles/11817273 （確認日期 2026-10-26）
 [^sensitive]: Anthropic 幫助文件，《Use Claude’s chat search and memory to build on previous context》。"By default, Claude does not store topics related to personal or sensitive subject matter" / "Turn on Include sensitive topics in memory in Settings > Your Claude" / "This includes government ID numbers, criminal history, financial account numbers, and immigration status." https://support.claude.com/en/articles/11817273 （確認日期 2026-10-26）

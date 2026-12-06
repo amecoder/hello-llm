@@ -246,7 +246,7 @@ Claude **沒有"每天幾次"這樣固定的訊息條數。** 能用多少，取
 付款前，下面這些一定要知道。
 
 - **訂閱會自動續訂。** 預設情況下，每個付款週期結束時都會自動續費。[^signup]
-- **在哪裡訂閱，就在哪裡取消。** 如果是在網頁或電腦應用程式上訂閱的，就點設定 →「結算」裡的「取消」按鈕。[^billing-name] 如果是在手機應用程式上訂閱的，就進入應用程式裡的名字首字母 →「賬單」→「管理訂閱」。這時的付款是由 Apple 或 Google 處理的。[^cancel]
+- **在哪裡訂閱，就在哪裡取消。** 如果是在網頁或電腦應用程式上訂閱的，就點設定 →「結算」裡的「取消」按鈕。[^billing-name] 如果是在手機應用程式上訂閱的，就進入應用程式裡的名字首字母 →「帳單」→「管理訂閱」。這時的付款是由 Apple 或 Google 處理的。[^cancel]
 - **請在扣款日的 24 小時前取消。** 這樣才不會扣下一期的錢。取消會在當前付款週期結束時生效。[^cancel]
 - **刪除應用程式，訂閱也不會停止。** 在手機上刪掉應用程式，訂閱不會自動取消。[^ios]
 - **取消後，對話仍然保留。** 聊天、專案、檔案都還在，週期結束後會變成免費方案。[^pricing]
@@ -327,7 +327,7 @@ Claude **沒有"每天幾次"這樣固定的訊息條數。** 能用多少，取
 下一章：[第2章. 熟悉介面](02-screen-tour.md)
 
 [^usage-name]: 韓語幫助文件裡，有的地方寫的是「사용」。
-[^billing-name]: 介面上的名稱是「結算（결제）」，但幫助文件裡寫的是「Billing」（賬單）。
+[^billing-name]: 介面上的名稱是「結算（결제）」，但幫助文件裡寫的是「Billing」（帳單）。
 [^screen]: 在 Claude 網頁介面（免費方案，韓語）中直接確認。設定 →「結算（결제）」裡的「免費方案 · 試用 Claude」列表和「升級方案」，帳號選單裡的「設定」「語言」「獲取幫助」「升級方案」。（確認日期 2026-10-26）
 [^start]: Anthropic 幫助文件，「Get started with Claude」. "Claude is a large language model (LLM) built by Anthropic." / "Web: Visit claude.ai to chat with Claude in a web browser." / "You must be in one of our supported locations to access Claude." / "You must be at least 18 years old to use our services." / "there is a session-based usage limit that will reset every five hours." https://support.claude.com/en/articles/8114491 (確認日期 2026-10-26)
 [^where]: Anthropic 幫助文件，「Where can I access Claude?」. 支援地區名單中包含 "South Korea"。 https://support.claude.com/en/articles/8461763 (確認日期 2026-10-26)
