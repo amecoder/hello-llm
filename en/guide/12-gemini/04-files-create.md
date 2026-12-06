@@ -232,6 +232,16 @@ Do not rely only on the tool—look closely yourself too. Check whether any text
 
 <Quiz id="ch304-verify" />
 
+## Watch and Learn More
+
+These are official intro videos made by the company. The screens and feature names may differ from the explanations in this chapter.
+
+> All the videos below are in **English**. If you need subtitles in another language, click Settings (gear icon) on the YouTube video → Subtitles/CC → **Auto-translate**. The videos play right inside this page.
+
+**[What is Nano Banana?](https://www.youtube.com/watch?v=TglEnUdBb3o)** · Google · For those who want examples of what you can make with Nano Banana: 3D renders, blueprints and a children's storybook. It introduces the image model rather than how to use the Gemini app (June 2026, 1 min 21 sec)
+
+<YouTube id="TglEnUdBb3o" title="What is Nano Banana?" />
+
 ## Try It Yourself
 
 1. Upload a spreadsheet you have at home (like a household budget) and ask, "Draw a bar chart by category." Use a file without personal information.
