@@ -113,6 +113,38 @@ El buen prompt incluye cuatro cosas más: contexto (el barrio y el tipo de negoc
 
 <Quiz id="ch4-compare" />
 
+## No hace falta terminar a la primera — enviar, comprobar, corregir
+
+Aunque pongas los cinco elementos, la primera respuesta no siempre será la que querías. No pasa nada. Quien usa bien la IA tampoco termina a la primera. Lo que hace es dar una vuelta de tres pasos.
+
+1. **Enviar**: revisa los cinco elementos y envía el prompt.
+2. **Comprobar**: no uses la respuesta enseguida. Pregúntate:
+   - ¿Hizo todo lo que le pedí?
+   - ¿Es correcto? ¿Debería comprobar aparte cifras, nombres y fechas?
+   - ¿Encaja con mi situación? ¿Puedo enviarlo o usarlo tal cual?
+3. **Corregir**: si algo no te convence, no reescribas desde cero. Pide los cambios en la misma conversación. Corrige una cosa cada vez. Así sabrás qué fue lo que funcionó.
+
+Demos una vuelta con el resumen del artículo del ejemplo 1. Enviaste el buen prompt y llegó un resumen de tres líneas. Al comprobarlo, ves dos cosas que no convencen: incluye una cifra que no está en el artículo, y la idea añadida no tiene nada que ver con el trabajo de tu equipo.
+
+Primero corrige lo más importante, la cifra.
+
+```
+No encuentro en el artículo el "aumento del 40 %" de la segunda línea.
+Escribe solo lo que dice el artículo y quita las cifras de las que no estés seguro.
+```
+
+Comprueba otra vez la respuesta corregida y luego corrige lo que queda.
+
+```
+Cambia la última línea por algo que nuestro equipo (marketing en línea) pueda probar esta misma semana.
+```
+
+Casi siempre bastan una o dos vueltas. Si después de varias vueltas no mejora, vuelve a la tabla de los cinco elementos y mira si falta alguno.
+
+Más adelante verás esta vuelta con más detalle. Cómo pedir bien una corrección está en el [capítulo 6](06-conversation.md#como-pedir-bien-una-correccion), y los hábitos para comprobar datos, en el [capítulo 9](09-safety.md#cuatro-habitos-para-comprobar). En el [capítulo 11](11-expert.md#que-hace-distinto-a-un-experto), enviar recibe el nombre de «describir» y comprobar, el de «discernir».
+
+<Quiz id="ch4-loop" />
+
 ## Tres hábitos que puedes usar ya
 
 1. **Empieza con "Soy ○○ y quiero ○○".** Solo con esta frase ya incluyes el contexto y el objetivo.
@@ -140,7 +172,7 @@ Después compáralo con el resultado de preguntar en una sola línea, sin huecos
 
 - Lo esencial de un prompt es contarle a la IA lo que no sabe de tu situación.
 - Usa los cinco elementos (objetivo, contexto, destinatario, formato y condiciones) como lista de revisión.
-- No hace falta que salga perfecto a la primera. Sigue la conversación y ve corrigiendo.
+- No hace falta que salga perfecto a la primera. Da la vuelta: enviar, comprobar, corregir.
 
 ## Glosario
 

@@ -212,6 +212,16 @@ export const QUIZ1: Record<string, QuestionText> = {
     ],
     explain: "Si en vez de «breve» dices «en tres líneas» y en vez de «muchos» dices «10 elementos», sale justo la extensión que quieres.",
   },
+  "ch4-loop": {
+    prompt: "Pediste un resumen en tres líneas de un aviso de la empresa, pero el resumen incluye una fecha que no aparece en el aviso. ¿Qué conviene hacer?",
+    choices: [
+      "Es información que la IA encontró por su cuenta, así que la pegas tal cual",
+      "Reescribes el prompt desde cero y lo envías en una conversación nueva",
+      "Señalas esa fecha y pides, en la misma conversación, que use solo el aviso",
+      "Resumir no es tarea para la IA, así que haces tú el resumen de nuevo",
+    ],
+    explain: "Si al comprobar una respuesta encuentras un problema, señala qué corregir en la misma conversación. No hace falta empezar de nuevo.",
+  },
   "ch5-what": {
     prompt: "Si usas por primera vez las «técnicas para encargarle tareas a la IA» que muchas personas han probado y cuya eficacia está comprobada, ¿cómo conviene empezar?",
     choices: [

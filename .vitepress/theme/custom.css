@@ -11,6 +11,13 @@
   }
 }
 
+/* "About N minutes" under a chapter title (see .vitepress/reading-time.ts) */
+.vp-doc .reading-time {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: var(--vp-c-text-2);
+}
+
 /* Footnotes start folded (see .vitepress/footnotes.ts). English source quotes stay
    hidden until the reader presses the toggle. */
 .vp-doc .footnotes-box {
