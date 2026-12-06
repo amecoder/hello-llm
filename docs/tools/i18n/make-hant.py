@@ -11,6 +11,8 @@ repo, I = sys.argv[1], sys.argv[2]
 _cc = opencc.OpenCC('s2twp')
 
 
+# OpenCC turns 通过 (pass) into 透過 (via); put the pass/fail sense back
+PASS_FIXES = [('透過/失敗', '通過/失敗'), ('透過/未透過', '通過/未通過'), ('全部透過', '全部通過'), ('都透過的', '都通過的'), ('再檢查 → 透過', '再檢查 → 通過'), ('繼續透過', '繼續通過')]
 ITEM_FIXES = [('確認的專案', '確認的項目'), ('核實的專案', '核實的項目'), ('下面的專案', '下面的項目'), ('專案名稱和順序', '項目名稱和順序'), ('按專案列', '按項目列'), ('類別,專案,金額', '類別,項目,金額')]
 
 
@@ -28,6 +30,7 @@ class cc:
         t = re.sub(r'(?<![公千鄰故])里(?![奧程])', '裡', t)
         # 项目 meaning "item" (not "project"): OpenCC always writes 專案
         for a, b in ITEM_FIXES: t = t.replace(a, b)
+        for a, b in PASS_FIXES: t = t.replace(a, b)
         return t
 
 # 1. pages
