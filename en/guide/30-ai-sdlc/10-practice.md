@@ -83,7 +83,7 @@ The checklist asks whether you did each step. The rubric below asks how good the
 | Criterion | Not yet | Good | Very good |
 |---|---|---|---|
 | Does it follow `SPEC.md`? | Some lines fail | Every line is "yes" | Every line has a check |
-| Is anything missing? | Blanks in the checklist | Checklist all "yes" | "What we will not do" respected too |
+| Is anything missing? | Some `SPEC.md` lines were not built | Every `SPEC.md` line is on the page | "What we will not do" respected too |
 | Does it suit its users? | Only you can use it | Opens and works on a phone | A newcomer uses it without help |
 | Can you show how you checked? | You took the AI's word for it | You got the commands and output | Evidence and review are in the PR |
 

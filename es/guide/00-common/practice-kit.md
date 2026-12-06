@@ -109,9 +109,9 @@ La lista de arriba mira si hiciste cada paso. La tabla de abajo mira lo bien que
 | ¿Es correcto? | Hay una fecha o un importe mal | Coincide con el material original | Dice lo que aún no está decidido |
 | ¿Falta algo? | Falta algo importante | Está todo lo necesario | Responde lo que preguntarán los miembros |
 | ¿Le sirve a quien lo lee? | El tono o la extensión no encajan | Los miembros lo leen con facilidad | Lo entiende hasta alguien nuevo |
-| ¿Puedes mostrar cómo lo comprobaste? | No lo comprobé | Cuadré cifras y fechas con el material | Anoté dónde lo comprobé |
+| ¿Puedes mostrar cómo lo comprobaste? | No lo comprobaste | Cuadraste cifras y fechas con el material | Anotaste dónde lo comprobaste |
 
-Primero ponle nota tú a tu resultado. Después dale a la IA la misma tabla, pídele que lo puntúe y compara. Donde las notas no coincidan, vuelve a abrir el acta o el libro de cuentas y mira cuál tiene razón.
+Primero ponle nota tú a tu resultado. Después dale a la IA la misma tabla, pídele que lo puntúe y compara. Donde las notas no coincidan, vuelve a abrir el acta o el libro de cuotas y mira cuál tiene razón.
 
 ```
 Puntúa mi aviso con la tabla de abajo. Para cada criterio, elige «Todavía no», «Bien» o «Muy bien» y da el motivo en una línea. No lo reescribas: solo puntúalo.

@@ -81,7 +81,7 @@ La lista de comprobación mira si hiciste cada paso. La tabla de abajo mira lo b
 | Criterio | Todavía no | Bien | Muy bien |
 |---|---|---|---|
 | ¿Funciona según SPEC.md? | Alguna línea falla | Todas las líneas son «sí» | Cada línea tiene su prueba |
-| ¿Falta algo? | Hay casillas vacías en la lista | Toda la lista es «sí» | También respeta «lo que no se hará» |
+| ¿Falta algo? | Hay líneas de SPEC.md sin hacer | Todas las líneas de SPEC.md están en la página | También respeta «lo que no se hará» |
 | ¿Le sirve a quien la usa? | Solo tú sabes usarla | Se abre y funciona en el teléfono | Alguien nuevo la usa sin ayuda |
 | ¿Puedes mostrar cómo lo comprobaste? | Te fiaste de lo que dijo la IA | Recibiste los comandos y la salida | La prueba y la revisión están en el PR |
 
