@@ -116,18 +116,18 @@
    "x": 550,
    "y": 196,
    "width": 510,
-   "height": 44,
+   "height": 56,
    "backgroundColor": "#b2f2bb",
    "fillStyle": "solid",
    "label": {
-    "text": "## Datos de clientes — A canceló / B nueva / C ¿renueva?",
+    "text": "## Datos de las empresas clientes —\nA canceló / B nueva / C ¿renueva?",
     "fontSize": 15
    }
   },
   {
    "type": "rectangle",
    "x": 0,
-   "y": 255,
+   "y": 265,
    "width": 1060,
    "height": 36,
    "strokeColor": "transparent",

@@ -264,8 +264,8 @@
    "strokeColor": "transparent",
    "backgroundColor": "transparent",
    "label": {
-    "text": "Perillas del modelo = parámetros\n(de miles a cientos de miles de millones)",
-    "fontSize": 15,
+    "text": "Perillas del modelo = parámetros\n(de miles de millones a cientos de miles de millones)",
+    "fontSize": 14,
     "strokeColor": "#495057"
    }
   },
