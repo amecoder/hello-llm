@@ -238,7 +238,7 @@ Gemini로 만들거나 고친 이미지·영상·음악에는 **AI가 만들었�
 
 > 아래 영상은 모두 **영어**입니다. YouTube 영상의 설정(톱니바퀴) → 자막 → **자동 번역 → 한국어**를 고르면 한국어 자막으로 볼 수 있습니다. 영상은 이 페이지 안에서 바로 재생됩니다.
 
-**[What is Nano Banana?](https://www.youtube.com/watch?v=TglEnUdBb3o)** · Google · Nano Banana로 어떤 그림을 만들 수 있는지 예시로 보고 싶은 분. 입체 그림, 설계도, 어린이 그림책이 나옵니다. Gemini 앱 사용법이 아니라 이미지 모델 소개이고, 이 장에 나오는 Nano Banana 2와 Pro는 다루지 않습니다 (2026년 6월, 1분 21초)
+**[What is Nano Banana?](https://www.youtube.com/watch?v=TglEnUdBb3o)** · Google · Nano Banana로 어떤 그림을 만들 수 있는지 예시로 보고 싶은 분. 입체 그림, 설계도, 어린이 그림책이 나옵니다. Gemini 앱 사용법이 아니라 이미지 모델 소개입니다 (2026년 6월, 1분 21초)
 
 <YouTube id="TglEnUdBb3o" title="What is Nano Banana?" />
 

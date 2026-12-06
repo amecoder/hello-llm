@@ -208,7 +208,7 @@ Son vídeos de presentación hechos por la propia empresa. Las pantallas y los n
 
 > Todos los vídeos de abajo están en **inglés**. En YouTube, ve a la configuración del vídeo (la rueda dentada) → Subtítulos → **Traducción automática → Español** y podrás verlos con subtítulos en español. Los vídeos se reproducen directamente en esta página.
 
-**[What is Nano Banana?](https://www.youtube.com/watch?v=TglEnUdBb3o)** · Google · Para quien quiere ver con ejemplos qué imágenes se pueden crear con Nano Banana: imágenes en 3D, planos y un cuento infantil. Presenta el modelo de imágenes, no cómo usar la aplicación Gemini, y no trata Nano Banana 2 ni Pro, que aparecen en este capítulo (junio de 2026, 1 min 21 s)
+**[What is Nano Banana?](https://www.youtube.com/watch?v=TglEnUdBb3o)** · Google · Para quien quiere ver con ejemplos qué imágenes se pueden crear con Nano Banana: imágenes en 3D, planos y un cuento infantil. Presenta el modelo de imágenes, no cómo usar la aplicación Gemini (junio de 2026, 1 min 21 s)
 
 <YouTube id="TglEnUdBb3o" title="What is Nano Banana?" />
 

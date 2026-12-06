@@ -238,7 +238,7 @@
 
 > 下面的视频全部是**英文**。在 YouTube 视频的设置（齿轮）→字幕→**自动翻译→中文（简体）**，就能看到中文字幕。视频会直接在这个页面里播放。
 
-**[What is Nano Banana?](https://www.youtube.com/watch?v=TglEnUdBb3o)** · Google · 适合想通过例子看看用 Nano Banana 能做出什么图的人。视频里有立体图、设计图和儿童绘本。它介绍的是图像模型，不是 Gemini 应用的用法，也没有讲到这一章提到的 Nano Banana 2 和 Pro（2026年6月，1分21秒）
+**[What is Nano Banana?](https://www.youtube.com/watch?v=TglEnUdBb3o)** · Google · 适合想通过例子看看用 Nano Banana 能做出什么图的人。视频里有立体图、设计图和儿童绘本。它介绍的是图像模型，不是 Gemini 应用的用法（2026年6月，1分21秒）
 
 <YouTube id="TglEnUdBb3o" title="What is Nano Banana?" />
 

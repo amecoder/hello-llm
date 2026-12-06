@@ -238,7 +238,7 @@ Geminiで作ったり直したりした画像・動画・音楽には、**AIが�
 
 > 以下の動画はすべて**英語**です。YouTube動画の設定（歯車）→字幕→**自動翻訳→日本語**を選ぶと、日本語の字幕で見られます。動画はこのページの中でそのまま再生されます。
 
-**[What is Nano Banana?](https://www.youtube.com/watch?v=TglEnUdBb3o)** · Google · Nano Bananaでどんな絵が作れるのかを例で見たい方。立体的な絵、設計図、子ども向けの絵本が出てきます。Geminiアプリの使い方ではなく画像モデルの紹介で、この章に出てくるNano Banana 2とProは扱っていません（2026年6月、1分21秒）
+**[What is Nano Banana?](https://www.youtube.com/watch?v=TglEnUdBb3o)** · Google · Nano Bananaでどんな絵が作れるのかを例で見たい方。立体的な絵、設計図、子ども向けの絵本が出てきます。Geminiアプリの使い方ではなく、画像モデルの紹介です（2026年6月、1分21秒）
 
 <YouTube id="TglEnUdBb3o" title="What is Nano Banana?" />
 

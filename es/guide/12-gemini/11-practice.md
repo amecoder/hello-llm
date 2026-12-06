@@ -12,7 +12,7 @@ Las pantallas corresponden a la versión web de octubre de 2026. Gemini cambia a
 3. **Marca uno por uno los puntos de «Comprueba si salió bien».** Si hay algún punto sin marcar, lee el capítulo de «Dónde repasarlo» y repite solo esa parte.
 
 No hace falta hacer las tareas en orden. Eso sí, **haz la tarea 10 la última.** Es la tarea que ordena las huellas de lo que practicaste.
-Las «Tareas» (작업) de la tarea 8 son **exclusivas de Google AI Pro y Ultra**, así que, con el plan gratuito, prueba solo la programación en el chat. Otros menús tampoco se ven a veces según la cuenta o el plan, o porque aún no están abiertos. Si no los ves, léelos y pasa de largo.
+Las «Tareas» (작업) de la tarea 8 también se pueden probar con una cuenta gratuita; si todavía no ves el menú, prueba solo la programación en el chat. Otros menús tampoco se ven a veces según la cuenta o el plan, o porque aún no están abiertos. Si no los ves, léelos y pasa de largo.
 
 La práctica de cómo preguntar (cómo escribir prompts) está en las [tareas prácticas del capítulo 10 de la etapa 1](../00-common/10-practice.md). Aquí concéntrate en los **botones y los menús**.
 
@@ -172,7 +172,7 @@ Si falta el responsable o la fecha límite, no lo inventes: escribe "a comprobar
 
 **Para cuándo**: cuando quieres recibir cada día o cada semana las mismas noticias.
 
-**Qué hacer**: en un chat normal, envía lo de abajo. En el menú lateral, en «Programadas» (예약됨), mira si se creó la programación y bórrala con «Más». Si tienes un plan de pago, pulsa también «Tareas» (작업), debajo del cuadro de entrada, y envía algo como 'pregúntame'. La programación en el chat se está abriendo poco a poco, así que puede que todavía no funcione.
+**Qué hacer**: en un chat normal, envía lo de abajo. En el menú lateral, en «Programadas» (예약됨), mira si se creó la programación y bórrala con «Más». Si ves «Tareas» (작업) debajo del cuadro de entrada, púlsalo también y envía algo como 'pregúntame'. La programación en el chat se está abriendo poco a poco, así que puede que todavía no funcione.
 
 ```
 Todos los lunes a las 8 de la mañana, resúmeme en tres líneas el tiempo de esta semana en Seúl.
@@ -226,7 +226,7 @@ Dime tres platos que pueda hacer esta noche con los huevos, el tofu y la cebolle
 
 - Las funciones no se aprenden solo leyendo. Pulsa tú mismo cada botón una vez.
 - Practica, siempre que puedas, en un chat temporal; las tareas con historial, skills y calendario se hacen en un chat normal con materiales falsos.
-- Las «Tareas» de la tarea 8 necesitan un plan de pago. Si otros menús no se ven según la cuenta, léelos y pasa de largo.
+- Las «Tareas» de la tarea 8 funcionan también con una cuenta gratuita, pero puede que no veas el menú si aún no se ha abierto para ti. Si otros menús no se ven según la cuenta, léelos y pasa de largo.
 - En cada tarea, compruébalo tú con la lista de comprobación y, lo que no hayas podido marcar, vuelve a hacerlo leyendo «Dónde repasarlo».
 - Al terminar las prácticas, revisa «Guardar actividad», el borrado automático, los enlaces públicos y las aplicaciones conectadas, y ordena las conversaciones de práctica.
 

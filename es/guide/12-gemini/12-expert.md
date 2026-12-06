@@ -21,7 +21,7 @@ No elijas primero el menú. Mira antes qué forma tiene la tarea que tienes dela
 | Reunir durante mucho tiempo material de un tema | Cuaderno | [Capítulo 6](06-search.md#cuaderno-reunir-materiales-y-conversaciones-por-temas) |
 | Pides lo mismo una y otra vez | Skills | [Capítulo 7](07-skills-apps.md#skills-guardar-las-peticiones-que-haces-a-menudo) |
 | Buscar en mi correo y mis archivos | Aplicaciones conectadas | [Capítulo 7](07-skills-apps.md#aplicaciones-conectadas-gmail-drive-y-calendar-desde-gemini) |
-| Recibir un resultado tras varios pasos | Tareas (de pago) | [Capítulo 8](08-tasks.md#tareas-encargar-un-trabajo-entero-en-lugar-de-chatear) |
+| Recibir un resultado tras varios pasos | Tareas (algunas programaciones de pago) | [Capítulo 8](08-tasks.md#tareas-encargar-un-trabajo-entero-en-lugar-de-chatear) |
 | Repetir en momentos fijos | Programación | [Capítulo 8](08-tasks.md#que-se-haga-solo-en-los-momentos-que-fijes-programacion) |
 
 Esta tabla reúne en un solo lugar lo de los capítulos anteriores.
