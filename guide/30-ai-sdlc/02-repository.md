@@ -100,7 +100,7 @@ Claude Code에게는 이렇게 부탁할 수 있습니다. 저장소 주소는 G
 
 <YouTube id="pBy1zgt0XPc" title="What is GitHub?" />
 
-**[A brief introduction to Git for beginners | GitHub](https://www.youtube.com/watch?v=r8jQ9hVA2qs)** · GitHub · 커밋·브랜치 같은 Git의 기본 개념을 보고 싶은 분. 영상의 명령은 AI가 실행하니 외울 필요는 없습니다 (2024년 5월, 9분)
+**[A brief introduction to Git for beginners | GitHub](https://www.youtube.com/watch?v=r8jQ9hVA2qs)** · GitHub · 커밋·브랜치 같은 Git의 기본 개념을 보고 싶은 분. 이 가이드에서는 이런 명령을 AI가 대신 실행하니 외울 필요는 없습니다 (2024년 5월, 9분)
 
 <YouTube id="r8jQ9hVA2qs" title="A brief introduction to Git for beginners | GitHub" />
 

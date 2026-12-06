@@ -100,7 +100,7 @@
 
 <YouTube id="pBy1zgt0XPc" title="What is GitHub?" />
 
-**[A brief introduction to Git for beginners | GitHub](https://www.youtube.com/watch?v=r8jQ9hVA2qs)** · GitHub · 适合想了解提交、分支等 Git 基本概念的人。视频里的命令由 AI 来执行，不用背（2024年5月，9分钟）
+**[A brief introduction to Git for beginners | GitHub](https://www.youtube.com/watch?v=r8jQ9hVA2qs)** · GitHub · 适合想了解提交、分支等 Git 基本概念的人。在这份指南里，这些命令由 AI 代为执行，不用背（2024年5月，9分钟）
 
 <YouTube id="r8jQ9hVA2qs" title="A brief introduction to Git for beginners | GitHub" />
 

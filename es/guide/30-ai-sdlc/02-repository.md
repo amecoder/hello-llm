@@ -88,7 +88,7 @@ Son vídeos de presentación hechos por la propia empresa. Las pantallas y los n
 
 <YouTube id="pBy1zgt0XPc" title="What is GitHub?" />
 
-**[A brief introduction to Git for beginners | GitHub](https://www.youtube.com/watch?v=r8jQ9hVA2qs)** · GitHub · Para quien quiere ver lo básico de Git, como commits y ramas. La IA ejecuta los comandos del vídeo, así que no hace falta memorizarlos (mayo de 2024, 9 min)
+**[A brief introduction to Git for beginners | GitHub](https://www.youtube.com/watch?v=r8jQ9hVA2qs)** · GitHub · Para quien quiere ver lo básico de Git, como commits y ramas. En esta guía la IA ejecuta estos comandos por ti, así que no hace falta memorizarlos (mayo de 2024, 9 min)
 
 <YouTube id="r8jQ9hVA2qs" title="A brief introduction to Git for beginners | GitHub" />
 

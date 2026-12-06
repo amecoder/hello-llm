@@ -100,7 +100,7 @@ Claude Codeには、このようにお願いできます。リポジトリのア
 
 <YouTube id="pBy1zgt0XPc" title="What is GitHub?" />
 
-**[A brief introduction to Git for beginners | GitHub](https://www.youtube.com/watch?v=r8jQ9hVA2qs)** · GitHub · コミット・ブランチのようなGitの基本を見たい方。動画のコマンドはAIが実行するので覚える必要はありません（2024年5月、9分）
+**[A brief introduction to Git for beginners | GitHub](https://www.youtube.com/watch?v=r8jQ9hVA2qs)** · GitHub · コミット・ブランチのようなGitの基本を見たい方。このガイドではこうしたコマンドをAIが代わりに実行するので、覚える必要はありません（2024年5月、9分）
 
 <YouTube id="r8jQ9hVA2qs" title="A brief introduction to Git for beginners | GitHub" />
 
