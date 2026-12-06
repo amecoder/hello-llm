@@ -114,7 +114,7 @@ Dime cinco cosas que puedo encargarte desde esta pantalla. Añade a cada una una
 ## Menú de modelo: elegir modelo, esfuerzo y razonamiento
 
 En la web y en la aplicación de computadora, **debajo del cuadro de texto** ves el nombre del modelo que estás usando y el esfuerzo (el ⑥ «Sonnet 5.5 Medio» de la imagen de la primera pantalla). En la aplicación del teléfono se ve en la parte de arriba de la pantalla.[^start][^screen]
-Al pulsar ese nombre se abre el **menú de modelo**. La ayuda dice que aquí se deciden tres cosas.[^model]
+Al pulsar ese nombre se abre el **menú de modelo**. Aquí se deciden tres cosas.[^model]
 
 | Lo que decides | Qué significa |
 |---|---|
@@ -291,7 +291,7 @@ Sea cual sea el idioma de la pantalla, Claude **responde en el idioma que tú us
 El idioma que se usa en el modo de voz se decide aparte. Se elige en Ajustes → «General» → «Voz», en ③ «Idioma» ([capítulo 10](10-voice-mobile.md)).[^screen]
 
 **Usar la pantalla oscura**: en Ajustes → «General» → «Modo de pantalla», en ② «Tema», pulsa uno de los iconos de sistema, claro u oscuro.[^screen] Si eliges sistema, sigue los ajustes de la computadora o del teléfono.[^appearance]
-Si te cuesta leer las letras, cambia «Fuente de la interfaz» o «Fuente de las respuestas» en el mismo sitio.[^screen] La ayuda dice que entre las fuentes también se puede elegir «Apta para dislexia». Puede variar según la pantalla.[^appearance]
+Si te cuesta leer las letras, cambia «Fuente de la interfaz» o «Fuente de las respuestas» en el mismo sitio.[^screen] Al parecer, entre las fuentes también se puede elegir «Apta para dislexia». Puede variar según la pantalla.[^appearance]
 
 ::: details Cuando el nombre no coincide con la ayuda (pulsa para desplegar)
 Los nombres de los menús de ajustes pueden variar según la pantalla.

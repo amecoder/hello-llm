@@ -119,7 +119,7 @@ Tell me five things I can ask you to do on this screen right now. Also include o
 ## The Model Menu — Choosing Model, Effort, and Thinking
 
 On the web and desktop app, the current model name and effort level appear **below the message box** (⑥ "Sonnet 5.5 Medium" in the home screen picture). On the mobile app, they appear at the top of the screen.[^start][^screen]
-Click this name to open the **model menu**. According to the Help Center, you set three things here.[^model]
+Click this name to open the **model menu**. You set three things here.[^model]
 
 | What you set | Meaning |
 |---|---|
@@ -306,7 +306,7 @@ Regardless of the display language, Claude **replies in the language you type in
 The language used in voice mode is set separately. Choose it in Settings → "General" → "Voice (음성)" under ③ "Language" ([Chapter 10](10-voice-mobile.md)).[^screen]
 
 **Using dark mode**: In Settings → "General" → "Appearance (화면 모드)", click one of the System, Light, or Dark icons under ② "Theme (테마)".[^screen] If you pick System, it follows your computer's or phone's setting.[^appearance]
-If the text is hard to read, try changing "Interface font (인터페이스 글꼴)" or "Response font (응답 글꼴)" in the same section.[^screen] The Help Center notes that you can also pick "Dyslexic Friendly" (난독증 친화적) as a font. It may vary depending on your screen.[^appearance]
+If the text is hard to read, try changing "Interface font (인터페이스 글꼴)" or "Response font (응답 글꼴)" in the same section.[^screen] A "Dyslexic Friendly" (난독증 친화적) font is said to be available too. It may vary depending on your screen.[^appearance]
 
 ::: details When the name differs from the Help Center (click to expand)
 Settings menu names may vary depending on your screen.

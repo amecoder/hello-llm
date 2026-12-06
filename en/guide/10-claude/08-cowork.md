@@ -160,7 +160,7 @@ This is the free plan screen. **The red numbers match the numbered list below.**
 On this screen (free plan), "Manual" was the default.[^screen] The official help docs state that "Auto" is the default on Pro, Max, and Team plans, while "Manual" is the default on Enterprise plans.[^cowork] If your screen differs, go by what you see on your screen.
 
 - **Auto** checks each action to see if data is being leaked or if Claude is being tricked by hidden instructions. It automatically blocks anything it judges to be unsafe.[^cowork]
-- Depending on your plan and screen, you may see more options. For example, the help docs describe an option to skip all approvals without asking or checking. Only use that when you completely trust every action, connector, file, and app involved in the task.[^cowork]
+- Depending on your plan and screen, you may see more options. For example, there is said to be an option that skips all approvals without asking or checking. Only use that when you completely trust every action, connector, file, and app involved in the task.[^cowork]
 - In any mode, **Claude always asks before permanently deleting files.**[^safe]
 
 **When should you switch to "Manual"?** Ask yourself:[^safe][^cowork]
