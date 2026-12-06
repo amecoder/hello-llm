@@ -232,6 +232,16 @@
 
 <Quiz id="ch304-verify" />
 
+## 透過影片瞭解更多
+
+這是公司自己製作的介紹影片。畫面和功能名稱，可能和這一章的說明不同。
+
+> 下面的影片全部是**英文**。在 YouTube 影片的設定（齒輪）→字幕→**自動翻譯→中文（繁體）**，就能看到中文字幕。影片會直接在這個頁面裡播放。
+
+**[What is Nano Banana?](https://www.youtube.com/watch?v=TglEnUdBb3o)** · Google · 適合想透過例子看看用 Nano Banana 能做出什麼圖的人。影片裡有立體圖、設計圖和兒童繪本。它介紹的是圖像模型，不是 Gemini 應用程式的用法（2026年6月，1分21秒）
+
+<YouTube id="TglEnUdBb3o" title="What is Nano Banana?" />
+
 ## 親自試一試
 
 1. 上傳家裡的表格檔案（記帳本等），說「請按專案畫一個柱狀圖」。請用不含個人資訊的檔案。

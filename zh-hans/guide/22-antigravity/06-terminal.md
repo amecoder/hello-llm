@@ -7,7 +7,7 @@
 
 **终端**是用文字输入命令来操作电脑的窗口。**如果你是第一次接触终端，这一章可以跳过。** 想多了解终端，请看 [Claude Code 第10章](../20-claude-code/10-terminal.md)（选读）。
 
-本章的结果，是这本指南在 2026 年 11 月于 macOS 上实际运行 `agy` 1.4.12 得到的。现在的版本默认运行模式不同（见下面的「运行模式」），结果可能不一样。照着做时，请**直接在终端里**运行 `agy`。[^howrun]
+本章的结果，是这本指南在 2026 年 11 月于 macOS 上实际运行 `agy` 1.4.12、12 月 6 日于 Linux 上实际运行 `agy` 1.5.25 得到的。12 月用的电脑不能用 auto 模式，所以没有 auto 模式的结果（见下面的「陷阱」一节）。在你的电脑上结果可能不一样。照着做时，请**直接在终端里**运行 `agy`。[^howrun]
 
 ## 安装并开始
 
@@ -21,7 +21,7 @@ curl -fsSL https://antigravity.google/cli/install.sh | bash
 
 进入整理工具文件夹，输入 `agy`，就会打开对话界面。[^tui] 下面第一行的 `cd` 是进入那个文件夹的命令。如果已经在应用里登录过，就不用浏览器，直接登录。[^keyring]
 
-第一次运行时，会问你**是否信任这个文件夹**（Workspace trust，把文件夹登记为可信的步骤）。[^trust] 整理工具文件夹是你自己建的，回答信任就行。这样回答好，应该就能避开后面要讲的一个拒绝陷阱（这本指南的推测）。
+第一次运行时，会问你**是否信任这个文件夹**（Workspace trust，把文件夹登记为可信的步骤）。[^trust] 整理工具文件夹是你自己建的，回答信任就行。
 
 ```bash
 cd ~/hello-ai-practice/organizer
@@ -44,7 +44,7 @@ agy
 
 从 `agy` 1.5.7 起，只要我的账号和电脑支持，就会**以 `auto` 模式启动。**[^auto-default] auto 模式会自动打开把命令关在围栏里的沙盒。需要出围栏的命令，如果安全、可以撤回就不问，否则会询问。[^auto-row]
 
-auto 不能用时，会以 `default` 模式启动。这时写文件·命令·网络工具之前都会询问，沙盒是关闭的（[第4章](04-permissions-undo.md)）。
+auto 不能用时，会以 `default` 模式启动。这时写文件·命令·网络工具之前都会询问，沙盒是关闭的（[第4章](04-permissions-undo.md)）。这本指南 12 月用的 Linux 电脑也打不开沙盒，所以不能用 auto。[^noauto]
 
 <Quiz id="ch606-modes" />
 
@@ -63,34 +63,42 @@ auto 不能用时，会以 `default` 模式启动。这时写文件·命令·网
 
 <Quiz id="ch606-headless" />
 
-## 这本指南遇到的四个陷阱
+## 这本指南遇到的陷阱
 
-这些是 2026 年 11 月用 `agy` 1.4.12 在整理工具文件夹里多次运行 `agy -p` 时真实遇到的事。那时默认模式是 `default`。在现在版本默认的 auto 模式下，安全的命令会在围栏里照常运行，像第1条那样的拒绝可能会少一些（本指南没有重新实测）。
+这本指南分两次（11 月、12 月）实际运行过 `agy -p`。2026 年 11 月在 macOS 上用 `agy` 1.4.12，2026 年 12 月 6 日在 Linux 上用 `agy` 1.5.25。12 月建了一个和整理工具文件夹结构相同的临时文件夹，每个实验各运行一次。
 
-1. **结果是空的，却显示成功。** 代理想用 shell 命令（`ls`，在终端里输入的命令）查看文件夹列表，被拒绝了。于是它**什么也没做出来就结束了。** 退出码是 0。这种事发生了三次。
-   - 要做的事：请一定要确认结果文件是不是真的生成了。
-2. **在没有信任的文件夹里，连读写也被拒绝。** 在练习文件夹里，曾经连写入和读取文件都被拒绝。原因看起来是这个文件夹还没有被登记为“信任的文件夹”（这本指南的推测）。[^trusted]
-   - 要做的事：打开一次交互式 `agy`，回答信任这个文件夹。[^trusted]
-3. **解决：一个模式 + 一句话（以 1.4.12 为准）。** 在命令末尾加上 `--mode accept-edits`，并在请求末尾加上“不要用 shell 命令，只读写文件”，就全部成功了。
-   - 在现在的版本里，加上 `--mode accept-edits` 反而可能比默认的 auto 更容易拦住 shell 命令。因为 accept-edits 是运行命令前要询问的模式，在 `-p` 下 shell 命令会被拒绝。[^modes] 官方文档只建议，自动运行时用 `--mode` 把模式定下来。[^pin]
-   - 不要使用允许一切的 `--dangerously-skip-permissions` 选项。
-   - 这种以 `--` 开头的文字叫作**选项**。加在命令后面，用来改变运行方式。`--mode accept-edits` 的意思是用上面表格里的 `accept-edits` 模式运行。在下面命令的最末尾能看到它。
-4. **回答漏掉的文件。** 我请它以只读方式，把 notes 文件夹的文件列表做成表格给我。整理好的文件有 3 个（周会会议记录·临时会议会议记录·周回顾）。可是表格里**漏掉了临时会议会议记录**，反而放进了空文件 `.gitkeep`。
-   - 要做的事：请自己数一数确认的范围。
+先说一件要知道的事。12 月用的 Linux 电脑不能用 auto 模式，所以是以 `default` 模式运行的。不加 `--mode` 时，屏幕上没有任何提示。只有加上 `--mode auto` 时，stderr 才出现“auto 不能用，以 default 模式继续”的警告。[^noauto] 所以没能测到 auto 模式下会怎样。
+
+1. **结果是空的却显示成功——现在仍会出现。** 想看文件夹列表的 shell 命令（`ls`，在终端里输入的命令）被拒绝后，它什么也没回答，以退出码 0 结束。1.4.12 出现了三次，1.5.25 四次全都这样。加上 `--mode accept-edits` 也一样。1.5.25 在 stderr 里留下了“shell 命令需要许可，但无法询问，所以拒绝了”的提示。[^denied]
+   - 要做的事：结果是空的，就先读 stderr 的提示。也要确认结果文件是否真的生成了。
+2. **以前的解决办法不管用了——有变化。** 在 1.4.12 里，加上 `--mode accept-edits`，再加一句“不要用 shell 命令，只读取文件”，全部成功了。在 1.5.25 里，同样的命令没有出文件列表的表格。它给出“没有查看文件夹列表的工具”这个理由，并说只要允许 `ls` 或告诉它文件名，就会做出表格。不加 `--mode`、用同样的话运行时，也是同样的回答。两次的退出码都是 0。
+   - 要做的事：只在这次运行里允许需要的那一个命令（见下面的命令）。
+   - 不要用允许一切的 `--dangerously-skip-permissions` 选项。
+3. **在没有信任的文件夹里拒绝读写——这次没出现。** 在 1.4.12 里，练习文件夹里连读写文件都被拒绝过。在 1.5.25 里，即使在没有登记为信任的临时文件夹里，读取文件和写新文件也都成功了（测了一次）。
+   - 要做的事：即便如此，也不要在不清楚内容的文件夹里运行 `agy`。
+4. **回答漏掉的文件——这次没出现。** 在 1.4.12 里，notes 文件夹里整理好的 3 个文件中，临时会议的会议记录从表格里漏掉了，反而列进了空文件 `.gitkeep`。在 1.5.25 里，3 个都正确列出来了（测了一次）。
+   - 要做的事：对过一次不代表总是对的。确认范围要自己数。
+
+1.4.12 和 1.5.25 的差别是版本造成的，还是 macOS 和 Linux 的差别造成的，我们没能分清。
 
 ::: details 详细说明（点击展开）
-- 第2条：官方文档说工作文件夹内的文件自动允许。可还是被拒绝了，所以像上面那样，推测原因是没有登记为信任的文件夹。[^trusted]
-- 第3条：没有使用允许一切的 `--dangerously-skip-permissions`。官方文档也建议使用缩小范围的允许规则。[^skip]
+- 官方文档建议自动运行时用 `--mode` 把模式定下来。[^pin] 不过在 12 月的 Linux 电脑上，就算定了 `--mode auto`，也会带着警告以 default 模式运行。[^noauto]
+- 在 1.5.25 里加上 `--mode default`，会出现“不认识的值”的警告。`--mode` 能用的值是 `accept-edits`、`auto`、`plan`。
+- 我们没有用允许一切的 `--dangerously-skip-permissions`。官方文档也建议用缩小了范围的允许规则。[^skip]
 :::
 
-实际用的命令是这样的（`agy` 1.4.12）。
+照着做时请用这个命令。12 月在临时文件夹里用 `agy` 1.5.25 运行了同样的请求。
 
 ```bash
 cd ~/hello-ai-practice/organizer
-agy -p "列出 notes 文件夹的文件，并用一行告诉我每个文件是用哪个模板（templates 里的哪一个）写的。不要修改文件。回答要简短，只用表格。不要用 shell 命令，只读取文件。" --mode accept-edits
+agy -p "列出 notes 文件夹的文件，并用一行告诉我每个文件是用哪个模板（templates 里的哪一个）写的。不要修改文件。回答要简短，只用表格。" --settings '{"permissions":{"allow":["command(ls)"]}}'
 ```
 
-结果：[agy -p 输出](/practice/zh-hans/notes/results/antigravity/ch6-agy-p-output.txt)（我电脑里的路径换成了 `~`）
+- 像这样以 `--` 开头的字叫作**选项**。加在命令后面，改变运行方式。
+- `--settings '…'` 是只给这次运行加设置的选项。不会保存到设置文件里。[^settings]
+- 里面的 `"allow":["command(ls)"]` 意思是只允许以 `ls` 开头的命令，不用询问。[^perm] 在 default 模式下，其他 shell 命令仍然需要许可（这本指南没有另外测这种组合）。
+
+结果：[agy -p 输出（1.5.25，Linux）](/practice/zh-hans/notes/results/antigravity/ch6-agy-p-output-1.5.25.txt)（临时文件夹的路径换成了 `<临时文件夹>`）· [11 月的结果（1.4.12，macOS）](/practice/zh-hans/notes/results/antigravity/ch6-agy-p-output.txt)（用 `--mode accept-edits` 和“不要用 shell 命令”这句话运行，我电脑里的路径换成了 `~`）
 
 | | Claude Code | Codex | Antigravity |
 |---|---|---|---|
@@ -124,7 +132,7 @@ agy -p "列出 notes 文件夹的文件，并用一行告诉我每个文件是�
 
 1. 确认官方文档的安装命令和上面的命令一样之后再安装（已经有的话，运行 `agy --version`）。
 2. 在整理工具文件夹里打开一次交互式 `agy`，被问到是否信任文件夹时回答。
-3. 运行上面的只读 `agy -p`，把表里的文件数和 notes 文件夹对着数一数。
+3. 运行上面的 `agy -p`（只允许 `ls`），把表里的文件数和 notes 文件夹对着数一数。
 4. 如果结果是空的，读 stderr 里的拒绝提示，确认是什么被拦住了。
 
 **连续任务**：第7章会整理费用·数据·安全，并决定怎么搭配使用三个工具。
@@ -134,8 +142,8 @@ agy -p "列出 notes 文件夹的文件，并用一行告诉我每个文件是�
 - `agy` 是交互式，`agy -p` 是运行一次就结束。对话记录按文件夹分开。
 - 在 `-p` 下，需要许可的事会被悄悄拒绝，退出码是 0。要亲自确认结果文件。
 - 从 1.5.7 起，默认运行模式是 auto。围栏会自动打开，安全的命令不会询问。
-- 在 1.4.12 里，没有信任的文件夹连文件操作也被拦住了。先把文件夹登记为信任。
-- “不要用 shell 命令”这一句话，减少了因拒绝而停下来的情况。回答的范围要自己数。
+- auto 不能用时，会以 default 模式运行。在这本指南的 Linux 电脑（1.5.25）上，不加 `--mode` 就没有任何提示。
+- shell 命令被拦住时，用 `--settings` 只在这次运行里允许需要的那一个命令。回答的范围要自己数。
 
 ## 术语整理
 
@@ -150,7 +158,7 @@ agy -p "列出 notes 文件夹的文件，并用一行告诉我每个文件是�
 
 下一章：[第7章. 费用·数据·安全，以及选择三个工具](07-safety-choose.md)
 
-[^howrun]: 这一章是根据 2026 年 11 月 1 日确认的 Antigravity 官方文档，以及在 macOS 上运行 `agy` 1.4.12 的结果写的。2026 年 12 月 6 日又重新确认了官方文档，改正了有变化的地方。这本指南是在另一个实践用的 AI 工具里调用并运行了 `agy`。2026 年 11 月 1 日时，官方 FAQ 说个人套餐不支持这种用法；12 月 6 日再看时，从其他工具调用未经修改的 `agy` 已经改为允许（[第7章](07-safety-choose.md)）。
+[^howrun]: 这一章是根据 2026 年 11 月 1 日确认的 Antigravity 官方文档，以及在 macOS 上运行 `agy` 1.4.12 的结果写的。2026 年 12 月 6 日又重新确认了官方文档，改正了有变化的地方。这本指南是在另一个实践用的 AI 工具里调用并运行了 `agy`。2026 年 11 月 1 日时，官方 FAQ 说个人套餐不支持这种用法；12 月 6 日再看时，从其他工具调用未经修改的 `agy` 已经改为允许（[第7章](07-safety-choose.md)）。同一天，我们在 Linux 上用 `agy` 1.5.25 重新做了「陷阱」一节的实验。
 [^install]: Antigravity 官方文档，《Get started》。"curl -fsSL https://antigravity.google/cli/install.sh | bash" https://antigravity.google/docs/getting-started （确认日期 2026-11-01）
 [^tui]: Antigravity 官方文档，《Get started》。"| `agy` | Launches the interactive TUI in the current directory. |" https://antigravity.google/docs/getting-started （确认日期 2026-11-01）
 [^keyring]: Antigravity 官方文档，《Authenticate》。"If a valid token profile is found, the CLI authenticates your session silently without opening a browser." https://antigravity.google/docs/install （确认日期 2026-11-01）
@@ -169,4 +177,7 @@ agy -p "列出 notes 文件夹的文件，并用一行告诉我每个文件是�
 [^per-folder]: Antigravity 官方文档，《Managing conversations》。"When you launch `agy` from a specific directory, the agent only displays and resumes sessions associated with that specific local repository or subdirectory." https://antigravity.google/docs/cli/conversations （确认日期 2026-11-01）
 [^resume]: Antigravity 官方文档，《Managing conversations》。"Antigravity CLI supports both an interactive **Session Picker** TUI overlay and direct command-line flags (`agy -c` / `agy --continue`) to resume threads instantly based on your active workspace." https://antigravity.google/docs/cli/conversations （确认日期 2026-11-01）
 [^usage]: Antigravity 官方文档，《Model quotas (/usage)》。"Antigravity CLI provides the `/usage` command (alias `/quota`) to help you monitor your resource consumption." https://antigravity.google/docs/cli/commands/usage （确认日期 2026-11-01）
-[^trusted]: Antigravity 官方文档，《CLI commands》。"| **`trustedWorkspaces`** | string\[\] | `[]` | Folders you chose to trust when the CLI asked. The CLI adds entries for you. |" https://antigravity.google/docs/cli/reference （确认日期 2026-11-01）
+[^noauto]: 这是这本指南 2026 年 12 月 6 日在 Linux 上运行 `agy` 1.5.25 的结果。加上 `--mode auto` 后，stderr 出现了 `warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (…); continuing in the default mode.`。不加 `--mode` 时，屏幕上什么也没出现，只有 `agy` 的记录文件里留下了 `auto mode is unavailable because the terminal sandbox is unavailable, falling back to default`。
+[^denied]: 这是这本指南 2026 年 12 月 6 日在 Linux 上运行 `agy` 1.5.25 的结果。stdout 是空的，stderr 出现了 `jetski: no output produced — a tool required the "command" permission that headless mode cannot prompt for, so it was auto-denied. Add an allow-rule under permissions.allow in settings.json (e.g. command(<target>)).`。退出码是 0。
+[^settings]: `agy --help`（1.5.25）里 `--settings` 的说明。`Settings for this session only, never saved: a JSON object of settings.json keys, inline or as a file path`（确认日 2026-12-06）
+[^perm]: Antigravity 官方文档，《Permissions》。"Every sensitive operation the agent performs is represented as a **permission resource** formatted as `action(target)`." / "Matches command prefixes word-by-word literally by default on POSIX shells." https://antigravity.google/docs/permissions （确认日 2026-12-06）

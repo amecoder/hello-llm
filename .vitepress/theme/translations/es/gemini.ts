@@ -373,14 +373,14 @@ export const GEMINI: Record<string, QuestionText> = {
     explain: "Aunque desconectes la aplicación o borres sus datos, el historial de la «Actividad en las aplicaciones de Gemini» no se borra. Hay que borrarlo aparte. Con aplicaciones que contienen información confidencial, es más seguro no conectarlas desde el principio.",
   },
   "ch308-task": {
-    prompt: "Una persona con cuenta gratuita quiere encargar a «Tareas», bajo el cuadro de entrada, que ordene su bandeja de entrada. ¿Qué pasa?",
+    prompt: "Una persona con cuenta gratuita quiere que «Tareas» ordene su bandeja de entrada cada día. ¿Qué afirmación es correcta?",
     choices: [
-      "Las cuentas gratuitas también pueden usarlo, hasta 3 veces al día como máximo",
-      "Cualquiera puede usarlo con solo iniciar sesión",
       "Las tareas solo se pueden usar con una suscripción a Google AI Pro o Ultra",
-      "En la aplicación del teléfono se puede usar gratis",
+      "Con cuenta gratuita también se puede fijar una hora exacta y repetir varias veces al día",
+      "Con cuenta gratuita se puede usar, y la programación llega a una vez al día",
+      "Con cuenta gratuita solo se pueden crear y usar tareas en la aplicación del teléfono",
     ],
-    explain: "Las tareas necesitan tener 18 años o más, una cuenta personal, una suscripción a Google AI Pro o Ultra, «Conservar actividad» y «Inteligencia personal».",
+    explain: "Las tareas también funcionan con una cuenta gratuita. Para fijar una hora exacta o ejecutar una tarea varias veces al día, hace falta una suscripción a Google AI Pro o Ultra.",
   },
   "ch308-schedule": {
     prompt: "Quieres programar “avísame en cuanto salgan a la venta entradas para el concierto” como una programación (vigilancia). ¿Qué afirmación es correcta según la ayuda?",
@@ -390,7 +390,7 @@ export const GEMINI: Record<string, QuestionText> = {
       "Las programaciones de chat son ilimitadas, así que puedes crear varias",
       "Las programaciones solo se pueden crear desde Gmail",
     ],
-    explain: "Las programaciones de vigilancia no son adecuadas para información que cambia rápido o para algo muy urgente, y la hora de ejecución es aproximada. Puedes tener activas hasta 10 programaciones de chat y 50 de tareas.",
+    explain: "Las programaciones de vigilancia no son adecuadas para información que cambia rápido o para algo muy urgente, y la hora de ejecución es aproximada. Puedes tener activas hasta 10 programaciones de chat, y de tareas 10 con cuenta gratuita o Plus y 50 con Pro o Ultra.",
   },
   "ch308-permission": {
     prompt: "Durante una tarea, Gemini te pregunta “¿puedo acceder a este sitio web?”. Es la primera vez que le encargas algo y quieres ir con cuidado. ¿Qué respuesta es la más adecuada?",
