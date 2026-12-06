@@ -10,7 +10,7 @@
    "backgroundColor": "#a5d8ff",
    "fillStyle": "solid",
    "label": {
-    "text": "Programaciones (Scheduled)",
+    "text": "Programación que usa mi carpeta",
     "fontSize": 20
    }
   },
@@ -94,7 +94,7 @@
    "backgroundColor": "transparent",
    "fillStyle": "solid",
    "label": {
-    "text": "Solo con la computadora encendida\ny la aplicación abierta",
+    "text": "Solo con la computadora encendida\ny la aplicación en marcha",
     "fontSize": 17
    }
   },
@@ -178,7 +178,7 @@
    "backgroundColor": "transparent",
    "fillStyle": "solid",
    "label": {
-    "text": "No pide permiso\n(lo que queda fuera de la valla falla)",
+    "text": "Si la organización no lo impide,\nno pide permiso\n(lo que queda fuera de la valla falla)",
     "fontSize": 17
    }
   },

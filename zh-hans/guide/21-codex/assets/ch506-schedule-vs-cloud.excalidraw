@@ -10,7 +10,7 @@
    "backgroundColor": "#a5d8ff",
    "fillStyle": "solid",
    "label": {
-    "text": "预约（Scheduled）",
+    "text": "用我的文件夹的预约",
     "fontSize": 20
    }
   },
@@ -178,7 +178,7 @@
    "backgroundColor": "transparent",
    "fillStyle": "solid",
    "label": {
-    "text": "不征求许可\n（围栏之外的事会失败）",
+    "text": "如果组织没有禁止，就不征求许可\n（围栏之外的事会失败）",
     "fontSize": 17
    }
   },

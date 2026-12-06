@@ -5,7 +5,7 @@
    "id": "fence",
    "x": 0,
    "y": 0,
-   "width": 620,
+   "width": 660,
    "height": 340,
    "backgroundColor": "#e9ecef",
    "fillStyle": "solid",
@@ -15,7 +15,7 @@
    "type": "rectangle",
    "x": 0,
    "y": 8,
-   "width": 620,
+   "width": 660,
    "height": 44,
    "strokeColor": "transparent",
    "backgroundColor": "transparent",
@@ -29,9 +29,9 @@
    "type": "rectangle",
    "id": "codex",
    "x": 30,
-   "y": 150,
+   "y": 135,
    "width": 150,
-   "height": 70,
+   "height": 100,
    "backgroundColor": "#a5d8ff",
    "fillStyle": "solid",
    "label": {
@@ -42,10 +42,10 @@
   {
    "type": "rectangle",
    "id": "in",
-   "x": 340,
-   "y": 70,
-   "width": 250,
-   "height": 80,
+   "x": 330,
+   "y": 65,
+   "width": 290,
+   "height": 85,
    "backgroundColor": "#b2f2bb",
    "fillStyle": "solid",
    "label": {
@@ -56,33 +56,33 @@
   {
    "type": "rectangle",
    "id": "prot",
-   "x": 340,
+   "x": 330,
    "y": 220,
-   "width": 250,
+   "width": 290,
    "height": 90,
    "backgroundColor": "#ffec99",
    "fillStyle": "solid",
    "label": {
     "text": ".git · .agents · .codex\n읽기만 됨",
-    "fontSize": 17
+    "fontSize": 18
    }
   },
   {
    "type": "arrow",
    "x": 180,
-   "y": 175,
+   "y": 150,
    "points": [
     [
      0,
      0
     ],
     [
-     158,
-     -65
+     148,
+     -42
     ]
    ],
-   "width": 158,
-   "height": 65,
+   "width": 148,
+   "height": 42,
    "start": {
     "id": "codex"
    },
@@ -93,19 +93,19 @@
   {
    "type": "arrow",
    "x": 180,
-   "y": 195,
+   "y": 220,
    "points": [
     [
      0,
      0
     ],
     [
-     158,
-     70
+     148,
+     45
     ]
    ],
-   "width": 158,
-   "height": 70,
+   "width": 148,
+   "height": 45,
    "start": {
     "id": "codex"
    },
@@ -116,7 +116,7 @@
   {
    "type": "rectangle",
    "id": "out",
-   "x": 870,
+   "x": 920,
    "y": 70,
    "width": 220,
    "height": 80,
@@ -130,7 +130,7 @@
   {
    "type": "rectangle",
    "id": "net",
-   "x": 870,
+   "x": 920,
    "y": 220,
    "width": 220,
    "height": 90,
@@ -143,49 +143,71 @@
   },
   {
    "type": "arrow",
-   "x": 622,
-   "y": 110,
+   "x": 180,
+   "y": 178,
    "points": [
     [
      0,
      0
     ],
     [
-     246,
+     540,
      0
+    ],
+    [
+     540,
+     -68
+    ],
+    [
+     738,
+     -68
     ]
    ],
-   "width": 246,
-   "height": 0,
+   "width": 738,
+   "height": 68,
+   "start": {
+    "id": "codex"
+   },
    "end": {
     "id": "out"
    }
   },
   {
    "type": "arrow",
-   "x": 622,
-   "y": 265,
+   "x": 180,
+   "y": 194,
    "points": [
     [
      0,
      0
     ],
     [
-     246,
+     560,
      0
+    ],
+    [
+     560,
+     71
+    ],
+    [
+     738,
+     71
     ]
    ],
-   "width": 246,
-   "height": 0,
+   "width": 738,
+   "height": 71,
+   "start": {
+    "id": "codex"
+   },
    "end": {
     "id": "net"
    }
   },
   {
    "type": "rectangle",
-   "x": 630,
-   "y": 70,
-   "width": 230,
+   "x": 735,
+   "y": 68,
+   "width": 180,
    "height": 36,
    "strokeColor": "transparent",
    "backgroundColor": "transparent",
@@ -197,9 +219,9 @@
   },
   {
    "type": "rectangle",
-   "x": 630,
-   "y": 225,
-   "width": 230,
+   "x": 750,
+   "y": 226,
+   "width": 170,
    "height": 36,
    "strokeColor": "transparent",
    "backgroundColor": "transparent",

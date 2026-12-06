@@ -10,8 +10,8 @@
    "backgroundColor": "#a5d8ff",
    "fillStyle": "solid",
    "label": {
-    "text": "Scheduled",
-    "fontSize": 20
+    "text": "Scheduled task using your folder",
+    "fontSize": 19
    }
   },
   {
@@ -178,7 +178,7 @@
    "backgroundColor": "transparent",
    "fillStyle": "solid",
    "label": {
-    "text": "Does not ask for permission\n(work outside the fence fails)",
+    "text": "Does not ask for permission unless\nyour organization blocks it\n(work outside the boundary fails)",
     "fontSize": 17
    }
   },

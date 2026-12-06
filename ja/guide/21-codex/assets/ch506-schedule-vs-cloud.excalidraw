@@ -10,7 +10,7 @@
    "backgroundColor": "#a5d8ff",
    "fillStyle": "solid",
    "label": {
-    "text": "予約（Scheduled）",
+    "text": "自分のフォルダを使う予約",
     "fontSize": 20
    }
   },
@@ -178,7 +178,7 @@
    "backgroundColor": "transparent",
    "fillStyle": "solid",
    "label": {
-    "text": "許可を求めない\n（柵の外の作業は失敗）",
+    "text": "組織が禁止していなければ許可を求めない\n（柵の外の作業は失敗）",
     "fontSize": 17
    }
   },

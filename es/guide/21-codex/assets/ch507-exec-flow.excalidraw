@@ -11,7 +11,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "codex exec \"…\"\n> resultado.md",
-    "fontSize": 18
+    "fontSize": 15
    }
   },
   {
@@ -39,7 +39,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Pantalla\npasa el progreso",
-    "fontSize": 18
+    "fontSize": 15
    }
   },
   {

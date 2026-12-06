@@ -4,9 +4,9 @@
    "type": "rectangle",
    "id": "start",
    "x": 0,
-   "y": 45,
+   "y": 35,
    "width": 170,
-   "height": 70,
+   "height": 90,
    "backgroundColor": "#e9ecef",
    "fillStyle": "solid",
    "label": {
@@ -18,9 +18,9 @@
    "type": "rectangle",
    "id": "ctx",
    "x": 240,
-   "y": 45,
+   "y": 35,
    "width": 200,
-   "height": 70,
+   "height": 90,
    "backgroundColor": "#a5d8ff",
    "fillStyle": "solid",
    "label": {
@@ -46,9 +46,9 @@
    "type": "rectangle",
    "id": "compact",
    "x": 890,
-   "y": 45,
+   "y": 35,
    "width": 240,
-   "height": 70,
+   "height": 90,
    "backgroundColor": "#b2f2bb",
    "fillStyle": "solid",
    "label": {
@@ -172,15 +172,15 @@
   },
   {
    "type": "rectangle",
-   "x": 470,
+   "x": 440,
    "y": 370,
-   "width": 310,
+   "width": 370,
    "height": 60,
    "strokeColor": "transparent",
    "backgroundColor": "transparent",
    "label": {
     "text": "以前的對話可以\n用 /resume 回去",
-    "fontSize": 15,
+    "fontSize": 17,
     "strokeColor": "#495057"
    }
   }

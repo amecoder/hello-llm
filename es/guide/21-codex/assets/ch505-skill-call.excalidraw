@@ -33,41 +33,41 @@
    "id": "open",
    "x": 700,
    "y": 45,
-   "width": 250,
+   "width": 270,
    "height": 70,
    "backgroundColor": "#b2f2bb",
    "fillStyle": "solid",
    "label": {
     "text": "Abre SKILL.md\ndirectamente",
-    "fontSize": 18
+    "fontSize": 16
    }
   },
   {
    "type": "rectangle",
    "id": "result",
    "x": 700,
-   "y": 290,
-   "width": 250,
+   "y": 270,
+   "width": 270,
    "height": 70,
    "backgroundColor": "#b2f2bb",
    "fillStyle": "solid",
    "label": {
     "text": "Crea el\nresumen semanal",
-    "fontSize": 18
+    "fontSize": 16
    }
   },
   {
    "type": "rectangle",
    "id": "search",
-   "x": 300,
+   "x": 230,
    "y": 290,
-   "width": 240,
-   "height": 70,
+   "width": 400,
+   "height": 110,
    "backgroundColor": "#e9ecef",
    "fillStyle": "solid",
    "label": {
-    "text": "Busca en los archivos\npara encontrar SKILL.md",
-    "fontSize": 15
+    "text": "Llamado con el skill aún en .claude/skills\n(práctica de esta guía):\nencontró SKILL.md buscando archivos",
+    "fontSize": 16
    }
   },
   {
@@ -149,7 +149,7 @@
   },
   {
    "type": "arrow",
-   "x": 825,
+   "x": 835,
    "y": 115,
    "points": [
     [
@@ -158,11 +158,11 @@
     ],
     [
      0,
-     173
+     153
     ]
    ],
    "width": 0,
-   "height": 173,
+   "height": 153,
    "start": {
     "id": "open"
    },
@@ -171,39 +171,16 @@
    }
   },
   {
-   "type": "arrow",
-   "x": 540,
-   "y": 325,
-   "points": [
-    [
-     0,
-     0
-    ],
-    [
-     158,
-     0
-    ]
-   ],
-   "width": 158,
-   "height": 0,
-   "start": {
-    "id": "search"
-   },
-   "end": {
-    "id": "result"
-   }
-  },
-  {
    "type": "rectangle",
-   "x": 250,
-   "y": 372,
-   "width": 340,
+   "x": 190,
+   "y": 410,
+   "width": 480,
    "height": 60,
    "strokeColor": "transparent",
    "backgroundColor": "transparent",
    "label": {
-    "text": "Esta vez lo encontró, pero\nel sitio fijado es más seguro",
-    "fontSize": 15,
+    "text": "Lo encontró, pero\nel lugar establecido es más seguro",
+    "fontSize": 17,
     "strokeColor": "#495057"
    }
   }

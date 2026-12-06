@@ -11,7 +11,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "codex exec \"…\"\n> result.md",
-    "fontSize": 18
+    "fontSize": 17
    }
   },
   {
@@ -25,7 +25,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Codex runs once\n(read-only by default)",
-    "fontSize": 18
+    "fontSize": 17
    }
   },
   {
@@ -39,7 +39,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Screen\nprogress passes by",
-    "fontSize": 18
+    "fontSize": 17
    }
   },
   {

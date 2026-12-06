@@ -49,7 +49,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "/loop\n(session kept open)",
-    "fontSize": 18
+    "fontSize": 16
    }
   },
   {
@@ -147,7 +147,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Cloud scheduled task",
-    "fontSize": 18
+    "fontSize": 16
    }
   },
   {

@@ -10,7 +10,7 @@
    "backgroundColor": "#a5d8ff",
    "fillStyle": "solid",
    "label": {
-    "text": "예약(Scheduled)",
+    "text": "내 폴더를 쓰는 예약",
     "fontSize": 20
    }
   },
@@ -178,7 +178,7 @@
    "backgroundColor": "transparent",
    "fillStyle": "solid",
    "label": {
-    "text": "허락을 묻지 않음\n(울타리 밖 일은 실패)",
+    "text": "조직이 막지 않으면 허락을 묻지 않음\n(울타리 밖 일은 실패)",
     "fontSize": 17
    }
   },

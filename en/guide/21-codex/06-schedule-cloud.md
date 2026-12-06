@@ -58,7 +58,7 @@ There are conditions for using the cloud.
 - To set up that workspace, you choose and connect a **GitHub repository**.[^github]
 - Your computer's local files, running programs, and browser sign-ins do not transfer to the cloud.[^not-moved]
 
-![Scheduled compared with Cloud: scheduled tasks run on your computer only while it is on and the app is running, use a folder on your computer, and do not ask for permission (work outside the fence fails). Cloud tasks run in a workspace over the internet and keep going while your computer sleeps; they use a published environment from a GitHub repository, and local files, running programs, and browser sign-ins do not transfer](assets/ch506-schedule-vs-cloud.svg)
+![A scheduled task using your folder compared with Cloud: a scheduled task using your folder runs on your computer only while it is on and the app is running, uses a folder on your computer, and does not ask for permission unless your organization blocks it (work outside the boundary fails). Cloud tasks run in a workspace over the internet and keep going while your computer sleeps; they use a published environment from a GitHub repository, and local files, running programs, and browser sign-ins do not transfer](assets/ch506-schedule-vs-cloud.svg)
 
 <Quiz id="ch506-cloud" />
 

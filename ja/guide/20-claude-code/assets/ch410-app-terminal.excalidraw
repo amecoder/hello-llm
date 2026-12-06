@@ -138,7 +138,7 @@
    "strokeColor": "transparent",
    "backgroundColor": "transparent",
    "label": {
-    "text": "/desktop または\n「Claude Code CLI 세션 가져오기」",
+    "text": "/desktop または\n「Claude Code CLI 세션 가져오기」\n（Claude Code CLIセッションを取り込む）",
     "fontSize": 16,
     "strokeColor": "#1e1e1e"
    }

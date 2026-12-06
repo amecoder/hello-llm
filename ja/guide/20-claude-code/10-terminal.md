@@ -115,7 +115,7 @@ CLAUDE.mdとスキルは、公式ドキュメントが、ターミナルとア�
 - ターミナルでしていた会話をアプリへ渡すには、ターミナルで `/desktop` と入力します（macOS・Windows x64、サブスクリプションでのログイン）。[^to-desktop]
 - アプリの側から取り込むこともできます。アプリの最初の画面にある **「Claude Code CLI 세션 가져오기」**（Claude Code CLIセッションを取り込む。2章の最初の画面の案内カード）を押すと、ターミナルでしたセッションをアプリに取り込みます。ここでのCLIは「ターミナル用のClaude Code」という意味です。
 
-![デスクトップアプリとターミナル: 2つは同じフォルダ・設定・CLAUDE.mdを共通で使い、セッション一覧は別々に持つ。ターミナルの会話は /desktop で、またはアプリの「Claude Code CLI 세션 가져오기」でアプリに渡す](assets/ch410-app-terminal.svg)
+![デスクトップアプリとターミナル: 2つは同じフォルダ・設定・CLAUDE.mdを共通で使い、セッション一覧は別々に持つ。ターミナルの会話は /desktop で、またはアプリの「Claude Code CLI 세션 가져오기」（Claude Code CLIセッションを取り込む）でアプリに渡す](assets/ch410-app-terminal.svg)
 
 <Quiz id="ch410-switch" />
 

@@ -63,7 +63,7 @@ $weekly-review
 
 コピーを終えたあとは、ファイル検索なしで `.agents/skills/weekly-review/SKILL.md` を **すぐに** 開きました。そして、振り返りメモ3つをまとめて、週次の振り返りを作りました。
 
-![$weekly-review を呼ぶと、Codexはスキルが .agents/skills にあるかを見る。あればSKILL.mdをすぐに開いて週次の振り返りを作り、なければファイル検索でSKILL.mdを探す。今回は見つかったが、決まった場所に置くほうが確実](assets/ch505-skill-call.svg)
+![$weekly-review を呼ぶと、Codexはスキルが .agents/skills にあるかを見る。あればSKILL.mdをすぐに開いて週次の振り返りを作る。移す前の実習（.claude/skillsに置いたまま）では、スキル一覧から見つけられず、ファイル検索でSKILL.mdを見つけた。見つかりはしたが、決まった場所に置くほうが確実](assets/ch505-skill-call.svg)
 
 結果: [スキルで作った週次の振り返り](/practice/ja/notes/results/codex/ch5-weekly-review-with-skill.txt)
 

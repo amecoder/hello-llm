@@ -63,7 +63,7 @@ $weekly-review
 
 복사를 마친 뒤에는 파일 검색 없이 `.agents/skills/weekly-review/SKILL.md`를 **바로** 열었습니다. 그리고 회고 메모 3개를 모아 주간 회고를 만들었습니다.
 
-![$weekly-review 를 부르면 Codex는 스킬이 .agents/skills 에 있는지 본다. 있으면 SKILL.md를 바로 열어 주간 회고를 만들고, 없으면 파일 검색으로 SKILL.md를 뒤져 찾는다. 이번에는 찾았지만 정해진 자리에 두는 편이 확실하다](assets/ch505-skill-call.svg)
+![$weekly-review 를 부르면 Codex는 스킬이 .agents/skills 에 있는지 본다. 있으면 SKILL.md를 바로 열어 주간 회고를 만든다. 옮기기 전 실습(.claude/skills에 둔 채)에서는 스킬 목록에서 찾지 못하고 파일 검색으로 SKILL.md를 찾아냈다. 찾기는 했지만 정해진 자리에 두는 편이 확실하다](assets/ch505-skill-call.svg)
 
 결과: [스킬로 만든 주간 회고](/practice/notes/results/codex/5장-주간회고-스킬로.txt)
 

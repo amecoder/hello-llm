@@ -63,7 +63,7 @@ $weekly-review
 
 複製完成之後，它**直接**打開了 `.agents/skills/weekly-review/SKILL.md`，沒有用檔案搜尋。然後彙總 3 份回顧備忘，做出了每週回顧。
 
-![呼叫 $weekly-review 時，Codex 先看技能在不在 .agents/skills 裡。在的話就直接開啟 SKILL.md，做出每週回顧；不在的話就用檔案搜尋去找 SKILL.md。這次找到了，但放在規定的位置更可靠](assets/ch505-skill-call.svg)
+![呼叫 $weekly-review 時，Codex 先看技能在不在 .agents/skills 裡。在的話就直接開啟 SKILL.md，做出每週回顧。複製之前的實踐（還放在 .claude/skills 時）裡，它沒能在技能列表裡找到，而是用檔案搜尋找到了 SKILL.md。雖然找到了，但放在規定的位置更保險](assets/ch505-skill-call.svg)
 
 結果：[用技能做的每週回顧](/practice/zh-hant/notes/results/codex/ch5-weekly-review-with-skill.txt)
 

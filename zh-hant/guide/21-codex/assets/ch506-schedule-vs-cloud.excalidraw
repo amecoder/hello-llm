@@ -10,7 +10,7 @@
    "backgroundColor": "#a5d8ff",
    "fillStyle": "solid",
    "label": {
-    "text": "預約（Scheduled）",
+    "text": "用我的資料夾的預約",
     "fontSize": 20
    }
   },
@@ -178,7 +178,7 @@
    "backgroundColor": "transparent",
    "fillStyle": "solid",
    "label": {
-    "text": "不徵求許可\n（圍欄之外的事會失敗）",
+    "text": "如果組織沒有禁止，就不徵求許可\n（圍欄之外的事會失敗）",
     "fontSize": 17
    }
   },

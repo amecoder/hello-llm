@@ -62,12 +62,12 @@ codex exec "列出 notes 資料夾裡的檔案，並用一行告訴我每個檔�
 
 `codex exec` 把進度和最終回答**走不同的路**輸出。[^stdout]
 
-![輸入 codex exec "…" 後面加上 > result.md，Codex 就執行一次（預設只讀）然後結束。進度走 stderr 在螢幕上滾過，最終回答走 stdout，只裝進 result.md](assets/ch507-exec-flow.svg)
-
 - 進度：走螢幕旁路（stderr，標準錯誤）。
 - 最終回答：只走正式輸出（stdout，標準輸出）。
 
 想把結果存成檔案時，這個區別就有用了。比如，試著輸入 `codex exec "…" > result.md`。`>` 是「把正式輸出裝進這個檔案，而不是顯示在螢幕上」的符號。這樣，螢幕上只會滾過進度，`result.md` 裡只會裝進最終回答。如果已經有同名檔案，`>` 會清掉它的內容重新寫。所以請選一個第一次用的新名字。
+
+![輸入 codex exec "…" 後面加上 > result.md，Codex 就執行一次（預設只讀）然後結束。進度走 stderr 在螢幕上滾過，最終回答走 stdout，只裝進 result.md](assets/ch507-exec-flow.svg)
 
 **`codex exec` 預設是唯讀的。** 想讓它修改檔案，就加上 `--sandbox workspace-write`。[^readonly] 本指南第2、3、5章的練習，也是加了這個選項執行的。
 

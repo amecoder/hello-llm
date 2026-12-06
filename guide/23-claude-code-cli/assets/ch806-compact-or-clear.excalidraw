@@ -4,28 +4,28 @@
    "type": "rectangle",
    "id": "start",
    "x": 0,
-   "y": 45,
+   "y": 35,
    "width": 170,
-   "height": 70,
+   "height": 90,
    "backgroundColor": "#e9ecef",
    "fillStyle": "solid",
    "label": {
     "text": "답이\n흐려졌다",
-    "fontSize": 18
+    "fontSize": 17
    }
   },
   {
    "type": "rectangle",
    "id": "ctx",
    "x": 240,
-   "y": 45,
+   "y": 35,
    "width": 200,
-   "height": 70,
+   "height": 90,
    "backgroundColor": "#a5d8ff",
    "fillStyle": "solid",
    "label": {
     "text": "/context\n얼마나 찼는지 보기",
-    "fontSize": 18
+    "fontSize": 17
    }
   },
   {
@@ -46,9 +46,9 @@
    "type": "rectangle",
    "id": "compact",
    "x": 890,
-   "y": 45,
+   "y": 35,
    "width": 240,
-   "height": 70,
+   "height": 90,
    "backgroundColor": "#b2f2bb",
    "fillStyle": "solid",
    "label": {
@@ -67,7 +67,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "/clear\n비우고 새로 시작",
-    "fontSize": 18
+    "fontSize": 17
    }
   },
   {
@@ -172,15 +172,15 @@
   },
   {
    "type": "rectangle",
-   "x": 470,
+   "x": 440,
    "y": 370,
-   "width": 310,
+   "width": 370,
    "height": 60,
    "strokeColor": "transparent",
    "backgroundColor": "transparent",
    "label": {
     "text": "이전 대화는 /resume 으로\n돌아갈 수 있음",
-    "fontSize": 15,
+    "fontSize": 17,
     "strokeColor": "#495057"
    }
   }
