@@ -31,7 +31,7 @@ Antigravity에는 예약이 **두 종류** 있습니다.
 
 출처: Antigravity 공식 문서(일부만 옮김)[^compare]
 
-앱 2.38.0(2026년 12월 3일)부터는 Automations를 만들거나 고칠 때 **Runs in**에서 「Same conversation each run」(매번 같은 대화)도 고를 수 있습니다.[^runs-in] 그래서 표의 「새 대화로 시작」은 고를 수 있는 방식 중 하나가 되었습니다.
+앱 2.38.0(2026년 12월 3일)부터는 내 컴퓨터에서 도는 Automations를 만들거나 고칠 때 **Runs in**에서 「Same conversation each run」(매번 같은 대화)도 고를 수 있습니다.[^runs-in] 그래서 표의 「새 대화로 시작」은 고를 수 있는 방식 중 하나가 되었습니다.
 
 `/schedule`은 한 번 울리는 타이머나 반복 일정을 만들고, 기다리는 동안 대화를 막지 않습니다.[^schedule] 하지만 그 대화에 속하므로, **매주 금요일 주간 회고**처럼 계속 돌릴 일은 **Automations**를 씁니다.[^scoped]
 

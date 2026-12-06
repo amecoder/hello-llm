@@ -31,7 +31,7 @@ Antigravity has **two kinds** of schedules.
 
 Source: Antigravity official docs (excerpted)[^compare]
 
-Starting with app version 2.38.0 (December 3, 2026), you have one more choice. When you create or edit an Automation, you can pick "Same conversation each run" under **Runs in**.[^runs-in] So "Starts a fresh chat" in the table is now one of the options you can pick.
+Starting with app version 2.38.0 (December 3, 2026), you have one more choice. When you create or edit an Automation that runs on your computer, you can pick "Same conversation each run" under **Runs in**.[^runs-in] So "Starts a fresh chat" in the table is now one of the options you can pick.
 
 `/schedule` sets a one-time timer or a repeating schedule, and it does not block your chat while waiting.[^schedule] However, because it belongs to that chat, use **Automations** for ongoing tasks like a **weekly review every Friday**.[^scoped]
 

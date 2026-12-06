@@ -29,7 +29,7 @@ En Antigravity hay **dos tipos** de programación.
 
 Fuente: documentación oficial de Antigravity (solo una parte)[^compare]
 
-Desde la versión 2.38.0 de la aplicación (3 de diciembre de 2026), al crear o editar una Automation también puedes elegir «Same conversation each run» (la misma conversación cada vez) en **Runs in**.[^runs-in] Así, el «empieza una conversación nueva» de la tabla ha pasado a ser una de las opciones.
+Desde la versión 2.38.0 de la aplicación (3 de diciembre de 2026), al crear o editar una Automation que se ejecuta en tu computadora también puedes elegir «Same conversation each run» (la misma conversación cada vez) en **Runs in**.[^runs-in] Así, el «empieza una conversación nueva» de la tabla ha pasado a ser una de las opciones.
 
 `/schedule` crea un temporizador que suena una vez o un calendario repetido, y no bloquea la conversación mientras espera.[^schedule] Pero como pertenece a esa conversación, para una tarea que debe seguir funcionando, como **el balance semanal de todos los viernes**, se usan las **Automations**.[^scoped]
 

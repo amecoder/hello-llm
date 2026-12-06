@@ -31,7 +31,7 @@ Antigravity 里的定时有**两种。**
 
 出处：Antigravity 官方文档（仅摘录一部分）[^compare]
 
-从应用 2.38.0（2026年12月3日）起，创建或修改 Automations 时，也可以在 **Runs in** 里选「Same conversation each run」（每次都用同一场对话）。[^runs-in] 所以表里的「以新对话开始」成了可选的方式之一。
+从应用 2.38.0（2026年12月3日）起，创建或修改在自己电脑上运行的 Automations 时，也可以在 **Runs in** 里选「Same conversation each run」（每次都用同一场对话）。[^runs-in] 所以表里的「以新对话开始」成了可选的方式之一。
 
 `/schedule` 可以建立只响一次的定时器或重复的日程，并且在等待期间不会堵住对话。[^schedule] 但它属于那场对话，所以像**每周五的每周回顾**这样要持续运行的事，要用 **Automations**。[^scoped]
 

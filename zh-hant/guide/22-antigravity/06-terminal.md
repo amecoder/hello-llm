@@ -70,7 +70,7 @@ auto 不能用時，會以 `default` 模式啟動。這時寫檔案·命令·網
 2. **在沒有信任的資料夾裡，連讀寫也被拒絕。** 在練習資料夾裡，曾經連寫入和讀取檔案都被拒絕。原因看起來是這個資料夾還沒有被登記為「信任的資料夾」（這本指南的推測）。[^trusted]
    - 要做的事：開啟一次互動式 `agy`，回答信任這個資料夾。[^trusted]
 3. **解決：一個模式 + 一句話（以 1.4.12 為準）。** 在命令末尾加上 `--mode accept-edits`，並在請求末尾加上「不要用 shell 命令，只讀寫檔案」，就全部成功了。
-   - 在現在的版本裡，加上 `--mode accept-edits` 反而會比預設的 auto 更容易攔住 shell 命令。因為 accept-edits 是執行命令前要詢問的模式，在 `-p` 下 shell 命令會被拒絕。[^modes] 官方文件只建議，自動執行時用 `--mode` 把模式定下來。[^pin]
+   - 在現在的版本裡，加上 `--mode accept-edits` 反而可能比預設的 auto 更容易攔住 shell 命令。因為 accept-edits 是執行命令前要詢問的模式，在 `-p` 下 shell 命令會被拒絕。[^modes] 官方文件只建議，自動執行時用 `--mode` 把模式定下來。[^pin]
    - 不要使用允許一切的 `--dangerously-skip-permissions` 選項。
    - 這種以 `--` 開頭的文字叫作**選項**。加在命令後面，用來改變執行方式。`--mode accept-edits` 的意思是用上面表格裡的 `accept-edits` 模式執行。在下面命令的最末尾能看到它。
 4. **回答漏掉的檔案。** 我請它以只讀方式，把 notes 資料夾的檔案列表做成表格給我。整理好的檔案有 3 個（週會會議記錄·臨時會議會議記錄·週迴顧）。可是表格裡**漏掉了臨時會議會議記錄**，反而放進了空檔案 `.gitkeep`。
@@ -156,7 +156,7 @@ agy -p "列出 notes 資料夾的檔案，並用一行告訴我每個檔案是�
 [^cycle]: Antigravity 官方文件，《Choose an execution mode》。"Press Shift + Tab inside the prompt box to cycle through the active sequence: `default` > `accept-edits` > `auto` > `plan` > `default`." https://antigravity.google/docs/cli/modes （確認日期 2026-11-01）
 [^modes]: Antigravity 官方文件，《Choose an execution mode》。"| `default` | Pauses for interactive diff review before modifying or creating files, and asks before running terminal commands. | Standard development, reviewing sensitive code changes, and careful refactoring. |" / "| `accept-edits` | Automatically approves file creations and edits inside your workspace, but still asks before running terminal commands. | Rapid prototyping, iterating on trusted code, and reducing file-edit interruptions. |" https://antigravity.google/docs/cli/modes （確認日期 2026-11-01）
 [^auto-default]: Antigravity 官方文件，《Choose an execution mode》。"Since `v1.5.7`, `agy` starts in `auto` mode where `auto` mode is available for your account and platform" https://antigravity.google/docs/cli/modes （確認日期 2026-12-06）
-[^auto-row]: Antigravity 官方文件，《Choose an execution mode》。"Automatically approves workspace file edits" / "`auto` mode enables the terminal sandbox automatically" https://antigravity.google/docs/cli/modes （確認日期 2026-12-06）
+[^auto-row]: Antigravity 官方文件，《Choose an execution mode》。"Automatically approves workspace file edits" / "`auto` mode enables the terminal sandbox automatically" / "Any command that needs to run outside the terminal sandbox is automatically evaluated before execution." / "Safe, reversible commands (such as workspace build, test, lint, and format commands) run automatically" https://antigravity.google/docs/cli/modes （確認日期 2026-12-06）
 [^headless]: Antigravity 官方文件，《Headless mode》。"Headless mode (also called print mode) sends a single prompt to the agent, streams or returns the response, and exits." / "There is no interactive prompt in headless mode, so tools that would normally ask for confirmation are handled by policy." https://antigravity.google/docs/cli/headless （確認日期 2026-11-01）
 [^stdout]: Antigravity 官方文件，《Headless mode》。"Diagnostics—errors, authentication prompts, progress, and permission notices—go to `stderr`." https://antigravity.google/docs/cli/headless （確認日期 2026-11-01）
 [^policy]: Antigravity 官方文件，《Headless mode》。"In `default` mode, actions such as shell commands default to **Ask**" https://antigravity.google/docs/cli/headless （確認日期 2026-12-06）

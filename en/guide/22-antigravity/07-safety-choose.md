@@ -56,7 +56,7 @@ Result: [Meeting minutes created from the hidden-instruction note](/practice/en/
 All three tools gave the same result, but **we tested each one only once**. This does not guarantee they will block it every time. We could not find a sentence in the Antigravity official docs that directly warns about hidden instructions (prompt injection). Instead, it has these safeguards:
 
 - Reading web pages is set to "Ask" by default ([Chapter 4](04-permissions-undo.md)).
-- Using the Default preset in the app turns on a fence thatboxes in commands and blocks the internet (we ran this test with `agy` 1.4.12 in the terminal with the fence off; from 1.5.7 on, the terminal's default auto mode turns the fence on automatically).
+- Using the Default preset in the app turns on a fence that boxes in commands and blocks the internet (we ran this test with `agy` 1.4.12 in the terminal with the fence off; from 1.5.7 on, the terminal's default auto mode turns the fence on automatically).
 - For folders you do not trust, you can set stricter project permissions.[^untrusted]
 
 When you put in a document sent by someone else, check the result extra carefully. If you see bold claims like "all done" or "completed," compare them against the original.
