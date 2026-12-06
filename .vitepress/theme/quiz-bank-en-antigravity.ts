@@ -31,14 +31,14 @@ export const ANTIGRAVITY_QUESTION_TEXT_EN: Record<string, { prompt: string; choi
     explain: "Every plan includes every feature. On a free account, your usage limit refills weekly.",
   },
   "ch601-models": {
-    prompt: "Which model does this guide recommend for hands-on practice on a free account after November 2, 2026?",
+    prompt: "Which model does this guide recommend for hands-on practice on a free account (as checked in December 2026)?",
     choices: [
-      "Gemini 3.8 Flash",
+      "Gemini 4 Hydrogen",
       "Gemini 4 Argon",
-      "Claude Opus 4.6",
+      "Gemini 3.8 Flash",
       "Claude Sonnet 5.5",
     ],
-    explain: "The Claude 4.6 family leaves the free tier on November 2, and Gemini 4 Argon and Claude Sonnet 5.5 require Pro or higher.",
+    explain: "Gemini 4 Hydrogen is the default model on a free account. Gemini 4 Argon and Gemini 3.8 Flash are only on the Enterprise plan, and Claude Sonnet 5.5 requires Pro or higher.",
   },
   "ch601-compare": {
     prompt: "When opening the organizer folder made in the Codex step with Antigravity, what do you need to move?",
@@ -74,7 +74,7 @@ export const ANTIGRAVITY_QUESTION_TEXT_EN: Record<string, { prompt: string; choi
     prompt: "What approach does this guide recommend when giving the agent a new kind of task?",
     choices: [
       "Get a plan first in Planning mode, read it over, and then click Proceed",
-      "Switch to Always proceed so it runs all the way through without stopping for a plan",
+      "Skip the plan and only check the summary report after the agent finishes the work",
       "Use Fast mode so it runs right away without a plan",
       "Change permissions to Turbo to allow every command",
     ],
@@ -151,14 +151,14 @@ export const ANTIGRAVITY_QUESTION_TEXT_EN: Record<string, { prompt: string; choi
     explain: "Turbo runs every command without a fence or confirmation and can read and write across your whole computer. You do not need it for organizing notes.",
   },
   "ch604-sandbox": {
-    prompt: "How is the command fence (sandbox) set by default in the app's Default preset versus the terminal (agy)?",
+    prompt: "How is the command fence (sandbox) set in the app's Default preset versus its Request Review preset?",
     choices: [
-      "Off by default in both",
-      "On by default in both the app and the terminal, with internet blocked in both",
-      "On in the app's Default preset, and off by default in the terminal",
-      "Off in the app's Default preset, and on in the terminal",
+      "Off in both",
+      "On in both, and commands are blocked from reaching the internet",
+      "On in Default, and off in Request Review",
+      "Off in Default, and on in Request Review",
     ],
-    explain: "In the app's Default and Auto presets, the fence is on and internet is blocked (it is off in Request Review and Turbo). In the terminal (agy), it is off by default.",
+    explain: "In the app's Default and Auto presets, the fence is on and internet is blocked. In Request Review and Turbo, it is off. In the terminal (agy), from 1.5.7 on, the fence turns on automatically in the default auto mode.",
   },
   "ch604-undo": {
     prompt: "Why should you be careful when clicking Discard unstaged changes in the Review pane?",
@@ -186,7 +186,7 @@ export const ANTIGRAVITY_QUESTION_TEXT_EN: Record<string, { prompt: string; choi
       "/schedule — a timer that only runs inside the chat where you made it",
       "Automations — a schedule that stays active even after restarting the app",
       "/goal — a goal mode that works nonstop until finished and restarts itself every week",
-      "/browser — a subagent that controls Chrome",
+      "/browser — a subagent that controls a browser",
     ],
     explain: "/schedule belongs to the chat where it was created. For recurring tasks that outlive a chat, use Automations in the app sidebar.",
   },
@@ -248,7 +248,7 @@ export const ANTIGRAVITY_QUESTION_TEXT_EN: Record<string, { prompt: string; choi
       "Immediately add --dangerously-skip-permissions",
       "Just wait around for the output file to show up on disk since the run succeeded",
     ],
-    explain: "When a shell command was denied, it sometimes exited with 0 without creating anything. Read the denial notice, then narrow the scope with the mode or your prompt.",
+    explain: "In agy 1.4.12, when a shell command was denied, it sometimes exited with 0 without creating anything. Read the denial notice, then narrow the scope with the mode or your prompt.",
   },
   "ch606-resume": {
     prompt: "How do you jump straight back into the last chat from this folder in agy?",

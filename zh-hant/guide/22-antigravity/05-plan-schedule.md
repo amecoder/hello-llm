@@ -3,7 +3,7 @@
 <Badge type="info" text="選讀" /> 需要的時候再讀。跳過也能跟上後面的章節。
 
 > **一句話總結**：`/plan` 是修改之前先做計劃，`/schedule` 是**只在這場對話裡**執行的定時器，要跨對話持續執行的定時是 **Automations**。
-> `/browser` 會操作 Chrome 來做網頁上的事，`/goal` 在完成之前不會停下來。這兩個都可能消耗很多用量。
+> `/browser` 會操作瀏覽器來做網頁上的事，`/goal` 在完成之前不會停下來。這兩個都可能消耗很多用量。
 
 本指南還沒有在應用介面上實際練習過。和你的介面不同時，以你的介面為準。[^tested]
 
@@ -31,9 +31,11 @@ Antigravity 裡的定時有**兩種。**
 
 出處：Antigravity 官方文件（僅摘錄一部分）[^compare]
 
+從應用 2.38.0（2026年12月3日）起，建立或修改在自己電腦上執行的 Automations 時，也可以在 **Runs in** 裡選「Same conversation each run」（每次都用同一場對話）。[^runs-in] 所以表裡的「以新對話開始」成了可選的方式之一。
+
 `/schedule` 可以建立只響一次的定時器或重複的日程，並且在等待期間不會堵住對話。[^schedule] 但它屬於那場對話，所以像**每週五的每週回顧**這樣要持續執行的事，要用 **Automations**。[^scoped]
 
-Automations 會在我不在的時候，也按設好的日程向代理傳送訊息。[^automations] 在應用側邊欄的 **Automations** 裡開啟。
+Automations 會在我不在的時候，也按設好的日程向代理傳送訊息。[^automations] 在應用左側邊欄的 **Automations** 裡開啟。[^sidebar]
 
 建立的方法和測試的方法是分開的。[^run-now]
 
@@ -59,7 +61,14 @@ Automations 會在我不在的時候，也按設好的日程向代理傳送訊�
 
 ## 瀏覽器與目標 — `/browser`·`/goal`
 
-`/browser` 會把網頁上的事交給**瀏覽器專職子代理**。子代理（Subagent）是主代理分出工作交給它做的輔助代理。這個子代理會操作 Google Chrome 來開啟頁面、點選、截圖。[^browser] 瀏覽器會話都會被**錄成影片**，留在成果裡。[^recorded] 在頁面裡執行指令碼的操作，預設會詢問許可。[^js]
+`/browser` 會把網頁上的事交給**瀏覽器專職子代理**。子代理（Subagent）是主代理分出工作交給它做的輔助代理。這個子代理會操作瀏覽器來開啟頁面、點選、截圖。[^browser]
+
+用的是哪個瀏覽器，因使用的地方而不同。[^engine]
+
+- 個人帳號的應用（2.30.0 以後）：應用旁邊面板裡的**內建瀏覽器**
+- 終端（`agy`）·IDE·公司帳號的應用：在我電腦上開著的 **Google Chrome**
+
+操作頁面時，也有把會話錄下來儲存的功能（可選）。[^recorded] 使用 Chrome 時，在頁面裡執行指令碼的操作，預設會詢問許可。[^js]
 
 `/goal` 會讓它在達成目標之前，中途不停地工作。[^goal] 它沒有重複次數的上限，會一直執行，直到它判斷做完了，或者我讓它停下。[^no-cap] 相應地可能消耗很多用量，所以請把**「做完了」的標準寫清楚。** 例如：
 
@@ -95,7 +104,7 @@ Automations 會在我不在的時候，也按設好的日程向代理傳送訊�
 - `/plan` 先做計劃，`/grill-me` 一次問一個問題，把需求引出來。
 - `/schedule` 只在那場對話裡；要持續執行的事用 Automations。
 - Automations 在應用關著時還會不會執行，文件裡沒有寫。把應用開著、讓電腦保持喚醒更穩妥。
-- `/browser` 會操作 Chrome 並錄影。`/goal` 不會停，所以要給它完成標準。
+- `/browser` 會操作瀏覽器（個人帳號的應用用內建瀏覽器）。`/goal` 不會停，所以要給它完成標準。
 - 遠端操控用同一個帳號，事情在我的電腦上做。
 
 ## 術語整理
@@ -110,11 +119,13 @@ Automations 會在我不在的時候，也按設好的日程向代理傳送訊�
 
 下一章：[第6章. 在終端裡使用](06-terminal.md)
 
-[^tested]: 這一章依據 2026年11月1日確認的 Antigravity 官方文件編寫。本指南還沒有在應用介面上實際練習過。也沒有真正儲存定時。因為會暴露實際的工作內容，而且會消耗用量（和 [Claude Code 第8章](../20-claude-code/08-parallel-cloud-schedule.md)是同樣的原因）。
+[^tested]: 這一章依據 2026年11月1日確認的 Antigravity 官方文件編寫，並在 2026年12月6日重新確認，改正了有變化的地方。本指南還沒有在應用介面上實際練習過。也沒有真正儲存定時。因為會暴露實際的工作內容，而且會消耗用量（和 [Claude Code 第8章](../20-claude-code/08-parallel-cloud-schedule.md)是同樣的原因）。
 [^plan]: Antigravity 官方文件，《Plan (/plan)》。"While standard prompts immediately begin modifying files, `/plan` introduces an intentional planning phase that explores the workspace, identifies dependencies, and surfaces architectural decisions for your review." https://antigravity.google/docs/plan （確認日期 2026-11-01）
 [^proceed]: Antigravity 官方文件，《Plan (/plan)》。"**Proceed**: Click **Proceed** to transition the agent into execution mode." https://antigravity.google/docs/plan （確認日期 2026-11-01）
 [^grill]: Antigravity 官方文件，《Slash commands overview》。"The agent asks one question at a time and recommends an answer for each." https://antigravity.google/docs/slash-commands （確認日期 2026-11-01）
-[^compare]: Antigravity 官方文件，《Schedule command (/schedule)》。"| **Lifetime** | Current conversation | Persists across sessions and restarts |" / "| **Context** | Wakes the existing agent with its full conversation history | Starts a fresh agent conversation on each run |" https://antigravity.google/docs/commands/schedule （確認日期 2026-11-01）
+[^compare]: Antigravity 官方文件，《Automation command (/automation)》。"| **Lifetime** | Persists across sessions and restarts until you turn it off | Current conversation |" / "| **Context** | Starts a fresh agent conversation on each run | Wakes the existing agent with its full conversation history |" https://antigravity.google/docs/commands/automation （確認日期 2026-12-06）
+[^runs-in]: Antigravity 官方文件，《Changelog》2.38.0。"Enabled scheduled automations on your computer to continue in the same conversation across runs" / "Choose Same conversation each run or New conversation each run in the Runs in dropdown" https://antigravity.google/docs/changelog （確認日期 2026-12-06）
+[^sidebar]: Antigravity 官方文件，《Antigravity features》。"Open them from **Automations** in the left sidebar:" https://antigravity.google/docs/features （確認日期 2026-12-06）
 [^schedule]: Antigravity 官方文件，《Schedule command (/schedule)》。"Set a one-time timer or a recurring cron schedule that wakes the agent with an instruction, without blocking the conversation while it waits." https://antigravity.google/docs/commands/schedule （確認日期 2026-11-01）
 [^scoped]: Antigravity 官方文件，《Schedule command (/schedule)》。"**Conversation-scoped**: timers and schedules belong to the conversation that created them. For standing jobs that outlive a session, use a persistent [sidecar or Automation](https://antigravity.google/docs/sidecars) instead." https://antigravity.google/docs/commands/schedule （確認日期 2026-11-01）
 [^automations]: Antigravity 官方文件，《Antigravity features》。"Automations (previously called scheduled tasks) let you plan ahead with your projects by sending messages to your agents on a schedule, even while you’re away." https://antigravity.google/docs/features （確認日期 2026-11-01）
@@ -122,9 +133,10 @@ Automations 會在我不在的時候，也按設好的日程向代理傳送訊�
 [^jitter]: Antigravity 官方文件，《Antigravity features》。"Antigravity spreads them out by up to 10% of the interval, and by no more than 15 minutes." https://antigravity.google/docs/features （確認日期 2026-11-01）
 [^run-now]: Antigravity 官方文件，《Antigravity features》。"**Run on demand**: Run an automation right away with **Run Now** from its menu, or select **Create with Prompt** to have the agent walk you through setting up a new one." https://antigravity.google/docs/features （確認日期 2026-11-01）
 [^sleep]: Antigravity 官方文件，《FAQ》。"If an agent is running, Antigravity prevents your computer from sleeping." https://antigravity.google/docs/faq （確認日期 2026-11-01）
-[^browser]: Antigravity 官方文件，《Browser command (/browser)》。"Hand a web task to the **`browser` subagent**, which drives Google Chrome to navigate pages, interact with your running app, inspect the console and network, and capture screenshots and recordings." https://antigravity.google/docs/commands/browser （確認日期 2026-11-01）
-[^recorded]: Antigravity 官方文件，《Browser command (/browser)》。"**Recorded sessions**: every browser session is recorded and saved to the conversation’s artifacts as a WebM video." https://antigravity.google/docs/commands/browser （確認日期 2026-11-01）
-[^js]: Antigravity 官方文件，《Browser command (/browser)》。"Running JavaScript in the page (`evaluate_script`) prompts for your approval by default." https://antigravity.google/docs/commands/browser （確認日期 2026-11-01）
+[^browser]: Antigravity 官方文件，《Browser command (/browser)》。"Hand a web task directly to the browser subagent to open pages, interact with your running app," https://antigravity.google/docs/commands/browser （確認日期 2026-12-06）
+[^engine]: Antigravity 官方文件，《Browser command (/browser)》。"Runs directly inside the App’s built-in side-panel browser with zero external browser setup," / "Antigravity CLI, Antigravity IDE (`v2.6.0+`), and business/enterprise accounts in the Antigravity App" https://antigravity.google/docs/commands/browser （確認日期 2026-12-06）
+[^recorded]: Antigravity 官方文件，《Browser command (/browser)》。"and optional session recordings when interacting with a page" https://antigravity.google/docs/commands/browser （確認日期 2026-12-06）
+[^js]: Antigravity 官方文件，《Browser command (/browser)》。"Choose whether the Chrome-based subagent can run custom JavaScript (`evaluate_script`) in the page." 這個設定標示為「Chrome DevTools MCP only」，預設值是 "Request Review"。https://antigravity.google/docs/commands/browser （確認日期 2026-12-06）
 [^goal]: Antigravity 官方文件，《Goal command (/goal)》。"The agent keeps working, verifying, and fixing until it’s confident the goal is completely fulfilled, instead of yielding back to you after each intermediate step." https://antigravity.google/docs/commands/goal （確認日期 2026-11-01）
 [^no-cap]: Antigravity 官方文件，《Goal command (/goal)》。"**Runs until done or cancelled**: there’s no iteration cap." https://antigravity.google/docs/commands/goal （確認日期 2026-11-01）
 [^goal-perm]: Antigravity 官方文件，《Goal command (/goal)》。"Goal mode changes only the agent’s stopping behavior. It doesn’t change your [tool permissions](https://antigravity.google/docs/permissions) or [artifact review policies](https://antigravity.google/docs/artifact-review), so any approvals you’d normally be asked for still apply." https://antigravity.google/docs/commands/goal （確認日期 2026-11-01）

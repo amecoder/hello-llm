@@ -5,7 +5,7 @@
 > **一言まとめ**: Antigravityは、Googleが作った、**自分のパソコンのフォルダで直接作業する**AIツールです。デスクトップアプリと、ターミナル用プログラムの `agy` があります。
 > 前の2つのツールと違う点は2つあります。**無料のGoogleアカウントでもすべての機能**が使えることと、Codexのステップで作った**`AGENTS.md` と `.agents/skills` をそのまま読んでくれる**ことです。
 
-この章は、2026年11月1日に確認したAntigravityの公式ドキュメント（antigravity.google/docs）をもとに書きました。機能やメニューの名前はよく変わります。
+この章は、2026年11月1日に確認したAntigravityの公式ドキュメント（antigravity.google/docs）をもとに書き、2026年12月6日にもう一度確認して、変わったところを直しました。機能やメニューの名前はよく変わります。
 
 ## 4つの形
 
@@ -58,22 +58,22 @@ Antigravityは、**どのプランでもすべての機能**を使えます。�
 
 Antigravityでは、Geminiのほかに、他の会社のモデルも選べます。
 
-考える深さ（Low・Medium・High）も決められます。考える深さとは、AIが答える前にどれだけ深く考えるかを決める値です。Lowはすばやく答えるので簡単な修正に向いていて、Highはじっくり考えるので、いくつもの段階が絡み合う難しい仕事に向いています。[^models]
+考える深さ（Low・Medium・High）も決められます。最初はMediumになっています。考える深さとは、AIが答える前にどれだけ深く考えるかを決める値です。Lowはすばやく答えるので簡単な修正に向いていて、Highはじっくり考えるので、いくつもの段階が絡み合う難しい仕事に向いています。[^models]
 
 選べるモデルは、プランによって違います。
 
 | モデル | 無料 | Pro | Ultra |
 |---|---|---|---|
-| Gemini 3.8 Flash | ✅ | ✅ | ✅ |
-| Gemini 4 Argon | ❌ | ✅ | ✅ |
+| Gemini 4 Hydrogen | ✅ | ✅ | ✅ |
+| Gemini 4 Neon | ❌ | ✅ | ✅ |
 | Claude Sonnet 5.5 | ❌ | ✅ | ✅ |
 
-出典: Antigravity公式ドキュメント（一部のみ抜粋。ProのClaudeは体験版を除く）[^model-table]
+出典: Antigravity公式ドキュメント（一部のみ抜粋。ProのGemini 4 Neonは有料の購読か一部の端末の体験版のみ、ProのClaudeは体験版を除く、無料の列にはGoogle AI Plusも含まれる）[^model-table]
 
-無料アカウントなら、**Gemini 3.8 Flashで実習する**と考えておけば大丈夫です。最初からモデルについて悩む必要はありません。
+無料アカウントなら、**Gemini 4 Hydrogenで実習する**と考えておけば大丈夫です。無料アカウントの既定のモデルなので、自分で選ばなくてもかまいません。[^default-model]最初からモデルについて悩む必要はありません。
 
 ::: details 詳しく（クリックして開く）
-無料で選べたClaude 4.6系は、**2026年11月2日に削除される予定**と書かれています（2026-11-01確認時点）。[^removed] そのため、無料アカウントで選ぶモデルとして、Gemini 3.8 Flashを基準にしました。
+2026年11月1日に確認したときは、無料アカウントの基準のモデルとしてGemini 3.8 Flashを案内していました。12月6日にもう一度見ると、Gemini 3.8 FlashとGemini 4 Argonは**企業向け（Enterprise）プランだけ**に残っていました。[^enterprise-only] モデルの一覧は、このようによく変わります。アプリのモデル選択メニューに表示される名前に従ってください。
 :::
 
 <Quiz id="ch601-models" />
@@ -94,6 +94,16 @@ Antigravityでは、Geminiのほかに、他の会社のモデルも選べます
 **いちばん大きな違いは、「移す必要がない」ことです。** Antigravityは、フォルダの `AGENTS.md`・`GEMINI.md` と、`.agents/` フォルダを読みます。[^discovery] Codexのステップで作ったファイルと、名前も場所も同じです。第3章で実際に試します。
 
 <Quiz id="ch601-compare" />
+
+## 動画でさらに見る
+
+会社が自分で作った紹介動画です。画面や機能の名前は、この章の説明と異なる場合があります。
+
+> 以下の動画はすべて**英語**です。YouTube動画の設定（歯車）→字幕→**自動翻訳→日本語**を選ぶと、日本語の字幕で見られます。動画はこのページの中でそのまま再生されます。
+
+**[Google Antigravity, Redesigned](https://www.youtube.com/watch?v=jYWQtG8BBSY)** · Google Antigravity · Antigravityがどんなツールなのかを、まず公式の紹介動画で見たい方（2026年11月、4分）
+
+<YouTube id="jYWQtG8BBSY" title="Google Antigravity, Redesigned" />
 
 ## このステップでやること
 
@@ -136,8 +146,9 @@ Codex第5章まで終えた整理ツールのフォルダを、**そのまま**A
 [^personal]: Antigravity 公式ドキュメント、「FAQ」。"Personal Google Accounts (such as `@gmail.com` addresses) can use Google Antigravity on any plan, including the free tier." https://antigravity.google/docs/faq (確認日 2026-11-01)
 [^age]: Antigravity 公式ドキュメント、「FAQ」。"Currently, Antigravity is unavailable to users under 18." https://antigravity.google/docs/faq (確認日 2026-11-01)
 [^workspace]: Antigravity 公式ドキュメント、「FAQ」。"Work or school accounts managed by an organization, such as Google Workspace accounts, aren’t personal Google Accounts." https://antigravity.google/docs/faq (確認日 2026-11-01)
-[^models]: Antigravity 公式ドキュメント、「Choose a model」。"You can switch models at any time and choose a thinking level (`Low`, `Medium`, or `High`) to balance response speed for quick edits against deeper multi-step reasoning for complex architecture and debugging tasks." https://antigravity.google/docs/models (確認日 2026-11-01)
-[^model-table]: Antigravity 公式ドキュメント、「Choose a model」。モデル表のGemini 3.8 Flash・Gemini 4 Argon・Claude Sonnet 5.5の行と、"\*\* Available on Google AI Pro for non-trial subscriptions only." https://antigravity.google/docs/models (確認日 2026-11-01)
-[^removed]: Antigravity 公式ドキュメント、「Choose a model」。"\* Will be removed on November 2, 2026." https://antigravity.google/docs/models (確認日 2026-11-01)
+[^models]: Antigravity 公式ドキュメント、「Choose a model」。"Most adjustable Gemini models offer `Low`, `Medium` (default), and `High` thinking levels." https://antigravity.google/docs/models (確認日 2026-12-06)
+[^model-table]: Antigravity 公式ドキュメント、「Choose a model」。"| Model | Free & Google AI Plus | Google AI Pro | Google AI Ultra | Enterprise |" / "| Gemini 4 Hydrogen | ✅ | ✅ | ✅ | ✅ |" / "| Gemini 4 Neon | ❌ | ✅† | ✅ | ✅ |" / "† Available with paid Google AI Pro plans or on trial with eligible premium devices." / "\*\* Available on Google AI Pro for non-trial subscriptions only." https://antigravity.google/docs/models (確認日 2026-12-06)
+[^default-model]: Antigravity 公式ドキュメント、「Choose a model」。Gemini 4 Hydrogen "is the default model for Free, Google AI Plus, and standard Google AI Pro trial accounts." https://antigravity.google/docs/models (確認日 2026-12-06)
+[^enterprise-only]: Antigravity 公式ドキュメント、「Choose a model」。"| Gemini 3.8 Flash | ❌ | ❌ | ❌ | ✅ |" / "| Gemini 4 Argon | ❌ | ❌ | ❌ | ✅ |" https://antigravity.google/docs/models (確認日 2026-12-06)
 [^discovery]: Antigravity 公式ドキュメント、「Customization discovery」。"**Workspace**: the `.agents/` folder in your project, plus `AGENTS.md` and `GEMINI.md` files." https://antigravity.google/docs/customization-discovery (確認日 2026-11-01)
 [^country]: Antigravity 公式ドキュメント、「FAQ」。"Google Antigravity is available in the following countries and territories." / "South Korea" https://antigravity.google/docs/faq (確認日 2026-11-01)

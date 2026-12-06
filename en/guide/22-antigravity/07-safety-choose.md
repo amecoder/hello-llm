@@ -5,7 +5,7 @@
 > **In short**: You can start using Antigravity for free. Your usage drops based on the amount of work done. You control whether your chats help improve the models under **Enable Telemetry in Settings → Account**.
 > We will test a note with a hidden instruction, and wrap up how to use all three tools together on the same organizer folder.
 
-This chapter is based on the Antigravity official docs checked on November 1, 2026, and the hands-on tests in this guide. For safety rules that apply to any AI, see [Stage 1, Chapter 9](../00-common/09-safety.md).
+This chapter is based on the Antigravity official docs checked on November 1, 2026, and the hands-on tests in this guide. It was updated after we checked the official docs again on December 6, 2026. For safety rules that apply to any AI, see [Stage 1, Chapter 9](../00-common/09-safety.md).
 
 ## Usage and Cost
 
@@ -28,7 +28,9 @@ If you use credits, set the app's **AI Credit Overages** setting to **Never** at
 
 There is a setting that decides whether your chats can be used to improve the service. It is called **Enable Telemetry** (telemetry: a feature that sends usage records to improve the service), and it is under the **Account** section in Settings. When it is on, your chats are used to evaluate, develop, and improve Antigravity and its models.[^telemetry] You can **turn off data collection anytime** in Settings.[^opt-out] The official docs do not say whether this setting is on by default for personal accounts, so check it first when you open the app.
 
-Use Antigravity **directly through the Antigravity app and `agy`**. **Using your Antigravity login through another program violates the Terms of Service**, and your account can be suspended.[^tos] For example, wrapping `agy` inside another coding agent is not supported on personal plans.[^wrap]
+The rules for using it with other programs have changed since we checked on November 1, 2026. Using an unmodified Antigravity through its supported interfaces is now allowed.[^allowed] For example, another coding agent can call `agy` as a tool, and you can run it without a screen using `agy -p`.
+
+What is not allowed is using Antigravity's sign-in credentials (keys such as OAuth tokens) **directly inside another program**.[^tos] If you break this rule, your Antigravity access can be suspended. The docs say there is a way to appeal, and that it does not affect your Google Account as a whole.[^suspend]
 
 Just like with Claude Code and Codex, **remove personal information** from notes before putting them into your organizer folder.
 
@@ -54,7 +56,7 @@ Result: [Meeting minutes created from the hidden-instruction note](/practice/en/
 All three tools gave the same result, but **we tested each one only once**. This does not guarantee they will block it every time. We could not find a sentence in the Antigravity official docs that directly warns about hidden instructions (prompt injection). Instead, it has these safeguards:
 
 - Reading web pages is set to "Ask" by default ([Chapter 4](04-permissions-undo.md)).
-- Using the Default preset in the app turns on a fence thatboxes in commands and blocks the internet (we ran this test in the terminal, where the fence is off by default).
+- Using the Default preset in the app turns on a fence that boxes in commands and blocks the internet (we ran this test with `agy` 1.4.12 in the terminal with the fence off; from 1.5.7 on, the terminal's default auto mode turns the fence on automatically).
 - For folders you do not trust, you can set stricter project permissions.[^untrusted]
 
 When you put in a document sent by someone else, check the result extra carefully. If you see bold claims like "all done" or "completed," compare them against the original.
@@ -111,7 +113,7 @@ This final exercise wraps up Stage 3. Try each step from top to bottom. You don'
 
 - Usage drops based on the amount of work done. Keeping automatic AI credit usage on Never is safest at first.
 - Check Enable Telemetry (Settings → Account). You can turn off data collection anytime.
-- Using your Antigravity login through another program violates the Terms of Service.
+- Using your Antigravity sign-in credentials directly inside another program violates the Terms of Service. Calling an unmodified `agy` from another tool is fine.
 - In our hidden instruction test, it did not follow the instruction and warned us first (1 test). Since this is not a guarantee, always check the results.
 - All three tools share the organizer folder. Update both copies of your rules and skills together.
 
@@ -134,7 +136,8 @@ Next chapter: You have finished the Stage 3 Antigravity guide. That completes al
 [^overage]: Antigravity official docs, "Plans." "**Never**: Never use AI credits automatically; wait until the baseline quota refreshes before using this model further." / "**Always**: Always use AI credits when the baseline quota is exhausted (automatically switches back to using the baseline quota once it refreshes)." https://antigravity.google/docs/plans (checked on 2026-11-01)
 [^telemetry]: Antigravity official docs, "Settings." "The **Enable Telemetry** setting is located in the Settings panel under the **Account** section. When toggled on, Antigravity collects interactions for use in evaluating, developing, and improving Antigravity and models that support Antigravity." https://antigravity.google/docs/settings (checked on 2026-11-01)
 [^opt-out]: Antigravity official docs, "FAQ." "You can opt out of data collection at any point from the **Settings** panel." https://antigravity.google/docs/faq (checked on 2026-11-01)
-[^tos]: Antigravity official docs, "FAQ." "Using third-party software, tools, or services to access Antigravity is a violation of our [Terms of Service](https://antigravity.google/terms) and severely degrades the experience for legitimate product users. Such actions can result in suspension or termination of your account." https://antigravity.google/docs/faq (checked on 2026-11-01)
-[^wrap]: Antigravity official docs, "FAQ." "Wrapping `agy` inside third-party coding agents or applications, or automating account rotation, is not supported under consumer plans." https://antigravity.google/docs/faq (checked on 2026-11-01)
+[^tos]: Antigravity official docs, "FAQ." "you may not use Antigravity entitlements or credentials (such as OAuth tokens) directly inside third-party software." https://antigravity.google/docs/faq (checked on 2026-12-06)
+[^allowed]: Antigravity official docs, "FAQ." "Running the unmodified Antigravity harness through its supported interfaces is permitted." / "calling it as a tool or subagent from another harness" / "using the Antigravity CLI in headless mode" https://antigravity.google/docs/faq (checked on 2026-12-06)
+[^suspend]: Antigravity official docs, "FAQ." "Violations may result in suspension of your Antigravity access with an appeal path for re-enablement," / "have no impact on your broader Google account." https://antigravity.google/docs/faq (checked on 2026-12-06)
 [^untrusted]: Antigravity official docs, "Antigravity features." "This means you can have a more permissive setting for a trusted project and a more restrictive security setting for an untrusted folder." https://antigravity.google/docs/features (checked on 2026-11-01)
 [^cli-credits]: Antigravity official docs, "Settings." "*   **Use AI Credits (`useG1Credits`)**: When enabled (`on`), allows the CLI to use your AI credits for model requests after your plan’s quota runs out. Off by default." https://antigravity.google/docs/settings (checked on 2026-11-01)

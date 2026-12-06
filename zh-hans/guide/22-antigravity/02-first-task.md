@@ -39,6 +39,7 @@ Antigravity 应用里的智能体（Agent），在**项目**（Projects）里干
 ::: details 详细说明（点击展开）
 - New worktree mode 只能在 Git 仓库里使用。想让复杂的工作和当前文件夹分开进行时用它。[^worktree]
 - 新项目一开始用 **Inherit Global** 权限。这是可以读写项目文件夹里全部内容的状态。[^inherit]
+- 个人账号的界面布局，会按第一次启动时选择的职业来决定。[^layout] 在 **Knowledge Work** 布局里，看不到选择 Local·New worktree 的地方，会直接在当前文件夹里工作。[^knowledge] 显示改动内容的 Review 窗口也看不到。[^knowledge-review] 想照着本章做，请在 Settings → General → **Interface Layout** 里改成 Software Engineering。[^layout]
 :::
 
 <Quiz id="ch602-project" />
@@ -54,14 +55,14 @@ Antigravity 应用里的智能体（Agent），在**项目**（Projects）里干
 
 出处：Antigravity 官方文档（只摘录了一部分）[^planning]
 
-刚开始，建议用 **Planning mode**。计划书（Implementation plan）出来后读一读，没问题就点对话里或计划书上方的 **Proceed**，继续往下做。[^proceed] 它和 Claude Code 第5章的「计划（계획）」模式、Codex 第4章的 `/plan` 起同样的作用。
+刚开始，建议用 **Planning mode**。计划书（Implementation plan）出来后读一读，没问题就点对话里出现的计划卡片上的 **Proceed**，继续往下做。[^proceed] 它和 Claude Code 第5章的「计划（계획）」模式、Codex 第4章的 `/plan` 起同样的作用。
 
 任务完成后，智能体会生成**整理报告**（Walkthrough），概括改了什么。[^walkthrough]
 
-刚开始，设成 **Request review**（等我批准的方式）比较安全。智能体做出计划后会停下来，一直等到我点 Proceed。[^review-mode] 审阅方式在设置的 **Agent** 标签页里选择。[^review-mode]
+刚开始，设成 **Request review**（等我批准的方式）比较安全。智能体做出计划后会停下来，一直等到我点 Proceed。[^review-mode] 审阅方式在 Settings → **General** 的 **Plan Review Policy** 里选择。在设置界面里，Request review 显示为 **Always Ask**。[^review-mode]
 
 ::: details 详细说明（点击展开）
-另一头的 Always proceed 不会停下，直接执行。[^always] 用熟之前最好不要选它。
+即使选了另一头的 Always Proceed，智能体也不会跳过计划直接执行。计划卡片上可能没有 Proceed 按钮，这时在输入框里回复 proceed，就会继续往下做。[^always]
 :::
 
 <Quiz id="ch602-plan" />
@@ -124,7 +125,7 @@ Antigravity 应用里的智能体（Agent），在**项目**（Projects）里干
 
 下一章：[第3章. 规则与技能——不用搬运也行](03-rules-skills.md)
 
-[^tested]: 本章依据 2026年11月1日确认的 Antigravity 官方文档写成。本指南还没有在应用界面上实际练习过。
+[^tested]: 本章依据 2026年11月1日确认的 Antigravity 官方文档写成，并在 2026年12月6日重新确认，改正了有变化的地方。本指南还没有在应用界面上实际练习过。
 [^dmg]: Antigravity 官方文档，「Get started」。"Open the downloaded `Antigravity.dmg` disk image and drag **Antigravity** into your **Applications** folder." https://antigravity.google/docs/getting-started （确认日期 2026-11-01）
 [^signin]: Antigravity 官方文档，「Authenticate」。"Click **Sign in** to open the browser authentication flow." / "Complete the browser-based OAuth flow using your personal Google Account (Free, Pro, or Ultra plan)." https://antigravity.google/docs/install （确认日期 2026-11-01）
 [^projects]: Antigravity 官方文档，「Get started」。"Agents operate within **Projects**, which define the repository boundaries, file scopes, and security permissions for your workspaces." https://antigravity.google/docs/getting-started （确认日期 2026-11-01）
@@ -133,9 +134,12 @@ Antigravity 应用里的智能体（Agent），在**项目**（Projects）里干
 [^worktree]: Antigravity 官方文档，「Projects」。"**New worktree mode**: Creates a new Git worktree for the conversation. Best for complex tasks, keeping your active working folder untouched and preventing parallel subagents from conflicting." https://antigravity.google/docs/projects （确认日期 2026-11-01）
 [^inherit]: Antigravity 官方文档，「Projects」。"**Settings**: When a project is created, it starts with the **Inherit Global** permission preset, following your global permission settings, with read and write access to all of your project’s folders." https://antigravity.google/docs/projects （确认日期 2026-11-01）
 [^planning]: Antigravity 官方文档，「Artifact review」。"**Planning mode**: The agent plans thoroughly before executing tasks." / "**Fast mode**: The agent executes tasks directly without a dedicated planning phase." https://antigravity.google/docs/artifact-review （确认日期 2026-11-01）
-[^proceed]: Antigravity 官方文档，「Implementation plan」。"You can click **Proceed** either in the conversation or in the artifact header to immediately continue with the agent’s plan." https://antigravity.google/docs/implementation-plan （确认日期 2026-11-01）
-[^review-mode]: Antigravity 官方文档，「Artifact review」。"You can customize the review workflow in the **Agent** tab of the **Settings** pane." / "The agent always halts and requests your explicit approval before proceeding with proposed changes:" https://antigravity.google/docs/artifact-review （确认日期 2026-11-01）
-[^always]: Antigravity 官方文档，「Artifact review」。"The agent never halts for manual review and immediately proceeds with executing its plans:" https://antigravity.google/docs/artifact-review （确认日期 2026-11-01）
+[^proceed]: Antigravity 官方文档，「Implementation plan」。"Click **Proceed** on the plan’s card in the conversation to immediately continue with the agent’s plan." https://antigravity.google/docs/implementation-plan （确认日期 2026-12-06）
+[^review-mode]: Antigravity 官方文档，「Artifact review」。"You can customize the review workflow with Plan Review Policy in Settings > General." / "Shown as Always Ask in Settings." / "The agent always halts and requests your explicit approval before proceeding with proposed changes:" https://antigravity.google/docs/artifact-review （确认日期 2026-12-06）
+[^always]: Antigravity 官方文档，「Artifact review」。"This setting doesn’t make the agent continue past a plan." / "To approve the plan, reply in the message box, for example with proceed." https://antigravity.google/docs/artifact-review （确认日期 2026-12-06）
+[^layout]: Antigravity 官方文档，「Settings」。"Antigravity picks an initial layout based on the role you select" / "Switching layouts updates open and new conversations immediately without restarting the app." https://antigravity.google/docs/settings （确认日期 2026-12-06）
+[^knowledge]: Antigravity 官方文档，「Projects」。"new conversations run directly in your project's folders without showing the worktree selector." https://antigravity.google/docs/projects （确认日期 2026-12-06）
+[^knowledge-review]: Antigravity 官方文档，「Settings」。"Overview stays hidden until the conversation produces output, omits Review, Terminal, and Customize Sections" https://antigravity.google/docs/settings （确认日期 2026-12-06）
 [^walkthrough]: Antigravity 官方文档，「Walkthrough」。"The agent creates walkthrough artifacts when it completes task implementation. This type of artifact includes a concise summary of the changes made to remind you of what happened in the active conversation." https://antigravity.google/docs/walkthrough （确认日期 2026-11-01）
 [^mention]: Antigravity 官方文档，「Mentions and quoting」。"Mentioning a file or folder doesn’t paste its contents into your prompt." / "| A file or folder | Its full path. The agent reads it when it needs to. |" https://antigravity.google/docs/at-mentions （确认日期 2026-11-01）
 [^review]: Antigravity 官方文档，「Review changes」。"In the Antigravity App, the **Review** pane shows the changes in your project’s Git repository, including the agent’s edits." https://antigravity.google/docs/review-changes （确认日期 2026-11-01）

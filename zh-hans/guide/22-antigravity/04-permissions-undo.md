@@ -15,10 +15,12 @@
 |---|---|---|
 | Request Review | 所有命令都要许可 | 刚开始、需要谨慎的事 |
 | Default | 在围栏内不问，要出围栏时才问 | 熟悉之后 |
-| Auto (Preview) | 安全的命令自动执行，只问有风险的命令 | 试验功能 |
+| Auto | 安全的命令自动执行，只问有风险的命令 | 熟悉之后 |
 | Turbo | 不设限制，全部执行 | 几乎不用 |
 
 出处：Antigravity 官方文档（只摘录了一部分）[^presets]
+
+Auto 以前是显示为「Auto (Preview)」的试验功能。从应用 2.30.0 起，这个标记去掉了。[^auto] 只有能用围栏（见下一节）的电脑才能选它，公司、企业账号目前还不能用。[^auto-where]
 
 **Turbo** 没有围栏，可以读写整台电脑。[^turbo] 整理笔记用不着它。
 
@@ -28,7 +30,7 @@
 - 单个项目：**Settings → Projects**
 - 当前对话：输入框里的权限选择器
 
-项目默认跟随全局设置（**Inherit Global**），也可以给每个项目单独设定。[^inherit] 意思是，信得过的项目可以放宽，信不过的文件夹可以收紧。[^per-project] 个人账号一开始用的是哪个预设，官方文档里没有写。打开应用后请先确认一下。
+项目默认跟随全局设置（**Inherit Global**），也可以给每个项目单独设定。[^inherit] 意思是，信得过的项目可以放宽，信不过的文件夹可以收紧。[^per-project] 一开始选中的是 **Default**。在不能用围栏的电脑上，会从 Request Review 开始。[^start]
 
 <Quiz id="ch604-presets" />
 
@@ -57,7 +59,7 @@
 
 对话中给过的许可可能会保留下来，所以智能体会渐渐学会哪些动作是可以信任的。[^persist] 虽然方便，但请记住自己许可过什么。
 
-**终端（`agy`）的默认值不一样。** 终端在写文件、执行命令、用网页工具之前会询问[^cli-ask]，围栏**默认是关着的。**[^cli-sandbox] 第6章会讲。
+**终端（`agy`）另外决定。** 从 `agy` 1.5.7 起，只要我的账号和电脑支持，就会以 **auto 模式**启动，auto 模式会**自动打开围栏。**[^cli-auto] 不能用 auto 时，会以写文件、执行命令、用网页工具之前都询问的方式启动[^cli-ask]，这时围栏是关着的。[^cli-sandbox] 第6章会讲。
 
 <Quiz id="ch604-sandbox" />
 
@@ -97,7 +99,7 @@
 ## 小结
 
 - 应用权限有四个预设。刚开始用 Request Review 或 Default，不要用 Turbo。
-- 应用的围栏在 Default、Auto 预设里是开的，会挡住网络。终端默认是关的。
+- 应用的围栏在 Default、Auto 预设里是开的，会挡住网络。一开始的预设是 Default。终端从 1.5.7 起，在 auto 模式下会自动打开围栏。
 - 项目文件夹里的文件不问，外面的和网页要问。
 - Review 窗口的丢弃不经确认直接删除。交代任务之前先用 Git 记录一下。
 
@@ -114,10 +116,13 @@
 
 下一章：[第5章. 计划、定时、浏览器、目标](05-plan-schedule.md)
 
-[^tested]: 本章依据 2026年11月1日确认的 Antigravity 官方文档写成。本指南还没有在应用界面上实际练习过。公司、企业账号的权限界面不同。[^business]
+[^tested]: 本章依据 2026年11月1日确认的 Antigravity 官方文档写成，并在 2026年12月6日重新确认，改正了有变化的地方。本指南还没有在应用界面上实际练习过。公司、企业账号的权限界面不同。[^business]
 [^business]: Antigravity 官方文档，「Agent settings」。"Business and enterprise accounts use the following settings instead of the permission presets above." https://antigravity.google/docs/agent-settings （确认日期 2026-11-01）
 [^presets]: Antigravity 官方文档，「Agent settings」。"**Request Review** (_“Every command requires approval.”_): The sandbox is off and every terminal command requires approval." / "**Default** (_“Ask before sensitive operations.”_): Commands run without prompting inside the [Terminal sandbox](https://antigravity.google/docs/sandbox); running outside the sandbox requires approval." / "When a command needs to run outside the sandbox, Antigravity automatically evaluates it so safe, reversible commands proceed without prompting while risky or irreversible actions still pause for your approval." https://antigravity.google/docs/agent-settings （确认日期 2026-11-01）
 [^turbo]: Antigravity 官方文档，「Agent settings」。"**Turbo** (_“Run all commands without restrictions.”_): All commands run without prompting with no isolation or restrictions, and the agent has full read and write access to your filesystem." https://antigravity.google/docs/agent-settings （确认日期 2026-11-01）
+[^auto]: Antigravity 官方文档，「Agent settings」。"Auto (shown as Auto (Preview) in version 2.29.0 and earlier)" https://antigravity.google/docs/agent-settings /「Changelog」2.30.0。"The Auto permission preset is no longer marked Preview." https://antigravity.google/docs/changelog （确认日期 2026-12-06）
+[^auto-where]: Antigravity 官方文档，「Agent settings」。"Auto (shown as Auto (Preview) in version 2.29.0 and earlier) is available in v2.23.0+ on macOS and Linux" / "and v2.26.0+ on Windows when the sandbox is available." / "It isn’t currently available for business or enterprise accounts" https://antigravity.google/docs/agent-settings （确认日期 2026-12-06）
+[^start]: Antigravity 官方文档，「Agent settings」。"Default is selected by default (Request Review if the Terminal sandbox isn’t available)." https://antigravity.google/docs/agent-settings （确认日期 2026-12-06）
 [^where]: Antigravity 官方文档，「Agent settings」。"**For all projects**: Open **Settings** > **General** > **Global Permissions** > **Permission Preset**." / "**From the message box** (`v2.23.0+`): Choose a preset from the permissions picker." / "**For a single project**: Override the global preset under **Settings** > **Projects**. Projects default to **Inherit Global**, which follows your global preset." https://antigravity.google/docs/agent-settings （确认日期 2026-11-01）
 [^inherit]: Antigravity 官方文档，「Agent settings」。"Projects default to **Inherit Global**, which follows your global preset." https://antigravity.google/docs/agent-settings （确认日期 2026-11-01）
 [^per-project]: Antigravity 官方文档，「Antigravity features」。"This means you can have a more permissive setting for a trusted project and a more restrictive security setting for an untrusted folder." https://antigravity.google/docs/features （确认日期 2026-11-01）
@@ -128,8 +133,9 @@
 [^web]: Antigravity 官方文档，「Agent permissions」。"**Web browsing defaults to Ask**: Actions for `read_url` and `execute_url` default to **Ask**." https://antigravity.google/docs/permissions （确认日期 2026-11-01）
 [^order]: Antigravity 官方文档，「Agent permissions」。"**Precedence rule**: Conflicting rules are strictly evaluated in priority order: **Deny > Ask > Allow**." https://antigravity.google/docs/permissions （确认日期 2026-11-01）
 [^persist]: Antigravity 官方文档，「Antigravity features」。"Permissions manually granted during a conversation can persist, allowing the agent to learn trusted actions over time." https://antigravity.google/docs/features （确认日期 2026-11-01）
-[^cli-ask]: Antigravity 官方文档，「Antigravity features」。"The default `request-review` permission asks before the agent writes files, runs shell commands, or uses web tools, unless one of your allow rules matches." https://antigravity.google/docs/features （确认日期 2026-11-01）
-[^cli-sandbox]: Antigravity 官方文档，「Antigravity features」。"The [terminal sandbox](https://antigravity.google/docs/sandbox) is off by default." https://antigravity.google/docs/features （确认日期 2026-11-01）
+[^cli-ask]: Antigravity 官方文档，「Antigravity features」。"The default `request-review` permission asks before the agent writes files, runs shell commands, or uses web tools" https://antigravity.google/docs/features （确认日期 2026-12-06）
+[^cli-sandbox]: Antigravity 官方文档，「Antigravity features」。"The terminal sandbox is off by default." / "`auto` mode turns it on automatically." https://antigravity.google/docs/features （确认日期 2026-12-06）
+[^cli-auto]: Antigravity 官方文档，「Choose an execution mode」。"Since `v1.5.7`, `agy` starts in `auto` mode where `auto` mode is available for your account and platform" / "`auto` mode enables the terminal sandbox automatically" https://antigravity.google/docs/cli/modes （确认日期 2026-12-06）
 [^discard]: Antigravity 官方文档，「Review changes」。"**Discard unstaged changes** takes effect immediately, without asking you to confirm. It also deletes untracked files from disk." https://antigravity.google/docs/review-changes （确认日期 2026-11-01）
 [^rewind]: Antigravity 官方文档，「CLI best practices」。"Type `/rewind` (or `/undo`) to roll back your conversation thread to a previous stable checkout." https://antigravity.google/docs/cli/best-practices （确认日期 2026-11-01）
 [^undo]: Antigravity 官方文档，「Changelog」。"The Confirm Undo dialog now offers an option to revert only the conversation." https://antigravity.google/docs/changelog （确认日期 2026-11-01）

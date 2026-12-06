@@ -3,7 +3,7 @@
 Antigravity is an AI tool made by Google that **works directly inside a folder on your computer**. It comes as a desktop app and a terminal program called `agy`.
 In this guide, you will **open the same folder as is, without moving anything**—the "tool that organizes things your way (내 방식대로 정리해 주는 도구)" folder you built through the [Codex Guide](../21-codex/). You will check that it works in this third tool too, and learn only what is different.
 
-> **This guide is based on the official Antigravity docs (antigravity.google/docs) checked on November 1, 2026, and results run with `agy` in the terminal. We have not practiced with the app screens yet.** Features and menu names change often.
+> **This guide is based on the official Antigravity docs (antigravity.google/docs) checked on November 1, 2026, and results run with `agy` in the terminal, and was updated after we checked the official docs again on December 6, 2026. We have not practiced with the app screens yet.** Features and menu names change often.
 > Out of the three tools, this is the only one where you can use every feature with a **free Google account** (age 18 or older). Only your usage limits and models differ by plan.
 
 | Chapter | Reading | Title | What you will learn |

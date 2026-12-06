@@ -132,7 +132,7 @@ inbox/meeting-2026-10-27-weekly.txt のメモを議事録に整理して、notes
 
 次の章: [4章. 権限と元に戻す方法](04-permissions-undo.md)
 
-[^howrun]: この章は、2026年11月1日に確認したAntigravityの公式ドキュメントと、このガイドがAntigravity CLIの `agy` 1.4.12で実行した結果をもとに書きました。このガイドは、実習用の別のAIツールの中から `agy` を呼び出して実行しました。公式FAQはこうした使い方を個人プランではサポートしていないので（[7章](07-safety-choose.md)）、真似するときはアプリかターミナルから直接実行してください。
+[^howrun]: この章は、2026年11月1日に確認したAntigravityの公式ドキュメントと、このガイドがAntigravity CLIの `agy` 1.4.12で実行した結果をもとに書きました。このガイドは、実習用の別のAIツールの中から `agy` を呼び出して実行しました。2026年11月1日の時点では、公式FAQはこうした使い方を個人プランではサポートしていないとしていました。12月6日にもう一度見ると、手を加えていない `agy` を別のツールから呼び出すことは許可に変わっていました（[7章](07-safety-choose.md)）。真似するときは、アプリかターミナルから直接実行すれば大丈夫です。
 [^same-memo]: Codexの段階のレビューで、「前と後で別のメモを使うと、厳密な比較にならない」という指摘を受けました。そこで今回は、同じメモで2回実行しました。
 [^where]: Antigravity公式ドキュメント、「Customization discovery」。"**Workspace**: the `.agents/` folder in your project, plus `AGENTS.md` and `GEMINI.md` files." / "| [Rules](https://antigravity.google/docs/rules) | `rules/*.md`, `AGENTS.md`, `GEMINI.md` |" / "| [Skills](https://antigravity.google/docs/skills) | `skills/<name>/SKILL.md` |" https://antigravity.google/docs/customization-discovery （確認日 2026-11-01）
 [^global]: Antigravity公式ドキュメント、「Rules」。"**Standalone global files** (no frontmatter needed, always active): `~/.gemini/AGENTS.md`, `~/.gemini/GEMINI.md`, `~/.gemini/config/AGENTS.md`, or `~/.gemini/config/GEMINI.md`" https://antigravity.google/docs/rules （確認日 2026-11-01）

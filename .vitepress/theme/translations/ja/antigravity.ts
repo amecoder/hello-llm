@@ -23,14 +23,14 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
     explain: "どの料金プランでも、すべての機能が使えます。無料アカウントは、使用量が週単位で再び満たされます。",
   },
   "ch601-models": {
-    prompt: "無料アカウントで 2026年11月2日以降の実習に使うモデルとして、このガイドが案内しているものはどれでしょうか？",
+    prompt: "無料アカウントで実習に使うモデルとして、このガイドが案内しているものはどれでしょうか（2026年12月の確認時点）？",
     choices: [
-      "Gemini 3.8 Flash",
+      "Gemini 4 Hydrogen",
       "Gemini 4 Argon",
-      "Claude Opus 4.6",
+      "Gemini 3.8 Flash",
       "Claude Sonnet 5.5",
     ],
-    explain: "無料で選べた Claude 4.6 系は 11月2日になくなり、Gemini 4 Argon と Claude Sonnet 5.5 は Pro 以上のプランになります。",
+    explain: "Gemini 4 Hydrogen は、無料アカウントの既定のモデルです。Gemini 4 Argon と Gemini 3.8 Flash は企業向けプランだけにあり、Claude Sonnet 5.5 は Pro 以上のプランになります。",
   },
   "ch601-compare": {
     prompt: "Codex の段階で作った整理ツールのフォルダを Antigravity で開くとき、移す必要があるものはどれでしょうか？",
@@ -66,7 +66,7 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
     prompt: "初めて任せる作業に、このガイドがすすめる方式はどれでしょうか？",
     choices: [
       "Planning mode で先に計画をもらい、読んでから Proceed を押す",
-      "Always proceed に変えておき、計画書なしで止まらずに最後まで実行させる",
+      "計画書は読まずに、エージェントが作業を終えたあとのまとめ報告だけを確認する",
       "Fast mode で、計画なしにすぐ実行させる",
       "権限を Turbo に変えて、すべてのコマンドを許可する",
     ],
@@ -143,14 +143,14 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
     explain: "Turbo は、柵なしですべてのコマンドを確認せずに実行し、パソコン全体を読み書きします。メモの整理には必要ありません。",
   },
   "ch604-sandbox": {
-    prompt: "アプリの Default プリセットと、ターミナル（agy）で、コマンドの柵（サンドボックス）は初期状態でどうなっているでしょうか？",
+    prompt: "アプリの Default プリセットと Request Review プリセットで、コマンドの柵（サンドボックス）はどうなっているでしょうか？",
     choices: [
-      "どちらも初期状態ではオフになっている",
-      "アプリもターミナルも柵が初期状態でオンで、どちらもインターネットが遮断されている",
-      "アプリの Default ではオンで、ターミナルは初期状態でオフになっている",
-      "アプリの Default ではオフで、ターミナルはオンになっている",
+      "どちらもオフになっている",
+      "どちらも柵がオンで、コマンドがインターネットに出られないように遮断されている",
+      "Default ではオンになり、Request Review ではオフになる",
+      "Default ではオフになり、Request Review ではオンになる",
     ],
-    explain: "アプリの Default・Auto プリセットでは柵がオンになり、インターネットが遮断されます（Request Review・Turbo ではオフ）。ターミナル（agy）は初期状態ではオフです。",
+    explain: "アプリの Default・Auto プリセットでは柵がオンになり、インターネットが遮断されます。Request Review・Turbo ではオフになります。ターミナル（agy）は、1.5.7 から標準になった auto モードで柵が自動でオンになります。",
   },
   "ch604-undo": {
     prompt: "Review ウィンドウの Discard unstaged changes を押すときに注意が必要なのは、なぜでしょうか？",
@@ -178,7 +178,7 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
       "/schedule — 作った会話の中でだけ動くタイマー",
       "Automations — アプリを再起動しても残る、会話から独立した予約",
       "/goal — 終わるまで止まらずに作業する目標モードで、毎週自然にやり直される",
-      "/browser — Chrome を動かすサブエージェント",
+      "/browser — ブラウザを動かすサブエージェント",
     ],
     explain: "/schedule は、作った会話に属します。会話をまたいで動かし続けたいときは、アプリのサイドバーにある Automations を使います。",
   },
@@ -240,7 +240,7 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
       "--dangerously-skip-permissions をすぐにつける",
       "成功したので、ファイルができるまでしばらく待つ",
     ],
-    explain: "シェルコマンドが拒否されると、何も作らずに 0 で終わったことがありました。拒否の案内を読み、モードや依頼の文で範囲を絞って解決します。",
+    explain: "agy 1.4.12 でシェルコマンドが拒否されると、何も作らずに 0 で終わったことがありました。拒否の案内を読み、モードや依頼の文で範囲を絞って解決します。",
   },
   "ch606-resume": {
     prompt: "agy で、このフォルダの最後の会話をすぐに続ける方法はどれでしょうか？",

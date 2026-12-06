@@ -133,7 +133,7 @@ Antigravity 會在固定的資料夾裡查詢規則和技能。[^where]
 
 下一章：[第4章. 許可權與撤銷](04-permissions-undo.md)
 
-[^howrun]: 本章依據 2026 年 11 月 1 日確認過的 Antigravity 官方文件，以及本指南用 Antigravity CLI `agy` 1.4.12 執行的結果寫成。本指南是在練習用的另一個 AI 工具裡呼叫並執行 `agy` 的。官方 FAQ 對個人方案不支援這樣的用法（[第7章](07-safety-choose.md)），所以你照著做的時候，請直接在應用或終端裡執行。
+[^howrun]: 本章依據 2026 年 11 月 1 日確認過的 Antigravity 官方文件，以及本指南用 Antigravity CLI `agy` 1.4.12 執行的結果寫成。本指南是在練習用的另一個 AI 工具裡呼叫並執行 `agy` 的。2026 年 11 月 1 日時，官方 FAQ 說個人方案不支援這樣的用法；12 月 6 日再看時，從其他工具呼叫未經修改的 `agy` 已經改為允許（[第7章](07-safety-choose.md)）。你照著做的時候，直接在應用或終端裡執行就可以。
 [^same-memo]: 在 Codex 階段的審查中，有人指出"前後用不同的筆記，就不是嚴格的比較"。所以這次用同一份筆記運行了兩次。
 [^where]: Antigravity 官方文件，「Customization discovery」. "**Workspace**: the `.agents/` folder in your project, plus `AGENTS.md` and `GEMINI.md` files." / "| [Rules](https://antigravity.google/docs/rules) | `rules/*.md`, `AGENTS.md`, `GEMINI.md` |" / "| [Skills](https://antigravity.google/docs/skills) | `skills/<name>/SKILL.md` |" https://antigravity.google/docs/customization-discovery (確認日期 2026-11-01)
 [^global]: Antigravity 官方文件，「Rules」. "**Standalone global files** (no frontmatter needed, always active): `~/.gemini/AGENTS.md`, `~/.gemini/GEMINI.md`, `~/.gemini/config/AGENTS.md`, or `~/.gemini/config/GEMINI.md`" https://antigravity.google/docs/rules (確認日期 2026-11-01)

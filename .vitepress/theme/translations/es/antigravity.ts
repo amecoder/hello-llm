@@ -23,14 +23,14 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
     explain: "Todos los planes reciben todas las funciones. Con una cuenta gratuita, el uso se repone cada semana.",
   },
   "ch601-models": {
-    prompt: "Con una cuenta gratuita, ¿qué modelo indica esta guía para las prácticas a partir del 2 de noviembre de 2026?",
+    prompt: "Con una cuenta gratuita, ¿qué modelo indica esta guía para las prácticas (según lo consultado en diciembre de 2026)?",
     choices: [
-      "Gemini 3.8 Flash",
+      "Gemini 4 Hydrogen",
       "Gemini 4 Argon",
-      "Claude Opus 4.6",
+      "Gemini 3.8 Flash",
       "Claude Sonnet 5.5",
     ],
-    explain: "La serie Claude 4.6, que se podía elegir gratis, sale el 2 de noviembre, y Gemini 4 Argon y Claude Sonnet 5.5 son de Pro en adelante.",
+    explain: "Gemini 4 Hydrogen es el modelo predeterminado de las cuentas gratuitas. Gemini 4 Argon y Gemini 3.8 Flash solo están en los planes para empresas, y Claude Sonnet 5.5 es de Pro en adelante.",
   },
   "ch601-compare": {
     prompt: "Vas a abrir con Antigravity la carpeta «Herramienta de orden» que hiciste en la etapa de Codex. ¿Qué tienes que mover?",
@@ -66,7 +66,7 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
     prompt: "Para un primer encargo, ¿qué forma recomienda esta guía?",
     choices: [
       "Con Planning mode, recibir primero el plan, leerlo y luego pulsar Proceed",
-      "Cambiar a Always proceed y dejar que se ejecute hasta el final sin plan y sin detenerse",
+      "No leer el plan y mirar solo el informe final cuando el agente termine",
       "Con Fast mode, que se ejecute enseguida sin plan",
       "Cambiar el permiso a Turbo para permitir todos los comandos",
     ],
@@ -143,14 +143,14 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
     explain: "Turbo ejecuta todos los comandos sin valla y sin preguntar, y lee y escribe en todo la computadora. No hace falta para ordenar notas.",
   },
   "ch604-sandbox": {
-    prompt: "Con el preajuste Default de la aplicación y en el terminal (agy), ¿cómo está por defecto la valla de comandos (el sandbox)?",
+    prompt: "En los preajustes Default y Request Review de la aplicación, ¿cómo está la valla de comandos (el sandbox)?",
     choices: [
-      "Los dos la tienen desactivada por defecto",
-      "La aplicación y el terminal la tienen activada por defecto, y los dos sin acceso a internet",
-      "En Default de la aplicación está activada; en el terminal, desactivada por defecto",
-      "En Default de la aplicación está desactivada, y en el terminal está activada",
+      "Los dos la tienen desactivada",
+      "Los dos la tienen activada, y los comandos no pueden salir a internet",
+      "En Default está activada, y en Request Review, desactivada",
+      "En Default está desactivada, y en Request Review, activada",
     ],
-    explain: "En los preajustes Default y Auto de la aplicación, la valla está activada y internet bloqueado (en Request Review y Turbo está desactivada). En el terminal (agy) está desactivada por defecto.",
+    explain: "En los preajustes Default y Auto de la aplicación, la valla está activada e internet bloqueado. En Request Review y Turbo está desactivada. En el terminal (agy), desde la 1.5.7, el modo auto predeterminado activa la valla automáticamente.",
   },
   "ch604-undo": {
     prompt: "¿Por qué hay que tener cuidado al pulsar Discard unstaged changes en la ventana Review?",
@@ -178,7 +178,7 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
       "/schedule: un temporizador que solo funciona dentro de la conversación donde se creó",
       "Automations: una programación que se mantiene aunque vuelvas a abrir la aplicación",
       "/goal: un modo de objetivo que trabaja sin parar hasta terminar y que se reinicia solo cada semana",
-      "/browser: un subagente que maneja Chrome",
+      "/browser: un subagente que maneja un navegador",
     ],
     explain: "/schedule pertenece a la conversación en la que se creó. Lo que debe seguir funcionando más allá de la conversación se hace con Automations, en la barra lateral de la aplicación.",
   },
@@ -240,7 +240,7 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
       "Añadir enseguida --dangerously-skip-permissions",
       "Esperar a que el archivo aparezca, porque terminó con éxito",
     ],
-    explain: "A veces, cuando se rechazaba un comando de shell, terminaba con 0 sin crear nada. Lee el aviso de rechazo y arréglalo acotando el alcance con el modo o con la redacción de la petición.",
+    explain: "Con agy 1.4.12, cuando se rechazaba un comando de shell, a veces terminaba con 0 sin crear nada. Lee el aviso de rechazo y arréglalo acotando el alcance con el modo o con la redacción de la petición.",
   },
   "ch606-resume": {
     prompt: "En agy, ¿cómo continúas al momento la última conversación de esta carpeta?",

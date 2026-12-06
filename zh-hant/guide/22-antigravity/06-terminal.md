@@ -7,7 +7,7 @@
 
 **終端**是用文字輸入命令來操作電腦的視窗。**如果你是第一次接觸終端，這一章可以跳過。** 想多瞭解終端，請看 [Claude Code 第10章](../20-claude-code/10-terminal.md)（選讀）。
 
-本章的結果，是這本指南在 macOS 上實際執行 `agy` 得到的。照著做時，請**直接在終端裡**執行 `agy`。[^howrun]
+本章的結果，是這本指南在 2026 年 11 月於 macOS 上實際執行 `agy` 1.4.12 得到的。現在的版本預設執行模式不同（見下面的「執行模式」），結果可能不一樣。照著做時，請**直接在終端裡**執行 `agy`。[^howrun]
 
 ## 安裝並開始
 
@@ -38,10 +38,13 @@ agy
 |---|---|---|
 | `default` | 展示改動內容並確認 | 詢問 |
 | `accept-edits` | 工作資料夾內自動 | 詢問 |
+| `auto` | 工作資料夾內自動 | 圍欄內自動，圍欄外自行判斷 |
 
 出處：Antigravity 官方文件（只摘錄了一部分）[^modes]
 
-終端的預設許可權比應用更謹慎。寫檔案·命令·網路工具之前都會詢問，把命令關在圍欄裡的沙盒預設是關閉的（[第4章](04-permissions-undo.md)）。
+從 `agy` 1.5.7 起，只要我的帳號和電腦支援，就會**以 `auto` 模式啟動。**[^auto-default] auto 模式會自動開啟把命令關在圍欄裡的沙盒。需要出圍欄的命令，如果安全、可以撤回就不問，否則會詢問。[^auto-row]
+
+auto 不能用時，會以 `default` 模式啟動。這時寫檔案·命令·網路工具之前都會詢問，沙盒是關閉的（[第4章](04-permissions-undo.md)）。
 
 <Quiz id="ch606-modes" />
 
@@ -54,19 +57,20 @@ agy
 
 在終端介面上，兩者通常會一起顯示。回答和提示混在一起也不用慌。
 
-官方文件說明，工作資料夾內檔案的讀寫自動允許，shell 命令預設是「詢問」，所以會被**悄悄拒絕**（soft-deny）。[^policy] 悄悄拒絕不會中斷執行，而是以**退出碼 0** 結束，只在 stderr 裡告知什麼被攔住了。[^soft]
+如果沒有事先定好模式，`-p` 從 1.5.7 起也以 auto 模式執行，只有 auto 不能用時才以 default 模式執行。[^headless-auto] 不管哪種模式，需要許可卻拿不到許可的動作，都會被**悄悄拒絕**（soft-deny）。在 default 模式下，shell 命令預設是「詢問」，所以會這樣被拒絕。[^policy] 悄悄拒絕不會中斷執行，而是以**退出碼 0** 結束，只在 stderr 裡告知什麼被攔住了。[^soft]
 
 <Quiz id="ch606-headless" />
 
 ## 這本指南遇到的四個陷阱
 
-這些是在整理工具資料夾裡多次執行 `agy -p` 時真實遇到的事。
+這些是 2026 年 11 月用 `agy` 1.4.12 在整理工具資料夾裡多次執行 `agy -p` 時真實遇到的事。那時預設模式是 `default`。在現在版本預設的 auto 模式下，安全的命令會在圍欄裡照常執行，像第1條那樣的拒絕可能會少一些（本指南沒有重新實測）。
 
 1. **結果是空的，卻顯示成功。** 代理想用 shell 命令（`ls`，在終端裡輸入的命令）檢視資料夾列表，被拒絕了。於是它**什麼也沒做出來就結束了。** 退出碼是 0。這種事發生了三次。
    - 要做的事：請一定要確認結果檔案是不是真的生成了。
 2. **在沒有信任的資料夾裡，連讀寫也被拒絕。** 在練習資料夾裡，曾經連寫入和讀取檔案都被拒絕。原因看起來是這個資料夾還沒有被登記為「信任的資料夾」（這本指南的推測）。[^trusted]
    - 要做的事：開啟一次互動式 `agy`，回答信任這個資料夾。[^trusted]
-3. **解決：一個模式 + 一句話。** 在命令末尾加上 `--mode accept-edits`，並在請求末尾加上「不要用 shell 命令，只讀寫檔案」，就全部成功了。
+3. **解決：一個模式 + 一句話（以 1.4.12 為準）。** 在命令末尾加上 `--mode accept-edits`，並在請求末尾加上「不要用 shell 命令，只讀寫檔案」，就全部成功了。
+   - 在現在的版本裡，加上 `--mode accept-edits` 反而可能比預設的 auto 更容易攔住 shell 命令。因為 accept-edits 是執行命令前要詢問的模式，在 `-p` 下 shell 命令會被拒絕。[^modes] 官方文件只建議，自動執行時用 `--mode` 把模式定下來。[^pin]
    - 不要使用允許一切的 `--dangerously-skip-permissions` 選項。
    - 這種以 `--` 開頭的文字叫作**選項**。加在命令後面，用來改變執行方式。`--mode accept-edits` 的意思是用上面表格裡的 `accept-edits` 模式執行。在下面命令的最末尾能看到它。
 4. **回答漏掉的檔案。** 我請它以只讀方式，把 notes 資料夾的檔案列表做成表格給我。整理好的檔案有 3 個（週會會議記錄·臨時會議會議記錄·週迴顧）。可是表格裡**漏掉了臨時會議會議記錄**，反而放進了空檔案 `.gitkeep`。
@@ -77,7 +81,7 @@ agy
 - 第3條：沒有使用允許一切的 `--dangerously-skip-permissions`。官方文件也建議使用縮小範圍的允許規則。[^skip]
 :::
 
-實際用的命令是這樣的。
+實際用的命令是這樣的（`agy` 1.4.12）。
 
 ```bash
 cd ~/hello-ai-practice/organizer
@@ -127,7 +131,8 @@ agy -p "列出 notes 資料夾的檔案，並用一行告訴我每個檔案是�
 
 - `agy` 是互動式，`agy -p` 是執行一次就結束。對話記錄按資料夾分開。
 - 在 `-p` 下，需要許可的事會被悄悄拒絕，退出碼是 0。要親自確認結果檔案。
-- 在沒有信任的資料夾裡，檔案操作也可能被攔住。把資料夾登記為信任，或者用 `--mode accept-edits`。
+- 從 1.5.7 起，預設執行模式是 auto。圍欄會自動開啟，安全的命令不會詢問。
+- 在 1.4.12 裡，沒有信任的資料夾連檔案操作也被攔住了。先把資料夾登記為信任。
 - 「不要用 shell 命令」這一句話，減少了因拒絕而停下來的情況。回答的範圍要自己數。
 
 ## 術語整理
@@ -143,17 +148,21 @@ agy -p "列出 notes 資料夾的檔案，並用一行告訴我每個檔案是�
 
 下一章：[第7章. 費用·資料·安全，以及選擇三個工具](07-safety-choose.md)
 
-[^howrun]: 這一章是根據 2026 年 11 月 1 日確認的 Antigravity 官方文件，以及在 macOS 上執行 `agy` 1.4.12 的結果寫的。這本指南是在另一個實踐用的 AI 工具裡呼叫並運行了 `agy`。官方 FAQ 說個人方案不支援這種用法（[第7章](07-safety-choose.md)）。
+[^howrun]: 這一章是根據 2026 年 11 月 1 日確認的 Antigravity 官方文件，以及在 macOS 上執行 `agy` 1.4.12 的結果寫的。2026 年 12 月 6 日又重新確認了官方文件，改正了有變化的地方。這本指南是在另一個實踐用的 AI 工具裡呼叫並執行了 `agy`。2026 年 11 月 1 日時，官方 FAQ 說個人方案不支援這種用法；12 月 6 日再看時，從其他工具呼叫未經修改的 `agy` 已經改為允許（[第7章](07-safety-choose.md)）。
 [^install]: Antigravity 官方文件，《Get started》。"curl -fsSL https://antigravity.google/cli/install.sh | bash" https://antigravity.google/docs/getting-started （確認日期 2026-11-01）
 [^tui]: Antigravity 官方文件，《Get started》。"| `agy` | Launches the interactive TUI in the current directory. |" https://antigravity.google/docs/getting-started （確認日期 2026-11-01）
 [^keyring]: Antigravity 官方文件，《Authenticate》。"If a valid token profile is found, the CLI authenticates your session silently without opening a browser." https://antigravity.google/docs/install （確認日期 2026-11-01）
 [^trust]: Antigravity 官方文件，《Get started》。"**Workspace trust**: Confirm that you trust the repository directory before the agent begins file indexing." https://antigravity.google/docs/getting-started （確認日期 2026-11-01）
 [^cycle]: Antigravity 官方文件，《Choose an execution mode》。"Press Shift + Tab inside the prompt box to cycle through the active sequence: `default` > `accept-edits` > `auto` > `plan` > `default`." https://antigravity.google/docs/cli/modes （確認日期 2026-11-01）
 [^modes]: Antigravity 官方文件，《Choose an execution mode》。"| `default` | Pauses for interactive diff review before modifying or creating files, and asks before running terminal commands. | Standard development, reviewing sensitive code changes, and careful refactoring. |" / "| `accept-edits` | Automatically approves file creations and edits inside your workspace, but still asks before running terminal commands. | Rapid prototyping, iterating on trusted code, and reducing file-edit interruptions. |" https://antigravity.google/docs/cli/modes （確認日期 2026-11-01）
+[^auto-default]: Antigravity 官方文件，《Choose an execution mode》。"Since `v1.5.7`, `agy` starts in `auto` mode where `auto` mode is available for your account and platform" https://antigravity.google/docs/cli/modes （確認日期 2026-12-06）
+[^auto-row]: Antigravity 官方文件，《Choose an execution mode》。"Automatically approves workspace file edits" / "`auto` mode enables the terminal sandbox automatically" / "Any command that needs to run outside the terminal sandbox is automatically evaluated before execution." / "Safe, reversible commands (such as workspace build, test, lint, and format commands) run automatically" https://antigravity.google/docs/cli/modes （確認日期 2026-12-06）
 [^headless]: Antigravity 官方文件，《Headless mode》。"Headless mode (also called print mode) sends a single prompt to the agent, streams or returns the response, and exits." / "There is no interactive prompt in headless mode, so tools that would normally ask for confirmation are handled by policy." https://antigravity.google/docs/cli/headless （確認日期 2026-11-01）
 [^stdout]: Antigravity 官方文件，《Headless mode》。"Diagnostics—errors, authentication prompts, progress, and permission notices—go to `stderr`." https://antigravity.google/docs/cli/headless （確認日期 2026-11-01）
-[^policy]: Antigravity 官方文件，《Headless mode》。"Reading and writing files inside your active workspace is auto-allowed; actions such as shell commands default to **Ask** and are soft-denied in headless mode unless you grant them." https://antigravity.google/docs/cli/headless （確認日期 2026-11-01）
-[^soft]: Antigravity 官方文件，《Headless mode》。"A tool that requires approval it can’t obtain is soft-denied: the run continues, exits `0`, and prints a notice to `stderr` naming the tool and how to allow it." https://antigravity.google/docs/cli/headless （確認日期 2026-11-01）
+[^policy]: Antigravity 官方文件，《Headless mode》。"In `default` mode, actions such as shell commands default to **Ask**" https://antigravity.google/docs/cli/headless （確認日期 2026-12-06）
+[^headless-auto]: Antigravity 官方文件，《Headless mode》。"if `agentMode` isn't set, `agy -p` runs in `auto` mode where `auto` mode is available, and in `default` mode otherwise" https://antigravity.google/docs/cli/headless （確認日期 2026-12-06）
+[^pin]: Antigravity 官方文件，《Headless mode》。"pass `--mode` or set `agentMode` to pin a mode in CI pipelines." https://antigravity.google/docs/cli/headless （確認日期 2026-12-06）
+[^soft]: Antigravity 官方文件，《Headless mode》。"Any tool action that requires approval it can't obtain in headless mode is soft-denied" / "the run continues, exits `0`, and prints a notice to `stderr`" https://antigravity.google/docs/cli/headless （確認日期 2026-12-06）
 [^skip]: Antigravity 官方文件，《Headless mode》。"**Warning:** `--dangerously-skip-permissions` approves all tool calls, including file writes and command execution. Prefer scoped `permissions.allow` rules unless you fully trust the prompt and environment." https://antigravity.google/docs/cli/headless （確認日期 2026-11-01）
 [^per-folder]: Antigravity 官方文件，《Managing conversations》。"When you launch `agy` from a specific directory, the agent only displays and resumes sessions associated with that specific local repository or subdirectory." https://antigravity.google/docs/cli/conversations （確認日期 2026-11-01）
 [^resume]: Antigravity 官方文件，《Managing conversations》。"Antigravity CLI supports both an interactive **Session Picker** TUI overlay and direct command-line flags (`agy -c` / `agy --continue`) to resume threads instantly based on your active workspace." https://antigravity.google/docs/cli/conversations （確認日期 2026-11-01）
