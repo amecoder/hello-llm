@@ -1,0 +1,112 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "id": "g",
+   "x": 0,
+   "y": 0,
+   "width": 1000,
+   "height": 280,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid"
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 8,
+   "width": 1000,
+   "height": 44,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "ChatGPT 데스크톱 앱 하나",
+    "fontSize": 19,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "chat",
+   "x": 40,
+   "y": 70,
+   "width": 280,
+   "height": 70,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Chat",
+    "fontSize": 22
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 30,
+   "y": 148,
+   "width": 300,
+   "height": 120,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "묻고 답하기",
+    "fontSize": 17,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "work",
+   "x": 360,
+   "y": 70,
+   "width": 280,
+   "height": 70,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Work",
+    "fontSize": 22
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 350,
+   "y": 148,
+   "width": 300,
+   "height": 120,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "완성된 결과물을 보여 줌\n(Git·명령 같은\n기술 정보는 숨김)",
+    "fontSize": 17,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "codex",
+   "x": 680,
+   "y": 70,
+   "width": 280,
+   "height": 70,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Codex",
+    "fontSize": 22
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 670,
+   "y": 148,
+   "width": 300,
+   "height": 120,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "폴더에서 직접 일하고\n무엇이 바뀌었는지(diff)까지\n보여 줌",
+    "fontSize": 17,
+    "strokeColor": "#1e1e1e"
+   }
+  }
+ ]
+}

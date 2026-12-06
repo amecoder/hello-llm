@@ -1,0 +1,261 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "id": "n0",
+   "x": 0,
+   "y": 0,
+   "width": 300,
+   "height": 80,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "~ （主文件夹）\nMac：/Users/seoyeon",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n1",
+   "x": 40,
+   "y": 140,
+   "width": 260,
+   "height": 60,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "hello-ai-practice",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n2",
+   "x": 80,
+   "y": 260,
+   "width": 290,
+   "height": 60,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "terminal ← 现在在这里",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n3",
+   "x": 120,
+   "y": 380,
+   "width": 200,
+   "height": 60,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "inbox",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 150,
+   "y": 80,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     58
+    ]
+   ],
+   "width": 0,
+   "height": 58,
+   "start": {
+    "id": "n0"
+   },
+   "end": {
+    "id": "n1"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 190,
+   "y": 200,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     58
+    ]
+   ],
+   "width": 0,
+   "height": 58,
+   "start": {
+    "id": "n1"
+   },
+   "end": {
+    "id": "n2"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 220,
+   "y": 320,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     58
+    ]
+   ],
+   "width": 0,
+   "height": 58,
+   "start": {
+    "id": "n2"
+   },
+   "end": {
+    "id": "n3"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "a0",
+   "x": 470,
+   "y": 10,
+   "width": 560,
+   "height": 60,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "~ = 主文件夹的简写符号",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "line",
+   "x": 300,
+   "y": 40,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     168,
+     0
+    ]
+   ],
+   "width": 168,
+   "height": 0,
+   "strokeStyle": "dashed",
+   "endArrowhead": null
+  },
+  {
+   "type": "rectangle",
+   "id": "a1",
+   "x": 470,
+   "y": 140,
+   "width": 560,
+   "height": 60,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": ".. = 从这里（terminal）往上一级",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "line",
+   "x": 300,
+   "y": 170,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     168,
+     0
+    ]
+   ],
+   "width": 168,
+   "height": 0,
+   "strokeStyle": "dashed",
+   "endArrowhead": null
+  },
+  {
+   "type": "rectangle",
+   "id": "a2",
+   "x": 470,
+   "y": 250,
+   "width": 560,
+   "height": 80,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": ". = 当前文件夹\n完整地址：~/hello-ai-practice/terminal",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "line",
+   "x": 370,
+   "y": 290,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     98,
+     0
+    ]
+   ],
+   "width": 98,
+   "height": 0,
+   "strokeStyle": "dashed",
+   "endArrowhead": null
+  },
+  {
+   "type": "rectangle",
+   "id": "a3",
+   "x": 470,
+   "y": 370,
+   "width": 560,
+   "height": 80,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "以当前位置为准：inbox\n= 当前文件夹里的 inbox",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "line",
+   "x": 320,
+   "y": 410,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     148,
+     0
+    ]
+   ],
+   "width": 148,
+   "height": 0,
+   "strokeStyle": "dashed",
+   "endArrowhead": null
+  }
+ ]
+}

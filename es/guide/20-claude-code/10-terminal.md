@@ -93,6 +93,8 @@ Eso sí, una ejecución que termina de una vez con `-p` **no puede pedir permiso
 - Para pasar a la aplicación una conversación que tenías en el terminal, escribe `/desktop` en el terminal (macOS y Windows x64, con inicio de sesión de suscripción).[^to-desktop]
 - Al revés, con **«Importar una sesión de Claude Code CLI»** (Claude Code CLI 세션 가져오기) de la primera pantalla de la aplicación, puedes traer a la aplicación una sesión que hiciste en el terminal (la tarjeta de aviso de la primera pantalla del capítulo 2).
 
+![La aplicación de escritorio y el terminal comparten la misma carpeta, los ajustes y el CLAUDE.md, pero cada uno tiene su lista de sesiones. Una conversación del terminal pasa a la aplicación con /desktop o con «Importar una sesión de Claude Code CLI» en la aplicación](assets/ch410-app-terminal.svg)
+
 <Quiz id="ch410-switch" />
 
 ## Pruébalo tú mismo

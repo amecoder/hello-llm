@@ -142,6 +142,8 @@ claude --worktree study-note
 ウィンドウ2: ~/hello-ai-practice/terminal/.claude/worktrees/study-note   勉強ノートを整理する
 ```
 
+![リポジトリ ~/hello-ai-practice/terminal から、ウィンドウ1は claude --worktree memo-fix で .claude/worktrees/memo-fix で議事録を直し、ウィンドウ2は claude --worktree study-note で .claude/worktrees/study-note で勉強ノートを整理する。リポジトリの記録（コミット）は一緒に使い、ファイルとブランチは別々なのでぶつからない。コミットにないファイルは worktree の中にない](assets/ch812-worktrees.svg)
+
 ウィンドウ2つを同時に動かすことは、このガイドでは試していません。終わったら、自分に聞いてみてください。2つの作業が、お互いのファイルに触っていなかったか？ ウィンドウを増やすと、使う量も増えることがあります。[13章](13-cost-safety-trouble.md)の `/usage` で様子を見ながら、本当に必要なときだけ使ってください。
 
 <Quiz id="ch812-two-windows" />

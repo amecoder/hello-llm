@@ -35,6 +35,8 @@ Fuente: documentación oficial de Claude Code[^compare]
 
 **Para la herramienta de orden, lo adecuado es la programación de escritorio**, porque tiene que leer las notas de `inbox` de mi computadora. La programación en la nube funciona aunque apagues la computadora, pero no trabaja con mis archivos, sino con un repositorio de GitHub que descarga de nuevo.[^compare][^cloud] `/loop` se usa para repetir una comprobación un rato dentro de una sesión que dejas abierta, y termina solo a los 7 días.[^loop]
 
+![Dónde se ejecutan los tres tipos de programación: la programación de escritorio y /loop se ejecutan en mi computadora encendida y leen mis archivos (notas de inbox); /loop además necesita la sesión abierta. La programación en la nube funciona con la computadora apagada, pero trabaja con una copia recién descargada de un repositorio de GitHub y no ve los archivos de mi computadora. Para la herramienta de orden, lo adecuado es la programación de escritorio](assets/ch408-schedule-where.svg)
+
 En una versión anterior de la aplicación, la función de programación puede aparecer con el nombre **Routines**.[^old-name]
 
 <Quiz id="ch408-kinds" />

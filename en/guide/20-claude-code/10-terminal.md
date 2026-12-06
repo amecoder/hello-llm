@@ -115,6 +115,8 @@ However, a one-off run with `-p` **cannot ask for your permission in the middle.
 - To move a conversation from the terminal to the app, type `/desktop` in the terminal (macOS and Windows x64, signed in with a subscription).[^to-desktop]
 - You can also bring it in from the app side. Click **Import Claude Code CLI session (Claude Code CLI 세션 가져오기)** on the app's home screen (the guide card on the home screen in Chapter 2), and the session you had in the terminal comes into the app. Here, CLI means "Claude Code for the terminal."
 
+![The desktop app and the terminal share the same folder, settings, and CLAUDE.md, but keep separate session lists. A terminal conversation moves to the app with /desktop or with "Import Claude Code CLI session" in the app](assets/ch410-app-terminal.svg)
+
 <Quiz id="ch410-switch" />
 
 ## Try It Yourself

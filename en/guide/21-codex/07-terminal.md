@@ -62,6 +62,8 @@ Source: Hands-on results from this guide (2026-11-01). Progress logs were discar
 
 `codex exec` sends progress updates and the final answer down **different paths**.[^stdout]
 
+![Type codex exec "…" followed by > result.md, and Codex runs once (read-only by default) and finishes. Progress goes to stderr and passes by on the screen, and the final answer goes to stdout and is saved only in result.md](assets/ch507-exec-flow.svg)
+
 - Progress: Goes to the side channel on screen (stderr, standard error).
 - Final answer: Goes only to standard output (stdout, standard out).
 

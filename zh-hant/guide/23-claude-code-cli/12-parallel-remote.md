@@ -142,6 +142,8 @@ claude --worktree study-note
 視窗 2：~/hello-ai-practice/terminal/.claude/worktrees/study-note   整理學習筆記
 ```
 
+![從倉庫 ~/hello-ai-practice/terminal 出發，視窗 1 用 claude --worktree memo-fix 在 .claude/worktrees/memo-fix 裡修改會議記錄，視窗 2 用 claude --worktree study-note 在 .claude/worktrees/study-note 裡整理學習筆記。倉庫的記錄（提交）是共用的，檔案和分支各自獨立，所以不會互相沖突。不在提交裡的檔案，worktree 裡也沒有](assets/ch812-worktrees.svg)
+
 同時執行兩個視窗，本指南沒有實際試過。做完後問問自己：兩項工作有沒有碰到對方的檔案？視窗多了，用量也可能增加。用[第13章](13-cost-safety-trouble.md)的 `/usage` 留意著，只在真正需要時使用。
 
 <Quiz id="ch812-two-windows" />

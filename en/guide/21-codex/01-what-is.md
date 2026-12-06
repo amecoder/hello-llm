@@ -21,6 +21,8 @@ Source: Codex official docs (excerpted)[^modes]
 
 Work and Codex overlap in what they can do. The difference is **how they show their work**. Work hides technical details like Git or commands and shows you the finished result. Codex also shows you exactly what changed.[^compare]
 
+![Three modes in one ChatGPT desktop app: Chat is for asking and answering, Work shows the finished result and hides technical details like Git or commands, and Codex works directly in a folder and also shows exactly what changed (diff)](assets/ch501-three-modes.svg)
+
 For example, if it edited a meeting notes file, Codex shows you which lines were removed and which lines were added. Showing just the changed parts like this is called a diff (difference).
 
 You can use Codex even if you do not write code. The official docs also say that if you prefer Codex, you can keep using it for research, documents, and presentations.[^prefer] This guide chose Codex **because you can inspect the changes yourself**. If you built the habit of checking whether organized notes match the original in the Claude Code chapters, you can keep that exact habit in Codex.

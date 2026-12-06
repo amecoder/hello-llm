@@ -98,6 +98,8 @@
 
 这样放着，就可以根据已经在付的套餐，或者当天剩余的用量来选择工具。作为代价，**修改规则和技能时，两边要一起改。** 刚开始，在两个文件夹里各复制一份并一起修改会更保险。
 
+![两个工具共用一个整理工具文件夹：Claude Code 读 CLAUDE.md 和 .claude/skills/，Codex 读 AGENTS.md 和 .agents/skills/，备忘·模板·结果（inbox/·templates/·notes/）用同样的。修改规则和技能时，两边要一起改](assets/ch508-shared-folder.svg)
+
 ::: details 把技能文件夹连成一个的方法（点击展开）
 
 技能文件夹也可以用符号链接（用终端命令 `ln -s` 创建的快捷方式）连起来。Codex 也会顺着链接的技能文件夹去读取。[^symlink] 它和用鼠标创建的 macOS 替身（别名）或 Windows 快捷方式是不同的东西。

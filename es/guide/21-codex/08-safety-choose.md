@@ -79,6 +79,8 @@ Fuente: resumen de esta guía
 
 Así puedes elegir la herramienta según el plan que ya pagas o el uso que te quede ese día. A cambio, **cuando cambies las reglas y las skills, hay que cambiarlas en los dos sitios.** Las carpetas de skills también se pueden enlazar con un enlace simbólico (un acceso directo que se crea con el comando de terminal `ln -s`). Codex sigue también las carpetas de skills enlazadas y las lee.[^symlink] No es lo mismo que los alias de macOS o los accesos directos de Windows, que se crean con el ratón. Si te resulta raro, es más seguro copiarlas en las dos carpetas y cambiarlas a la vez.
 
+![Las dos herramientas usan una misma carpeta de la herramienta de orden: Claude Code lee CLAUDE.md y .claude/skills/, Codex lee AGENTS.md y .agents/skills/, y las notas, formularios y resultados (inbox/, templates/, notes/) son los mismos. Cuando cambies las reglas y las skills, cámbialas en los dos sitios](assets/ch508-shared-folder.svg)
+
 Más importante que la herramienta es el **hábito de trabajo.** La documentación oficial dice que, para trabajos grandes, des un objetivo, unas condiciones y el criterio de «está terminado»[^done], y que le pidas que diga con sinceridad lo que no ha podido hacer. Una laguna a la vista es más fácil de arreglar que una suposición hecha con seguridad.[^gap] El «criterio y la prueba de comprobación» que aprendiste en el capítulo 5 de Claude Code valen igual en Codex.
 
 <Quiz id="ch508-choose" />

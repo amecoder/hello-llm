@@ -63,6 +63,8 @@ $weekly-review
 
 复制完成之后，它**直接**打开了 `.agents/skills/weekly-review/SKILL.md`，没有用文件搜索。然后汇总 3 份回顾备忘，做出了每周回顾。
 
+![调用 $weekly-review 时，Codex 先看技能在不在 .agents/skills 里。在的话就直接打开 SKILL.md，做出每周回顾；不在的话就用文件搜索去找 SKILL.md。这次找到了，但放在规定的位置更可靠](assets/ch505-skill-call.svg)
+
 结果：[用技能做的每周回顾](/practice/zh-hans/notes/results/codex/ch5-weekly-review-with-skill.txt)
 
 我把数字和事实，和原始备忘对了一遍。

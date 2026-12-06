@@ -1,0 +1,200 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "id": "h1",
+   "x": 230,
+   "y": 0,
+   "width": 380,
+   "height": 60,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "예약(Scheduled)",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "h2",
+   "x": 640,
+   "y": 0,
+   "width": 380,
+   "height": 60,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "클라우드",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r0",
+   "x": 0,
+   "y": 80,
+   "width": 200,
+   "height": 90,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "label": {
+    "text": "어디서 도나",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s0",
+   "x": 230,
+   "y": 80,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "내 컴퓨터",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c0",
+   "x": 640,
+   "y": 80,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "인터넷 너머의 작업 공간",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r1",
+   "x": 0,
+   "y": 185,
+   "width": 200,
+   "height": 90,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "label": {
+    "text": "언제 도나",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s1",
+   "x": 230,
+   "y": 185,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "컴퓨터가 켜져 있고\n앱이 실행 중일 때만",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c1",
+   "x": 640,
+   "y": 185,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "컴퓨터가 잠들어도\n계속됨",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r2",
+   "x": 0,
+   "y": 290,
+   "width": 200,
+   "height": 90,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "label": {
+    "text": "무엇으로 일하나",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s2",
+   "x": 230,
+   "y": 290,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "내 컴퓨터의 폴더",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c2",
+   "x": 640,
+   "y": 290,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "GitHub 저장소로 만든\n게시된 환경",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r3",
+   "x": 0,
+   "y": 395,
+   "width": 200,
+   "height": 90,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "label": {
+    "text": "주의할 점",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s3",
+   "x": 230,
+   "y": 395,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "허락을 묻지 않음\n(울타리 밖 일은 실패)",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c3",
+   "x": 640,
+   "y": 395,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "내 파일·실행 중인 프로그램·\n브라우저 로그인은 안 넘어감",
+    "fontSize": 17
+   }
+  }
+ ]
+}

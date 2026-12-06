@@ -40,6 +40,8 @@ By default, Codex works **with the internet turned off**, and the fence usually 
 
 **Some places are protected even inside the folder.** The `.git`, `.agents`, and `.codex` folders inside your working folder are read-only by default.[^protected] Because `.git` is where Git records are kept, if you tell Codex "Save a record for me" in the chat, it may ask for permission or get blocked. The `.agents` folder where we will put skills in Chapter 5 also belongs here.
 
+![Codex's fence (sandbox) usually reaches up to your working folder. It edits files in the folder without asking, but .git, .agents, and .codex inside the folder are read-only. Editing files outside the folder or connecting to the internet (off by default) needs permission](assets/ch504-fence.svg)
+
 In fact, it got blocked during this guide. When we asked it in the terminal to copy a skill to `.agents/skills`, Codex replied that "copying was blocked because the `.agents` path is read-only" and gave us two command lines to type ourselves. Because it told us both the reason it was blocked and an alternative, we could decide for ourselves what to allow.
 
 <Quiz id="ch504-sandbox" />

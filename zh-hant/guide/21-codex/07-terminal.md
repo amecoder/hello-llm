@@ -62,6 +62,8 @@ codex exec "列出 notes 資料夾裡的檔案，並用一行告訴我每個檔�
 
 `codex exec` 把進度和最終回答**走不同的路**輸出。[^stdout]
 
+![輸入 codex exec "…" 後面加上 > result.md，Codex 就執行一次（預設只讀）然後結束。進度走 stderr 在螢幕上滾過，最終回答走 stdout，只裝進 result.md](assets/ch507-exec-flow.svg)
+
 - 進度：走螢幕旁路（stderr，標準錯誤）。
 - 最終回答：只走正式輸出（stdout，標準輸出）。
 

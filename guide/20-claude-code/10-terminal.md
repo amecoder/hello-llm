@@ -115,6 +115,8 @@ CLAUDE.md와 스킬은 공식 문서가 터미널과 앱이 **함께 쓴다고**
 - 터미널에서 하던 대화를 앱으로 넘기려면 터미널에서 `/desktop`을 칩니다(macOS·Windows x64, 구독 로그인).[^to-desktop]
 - 앱 쪽에서 가져올 수도 있습니다. 앱 첫 화면의 **「Claude Code CLI 세션 가져오기」**(2장 첫 화면의 안내 카드)를 누르면 터미널에서 했던 세션을 앱으로 가져옵니다. 여기서 CLI는 "터미널용 Claude Code"라는 뜻입니다.
 
+![데스크톱 앱과 터미널: 둘은 같은 폴더·설정·CLAUDE.md를 함께 쓰고, 세션 목록은 따로 가진다. 터미널의 대화는 /desktop 으로, 또는 앱의 「Claude Code CLI 세션 가져오기」로 앱에 넘긴다](assets/ch410-app-terminal.svg)
+
 <Quiz id="ch410-switch" />
 
 ## 직접 해 보기

@@ -1,0 +1,112 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "id": "g",
+   "x": 0,
+   "y": 0,
+   "width": 1000,
+   "height": 280,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid"
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 8,
+   "width": 1000,
+   "height": 44,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "ChatGPTデスクトップアプリひとつ",
+    "fontSize": 19,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "chat",
+   "x": 40,
+   "y": 70,
+   "width": 280,
+   "height": 70,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Chat",
+    "fontSize": 22
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 30,
+   "y": 148,
+   "width": 300,
+   "height": 120,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "聞いて答えてもらう",
+    "fontSize": 17,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "work",
+   "x": 360,
+   "y": 70,
+   "width": 280,
+   "height": 70,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Work",
+    "fontSize": 22
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 350,
+   "y": 148,
+   "width": 300,
+   "height": 120,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "完成した成果物を見せる\n（Gitやコマンドのような\n技術的な情報は隠す）",
+    "fontSize": 17,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "codex",
+   "x": 680,
+   "y": 70,
+   "width": 280,
+   "height": 70,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Codex",
+    "fontSize": 22
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 670,
+   "y": 148,
+   "width": 300,
+   "height": 120,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "フォルダで直接作業し\n何が変わったのか（diff）\nまで見せる",
+    "fontSize": 17,
+    "strokeColor": "#1e1e1e"
+   }
+  }
+ ]
+}

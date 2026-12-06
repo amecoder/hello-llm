@@ -62,6 +62,8 @@ codex exec "notes 폴더의 파일 목록을 보여 주고, 각 파일이 어떤
 
 `codex exec`는 진행 상황과 최종 답을 **다른 길로** 내보냅니다.[^stdout]
 
+![codex exec "…" 뒤에 > 결과.md 를 붙여 치면 Codex가 한 번 실행하고(기본은 읽기 전용) 끝난다. 진행 상황은 stderr로 화면에 지나가고, 최종 답은 stdout으로 나가 결과.md 에만 담긴다](assets/ch507-exec-flow.svg)
+
 - 진행 상황: 화면 옆길(stderr, 스탠다드 에러)로 나갑니다.
 - 최종 답: 정식 출력(stdout, 스탠다드 아웃)으로만 나갑니다.
 

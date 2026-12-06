@@ -22,6 +22,8 @@
 
 出处：这本指南的整理（官方文档没有直接与聊天做比较）[^overview]
 
+![聊天和 Claude Code 的比较：聊天是我上传文件并提问，对话窗口里出现回答，再由我复制回答粘贴到文件里。Claude Code 是把事情交给它，它在我电脑里的文件夹中自己衔接规划 → 工作 → 确认，我来检查改动的内容](assets/ch401-chat-vs-code.svg)
+
 这种方式叫作**代理**（Agent，自己推进多个步骤的 AI）。官方文档也把 Claude Code 称为“代理式编程工具”（agentic coding tool）。[^overview]
 
 Claude 桌面应用里同时包含聊天（Chat）、**Cowork** 和 Claude Code（**Code** 标签）。[^linux] 这个阶段讲其中的 **Code** 标签。

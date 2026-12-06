@@ -62,6 +62,8 @@ codex exec "notesフォルダのファイルの一覧を見せて、各ファイ
 
 `codex exec`は、進み具合と最終的な答えを**別の道**に出します。[^stdout]
 
+![codex exec "…" のあとに > result.md を付けて入力すると、Codexは一度実行して（初期設定は読み取り専用）終わる。進み具合はstderrで画面に流れ、最終的な答えはstdoutに出てresult.mdにだけ入る](assets/ch507-exec-flow.svg)
+
 - 進み具合: 画面の脇道（stderr、スタンダード・エラー）に出ます。
 - 最終的な答え: 正式な出力（stdout、スタンダード・アウト）にだけ出ます。
 

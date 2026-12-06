@@ -77,6 +77,8 @@ ls
 
 `..` は1つ上のフォルダを表します。`.` は今のフォルダです。
 
+![パスの図: ホームフォルダ（~、Macでは /Users/seoyeon）の中に hello-ai-practice、その中に terminal、その中に inbox がある。terminal フォルダにいるとき、. は今のフォルダ、.. は1つ上（hello-ai-practice）、inbox は今の場所が基準のパス。~/hello-ai-practice/terminal は、どこで入力しても同じ場所を指すフルの住所](assets/ch802-path-tree.svg)
+
 名前にスペースがあるときは、`"自分のメモ"` のように引用符で囲みます。ターミナルは、スペースを「ここから次の言葉が始まる」と読むからです。この講座のフォルダ名にスペースを入れていないのも、そのためです。
 
 <Quiz id="ch802-path" />

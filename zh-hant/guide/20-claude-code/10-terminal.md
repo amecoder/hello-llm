@@ -115,6 +115,8 @@ CLAUDE.md 和技能，官方文件說明是終端和應用**共用的**。[^same
 - 想把在終端裡進行的對話轉到應用裡，就在終端裡輸入 `/desktop`（macOS·Windows x64，訂閱登入）。[^to-desktop]
 - 也可以從應用這邊匯入。點應用首頁的 **「匯入 Claude Code CLI 會話」**（第2章首頁的提示卡片），就能把在終端裡進行過的會話匯入應用。這裡的 CLI 是「終端版 Claude Code」的意思。
 
+![桌面應用和終端：兩邊共用同一個資料夾、設定和 CLAUDE.md，會話列表各自獨立。終端裡的對話可以用 /desktop，或者用應用裡的「匯入 Claude Code CLI 會話」轉到應用裡](assets/ch410-app-terminal.svg)
+
 <Quiz id="ch410-switch" />
 
 ## 親手試一試

@@ -53,6 +53,8 @@ Fuente: resultado de la práctica de esta guía (2026-11-01). El registro de pro
 
 `codex exec` saca el progreso y la respuesta final **por caminos distintos.** El progreso va por el camino lateral de la pantalla (stderr) y solo la respuesta final es la salida normal (stdout).[^stdout] Por eso, si lo usas como `codex exec "…" > resultado.md`, en el archivo solo se guarda la respuesta final.
 
+![Si escribes codex exec "…" seguido de > resultado.md, Codex se ejecuta una vez (solo lectura por defecto) y termina. El progreso va por stderr y pasa por la pantalla, y la respuesta final sale por stdout y se guarda solo en resultado.md](assets/ch507-exec-flow.svg)
+
 **`codex exec` es de solo lectura por defecto.** Para que pueda modificar archivos, añade `--sandbox workspace-write`.[^readonly] Las prácticas de los capítulos 2, 3 y 5 de esta guía también se ejecutaron con esta opción.
 
 ```bash

@@ -22,6 +22,8 @@ In chat services like ChatGPT or Claude that you used in Stage 2, you **asked a 
 
 Source: Summary by this guide (the official docs do not compare it directly with chat)[^overview]
 
+![Chat compared with Claude Code: in chat you upload files and ask, the answer appears in the chat window, and you copy the answer and paste it into a file. With Claude Code you hand off the task, Claude carries out plan → work → check on its own in a folder on your computer, and you review what changed](assets/ch401-chat-vs-code.svg)
+
 This approach is called an **agent** (an AI that carries out multiple steps on its own). The official docs also call Claude Code an "agentic coding tool."[^overview]
 
 The Claude desktop app includes Chat, **Cowork**, and Claude Code (the **Code** tab) together.[^linux] This stage covers the **Code** tab.

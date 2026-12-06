@@ -1,0 +1,200 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "id": "h1",
+   "x": 230,
+   "y": 0,
+   "width": 380,
+   "height": 60,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "予約（Scheduled）",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "h2",
+   "x": 640,
+   "y": 0,
+   "width": 380,
+   "height": 60,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "クラウド",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r0",
+   "x": 0,
+   "y": 80,
+   "width": 200,
+   "height": 90,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "label": {
+    "text": "どこで動くか",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s0",
+   "x": 230,
+   "y": 80,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "自分のパソコン",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c0",
+   "x": 640,
+   "y": 80,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "インターネットの向こうの\n作業スペース",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r1",
+   "x": 0,
+   "y": 185,
+   "width": 200,
+   "height": 90,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "label": {
+    "text": "いつ動くか",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s1",
+   "x": 230,
+   "y": 185,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "パソコンの電源が入っていて\nアプリが実行中のときだけ",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c1",
+   "x": 640,
+   "y": 185,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "パソコンがスリープしても\n続く",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r2",
+   "x": 0,
+   "y": 290,
+   "width": 200,
+   "height": 90,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "label": {
+    "text": "何で作業するか",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s2",
+   "x": 230,
+   "y": 290,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "自分のパソコンのフォルダ",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c2",
+   "x": 640,
+   "y": 290,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "GitHubのリポジトリで作る\n公開済みの環境",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r3",
+   "x": 0,
+   "y": 395,
+   "width": 200,
+   "height": 90,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "label": {
+    "text": "注意点",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s3",
+   "x": 230,
+   "y": 395,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "許可を求めない\n（柵の外の作業は失敗）",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c3",
+   "x": 640,
+   "y": 395,
+   "width": 380,
+   "height": 90,
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "label": {
+    "text": "パソコンのファイル・実行中のプログラム・\nブラウザのログイン情報は移らない",
+    "fontSize": 17
+   }
+  }
+ ]
+}
