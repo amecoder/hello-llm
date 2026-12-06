@@ -90,6 +90,20 @@ Clone this GitHub repository into the ~/hello-ai-practice/todo-board folder: <re
 
 <Quiz id="ch702-clone" />
 
+## Watch and Learn More
+
+These are official intro videos made by the company. The screens and feature names may differ from the explanations in this chapter.
+
+> All the videos below are in **English**. If you need subtitles in another language, click Settings (gear icon) on the YouTube video → Subtitles/CC → **Auto-translate**. The videos play right inside this page.
+
+**[What is GitHub?](https://www.youtube.com/watch?v=pBy1zgt0XPc)** · GitHub · For those who want a feel for what GitHub is for (November 2022, 3 min)
+
+<YouTube id="pBy1zgt0XPc" title="What is GitHub?" />
+
+**[A brief introduction to Git for beginners | GitHub](https://www.youtube.com/watch?v=r8jQ9hVA2qs)** · GitHub · For those who want to see Git basics such as commits and branches. The AI runs the commands in the video for you, so there is no need to memorize them (May 2024, 9 min)
+
+<YouTube id="r8jQ9hVA2qs" title="A brief introduction to Git for beginners | GitHub" />
+
 ## Try It Yourself
 
 1. Sign up or log in at [github.com](https://github.com) (a free account is fine).

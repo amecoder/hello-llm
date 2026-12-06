@@ -78,6 +78,20 @@ Clona este repositorio de GitHub en la carpeta ~/hello-ai-연습/할일보드: <
 
 <Quiz id="ch702-clone" />
 
+## Ver más en vídeo
+
+Son vídeos de presentación hechos por la propia empresa. Las pantallas y los nombres de las funciones pueden ser distintos de los de la explicación de este capítulo.
+
+> Todos los vídeos de abajo están en **inglés**. En YouTube, ve a la configuración del vídeo (la rueda dentada) → Subtítulos → **Traducción automática → Español** y podrás verlos con subtítulos en español. Los vídeos se reproducen directamente en esta página.
+
+**[What is GitHub?](https://www.youtube.com/watch?v=pBy1zgt0XPc)** · GitHub · Para quien quiere hacerse una idea de para qué sirve GitHub (noviembre de 2022, 3 min)
+
+<YouTube id="pBy1zgt0XPc" title="What is GitHub?" />
+
+**[A brief introduction to Git for beginners | GitHub](https://www.youtube.com/watch?v=r8jQ9hVA2qs)** · GitHub · Para quien quiere ver lo básico de Git, como commits y ramas. La IA ejecuta los comandos del vídeo, así que no hace falta memorizarlos (mayo de 2024, 9 min)
+
+<YouTube id="r8jQ9hVA2qs" title="A brief introduction to Git for beginners | GitHub" />
+
 ## Prueba tú
 
 1. Regístrate o inicia sesión en [github.com](https://github.com) (basta una cuenta gratuita).

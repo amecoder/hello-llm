@@ -104,6 +104,16 @@ agy -p "notes 폴더의 파일 목록을 보여 주고, 각 파일이 어떤 양
 
 <Quiz id="ch606-resume" />
 
+## 영상으로 더 보기
+
+회사가 직접 만든 소개 영상입니다. 화면과 기능 이름은 이 장의 설명과 다를 수 있습니다.
+
+> 아래 영상은 모두 **영어**입니다. YouTube 영상의 설정(톱니바퀴) → 자막 → **자동 번역 → 한국어**를 고르면 한국어 자막으로 볼 수 있습니다. 영상은 이 페이지 안에서 바로 재생됩니다.
+
+**[Google Antigravity CLI Full Walkthrough](https://www.youtube.com/watch?v=am0lg5-ofvQ)** · Google Antigravity · 터미널에서 쓰는 Antigravity CLI를 처음부터 훑어보고 싶은 분 (2026년 5월, 7분)
+
+<YouTube id="am0lg5-ofvQ" title="Google Antigravity CLI Full Walkthrough" />
+
 ## 직접 해 보기
 
 1. 공식 문서의 설치 명령과 위 명령이 같은지 확인한 뒤 설치한다(이미 있으면 `agy --version`).

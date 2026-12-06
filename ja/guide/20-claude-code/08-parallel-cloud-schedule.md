@@ -94,6 +94,20 @@ Claude Codeは、すべてのフォルダで共通して使う設定ファイル
 
 <Quiz id="ch408-cloud" />
 
+## 動画でさらに見る
+
+会社が自分で作った紹介動画です。画面や機能の名前は、この章の説明と異なる場合があります。
+
+> 以下の動画はすべて**英語**です。YouTube動画の設定（歯車）→字幕→**自動翻訳→日本語**を選ぶと、日本語の字幕で見られます。動画はこのページの中でそのまま再生されます。
+
+**[The new Claude Code desktop app, redesigned for parallel agents](https://www.youtube.com/watch?v=rWaQSQEm_aY)** · Claude · デスクトップアプリで複数のセッションを並べて動かす様子を見たい方（2026年4月、37秒）
+
+<YouTube id="rWaQSQEm_aY" title="The new Claude Code desktop app, redesigned for parallel agents" />
+
+**[Coding on the go with Claude Code](https://www.youtube.com/watch?v=-OH1y7CjIew)** · Claude · クラウドセッションをスマートフォンから始めてGitHubにつなぐ流れを見たい方（2026年10月、4分）
+
+<YouTube id="-OH1y7CjIew" title="Coding on the go with Claude Code" />
+
 ## 自分でやってみよう
 
 1. セッションを2つ開いて、片方で`/study-notes`、もう片方で`/weekly-review`を動かしてみる。2つの結果が別々のファイルに保存されたか確認する。

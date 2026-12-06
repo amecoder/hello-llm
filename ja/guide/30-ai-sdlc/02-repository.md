@@ -90,6 +90,20 @@ Claude Codeには、このようにお願いできます。リポジトリのア
 
 <Quiz id="ch702-clone" />
 
+## 動画でさらに見る
+
+会社が自分で作った紹介動画です。画面や機能の名前は、この章の説明と異なる場合があります。
+
+> 以下の動画はすべて**英語**です。YouTube動画の設定（歯車）→字幕→**自動翻訳→日本語**を選ぶと、日本語の字幕で見られます。動画はこのページの中でそのまま再生されます。
+
+**[What is GitHub?](https://www.youtube.com/watch?v=pBy1zgt0XPc)** · GitHub · GitHubが何をする場所なのか、まずイメージをつかみたい方（2022年11月、3分）
+
+<YouTube id="pBy1zgt0XPc" title="What is GitHub?" />
+
+**[A brief introduction to Git for beginners | GitHub](https://www.youtube.com/watch?v=r8jQ9hVA2qs)** · GitHub · コミット・ブランチのようなGitの基本を見たい方。動画のコマンドはAIが実行するので覚える必要はありません（2024年5月、9分）
+
+<YouTube id="r8jQ9hVA2qs" title="A brief introduction to Git for beginners | GitHub" />
+
 ## 自分でやってみよう
 
 1. [github.com](https://github.com)に登録するか、ログインする（無料アカウントで大丈夫）。

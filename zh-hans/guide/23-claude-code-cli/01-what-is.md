@@ -111,6 +111,16 @@ Windows 有 PowerShell 和 CMD 两种窗口。它们用的命令不同，所以�
 
 <Quiz id="ch801-app" />
 
+## 通过视频了解更多
+
+这是公司自己制作的介绍视频。画面和功能名称，可能和这一章的说明不同。
+
+> 下面的视频全部是**英文**。在 YouTube 视频的设置（齿轮）→字幕→**自动翻译→中文（简体）**，就能看到中文字幕。视频会直接在这个页面里播放。
+
+**[What is Claude Code?](https://www.youtube.com/watch?v=fl1DSmwQKKY)** · Claude · 适合想先看看 Claude Code 在终端里读文件、改文件、执行命令的人（2026年5月，3分钟）
+
+<YouTube id="fl1DSmwQKKY" title="What is Claude Code?" />
+
 ## 动手试试
 
 1. 用上面的方法打开你电脑上的终端。

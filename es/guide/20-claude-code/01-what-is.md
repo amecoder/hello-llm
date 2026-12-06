@@ -94,6 +94,16 @@ Puedes decidir qué plan te conviene probándolo. Cómo ver el uso se trata en e
 
 No hace falta saberlo todo desde el principio. Basta con encargar un trabajo pequeño en el capítulo 2.
 
+## Ver más en vídeo
+
+Son vídeos de presentación hechos por la propia empresa. Las pantallas y los nombres de las funciones pueden ser distintos de los de la explicación de este capítulo.
+
+> Todos los vídeos de abajo están en **inglés**. En YouTube, ve a la configuración del vídeo (la rueda dentada) → Subtítulos → **Traducción automática → Español** y podrás verlos con subtítulos en español. Los vídeos se reproducen directamente en esta página.
+
+**[What is Claude Code?](https://www.youtube.com/watch?v=fl1DSmwQKKY)** · Claude · Para quien quiere ver en poco tiempo en qué se diferencia Claude Code del chat. El vídeo muestra la terminal; esta guía empieza por la aplicación de escritorio (mayo de 2026, 3 min)
+
+<YouTube id="fl1DSmwQKKY" title="What is Claude Code?" />
+
 ## Pruébalo tú
 
 1. Inicia sesión en claude.ai y comprueba qué plan tienes ahora. Si es el gratuito, las prácticas de esta etapa podrás hacerlas después de suscribirte.

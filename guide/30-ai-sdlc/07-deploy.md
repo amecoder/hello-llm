@@ -83,6 +83,16 @@ Pages는 **정적 사이트**(Static site)를 올리는 곳입니다. 정적 사
 
 <Quiz id="ch707-undo" />
 
+## 영상으로 더 보기
+
+회사가 직접 만든 소개 영상입니다. 화면과 기능 이름은 이 장의 설명과 다를 수 있습니다.
+
+> 아래 영상은 모두 **영어**입니다. YouTube 영상의 설정(톱니바퀴) → 자막 → **자동 번역 → 한국어**를 고르면 한국어 자막으로 볼 수 있습니다. 영상은 이 페이지 안에서 바로 재생됩니다.
+
+**[Getting started with GitHub Pages for beginners | Tutorial](https://www.youtube.com/watch?v=b2r9Cdvssi0)** · GitHub · GitHub Pages로 사이트를 공개하는 과정을 보고 싶은 분. 영상은 GitHub Actions로 배포하고, 이 장은 브랜치에서 바로 배포합니다 (2026년 4월, 4분)
+
+<YouTube id="b2r9Cdvssi0" title="Getting started with GitHub Pages for beginners | Tutorial" />
+
 ## 직접 해 보기
 
 1. 먼저 [9장의 공개 전 점검표](09-safety.md)로 비밀값·개인 정보를 확인한다.

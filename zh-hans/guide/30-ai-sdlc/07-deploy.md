@@ -83,6 +83,16 @@ Pages 是放**静态网站**（Static site）的地方。静态网站不需要�
 
 <Quiz id="ch707-undo" />
 
+## 通过视频了解更多
+
+这是公司自己制作的介绍视频。画面和功能名称，可能和这一章的说明不同。
+
+> 下面的视频全部是**英文**。在 YouTube 视频的设置（齿轮）→字幕→**自动翻译→中文（简体）**，就能看到中文字幕。视频会直接在这个页面里播放。
+
+**[Getting started with GitHub Pages for beginners | Tutorial](https://www.youtube.com/watch?v=b2r9Cdvssi0)** · GitHub · 适合想看看用 GitHub Pages 发布网站的过程的人。视频用 GitHub Actions 部署，这一章直接从分支部署（2026年4月，4分钟）
+
+<YouTube id="b2r9Cdvssi0" title="Getting started with GitHub Pages for beginners | Tutorial" />
+
 ## 亲自动手试试
 
 1. 先用[第9章的公开前检查表](09-safety.md)确认密钥和个人信息。

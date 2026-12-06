@@ -104,6 +104,16 @@ agy -p "列出 notes 文件夹的文件，并用一行告诉我每个文件是�
 
 <Quiz id="ch606-resume" />
 
+## 通过视频了解更多
+
+这是公司自己制作的介绍视频。画面和功能名称，可能和这一章的说明不同。
+
+> 下面的视频全部是**英文**。在 YouTube 视频的设置（齿轮）→字幕→**自动翻译→中文（简体）**，就能看到中文字幕。视频会直接在这个页面里播放。
+
+**[Google Antigravity CLI Full Walkthrough](https://www.youtube.com/watch?v=am0lg5-ofvQ)** · Google Antigravity · 适合想从头浏览一遍在终端里用的 Antigravity CLI 的人（2026年5月，7分钟）
+
+<YouTube id="am0lg5-ofvQ" title="Google Antigravity CLI Full Walkthrough" />
+
 ## 亲自试一试
 
 1. 确认官方文档的安装命令和上面的命令一样之后再安装（已经有的话，运行 `agy --version`）。

@@ -83,6 +83,16 @@ Pagesは**静的サイト**（Static site）を載せる場所です。静的サ
 
 <Quiz id="ch707-undo" />
 
+## 動画でさらに見る
+
+会社が自分で作った紹介動画です。画面や機能の名前は、この章の説明と異なる場合があります。
+
+> 以下の動画はすべて**英語**です。YouTube動画の設定（歯車）→字幕→**自動翻訳→日本語**を選ぶと、日本語の字幕で見られます。動画はこのページの中でそのまま再生されます。
+
+**[Getting started with GitHub Pages for beginners | Tutorial](https://www.youtube.com/watch?v=b2r9Cdvssi0)** · GitHub · GitHub Pagesでサイトを公開する流れを見たい方。動画はGitHub Actionsで公開し、この章はブランチから直接公開します（2026年4月、4分）
+
+<YouTube id="b2r9Cdvssi0" title="Getting started with GitHub Pages for beginners | Tutorial" />
+
 ## 自分でやってみよう
 
 1. まず[第9章の公開前チェックリスト](09-safety.md)で、秘密の値や個人情報を確認する。

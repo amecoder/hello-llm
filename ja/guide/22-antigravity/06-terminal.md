@@ -104,6 +104,16 @@ agy -p "notesフォルダのファイル一覧を見せて、各ファイルが�
 
 <Quiz id="ch606-resume" />
 
+## 動画でさらに見る
+
+会社が自分で作った紹介動画です。画面や機能の名前は、この章の説明と異なる場合があります。
+
+> 以下の動画はすべて**英語**です。YouTube動画の設定（歯車）→字幕→**自動翻訳→日本語**を選ぶと、日本語の字幕で見られます。動画はこのページの中でそのまま再生されます。
+
+**[Google Antigravity CLI Full Walkthrough](https://www.youtube.com/watch?v=am0lg5-ofvQ)** · Google Antigravity · ターミナルで使うAntigravity CLIを最初から一通り見たい方（2026年5月、7分）
+
+<YouTube id="am0lg5-ofvQ" title="Google Antigravity CLI Full Walkthrough" />
+
 ## 自分でやってみよう
 
 1. 公式ドキュメントのインストールコマンドと上のコマンドが同じか確認してから、インストールする（すでにあれば`agy --version`）。

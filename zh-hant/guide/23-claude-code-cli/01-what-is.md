@@ -111,6 +111,16 @@ Windows 有 PowerShell 和 CMD 兩種視窗。它們用的命令不同，所以�
 
 <Quiz id="ch801-app" />
 
+## 透過影片瞭解更多
+
+這是公司自己製作的介紹影片。畫面和功能名稱，可能和這一章的說明不同。
+
+> 下面的影片全部是**英文**。在 YouTube 影片的設定（齒輪）→字幕→**自動翻譯→中文（繁體）**，就能看到中文字幕。影片會直接在這個頁面裡播放。
+
+**[What is Claude Code?](https://www.youtube.com/watch?v=fl1DSmwQKKY)** · Claude · 適合想先看看 Claude Code 在終端機裡讀檔案、改檔案、執行指令的人（2026年5月，3分鐘）
+
+<YouTube id="fl1DSmwQKKY" title="What is Claude Code?" />
+
 ## 動手試試
 
 1. 用上面的方法開啟你電腦上的終端。

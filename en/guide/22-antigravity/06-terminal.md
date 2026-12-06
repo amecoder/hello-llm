@@ -104,6 +104,16 @@ Check your usage with `/usage`.[^usage]
 
 <Quiz id="ch606-resume" />
 
+## Watch and Learn More
+
+These are official intro videos made by the company. The screens and feature names may differ from the explanations in this chapter.
+
+> All the videos below are in **English**. If you need subtitles in another language, click Settings (gear icon) on the YouTube video → Subtitles/CC → **Auto-translate**. The videos play right inside this page.
+
+**[Google Antigravity CLI Full Walkthrough](https://www.youtube.com/watch?v=am0lg5-ofvQ)** · Google Antigravity · For those who want a full walk-through of the Antigravity CLI used in the terminal (May 2026, 7 min)
+
+<YouTube id="am0lg5-ofvQ" title="Google Antigravity CLI Full Walkthrough" />
+
 ## Try It Yourself
 
 1. Check that the install command above matches the official docs, then install it (or run `agy --version` if you already have it).

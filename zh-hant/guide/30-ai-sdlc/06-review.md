@@ -93,6 +93,16 @@ Claude Code 裡有評審命令 `/code-review`。在工作中的會話裡輸入�
 
 <Quiz id="ch706-merge" />
 
+## 透過影片瞭解更多
+
+這是公司自己製作的介紹影片。畫面和功能名稱，可能和這一章的說明不同。
+
+> 下面的影片全部是**英文**。在 YouTube 影片的設定（齒輪）→字幕→**自動翻譯→中文（繁體）**，就能看到中文字幕。影片會直接在這個頁面裡播放。
+
+**[How to create a pull request in 4 min | GitHub for Beginners](https://www.youtube.com/watch?v=nCKdihvneS0)** · GitHub · 適合想在畫面上看看怎樣建立 PR、接受審查的人（2024年8月，4分鐘）
+
+<YouTube id="nCKdihvneS0" title="How to create a pull request in 4 min | GitHub for Beginners" />
+
 ## 動手試試
 
 1. 確認 `first-board` 分支已經上傳到 GitHub（第4章）。在倉庫首頁點 **Pull requests** → **New pull request**，選 `first-board` 作為要比較的分支，然後點 **Create pull request**。[^create-pr] 在標題和說明裡寫清楚改了什麼、為什麼改。

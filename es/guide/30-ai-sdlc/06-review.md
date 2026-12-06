@@ -77,6 +77,16 @@ Más adelante, cuando haya más gente, puedes poner **reglas de protección** co
 
 <Quiz id="ch706-merge" />
 
+## Ver más en vídeo
+
+Son vídeos de presentación hechos por la propia empresa. Las pantallas y los nombres de las funciones pueden ser distintos de los de la explicación de este capítulo.
+
+> Todos los vídeos de abajo están en **inglés**. En YouTube, ve a la configuración del vídeo (la rueda dentada) → Subtítulos → **Traducción automática → Español** y podrás verlos con subtítulos en español. Los vídeos se reproducen directamente en esta página.
+
+**[How to create a pull request in 4 min | GitHub for Beginners](https://www.youtube.com/watch?v=nCKdihvneS0)** · GitHub · Para quien quiere ver en pantalla cómo se crea un PR y cómo se revisa (agosto de 2024, 4 min)
+
+<YouTube id="nCKdihvneS0" title="How to create a pull request in 4 min | GitHub for Beginners" />
+
 ## Pruébalo tú
 
 1. Comprueba que la rama `first-board` está subida a GitHub (capítulo 4). En la pantalla principal del repositorio pulsa **Pull requests** → **New pull request**, elige `first-board` como rama a comparar y pulsa **Create pull request**.[^create-pr] En el título y la descripción escribe qué cambiaste y por qué.

@@ -83,6 +83,16 @@ If you uploaded something sensitive, simply undoing the change is not enough. It
 
 <Quiz id="ch707-undo" />
 
+## Watch and Learn More
+
+These are official intro videos made by the company. The screens and feature names may differ from the explanations in this chapter.
+
+> All the videos below are in **English**. If you need subtitles in another language, click Settings (gear icon) on the YouTube video → Subtitles/CC → **Auto-translate**. The videos play right inside this page.
+
+**[Getting started with GitHub Pages for beginners | Tutorial](https://www.youtube.com/watch?v=b2r9Cdvssi0)** · GitHub · For those who want to see a site published with GitHub Pages. The video deploys with GitHub Actions, while this chapter deploys straight from a branch (April 2026, 4 min)
+
+<YouTube id="b2r9Cdvssi0" title="Getting started with GitHub Pages for beginners | Tutorial" />
+
 ## Try It Yourself
 
 1. First, check for secrets and personal information using the [pre-publish checklist in Chapter 9](09-safety.md).

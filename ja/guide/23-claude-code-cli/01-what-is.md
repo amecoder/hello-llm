@@ -111,6 +111,16 @@ Windowsには、PowerShellとCMDという2種類のウィンドウがありま�
 
 <Quiz id="ch801-app" />
 
+## 動画でさらに見る
+
+会社が自分で作った紹介動画です。画面や機能の名前は、この章の説明と異なる場合があります。
+
+> 以下の動画はすべて**英語**です。YouTube動画の設定（歯車）→字幕→**自動翻訳→日本語**を選ぶと、日本語の字幕で見られます。動画はこのページの中でそのまま再生されます。
+
+**[What is Claude Code?](https://www.youtube.com/watch?v=fl1DSmwQKKY)** · Claude · ターミナルでClaude Codeがファイルを読み、直し、コマンドを実行する様子を先に見ておきたい方（2026年5月、3分）
+
+<YouTube id="fl1DSmwQKKY" title="What is Claude Code?" />
+
 ## やってみよう
 
 1. 上の方法で、自分のパソコンのターミナルを開きます。

@@ -98,6 +98,16 @@ You can try it out first and decide later which plan fits you best. Chapter 9 co
 
 You do not need to know everything from the start. Handing off one small task in Chapter 2 is plenty to begin with.
 
+## Watch and Learn More
+
+These are official intro videos made by the company. The screens and feature names may differ from the explanations in this chapter.
+
+> All the videos below are in **English**. If you need subtitles in another language, click Settings (gear icon) on the YouTube video → Subtitles/CC → **Auto-translate**. The videos play right inside this page.
+
+**[What is Claude Code?](https://www.youtube.com/watch?v=fl1DSmwQKKY)** · Claude · For those who want a quick look at how Claude Code differs from chat. The video shows the terminal, while this guide starts with the desktop app (May 2026, 3 min)
+
+<YouTube id="fl1DSmwQKKY" title="What is Claude Code?" />
+
 ## Try It Yourself
 
 1. Log in to claude.ai and check which plan you are on right now. If you are on the free plan, you can do the hands-on steps in this stage after subscribing.

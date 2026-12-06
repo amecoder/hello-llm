@@ -66,6 +66,20 @@ Las sesiones en la nube **siguen trabajando aunque apagues tu computadora.**[^cl
 
 <Quiz id="ch408-cloud" />
 
+## Ver más en vídeo
+
+Son vídeos de presentación hechos por la propia empresa. Las pantallas y los nombres de las funciones pueden ser distintos de los de la explicación de este capítulo.
+
+> Todos los vídeos de abajo están en **inglés**. En YouTube, ve a la configuración del vídeo (la rueda dentada) → Subtítulos → **Traducción automática → Español** y podrás verlos con subtítulos en español. Los vídeos se reproducen directamente en esta página.
+
+**[The new Claude Code desktop app, redesigned for parallel agents](https://www.youtube.com/watch?v=rWaQSQEm_aY)** · Claude · Para quien quiere ver varias sesiones en paralelo en la aplicación de escritorio (abril de 2026, 37 s)
+
+<YouTube id="rWaQSQEm_aY" title="The new Claude Code desktop app, redesigned for parallel agents" />
+
+**[Coding on the go with Claude Code](https://www.youtube.com/watch?v=-OH1y7CjIew)** · Claude · Para quien quiere ver cómo se inicia una sesión en la nube desde el móvil y se conecta a GitHub (octubre de 2026, 4 min)
+
+<YouTube id="-OH1y7CjIew" title="Coding on the go with Claude Code" />
+
 ## Pruébalo tú
 
 1. Abre dos sesiones y ejecuta `/study-notes` en una y `/weekly-review` en la otra. Comprueba que los dos resultados se guardaron en archivos distintos.

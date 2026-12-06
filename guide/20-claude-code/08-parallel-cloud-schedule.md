@@ -94,6 +94,20 @@ Claude Code는 모든 폴더에 함께 쓰는 설정 파일(`~/.claude/settings.
 
 <Quiz id="ch408-cloud" />
 
+## 영상으로 더 보기
+
+회사가 직접 만든 소개 영상입니다. 화면과 기능 이름은 이 장의 설명과 다를 수 있습니다.
+
+> 아래 영상은 모두 **영어**입니다. YouTube 영상의 설정(톱니바퀴) → 자막 → **자동 번역 → 한국어**를 고르면 한국어 자막으로 볼 수 있습니다. 영상은 이 페이지 안에서 바로 재생됩니다.
+
+**[The new Claude Code desktop app, redesigned for parallel agents](https://www.youtube.com/watch?v=rWaQSQEm_aY)** · Claude · 데스크톱 앱에서 여러 세션을 나란히 돌리는 모습을 보고 싶은 분 (2026년 4월, 37초)
+
+<YouTube id="rWaQSQEm_aY" title="The new Claude Code desktop app, redesigned for parallel agents" />
+
+**[Coding on the go with Claude Code](https://www.youtube.com/watch?v=-OH1y7CjIew)** · Claude · 클라우드 세션을 휴대폰에서 시작하고 GitHub에 연결하는 과정을 보고 싶은 분 (2026년 10월, 4분)
+
+<YouTube id="-OH1y7CjIew" title="Coding on the go with Claude Code" />
+
 ## 직접 해 보기
 
 1. 세션을 두 개 열어 한쪽은 `/study-notes`, 다른 쪽은 `/weekly-review`를 돌려 본다. 두 결과가 서로 다른 파일에 저장됐는지 확인한다.

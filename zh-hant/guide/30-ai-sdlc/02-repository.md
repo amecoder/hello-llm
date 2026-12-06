@@ -90,6 +90,20 @@
 
 <Quiz id="ch702-clone" />
 
+## 透過影片瞭解更多
+
+這是公司自己製作的介紹影片。畫面和功能名稱，可能和這一章的說明不同。
+
+> 下面的影片全部是**英文**。在 YouTube 影片的設定（齒輪）→字幕→**自動翻譯→中文（繁體）**，就能看到中文字幕。影片會直接在這個頁面裡播放。
+
+**[What is GitHub?](https://www.youtube.com/watch?v=pBy1zgt0XPc)** · GitHub · 適合想先大致瞭解 GitHub 是做什麼的地方的人（2022年11月，3分鐘）
+
+<YouTube id="pBy1zgt0XPc" title="What is GitHub?" />
+
+**[A brief introduction to Git for beginners | GitHub](https://www.youtube.com/watch?v=r8jQ9hVA2qs)** · GitHub · 適合想瞭解提交、分支等 Git 基本概念的人。影片裡的指令由 AI 來執行，不用背（2024年5月，9分鐘）
+
+<YouTube id="r8jQ9hVA2qs" title="A brief introduction to Git for beginners | GitHub" />
+
 ## 親手試一試
 
 1. 在 [github.com](https://github.com) 註冊或登入（免費帳號就行）。

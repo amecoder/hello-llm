@@ -64,6 +64,16 @@ Si subiste algo delicado, no basta con deshacerlo. Porque queda en el historial 
 
 <Quiz id="ch707-undo" />
 
+## Ver más en vídeo
+
+Son vídeos de presentación hechos por la propia empresa. Las pantallas y los nombres de las funciones pueden ser distintos de los de la explicación de este capítulo.
+
+> Todos los vídeos de abajo están en **inglés**. En YouTube, ve a la configuración del vídeo (la rueda dentada) → Subtítulos → **Traducción automática → Español** y podrás verlos con subtítulos en español. Los vídeos se reproducen directamente en esta página.
+
+**[Getting started with GitHub Pages for beginners | Tutorial](https://www.youtube.com/watch?v=b2r9Cdvssi0)** · GitHub · Para quien quiere ver cómo se publica un sitio con GitHub Pages. El vídeo despliega con GitHub Actions; este capítulo despliega directamente desde una rama (abril de 2026, 4 min)
+
+<YouTube id="b2r9Cdvssi0" title="Getting started with GitHub Pages for beginners | Tutorial" />
+
 ## Practica tú mismo
 
 1. Antes, comprueba los valores secretos y los datos personales con la [lista de comprobación previa a la publicación del capítulo 9](09-safety.md).
