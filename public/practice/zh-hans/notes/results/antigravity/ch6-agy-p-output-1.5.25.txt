@@ -1,0 +1,5 @@
+| 文件 | 使用的模板 | 说明 |
+| --- | --- | --- |
+| [weekly-review-2026-10-27.md](file://<临时文件夹>/organizer/notes/weekly-review-2026-10-27.md) | [weekly-review.md](file://<临时文件夹>/organizer/templates/weekly-review.md) | Keep / Problem / Try 格式的周回顾模板 |
+| [minutes-2026-10-27-weekly.md](file://<临时文件夹>/organizer/notes/minutes-2026-10-27-weekly.md) | [minutes.md](file://<临时文件夹>/organizer/templates/minutes.md) | 决定的事 / 待办 / 下次讨论 / 下次会议 格式的会议记录模板 |
+| [minutes-2026-10-29-adhoc.md](file://<临时文件夹>/organizer/notes/minutes-2026-10-29-adhoc.md) | [minutes.md](file://<临时文件夹>/organizer/templates/minutes.md) | 决定的事 / 待办 / 下次讨论 / 下次会议 格式的会议记录模板 |

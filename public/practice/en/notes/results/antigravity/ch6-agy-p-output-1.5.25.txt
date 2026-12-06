@@ -1,0 +1,5 @@
+| File | Template used | Description |
+| --- | --- | --- |
+| [weekly-review-2026-10-27.md](file://<temp folder>/organizer/notes/weekly-review-2026-10-27.md) | [weekly-review.md](file://<temp folder>/organizer/templates/weekly-review.md) | Weekly review template in Keep / Problem / Try format |
+| [minutes-2026-10-27-weekly.md](file://<temp folder>/organizer/notes/minutes-2026-10-27-weekly.md) | [minutes.md](file://<temp folder>/organizer/templates/minutes.md) | Minutes template in Decisions / Action items / To discuss next / Next meeting format |
+| [minutes-2026-10-29-adhoc.md](file://<temp folder>/organizer/notes/minutes-2026-10-29-adhoc.md) | [minutes.md](file://<temp folder>/organizer/templates/minutes.md) | Minutes template in Decisions / Action items / To discuss next / Next meeting format |

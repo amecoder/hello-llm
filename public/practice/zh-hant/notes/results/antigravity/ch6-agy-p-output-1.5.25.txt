@@ -1,0 +1,5 @@
+| 檔案 | 使用的範本 | 說明 |
+| --- | --- | --- |
+| [weekly-review-2026-10-27.md](file://<暫存資料夾>/organizer/notes/weekly-review-2026-10-27.md) | [weekly-review.md](file://<暫存資料夾>/organizer/templates/weekly-review.md) | Keep / Problem / Try 格式的週回顧範本 |
+| [minutes-2026-10-27-weekly.md](file://<暫存資料夾>/organizer/notes/minutes-2026-10-27-weekly.md) | [minutes.md](file://<暫存資料夾>/organizer/templates/minutes.md) | 決定的事 / 待辦 / 下次討論 / 下次會議 格式的會議記錄範本 |
+| [minutes-2026-10-29-adhoc.md](file://<暫存資料夾>/organizer/notes/minutes-2026-10-29-adhoc.md) | [minutes.md](file://<暫存資料夾>/organizer/templates/minutes.md) | 決定的事 / 待辦 / 下次討論 / 下次會議 格式的會議記錄範本 |
