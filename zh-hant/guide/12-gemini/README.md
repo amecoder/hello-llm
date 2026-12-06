@@ -15,10 +15,10 @@
 | 4 | 選讀 | [檔案與創作](04-files-create.md) | 上傳檔案、Canvas、圖片·影片·音樂、確認 AI 標記 |
 | 5 | 選讀 | [記憶與個性化設定](05-memory.md) | 記憶、指令（「Gemini 請求事項」）、從其他 AI 遷移過來 |
 | 6 | 選讀 | [搜尋與 Deep Research](06-search.md) | 核對依據、長篇調研報告、筆記本、引導式學習 |
-| 7 | 選讀 | [技能與已連線的應用](07-skills-apps.md) | 從 Gems 到技能、連線 Google 應用 |
+| 7 | 選讀 | [技能與已連線的應用程式](07-skills-apps.md) | 從 Gems 到技能、連線 Google 應用程式 |
 | 8 | 選讀 | [把事情交給它做](08-tasks.md) | 任務、定時、Chrome 裡的 Gemini、安全守則 |
 | 9 | 必讀 | [隱私與安全](09-privacy.md) | 活動記錄的儲存、儲存期限、人工稽核 |
-| 10 | 選讀 | [語音與手機](10-voice-mobile.md) | Gemini Live、手機應用、電腦應用 |
+| 10 | 選讀 | [語音與手機](10-voice-mobile.md) | Gemini Live、手機應用程式、電腦應用程式 |
 | 11 | 必讀 | [實踐任務](11-practice.md) | 親手試用第1~10章功能的任務和檢查表 |
 | 12 | 進階 | [像專家
 一樣使用](12-expert.md) | 按工作挑選功能，一點一點積累著用 |

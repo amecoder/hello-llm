@@ -14,6 +14,17 @@ _cc = opencc.OpenCC('s2twp')
 # OpenCC turns 通过 (pass) into 透過 (via); put the pass/fail sense back
 PASS_FIXES = [('透過/失敗', '通過/失敗'), ('透過/未透過', '通過/未通過'), ('全部透過', '全部通過'), ('都透過的', '都通過的'), ('再檢查 → 透過', '再檢查 → 通過'), ('繼續透過', '繼續通過')]
 ITEM_FIXES = [('確認的專案', '確認的項目'), ('核實的專案', '核實的項目'), ('下面的專案', '下面的項目'), ('專案名稱和順序', '項目名稱和順序'), ('按專案列', '按項目列'), ('類別,專案,金額', '類別,項目,金額')]
+# Mainland words s2twp keeps, as Taiwan says them (2026-12-06 review), in tw-terms.json: [regex, replacement]
+# pairs applied in order. Each pattern looks at its neighbours so a word already in Taiwan form (終端機, 應用程式)
+# or a different sense (應用到·應用場景 = apply/use, 英語會話, 資料倉庫, 評審委員) is left alone, and running it
+# twice changes nothing. tests/make-hant-rules.test.ts pins the cases.
+TW_TERMS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tw-terms.json'), encoding='utf-8'))
+
+
+def tw_terms(t):
+    for a, b in TW_TERMS:
+        t = re.sub(a, b, t)
+    return t
 
 
 class cc:
@@ -31,7 +42,7 @@ class cc:
         # 项目 meaning "item" (not "project"): OpenCC always writes 專案
         for a, b in ITEM_FIXES: t = t.replace(a, b)
         for a, b in PASS_FIXES: t = t.replace(a, b)
-        return t
+        return tw_terms(t)
 
 # 1. pages
 src_root, dst_root = f'{repo}/zh-hans', f'{repo}/zh-hant'

@@ -10,7 +10,7 @@
 
 **技能**（Skill）是只用一個 `SKILL.md` 檔案，就能給 Claude 增加一套工作流程的功能。如果你總是把同樣的指示貼上到聊天裡，就值得做一個。[^skill] 可以把它看成一本叫名字就能用的工作說明書。
 
-專案技能放在 `.claude/skills/<技能名>/SKILL.md`。[^skill] 用 `/exit` 退出，在終端裡進入練習資料夾。Mac 和 Linux 把下面整段貼上進去（以檔案檢視：[ch9-skill-meeting-notes.txt](/practice/zh-hant/cli/results/ch9-skill-meeting-notes.txt)）。
+專案技能放在 `.claude/skills/<技能名>/SKILL.md`。[^skill] 用 `/exit` 退出，在終端機裡進入練習資料夾。Mac 和 Linux 把下面整段貼上進去（以檔案檢視：[ch9-skill-meeting-notes.txt](/practice/zh-hant/cli/results/ch9-skill-meeting-notes.txt)）。
 
 ```bash
 mkdir -p .claude/skills/meeting-notes
@@ -42,7 +42,7 @@ Windows PowerShell 先執行 `mkdir .claude\skills\meeting-notes`，再用 `note
 
 更好的例子同時說明了做什麼事和什麼時候用。Claude 更容易察覺合適的時機。
 
-現在在終端裡啟動 `claude`，輸入 `/`，在列表裡找找看。直接呼叫時這樣輸入。
+現在在終端機裡啟動 `claude`，輸入 `/`，在列表裡找找看。直接呼叫時這樣輸入。
 
 ```text
 /meeting-notes inbox/meeting-2026-10-27-weekly.txt
@@ -68,7 +68,7 @@ Windows PowerShell 先執行 `mkdir .claude\skills\meeting-notes`，再用 `note
 4. 設定項名稱的拼寫對嗎？拼錯了會被悄悄忽略，不報錯。[^skill-debug]
 5. 啟動 `claude` 的資料夾是練習資料夾嗎？用 `pwd` 確認。
 
-會話中途修改的內容，不用重啟就會生效。不過，如果新建了會話啟動時還不存在的技能資料夾，就執行 `/reload-skills`。[^skill-debug]
+工作階段中途修改的內容，不用重啟就會生效。不過，如果新建了工作階段啟動時還不存在的技能資料夾，就執行 `/reload-skills`。[^skill-debug]
 
 <Quiz id="ch809-debug" />
 
@@ -88,9 +88,9 @@ Windows PowerShell 先執行 `mkdir .claude\skills\meeting-notes`，再用 `note
 
 ## MCP
 
-**MCP**（Model Context Protocol）讓 Claude Code 能做內建工具以外的事。比如搜尋彙總待辦和錯誤報告的列表（問題跟蹤器），查詢存放資料的倉庫（資料庫），操作網頁瀏覽器。[^mcp] 可以把它看成給 Claude 插上通往外部服務的連線線。
+**MCP**（Model Context Protocol）讓 Claude Code 能做內建工具以外的事。比如搜尋彙總待辦和錯誤報告的列表（問題跟蹤器），查詢存放資料的儲存庫（資料庫），操作網頁瀏覽器。[^mcp] 可以把它看成給 Claude 插上通往外部服務的連線線。
 
-輸入命令的地方分成兩處。`claude mcp add` 是在啟動 `claude` 之前的終端（Shell）裡輸入。`/mcp` 是在會話裡檢視已經新增的伺服器時輸入。[^mcp] 我們用官方文件裡的示例伺服器試了新增、檢視和刪除。
+輸入命令的地方分成兩處。`claude mcp add` 是在啟動 `claude` 之前的終端機（Shell）裡輸入。`/mcp` 是在工作階段裡檢視已經新增的伺服器時輸入。[^mcp] 我們用官方文件裡的示例伺服器試了新增、檢視和刪除。
 
 ```bash
 claude mcp add --transport http claude-code-docs https://code.claude.com/docs/mcp
@@ -125,11 +125,11 @@ Removed MCP server "claude-code-docs" from local config
 
 比如，假設把本章的會議記錄技能和核對用的子代理打包成一個外掛。同事就不用一個個去做，只裝這一個外掛就行。
 
-在會話裡輸入 `/plugin`，就能在 Discover 標籤頁裡挑選外掛。[^plugin] 安裝命令是 `/plugin install commit-commands@claude-plugins-official` 這樣的形式。在會話裡輸入後不會馬上安裝，而是先開啟詳情介面。[^plugin-install] 本指南沒有實際執行到安裝這一步。
+在工作階段裡輸入 `/plugin`，就能在 Discover 標籤頁裡挑選外掛。[^plugin] 安裝命令是 `/plugin install commit-commands@claude-plugins-official` 這樣的形式。在工作階段裡輸入後不會馬上安裝，而是先開啟詳情介面。[^plugin-install] 本指南沒有實際執行到安裝這一步。
 
 **外掛以你的許可權執行。** 不管來源是哪裡，裝上的外掛都能以你的使用者許可權執行程式碼。[^plugin] 所以安裝前要讀一下詳情介面。[^plugin-install] 把它當成你親自執行的程式來對待。
 
-開啟的外掛，在你不用它的會話裡也是那個會話的一部分。[^plugin] 不用的話，就在 `/plugin` 的 Installed 標籤頁裡關掉或刪除。[^plugin-install]
+開啟的外掛，在你不用它的工作階段裡也是那個工作階段的一部分。[^plugin] 不用的話，就在 `/plugin` 的 Installed 標籤頁裡關掉或刪除。[^plugin-install]
 
 <Quiz id="ch809-plugin" />
 
@@ -150,9 +150,9 @@ Removed MCP server "claude-code-docs" from local config
 
 ## 動手試一試
 
-1. 在終端裡製作技能。啟動 `claude`，輸入 `/`，確認能看到 `meeting-notes`。
+1. 在終端機裡製作技能。啟動 `claude`，輸入 `/`，確認能看到 `meeting-notes`。
 2. 執行 `/meeting-notes inbox/meeting-2026-10-27-weekly.txt`。`notes` 裡生成檔案了嗎？內容和筆記一致嗎？
-3. 用 `/exit` 退出，在終端裡依次輸入 `claude mcp` 的三條命令。用 `claude mcp list` 確認已經刪除。
+3. 用 `/exit` 退出，在終端機裡依次輸入 `claude mcp` 的三條命令。用 `claude mcp list` 確認已經刪除。
 
 問問自己：同一個技能能整理別的筆記嗎？現在有我真正需要的擴充套件嗎？
 
@@ -161,7 +161,7 @@ Removed MCP server "claude-code-docs" from local config
 - 技能只用一個 `.claude/skills/<名稱>/SKILL.md` 就能做出來。資料夾名就是命令名。
 - 不起作用時，檢查資料夾名、第一行的 `---`、設定項名稱的拼寫。
 - `/agents` 嚮導已經沒有了。子代理要請 Claude 幫忙做，或者用檔案做。
-- `claude mcp add` 等在 Shell 裡輸入，`/mcp` 在會話裡輸入。
+- `claude mcp add` 等在 Shell 裡輸入，`/mcp` 在工作階段裡輸入。
 - MCP 伺服器和外掛只用可以信任的。外掛以你的許可權執行。
 
 ## 術語整理

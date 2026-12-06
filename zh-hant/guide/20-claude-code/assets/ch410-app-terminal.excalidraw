@@ -10,7 +10,7 @@
    "backgroundColor": "#e9ecef",
    "fillStyle": "solid",
    "label": {
-    "text": "應用的會話列表",
+    "text": "應用程式的工作階段列表",
     "fontSize": 18
    }
   },
@@ -24,7 +24,7 @@
    "backgroundColor": "#e9ecef",
    "fillStyle": "solid",
    "label": {
-    "text": "終端的會話列表",
+    "text": "終端機的工作階段列表",
     "fontSize": 18
    }
   },
@@ -37,7 +37,7 @@
    "strokeColor": "transparent",
    "backgroundColor": "transparent",
    "label": {
-    "text": "會話列表各自獨立",
+    "text": "工作階段列表各自獨立",
     "fontSize": 17,
     "strokeColor": "#1e1e1e"
    }
@@ -52,7 +52,7 @@
    "backgroundColor": "#a5d8ff",
    "fillStyle": "solid",
    "label": {
-    "text": "桌面應用\n（Code 標籤）",
+    "text": "桌面應用程式\n（Code 標籤）",
     "fontSize": 18
    }
   },
@@ -66,7 +66,7 @@
    "backgroundColor": "#a5d8ff",
    "fillStyle": "solid",
    "label": {
-    "text": "終端\n（claude）",
+    "text": "終端機\n（claude）",
     "fontSize": 18
    }
   },
@@ -138,7 +138,7 @@
    "strokeColor": "transparent",
    "backgroundColor": "transparent",
    "label": {
-    "text": "/desktop 或\n「匯入 Claude Code CLI 會話」",
+    "text": "/desktop 或\n「匯入 Claude Code CLI 工作階段」",
     "fontSize": 16,
     "strokeColor": "#1e1e1e"
    }

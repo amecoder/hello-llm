@@ -2,12 +2,12 @@
 
 <Badge type="tip" text="必讀" /> 想跟著這個階段學下去，一定要讀這一章。
 
-> **一句話總結**：應用的許可權用**四個預設**（Request Review、Default、Auto、Turbo）來選。剛開始請從 **Request Review** 或 **Default** 用起。
-> Review 視窗裡的**丟棄會不經確認直接生效**。終端裡有 `/rewind`，但最可靠的安全網仍然是 Git 記錄。
+> **一句話總結**：應用程式的許可權用**四個預設**（Request Review、Default、Auto、Turbo）來選。剛開始請從 **Request Review** 或 **Default** 用起。
+> Review 視窗裡的**丟棄會不經確認直接生效**。終端機裡有 `/rewind`，但最可靠的安全網仍然是 Git 記錄。
 
 **許可權**是智慧體不經我許可就可以做的事情的範圍。比如"改資料夾裡的檔案不用問，安裝程式一定要問"這樣的約定。為什麼需要許可權，在 [Claude Code 第4章](../20-claude-code/04-permissions-undo.md)裡講得更詳細（選讀）。
 
-本指南還沒有在應用介面上實際練習過。和你的介面不同時，以你的介面為準。本章以個人 Google 帳號為準。[^tested]
+本指南還沒有在應用程式畫面上實際練習過。和你的介面不同時，以你的介面為準。本章以個人 Google 帳號為準。[^tested]
 
 ## 四種許可權預設
 
@@ -20,7 +20,7 @@
 
 出處：Antigravity 官方文件（只摘錄了一部分）[^presets]
 
-Auto 以前是顯示為「Auto (Preview)」的試驗功能。從應用 2.30.0 起，這個標記拿掉了。[^auto] 只有能用圍欄（見下一節）的電腦才能選它，公司、企業帳號目前還不能用。[^auto-where]
+Auto 以前是顯示為「Auto (Preview)」的試驗功能。從應用程式 2.30.0 起，這個標記拿掉了。[^auto] 只有能用圍欄（見下一節）的電腦才能選它，公司、企業帳號目前還不能用。[^auto-where]
 
 **Turbo** 沒有圍欄，可以讀寫整臺電腦。[^turbo] 整理筆記用不著它。
 
@@ -38,7 +38,7 @@ Auto 以前是顯示為「Auto (Preview)」的試驗功能。從應用 2.30.0 �
 
 ## 圍欄與預設規則
 
-應用裡有**終端圍欄**（沙箱，Sandbox）。這是把智慧體執行的命令能碰到的範圍擋起來的裝置。官方文件說它**預設是開著的**。[^sandbox]
+應用程式裡有**終端機圍欄**（沙箱，Sandbox）。這是把智慧體執行的命令能碰到的範圍擋起來的裝置。官方文件說它**預設是開著的**。[^sandbox]
 
 不過各預設不一樣。[^by-preset]
 
@@ -51,7 +51,7 @@ Auto 以前是顯示為「Auto (Preview)」的試驗功能。從應用 2.30.0 �
 - **不能上網。**[^no-net]
 - `~/.ssh` 或 `.env` 這類敏感檔案（裝著密碼、金鑰的檔案）也被擋住。[^sensitive]
 
-比如，智慧體想用一條從網上下載東西的命令，就得走出圍欄。在 Default 下，這時會停下來，徵求我的許可。[^outside] 在 Auto 下，應用會自己判斷這條命令。安全、能撤回的命令不問就繼續。有風險或撤不回的命令會停下來，徵求我的許可。[^presets]
+比如，智慧體想用一條從網上下載東西的命令，就得走出圍欄。在 Default 下，這時會停下來，徵求我的許可。[^outside] 在 Auto 下，應用程式會自己判斷這條命令。安全、能撤回的命令不問就繼續。有風險或撤不回的命令會停下來，徵求我的許可。[^presets]
 
 不管哪個預設，也有一些預設規則。
 
@@ -61,7 +61,7 @@ Auto 以前是顯示為「Auto (Preview)」的試驗功能。從應用 2.30.0 �
 
 對話中給過的許可可能會保留下來，所以智慧體會漸漸學會哪些動作是可以信任的。[^persist] 雖然方便，但請記住自己許可過什麼。
 
-**終端（`agy`）另外決定。** 從 `agy` 1.5.7 起，只要我的帳號和電腦支援，就會以 **auto 模式**啟動，auto 模式會**自動開啟圍欄。**[^cli-auto] 不能用 auto 時，會以寫檔案、執行命令、用網頁工具之前都詢問的方式啟動[^cli-ask]，這時圍欄是關著的。[^cli-sandbox] 第6章會講。
+**終端機（`agy`）另外決定。** 從 `agy` 1.5.7 起，只要我的帳號和電腦支援，就會以 **auto 模式**啟動，auto 模式會**自動開啟圍欄。**[^cli-auto] 不能用 auto 時，會以寫檔案、執行命令、用網頁工具之前都詢問的方式啟動[^cli-ask]，這時圍欄是關著的。[^cli-sandbox] 第6章會講。
 
 <Quiz id="ch604-sandbox" />
 
@@ -83,8 +83,8 @@ Auto 以前是顯示為「Auto (Preview)」的試驗功能。從應用 2.30.0 �
 還有別的撤銷功能，但還沒確認它們會不會連檔案也一起撤銷。
 
 ::: details 詳細說明（點選展開）
-- 終端裡有 `/rewind`（或 `/undo`），能把對話退回到之前穩定的狀態。[^rewind] 名字和 Claude Code 的回退很像，但官方文件只說它撤銷的是"對話"。是否連檔案也一起撤銷，文件裡沒有寫。
-- 應用裡似乎也有撤銷功能。官方更新記錄裡提到，"Confirm Undo"確認視窗多了一個只撤銷對話的選項。[^undo] 不過**沒有找到講解用法的文件**，本指南也沒能在應用裡確認。
+- 終端機裡有 `/rewind`（或 `/undo`），能把對話退回到之前穩定的狀態。[^rewind] 名字和 Claude Code 的回退很像，但官方文件只說它撤銷的是"對話"。是否連檔案也一起撤銷，文件裡沒有寫。
+- 應用程式裡似乎也有撤銷功能。官方更新記錄裡提到，"Confirm Undo"確認視窗多了一個只撤銷對話的選項。[^undo] 不過**沒有找到講解用法的文件**，本指南也沒能在應用程式裡確認。
 :::
 
 <Quiz id="ch604-undo" />
@@ -100,8 +100,8 @@ Auto 以前是顯示為「Auto (Preview)」的試驗功能。從應用 2.30.0 �
 
 ## 小結
 
-- 應用許可權有四個預設。剛開始用 Request Review 或 Default，不要用 Turbo。
-- 應用的圍欄在 Default、Auto 預設裡是開的，會擋住網路。一開始的預設是 Default。終端從 1.5.7 起，在 auto 模式下會自動開啟圍欄。
+- 應用程式許可權有四個預設。剛開始用 Request Review 或 Default，不要用 Turbo。
+- 應用程式的圍欄在 Default、Auto 預設裡是開的，會擋住網路。一開始的預設是 Default。終端機從 1.5.7 起，在 auto 模式下會自動開啟圍欄。
 - 專案資料夾裡的檔案不問，外面的和網頁要問。
 - Review 視窗的丟棄不經確認直接刪除。交代任務之前先用 Git 記錄一下。
 
@@ -112,13 +112,13 @@ Auto 以前是顯示為「Auto (Preview)」的試驗功能。從應用 2.30.0 �
 | Permission preset | 許可權預設 | 一次性定好許可權的組合 |
 | Sandbox | 沙箱 | 限制命令能動範圍的圍欄 |
 | Discard | 丟棄 | 把改動的內容扔掉 |
-| `/rewind` | 回退 | 在終端裡把對話退回之前狀態的命令 |
+| `/rewind` | 回退 | 在終端機裡把對話退回之前狀態的命令 |
 
 <ChapterDone :chapter="604" />
 
 下一章：[第5章. 計劃、定時、瀏覽器、目標](05-plan-schedule.md)
 
-[^tested]: 本章依據 2026年11月1日確認的 Antigravity 官方文件寫成，並在 2026年12月6日重新確認，改正了有變化的地方。本指南還沒有在應用介面上實際練習過。公司、企業帳號的許可權介面不同。[^business]
+[^tested]: 本章依據 2026年11月1日確認的 Antigravity 官方文件寫成，並在 2026年12月6日重新確認，改正了有變化的地方。本指南還沒有在應用程式畫面上實際練習過。公司、企業帳號的許可權介面不同。[^business]
 [^business]: Antigravity 官方文件，「Agent settings」。"Business and enterprise accounts use the following settings instead of the permission presets above." https://antigravity.google/docs/agent-settings （確認日期 2026-11-01）
 [^presets]: Antigravity 官方文件，「Agent settings」。"**Request Review** (_“Every command requires approval.”_): The sandbox is off and every terminal command requires approval." / "**Default** (_“Ask before sensitive operations.”_): Commands run without prompting inside the [Terminal sandbox](https://antigravity.google/docs/sandbox); running outside the sandbox requires approval." / **Auto**: "When a command needs to run outside the sandbox, Antigravity automatically evaluates it so safe, reversible commands proceed without prompting while risky or irreversible actions still pause for your approval." https://antigravity.google/docs/agent-settings （確認日期 2026-11-01）
 [^turbo]: Antigravity 官方文件，「Agent settings」。"**Turbo** (_“Run all commands without restrictions.”_): All commands run without prompting with no isolation or restrictions, and the agent has full read and write access to your filesystem." https://antigravity.google/docs/agent-settings （確認日期 2026-11-01）

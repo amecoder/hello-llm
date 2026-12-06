@@ -13,7 +13,7 @@
 
 - **我說的話**：輸入或說出的提問、交給它做的任務
 - **我給它看的東西**：上傳的檔案、照片、影片，問過的螢幕畫面，匯入的對話，從瀏覽器傳送的網頁內容
-- **來自已連線應用的資訊**：Gmail 之類已連線的應用、搜尋和 YouTube 記錄、在 Chrome 裡看過的網頁地址（[第7章](07-skills-apps.md#已連線的應用-—-在-gemini-裡用-gmail·drive·日曆)）
+- **來自已連線應用程式的資訊**：Gmail 之類已連線的應用程式、搜尋和 YouTube 記錄、在 Chrome 裡看過的網頁地址（[第7章](07-skills-apps.md#已連線的應用程式-—-在-gemini-裡用-gmail·drive·日曆)）
 - **其他**：語音對話（Live）的錄音、反饋、位置資訊等
 
 **位置資訊是始終會收集的。** 這是為了給出符合問題的回答。[^hub][^precise]
@@ -62,7 +62,7 @@ Google 表示，**不會用聊天內容來展示廣告**。並且說如果有變
 
 ### 關閉的方法
 
-1. 點左下角的「設定」→「活動」。新標籤頁裡會開啟「Gemini 應用活動」（[第2章](02-screen-tour.md#設定頁面-—-帳號、偏好設定、隱私)）。[^report]
+1. 點左下角的「設定」→「活動」。新標籤頁裡會開啟「Gemini 應用程式活動」（[第2章](02-screen-tour.md#設定頁面-—-帳號、偏好設定、隱私)）。[^report]
 2. 點上方「保留活動記錄」旁邊的「開啟」。[^report]
 3. 選擇**「停用」**（只從今以後關閉）或**「停用並刪除活動」**（關閉，同時刪除過去的記錄）。[^activity]
 
@@ -74,7 +74,7 @@ Google 表示，**不會用聊天內容來展示廣告**。並且說如果有變
 |---|---|---|
 | 查詢過去的對話、固定、重新命名 | 不可以 | [第3章](03-chats.md#查詢過去的對話) |
 | 記憶（記住過去的對話） | 不可以 | [第5章](05-memory.md) |
-| 技能，大部分已連線的應用 | 不可以 | [第7章](07-skills-apps.md) |
+| 技能，大部分已連線的應用程式 | 不可以 | [第7章](07-skills-apps.md) |
 | 任務，日程 | 不可以 | [第8章](08-tasks.md) |
 
 來源：各章的 Google 幫助文件腳註
@@ -92,7 +92,7 @@ Google 表示，**不會用聊天內容來展示廣告**。並且說如果有變
 
 ### 刪除
 
-在「Gemini 應用活動」頁面（`myactivity.google.com/product/gemini`）裡刪除。[^activity]
+在「Gemini 應用程式活動」頁面（`myactivity.google.com/product/gemini`）裡刪除。[^activity]
 
 - 點記錄上方的**「刪除」**，可以在**「全部時間」「過去 1 小時」「過去 1 天」「自定義範圍」**中選擇。[^activity]
 - 也可以用日期旁邊或條目旁邊的刪除按鈕，只刪一天的或者一條。[^activity]
@@ -103,7 +103,7 @@ Google 表示，**不會用聊天內容來展示廣告**。並且說如果有變
 
 - **已經被人工稽核過的對話不會被刪除，最長保留 3 年。**[^hub]
 - **刪除分享過的對話，公開連結不會被刪除。** 連結要另外刪除（[第3章](03-chats.md#刪除分享過的連結)）。[^activity]
-- 斷開已連線應用的連線，Gemini 活動記錄也不會被刪除。[^hub]
+- 斷開已連線應用程式的連線，Gemini 活動記錄也不會被刪除。[^hub]
 
 ### 下載
 
@@ -135,7 +135,7 @@ Gemini 不是人。它不能自己思考，也不會有感情，只是特別擅�
 ### 孩子和公司帳號
 
 - **公司和學校帳號**的規則不同。根據公司使用的 Google Workspace 等級，有的情況下對話和上傳的檔案不會由人工稽核，也不會用於 AI 訓練。「保留活動記錄」只有管理員才能關閉。[^work] 如果是公司帳號，請先確認公司的 AI 使用規定。
-- **未滿 13 週歲**（各國不同）的孩子，要由家長在 **Family Link**（家庭管理應用）裡允許後，才能使用 Gemini。[^child]
+- **未滿 13 週歲**（各國不同）的孩子，要由家長在 **Family Link**（家庭管理應用程式）裡允許後，才能使用 Gemini。[^child]
 
 <Quiz id="ch309-rules" />
 
@@ -150,10 +150,10 @@ Gemini 不是人。它不能自己思考，也不會有感情，只是特別擅�
 
 ## 小結
 
-- 登入使用的話，提問、上傳的檔案、已連線應用的資訊、位置等都會被儲存。不會用聊天內容展示廣告。
+- 登入使用的話，提問、上傳的檔案、已連線應用程式的資訊、位置等都會被儲存。不會用聊天內容展示廣告。
 - 一部分對話會被人閱讀。「保留活動記錄」開啟時，也會用於 AI 訓練。不要放進機密資訊。
 - 「保留活動記錄」在年滿 18 週歲時預設開啟。關閉後只儲存 72 小時，也不會用於訓練，但記憶、技能、任務等多項功能就不能用了。
-- 在「Gemini 應用活動」裡選擇時間段刪除，並修改自動刪除（預設 18 個月）。被人工稽核過的對話最長保留 3 年。
+- 在「Gemini 應用程式活動」裡選擇時間段刪除，並修改自動刪除（預設 18 個月）。被人工稽核過的對話最長保留 3 年。
 - 可以透過 Takeout 下載記錄。即使下載了，伺服器上的記錄也不變。
 - 回答可能出錯。醫療、法律、金融方面的判斷，交給專業人士。
 
@@ -162,18 +162,18 @@ Gemini 不是人。它不能自己思考，也不會有感情，只是特別擅�
 | 術語 | 中文名稱 | 一句話解釋 |
 |---|---|---|
 | Keep Activity | 保留活動記錄 | 把我的 Gemini 對話保留在帳號裡的設定 |
-| Gemini Apps Activity | Gemini 應用活動 | 檢視和刪除我的對話記錄的頁面 |
+| Gemini Apps Activity | Gemini 應用程式活動 | 檢視和刪除我的對話記錄的頁面 |
 | Auto-delete | 自動刪除 | 超過設定期限的記錄會自動被刪除的設定 |
 | Human reviewer | 人工稽核員 | 為改進服務而閱讀部分對話的人 |
 | Google Takeout | Google 匯出（Takeout） | 下載我在 Google 服務裡的資料的地方 |
-| Family Link | 家庭連結（Family Link） | 家長管理孩子 Google 帳號的應用 |
+| Family Link | 家庭連結（Family Link） | 家長管理孩子 Google 帳號的應用程式 |
 
 <ChapterDone :chapter="309" />
 
 下一章：[第10章. 語音與手機](10-voice-mobile.md)
 
-[^report]: 在 Gemini 網頁介面（Google AI Pro，韓語）中確認。點「設定（설정）」→「活動（활동）」，新標籤頁裡會開啟 myactivity.google.com 的「Gemini 應用活動（Gemini 앱 활동）」，設定名稱為「保留活動記錄（활동 기록 보관）」，狀態顯示為「開啟（사용）」，說明為 "이 설정이 사용 중지되어 있어도 Google은 사용자에게 대답하고 Gemini를 안전하게 유지하기 위해 72시간 동안 채팅을 저장합니다."，自動刪除按鈕為「18개월이 지난 활동 삭제」。（確認日期 2026-10-30，`docs/reports/2026-10-30_Gemini-공식-자료.md` 的「실제 화면에서 직접 확인」一節。這個頁面上能看到真實的對話記錄，所以沒有截圖）
-[^precise]: 不過，裝置允許提供的**精確位置**，不會儲存到「Gemini 應用活動」記錄裡。出處是下面的「Gemini 앱 개인 정보 보호 허브」。
+[^report]: 在 Gemini 網頁介面（Google AI Pro，韓語）中確認。點「設定（설정）」→「活動（활동）」，新標籤頁裡會開啟 myactivity.google.com 的「Gemini 應用程式活動（Gemini 앱 활동）」，設定名稱為「保留活動記錄（활동 기록 보관）」，狀態顯示為「開啟（사용）」，說明為 "이 설정이 사용 중지되어 있어도 Google은 사용자에게 대답하고 Gemini를 안전하게 유지하기 위해 72시간 동안 채팅을 저장합니다."，自動刪除按鈕為「18개월이 지난 활동 삭제」。（確認日期 2026-10-30，`docs/reports/2026-10-30_Gemini-공식-자료.md` 的「실제 화면에서 직접 확인」一節。這個頁面上能看到真實的對話記錄，所以沒有截圖）
+[^precise]: 不過，裝置允許提供的**精確位置**，不會儲存到「Gemini 應用程式活動」記錄裡。出處是下面的「Gemini 앱 개인 정보 보호 허브」。
 [^link7]: 透過郵件收到的下載連結會**有效 7 天**。出處是下面「Gemini 앱 데이터 다운로드하기」這份幫助文件。
 [^hub]: Google 幫助文件，
 「Gemini Apps Privacy Hub」（韓語版「Gemini 앱 개인 정보 보호 허브」）. "What you say to Gemini Apps (like the prompts you submit or speak, and tasks you ask Gemini to do for you)" / "What you share with Gemini Apps (like files, videos, screens you ask about, photos, imported chats, and page content you share from your browser)" / "Information from your Connected Apps (including third-party services such as Model Context Protocol server tools) and other Google services you use with Gemini Apps (such as your Search or YouTube history, or your page context and URL from Chrome)" / "Your saved activity also includes audio, Gemini Live videos and screenshares, feedback, info from websites you visit with Gemini, product usage, and location info" / "Location data is always collected if you use Gemini Apps so that they can provide you with a response that is relevant to your query." / "Precise location that is processed with your permission from your device or browser is not stored in your Gemini Apps Activity." / "Your Gemini Apps chats are not being used to show you ads. If this changes, we will clearly communicate it to you." / "Reviewers assess if Gemini Apps’ responses were low-quality, inaccurate, or harmful. They also suggest better responses." / "Chats are disconnected from your account before being sent to service providers." / "Please don’t enter confidential information that you wouldn’t want a reviewer to see or Google to use to improve our services, including machine-learning technologies." / "Google uses your activity to provide, develop, and improve its services (including training generative AI models), as well as to protect Google, its users, and the public with the help of human reviewers." / "To stop your future chats from being reviewed to improve Google services, turn off your Keep Activity setting." / "Even if your Keep Activity setting is off or you use temporary chats, Google still uses your chats to respond to you and help protect Google, our users, and the public, including with help from human reviewers." / "You can change your auto-delete setting in Gemini Apps Activity from the default of 18 months to 3 months, 36 months, or indefinite." / "Temporary chats and chats you have when Keep Activity is off are retained with your account for 72 hours and used to:" / "Temporary chats are not used to train Google’s AI models." / "If Keep Activity is off and you choose to submit feedback, Google collects and uses the following data to help maintain and improve Gemini Apps:" / "Your Gemini Live audio, video and screenshares are not used to improve Google services by default." / "Chats reviewed by human reviewers (and related data like your language, device type, location info, or feedback) are not deleted when you delete your activity. Instead, they are retained for up to three years." / "Disconnecting an app or deleting data in a connected app doesn’t delete any data from Gemini Apps Activity." / "LLM experiences (Gemini Apps included) can hallucinate and present inaccurate information as factual." / "Don’t rely on Gemini Apps for diagnosis, treatment, medical advice, or legal, financial, or other professional help. Its output is for informational purposes only." https://support.google.com/gemini/answer/13594961 (確認日期 2026-10-31)

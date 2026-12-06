@@ -79,7 +79,7 @@
 | [AI Fluency: Framework and foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations) | 14 節課 + 測驗 | 不論有沒有 AI 經驗，任何人 | 任意 AI 服務的帳號。不需要付費方案 |
 | [AI capabilities and limitations](https://academy.claude.com/courses/ai-capabilities-and-limitations) | 13 節課 + 測驗 | 想知道 AI 為什麼那樣回答的人 | 不需要預備知識 |
 | [Claude 101](https://academy.claude.com/courses/claude-101) | 13 節課 + 測驗 | 第一次在工作中使用 Claude 的人 | Claude 帳號（包括免費）。Cowork·研究的課需要付費方案 |
-| [Introduction to Claude Cowork](https://academy.claude.com/courses/introduction-to-claude-cowork) | 14 節課 + 測驗 | 在檔案和應用之間來回做事的人 | 付費方案，用到資料夾的課需要電腦應用。不懂程式設計也可以 |
+| [Introduction to Claude Cowork](https://academy.claude.com/courses/introduction-to-claude-cowork) | 14 節課 + 測驗 | 在檔案和應用程式之間來回做事的人 | 付費方案，用到資料夾的課需要電腦應用程式。不懂程式設計也可以 |
 
 - 前兩門課，用 Claude 以外的其他 AI 來學也可以。這兩門課的設計是先學哪一門都可以。[^academy-courses]
 - 「AI Fluency」課程在最後的測驗裡答對 80% 以上，就可以把**結業徽章**（completion badge）新增到帳號上。它不是資格證書。[^academy-courses] 這本指南的[理解度確認考試](../00-common/certificate.md)也是同樣性質的學習徽章。

@@ -12,7 +12,7 @@
 
 更詳細的說明在 [Claude Code 第 6、7 章](../20-claude-code/06-claude-md.md)裡（選讀）。
 
-本章的執行結果，是本指南用終端程式 `agy` 親自跑出來的。應用和 CLI 用的是同一個智慧體（[第1章](01-what-is.md)），所以在應用裡照著做也可以。[^howrun]
+本章的執行結果，是本指南用終端機程式 `agy` 親自跑出來的。應用程式和 CLI 用的是同一個智慧體（[第1章](01-what-is.md)），所以在應用程式裡照著做也可以。[^howrun]
 
 ## Antigravity 會找的地方
 
@@ -77,13 +77,13 @@ Antigravity 會在固定的資料夾裡查詢規則和技能。[^where]
 
 在上面的兩次執行中，我們沒有提到技能，**第一個動作卻是讀取 `.agents/skills/meeting-notes/SKILL.md`。** 它認出了 Codex 第5章裡搬過來的技能。
 
-自己呼叫時，在應用輸入框裡輸入 `/技能名稱`。[^slash] 這和 Codex 的 `$名稱` 不同，和 Claude Code 的 `/名稱` 相同。
+自己呼叫時，在應用程式輸入框裡輸入 `/技能名稱`。[^slash] 這和 Codex 的 `$名稱` 不同，和 Claude Code 的 `/名稱` 相同。
 
 ```
 /weekly-review
 ```
 
-本指南在終端裡說出名稱——"用 weekly-review 技能整理這周的回顧"——來執行。智慧體讀取了 `.agents/skills/weekly-review/SKILL.md`，用 3 份回顧筆記做出了每週回顧。
+本指南在終端機裡說出名稱——"用 weekly-review 技能整理這周的回顧"——來執行。智慧體讀取了 `.agents/skills/weekly-review/SKILL.md`，用 3 份回顧筆記做出了每週回顧。
 
 結果：[用技能做出的每週回顧](/practice/zh-hant/notes/results/antigravity/ch3-weekly-review-with-skill.txt)
 
@@ -135,7 +135,7 @@ Antigravity 會在固定的資料夾裡查詢規則和技能。[^where]
 
 下一章：[第4章. 許可權與撤銷](04-permissions-undo.md)
 
-[^howrun]: 本章依據 2026 年 11 月 1 日確認過的 Antigravity 官方文件，以及本指南用 Antigravity CLI `agy` 1.4.12 執行的結果寫成。本指南是在練習用的另一個 AI 工具裡呼叫並執行 `agy` 的。2026 年 11 月 1 日時，官方 FAQ 說個人方案不支援這樣的用法；12 月 6 日再看時，從其他工具呼叫未經修改的 `agy` 已經改為允許（[第7章](07-safety-choose.md)）。你照著做的時候，直接在應用或終端裡執行就可以。
+[^howrun]: 本章依據 2026 年 11 月 1 日確認過的 Antigravity 官方文件，以及本指南用 Antigravity CLI `agy` 1.4.12 執行的結果寫成。本指南是在練習用的另一個 AI 工具裡呼叫並執行 `agy` 的。2026 年 11 月 1 日時，官方 FAQ 說個人方案不支援這樣的用法；12 月 6 日再看時，從其他工具呼叫未經修改的 `agy` 已經改為允許（[第7章](07-safety-choose.md)）。你照著做的時候，直接在應用程式或終端機裡執行就可以。
 [^same-memo]: 在 Codex 階段的審查中，有人指出"前後用不同的筆記，就不是嚴格的比較"。所以這次用同一份筆記運行了兩次。
 [^where]: Antigravity 官方文件，「Customization discovery」. "**Workspace**: the `.agents/` folder in your project, plus `AGENTS.md` and `GEMINI.md` files." / "| [Rules](https://antigravity.google/docs/rules) | `rules/*.md`, `AGENTS.md`, `GEMINI.md` |" / "| [Skills](https://antigravity.google/docs/skills) | `skills/<name>/SKILL.md` |" https://antigravity.google/docs/customization-discovery (確認日期 2026-11-01)
 [^global]: Antigravity 官方文件，「Rules」. "**Standalone global files** (no frontmatter needed, always active): `~/.gemini/AGENTS.md`, `~/.gemini/GEMINI.md`, `~/.gemini/config/AGENTS.md`, or `~/.gemini/config/GEMINI.md`" https://antigravity.google/docs/rules (確認日期 2026-11-01)

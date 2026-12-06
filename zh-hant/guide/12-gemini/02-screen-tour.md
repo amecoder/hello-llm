@@ -43,7 +43,7 @@
 - **「新聊天（새 채팅）」**：開啟新的對話。話題變了就點這裡（[第1章](01-getting-started.md)）。[^start]
 - **「資料庫（라이브러리）」·「圖片（이미지）」**：集中檢視上傳或生成的檔案和圖畫（[第4章](04-files-create.md)）。
 - **「已安排（예약됨）」**：集中檢視到約定的時間自動去做的事。
-- **「個性化設定（맞춤설정）」**：新增技能（儲存下來的常用請求的指令）和已連線的應用（像 Gmail·Drive 這樣和 Gemini 連起來用的 Google 應用）。在[第7章](07-skills-apps.md)裡講。
+- **「個性化設定（맞춤설정）」**：新增技能（儲存下來的常用請求的指令）和已連線的應用程式（像 Gmail·Drive 這樣和 Gemini 連起來用的 Google 應用程式）。在[第7章](07-skills-apps.md)裡講。
 - **「筆記本（노트북）」**：把資料和對話按主題歸在一起。有「新建筆記本（새 노트북）」·「所有筆記本（모든 노트북）」。
 - **「全部（전체）」**：到目前為止聊過的對話列表。最上面是最近的對話。
 
@@ -69,7 +69,7 @@
 | ① | 「上傳檔案（파일 업로드）」·「從 Drive 新增檔案（Drive에서 파일 추가）」 | 把我的檔案一起傳送 |
 | ② | 「生成圖片（이미지 만들기）」·「生成影片（동영상 만들기）」·「生成音樂（음악 만들기）」 | 生成圖畫、影片、音樂 |
 | ③ | 「更多工具（도구 더보기）」 | 展開其餘的工具 |
-| ④ | 「Canvas」 | 在旁邊的畫面裡一起修改文件、應用 |
+| ④ | 「Canvas」 | 在旁邊的畫面裡一起修改文件、應用程式 |
 | ④ | 「Deep Research」 | 查詢多份資料，拿到長篇報告 |
 | ④ | 「引導式學習（가이드 학습）」 | 像學習那樣分步驟地學 |
 
@@ -159,7 +159,7 @@
 ## 臨時聊天 — 不留記錄的對話
 
 點右上角的「臨時聊天（임시 채팅）」，就會開始一個**不留記錄的對話**。[^screen][^start]
-臨時聊天不會留在側邊選單的對話列表和「Gemini 應用活動（Gemini 앱 활동）」（我的對話記錄）裡。[^start]
+臨時聊天不會留在側邊選單的對話列表和「Gemini 應用程式活動（Gemini 앱 활동）」（我的對話記錄）裡。[^start]
 
 ![開啟「臨時聊天（임시 채팅）」的介面。中間「只是路過一下嗎？（잠깐 들르신 건가요?）」的下面有說明（②）：「臨時聊天不會顯示在最近的聊天中，也不會用於改進 Google AI。為了安全，會儲存72小時。」右上角原本臨時聊天圖示的位置，變成了關閉「×」按鈕（①）](../../../guide/12-gemini/assets/shot-05-temp-marked.png)
 
@@ -173,7 +173,7 @@
 作為代價，有些事做不到。[^start]
 
 - **離開臨時聊天後，就再也看不到那個對話了。** 需要的回答，請在離開之前複製下來。
-- 不能使用 Gmail、Drive 這類**已連線的應用**。
+- 不能使用 Gmail、Drive 這類**已連線的應用程式**。
 - 不能得到貼合我個人資訊的**個性化回答**，也不能給回答留下**反饋**（贊、踩）。
 - 只有**個人 Google 帳號**可以用。公司、學校帳號不行。
 
@@ -204,7 +204,7 @@
 剛開始值得看一次的有兩個。
 
 - **「主題（테마）」**：預設跟隨我裝置的明暗設定。在這裡可以改成深色介面，並儲存在同一個瀏覽器裡。[^theme]
-- **「活動（활동）」**：點了之後，會在新標籤頁裡開啟「Gemini 應用活動（Gemini 앱 활동）」。這是決定對話記錄怎樣儲存的地方。在[第9章](09-privacy.md#開啟和關閉「保留活動記錄」)裡詳細講。[^screen]
+- **「活動（활동）」**：點了之後，會在新標籤頁裡開啟「Gemini 應用程式活動（Gemini 앱 활동）」。這是決定對話記錄怎樣儲存的地方。在[第9章](09-privacy.md#開啟和關閉「保留活動記錄」)裡詳細講。[^screen]
 
 **介面語言沒有單獨選擇的選單。** 在網頁上，它跟隨瀏覽器或裝置的語言。[^language]
 不管介面語言是什麼，用韓語問，它就用韓語回答。[^language]
@@ -238,13 +238,13 @@
 | Model | 模型 | 生成回答的 AI 的種類。Flash、Pro 等 |
 | Thinking Level | 思考級別 | 回答之前要想多久 |
 | Temporary Chat | 臨時聊天 | 不會留在對話列表和活動記錄裡的對話 |
-| Gemini Apps Activity | Gemini 應用活動 | 彙集並管理我的 Gemini 對話記錄的地方 |
+| Gemini Apps Activity | Gemini 應用程式活動 | 彙集並管理我的 Gemini 對話記錄的地方 |
 
 <ChapterDone :chapter="302" />
 
 下一章：[第3章. 對話管理](03-chats.md)
 
-[^screen]: 在 Gemini 網頁介面（Google AI Pro，韓語）上親自確認。首頁「무엇을 도와드릴까요?」（有什麼可以幫您？），輸入框「Gemini에게 물어보기」（向 Gemini 提問），「업로드 및 도구」(+)（上傳和工具），模型按鈕和「음성기록」（語音輸入），右上角的「앱 설치」（安裝應用）和「임시 채팅」（臨時聊天）圖示，輸入框下方「채팅」（聊天）「작업」（任務）切換。臨時聊天說明 "임시 채팅은 최근 채팅에 표시되지 않으며, Google AI를 개선하는 데 사용되지 않습니다. 안전을 위해 72시간 동안 저장됩니다." 側邊選單「채팅 검색」「사이드바 닫기」「새 채팅」「라이브러리」「이미지」「예약됨」「맞춤설정」「노트북」「전체」，最下面的帳號名稱、方案標示和「설정」。+ 選單「파일 업로드」「Drive에서 파일 추가」「업로드 더보기」「이미지 만들기」「동영상 만들기」「음악 만들기」「도구 더보기」，「도구 더보기」下的「Canvas」「Deep Research」「가이드 학습」「개인 인텔리전스(Labs)」（2026-10-30 時這些工具在 + 選單的第一層）。模型選單「3.5 Flash-Lite — 가장 빠른 답변 제공」「3.8 Flash — 무엇이든 도움을 받으세요」「3.1 Pro — 고급 추론」「4 Argon — 복잡한 작업」，思考級別「낮음 — 빠르고 효율적」「보통 — 균형 잡힌 깊이」「높음 — 매우 철저함」。設定選單「계정」(「사용량 한도」「구독 관리」)，「환경설정」(「개인 인텔리전스」「스킬」「테마」「작업 설정」)，「데이터 및 개인 정보 보호」(「Gemini로 메모리 가져오기」「내 공개 링크」「의견 보내기」「도움말」「위치」「활동」)。「활동」會在新標籤頁「Gemini 앱 활동」中開啟。幫助中心韓語版裡的介面名稱：「텍스트 수정」「업데이트」(13275745)，「응답 세부정보 보기」(18648722)。（確認日期 2026-10-30，圖片、+ 選單、臨時聊天為 2026-10-31）
+[^screen]: 在 Gemini 網頁介面（Google AI Pro，韓語）上親自確認。首頁「무엇을 도와드릴까요?」（有什麼可以幫您？），輸入框「Gemini에게 물어보기」（向 Gemini 提問），「업로드 및 도구」(+)（上傳和工具），模型按鈕和「음성기록」（語音輸入），右上角的「앱 설치」（安裝應用程式）和「임시 채팅」（臨時聊天）圖示，輸入框下方「채팅」（聊天）「작업」（任務）切換。臨時聊天說明 "임시 채팅은 최근 채팅에 표시되지 않으며, Google AI를 개선하는 데 사용되지 않습니다. 안전을 위해 72시간 동안 저장됩니다." 側邊選單「채팅 검색」「사이드바 닫기」「새 채팅」「라이브러리」「이미지」「예약됨」「맞춤설정」「노트북」「전체」，最下面的帳號名稱、方案標示和「설정」。+ 選單「파일 업로드」「Drive에서 파일 추가」「업로드 더보기」「이미지 만들기」「동영상 만들기」「음악 만들기」「도구 더보기」，「도구 더보기」下的「Canvas」「Deep Research」「가이드 학습」「개인 인텔리전스(Labs)」（2026-10-30 時這些工具在 + 選單的第一層）。模型選單「3.5 Flash-Lite — 가장 빠른 답변 제공」「3.8 Flash — 무엇이든 도움을 받으세요」「3.1 Pro — 고급 추론」「4 Argon — 복잡한 작업」，思考級別「낮음 — 빠르고 효율적」「보통 — 균형 잡힌 깊이」「높음 — 매우 철저함」。設定選單「계정」(「사용량 한도」「구독 관리」)，「환경설정」(「개인 인텔리전스」「스킬」「테마」「작업 설정」)，「데이터 및 개인 정보 보호」(「Gemini로 메모리 가져오기」「내 공개 링크」「의견 보내기」「도움말」「위치」「활동」)。「활동」會在新標籤頁「Gemini 앱 활동」中開啟。幫助中心韓語版裡的介面名稱：「텍스트 수정」「업데이트」(13275745)，「응답 세부정보 보기」(18648722)。（確認日期 2026-10-30，圖片、+ 選單、臨時聊天為 2026-10-31）
 [^start]: Google 幫助中心，「Use Gemini Apps」。"In the text box at the bottom, enter your question or prompt." / "To start a new chat, at the top left, click New chat" / "You can start a temporary chat that won’t appear in your Gemini Apps Activity or your recent chats." / "A personal Google Account. This feature is not available for users signed in to a work or school Google Account." / "When you leave the temporary chat, you’ll no longer have access to that chat, and it won’t appear in your recent chats." / "Use Connected Apps and other integrated services that require the Keep Activity setting to be turned on." / "Get personalized responses." / "If you want to revise your prompt, you can edit it, and Gemini will regenerate the response." https://support.google.com/gemini/answer/13275745 （確認日期 2026-10-30）
 [^argon-shot]: 圖中的「Argon 高（Argon 높음）」，是本指南為了展示介面而選的設定。Argon 只在 Pro·Ultra 方案裡才會出現（[第1章](01-getting-started.md)）。
 [^files]: Google 幫助中心，「Upload & analyze files in Gemini Apps」。"Up to 10 files (subject to availability) can be uploaded in the same prompt. When uploading a folder, each file inside will count towards this limit." / "Each video can be up to 2 GB. All other supported file types can be up to 100 MB." https://support.google.com/gemini/answer/14903178 （確認日期 2026-10-30）

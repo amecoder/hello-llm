@@ -156,7 +156,7 @@ ChatGPT 從免費到公司用，有多種**方案**（plan，按付費多少，�
 在手機 App 裡，圖片之類的功能請到聊天列表上方的橫條裡找。[^rn]
 介面經常變化。如果和本指南的網頁介面位置不同，請找名稱相近的按鈕。
 
-下載 App 時，請在應用商店搜尋“ChatGPT”，然後確認**開發者名稱**。iPhone（App Store）上應顯示「OpenAI OpCo, LLC」，安卓（Google Play）上應顯示「OpenAI」。因為名字相似的其他 App 很多。[^appfaq]
+下載 App 時，請在應用程式商店搜尋“ChatGPT”，然後確認**開發者名稱**。iPhone（App Store）上應顯示「OpenAI OpCo, LLC」，安卓（Google Play）上應顯示「OpenAI」。因為名字相似的其他 App 很多。[^appfaq]
 
 **KakaoTalk 裡的 ChatGPT** 是 Kakao 和 OpenAI 共同打造的服務。**只在韓國**可用。不需要另外安裝 App。點 KakaoTalk「聊天」標籤頁最上面的「ChatGPT」就能開始。用韓國手機號註冊的最新版 KakaoTalk 裡會顯示。[^kakaofaq]
 
@@ -201,7 +201,7 @@ ChatGPT 從免費到公司用，有多種**方案**（plan，按付費多少，�
 - 不登入也能用，但一次只能有一個對話，也不會留下記錄。
 - 註冊可以用電子郵件，或 Google、Microsoft、Apple 帳號。電子郵件相同就是同一個帳號。
 - 各方案在有無廣告、選擇思考深度、檔案額度、能否使用 Work 上有所不同。價格請到價格頁面確認。
-- 刪除 App 後訂閱仍會繼續。不想再用的話，要在開始訂閱的地方（網頁、應用商店、Google Play）於扣款日24小時前取消。免費試用結束後也會自動扣費。
+- 刪除 App 後訂閱仍會繼續。不想再用的話，要在開始訂閱的地方（網頁、應用程式商店、Google Play）於扣款日24小時前取消。免費試用結束後也會自動扣費。
 - 下載 App 時，要確認開發者名稱（App Store「OpenAI OpCo, LLC」，Google Play「OpenAI」）。KakaoTalk 裡的 ChatGPT 只在韓國可用。
 - 用不了時，依次試：服務狀態 → 等待或開新聊天 → 隱身視窗 → 關掉 VPN → 換一個網路。
 

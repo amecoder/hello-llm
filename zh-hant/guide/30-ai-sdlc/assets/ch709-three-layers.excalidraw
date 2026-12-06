@@ -24,7 +24,7 @@
    "backgroundColor": "#ffec99",
    "fillStyle": "solid",
    "label": {
-    "text": "1. 不放進去\n\n先寫進 .gitignore\nRead 拒絕規則\n放在倉庫外面",
+    "text": "1. 不放進去\n\n先寫進 .gitignore\nRead 拒絕規則\n放在儲存庫外面",
     "fontSize": 17
    }
   },
@@ -52,7 +52,7 @@
    "backgroundColor": "#e9ecef",
    "fillStyle": "solid",
    "label": {
-    "text": "公開倉庫",
+    "text": "公開儲存庫",
     "fontSize": 18
    }
   },

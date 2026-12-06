@@ -10,12 +10,12 @@
 
 ## 用 Git 留下第一次記錄
 
-Git 是儲存資料夾變更歷史的程式。儲存下來的一個時間點叫作**提交**（Commit）。和遊戲裡的存檔點差不多。積累記錄的資料夾叫作**倉庫**（Repository）。
+Git 是儲存資料夾變更歷史的程式。儲存下來的一個時間點叫作**提交**（Commit）。和遊戲裡的存檔點差不多。積累記錄的資料夾叫作**儲存庫**（Repository）。
 
 為什麼現在需要它？原因有兩個。
 
 - [第7章](07-permissions-undo.md)的回退只能還原 Claude 的編輯工具修改過的檔案。只被 Bash 命令改動的檔案不會被跟蹤。要還原這類檔案，就要用 Git 這樣的版本管理。[^git-undo]
-- 下一節的 worktree 是從提交建立的。倉庫裡至少要有一個提交。[^one-commit]
+- 下一節的 worktree 是從提交建立的。儲存庫裡至少要有一個提交。[^one-commit]
 
 先用 `git --version` 看看有沒有 Git。顯示出版本號就行。如果沒有版本號，而是提示找不到命令，就這樣安裝。
 
@@ -35,7 +35,7 @@ git init
 在這個資料夾裡新建 .gitignore 檔案，寫上"secret/"和".claude/worktrees/"這兩行。
 ```
 
-`.gitignore` 是寫著讓 Git 裝作看不見的檔案的列表。現在用 `/exit` 退出，在終端裡輸入。
+`.gitignore` 是寫著讓 Git 裝作看不見的檔案的列表。現在用 `/exit` 退出，在終端機裡輸入。
 
 ```bash
 git config user.name "你的名字"
@@ -47,7 +47,7 @@ git status --short
 
 逐行來看是這樣的。
 
-- 第一、二行（`git config user.…`）：設定寫進提交裡的名字和電子郵件。只對這個資料夾有效。以後公開倉庫時，這些也會一起公開，所以請用可以公開的值。
+- 第一、二行（`git config user.…`）：設定寫進提交裡的名字和電子郵件。只對這個資料夾有效。以後公開儲存庫時，這些也會一起公開，所以請用可以公開的值。
 - 第三行（`git config core.quotePath false`）：讓韓文檔名按原樣顯示。
 - `git add .`：把要儲存的檔案收集起來。`.` 表示當前資料夾。
 - `git status --short`：簡短地顯示收集好的檔案。
@@ -80,7 +80,7 @@ git commit -m "第一次記錄"
 
 ## 用 worktree 分出工作資料夾
 
-worktree（工作樹）是另一個獨立的工作資料夾。倉庫的記錄是共用的，檔案和分支（Branch，分出來的工作線）各自獨立。[^wt-what] 可以想象成再做一個副本資料夾，在裡面工作。這裡只體驗一次。
+worktree（工作樹）是另一個獨立的工作資料夾。儲存庫的記錄是共用的，檔案和分支（Branch，分出來的工作線）各自獨立。[^wt-what] 可以想象成再做一個副本資料夾，在裡面工作。這裡只體驗一次。
 
 在 `--worktree` 後面給個名字，就會建立那個資料夾，並在裡面啟動 Claude。[^wt-what]
 
@@ -96,14 +96,14 @@ claude --worktree memo-fix
  ▝▝   ▝▝   ~/hello-ai-practice/terminal/.claude/worktrees/memo-fix
 ```
 
-資料夾建在 `.claude/worktrees/memo-fix`，新分支的名字是 `worktree-memo-fix`。[^wt-where] 我們沒有給會話起名，什麼也沒改，就用 `/exit` 結束，資料夾馬上被刪掉了。
+資料夾建在 `.claude/worktrees/memo-fix`，新分支的名字是 `worktree-memo-fix`。[^wt-where] 我們沒有給工作階段起名，什麼也沒改，就用 `/exit` 結束，資料夾馬上被刪掉了。
 
 ```text
 Removing worktree…
 Worktree removed (no changes)
 ```
 
-worktree 的名字和會話的名字是兩回事。官方文件說明，如果給會話起了名字，刪除前會先問你要不要保留。[^wt-where] 這種情況我們沒有實際執行過。
+worktree 的名字和工作階段的名字是兩回事。官方文件說明，如果給工作階段起了名字，刪除前會先問你要不要保留。[^wt-where] 這種情況我們沒有實際執行過。
 
 有兩點要知道。
 
@@ -114,11 +114,11 @@ worktree 的名字和會話的名字是兩回事。官方文件說明，如果�
 
 <Quiz id="ch812-worktree" />
 
-## 兩個終端視窗並排工作
+## 兩個終端機視窗並排工作
 
-有時你想在修改會議記錄的同時，把學習筆記也交給 Claude。開啟兩個終端視窗就行。
+有時你想在修改會議記錄的同時，把學習筆記也交給 Claude。開啟兩個終端機視窗就行。
 
-- **不太好的例子**：兩個視窗都在同一個資料夾裡啟動 `claude`。它們可能會碰到同一個檔案。別的會話改動的內容，回退通常抓不住。[^other-session]
+- **不太好的例子**：兩個視窗都在同一個資料夾裡啟動 `claude`。它們可能會碰到同一個檔案。別的工作階段改動的內容，回退通常抓不住。[^other-session]
 - **更好的例子**：每個視窗用不同名字的 worktree。檔案是分開的，所以不會互相沖突。
 
 在第一個視窗裡這樣輸入。
@@ -142,7 +142,7 @@ claude --worktree study-note
 視窗 2：~/hello-ai-practice/terminal/.claude/worktrees/study-note   整理學習筆記
 ```
 
-![從倉庫 ~/hello-ai-practice/terminal 出發，視窗 1 用 claude --worktree memo-fix 在 .claude/worktrees/memo-fix 裡修改會議記錄，視窗 2 用 claude --worktree study-note 在 .claude/worktrees/study-note 裡整理學習筆記。倉庫的記錄（提交）是共用的，檔案和分支各自獨立，所以不會互相沖突。不在提交裡的檔案，worktree 裡也沒有](assets/ch812-worktrees.svg)
+![從儲存庫 ~/hello-ai-practice/terminal 出發，視窗 1 用 claude --worktree memo-fix 在 .claude/worktrees/memo-fix 裡修改會議記錄，視窗 2 用 claude --worktree study-note 在 .claude/worktrees/study-note 裡整理學習筆記。儲存庫的記錄（提交）是共用的，檔案和分支各自獨立，所以不會互相沖突。不在提交裡的檔案，worktree 裡也沒有](assets/ch812-worktrees.svg)
 
 同時執行兩個視窗，本指南沒有實際試過。做完後問問自己：兩項工作有沒有碰到對方的檔案？視窗多了，用量也可能增加。用[第13章](13-cost-safety-trouble.md)的 `/usage` 留意著，只在真正需要時使用。
 
@@ -152,7 +152,7 @@ claude --worktree study-note
 
 下面三樣本指南都沒有實際執行過。這裡只簡短轉述官方文件說明的內容。現在不懂也沒關係。需要的時候再來看。
 
-**`/loop`** 會在會話裡隔一段時間重新運行同一個請求。[^loop-what] 比如可以讓它每小時檢查一次有沒有新筆記。
+**`/loop`** 會在工作階段裡隔一段時間重新運行同一個請求。[^loop-what] 比如可以讓它每小時檢查一次有沒有新筆記。
 
 ::: details `/loop` 的用法和注意事項（點選展開）
 
@@ -160,7 +160,7 @@ claude --worktree study-note
 /loop 1h 如果 inbox 資料夾裡有新筆記，只告訴我檔名
 ```
 
-- 只在 Claude Code 開著並且處於空閒狀態時執行。關掉終端就會停止。[^loop-idle]
+- 只在 Claude Code 開著並且處於空閒狀態時執行。關掉終端機就會停止。[^loop-idle]
 - 過了 7 天會自動結束。[^loop-idle]
 - 像 `1h` 這樣設定了間隔的重複，用 Esc 或 Ctrl+C 停不下來。要用語言請 Claude 取消。[^loop-esc]
 
@@ -179,11 +179,11 @@ claude --worktree study-note
 
 :::
 
-**遠端控制**（Remote Control）把你電腦上正在執行的會話連線到 claude.ai/code 或 Claude 手機應用。在會話裡輸入 `/remote-control`。[^rc-cmd] 能使用的方案是有限定的。[^rc-what]
+**遠端控制**（Remote Control）把你電腦上正在執行的工作階段連線到 claude.ai/code 或 Claude 手機應用程式。在工作階段裡輸入 `/remote-control`。[^rc-cmd] 能使用的方案是有限定的。[^rc-what]
 
-它**不是**在雲端執行的。工作仍在你的電腦上進行，手機只是檢視那個會話的視窗。所以電腦必須開著，`claude` 也必須一直在執行。[^rc-window]
+它**不是**在雲端執行的。工作仍在你的電腦上進行，手機只是檢視那個工作階段的視窗。所以電腦必須開著，`claude` 也必須一直在執行。[^rc-window]
 
-如果是電腦關著也要執行的工作，請看應用指南裡的[雲端與定時](../20-claude-code/08-parallel-cloud-schedule.md)。
+如果是電腦關著也要執行的工作，請看應用程式指南裡的[雲端與定時](../20-claude-code/08-parallel-cloud-schedule.md)。
 
 <Quiz id="ch812-more" />
 
@@ -208,12 +208,12 @@ claude --worktree study-note
 | 術語 | 中文名稱 | 一句話解釋 |
 |---|---|---|
 | Git | Git | 儲存資料夾變更歷史的程式 |
-| Repository | 倉庫 | 積累 Git 記錄的資料夾 |
+| Repository | 儲存庫 | 積累 Git 記錄的資料夾 |
 | Commit | 提交 | 在 Git 裡儲存的一個時間點 |
 | Branch | 分支 | 分出來的工作線 |
 | `.gitignore` | 忽略檔案列表 | Git 不記錄的檔案列表 |
 | Worktree | 工作樹 | 記錄相同、檔案和分支各自獨立的工作資料夾 |
-| Remote Control | 遠端控制 | 在別的裝置上接著檢視你電腦上會話的功能 |
+| Remote Control | 遠端控制 | 在別的裝置上接著檢視你電腦上工作階段的功能 |
 
 <ChapterDone :chapter="812" />
 

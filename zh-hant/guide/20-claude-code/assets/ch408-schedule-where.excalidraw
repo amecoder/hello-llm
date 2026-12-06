@@ -48,7 +48,7 @@
    "backgroundColor": "#a5d8ff",
    "fillStyle": "solid",
    "label": {
-    "text": "/loop\n（會話要開著）",
+    "text": "/loop\n（工作階段要開著）",
     "fontSize": 18
    }
   },
@@ -160,7 +160,7 @@
    "backgroundColor": "#b2f2bb",
    "fillStyle": "solid",
    "label": {
-    "text": "重新獲取的\nGitHub 倉庫副本",
+    "text": "重新獲取的\nGitHub 儲存庫副本",
     "fontSize": 18
    }
   },

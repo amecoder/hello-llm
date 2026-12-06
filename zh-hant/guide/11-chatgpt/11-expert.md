@@ -111,7 +111,7 @@ OpenAI 調查公司裡怎樣使用 ChatGPT 的報告，也指出了同樣的情�
 
 這是不在 ChatGPT 介面裡、而是**在 Word·PowerPoint 程式裡**使用的工具。如果你不用這些程式，可以跳過。
 
-Word、Excel、PowerPoint 共用**同一個 ChatGPT 載入項**（add-in，附加在程式裡使用的小功能）。請在 **Microsoft 應用商店**（查詢並安裝 Word·PowerPoint 載入項的地方）裡安裝「ChatGPT」。在文件旁邊的窗格裡就能直接修改。[^word][^ppt] 如果在公司電腦上找不到安裝的地方，請問問公司的 IT 負責人。
+Word、Excel、PowerPoint 共用**同一個 ChatGPT 載入項**（add-in，附加在程式裡使用的小功能）。請在 **Microsoft Store**（查詢並安裝 Word·PowerPoint 載入項的地方）裡安裝「ChatGPT」。在文件旁邊的窗格裡就能直接修改。[^word][^ppt] 如果在公司電腦上找不到安裝的地方，請問問公司的 IT 負責人。
 
 - Word 版**包括免費（Free）在內的所有方案**都能用。PowerPoint 版在 Free 和 Go 裡有限使用。如果是公司帳號，要管理員允許才會顯示。[^word][^ppt]
 - 載入項裡的對話和 ChatGPT 的對話記錄是分開的。記憶和技能也不會帶過來。[^word]
@@ -151,7 +151,7 @@ Word、Excel、PowerPoint 共用**同一個 ChatGPT 載入項**（add-in，附�
 | 參考檔案 | 只這一次拿給它看的示例檔案 | 所有對話 |
 | 模板（template） | 示例檔案 + 可重複使用的指令。只有建立的人自己用 | 網頁版的 Work（付費方案） |
 | 技能（skill） | 裝著指令和示例、可以重複使用並分享的工作方式 | 按幫助中心所述，是 Business·Enterprise·Edu 等公司、學校方案 |
-| 外掛（plugin） | 把技能和應用連線打包在一起的組合 | [第7章「外掛」](07-projects-plugins.md#外掛——新增其他服務和工作方式) |
+| 外掛（plugin） | 把技能和應用程式連線打包在一起的組合 | [第7章「外掛」](07-projects-plugins.md#外掛——新增其他服務和工作方式) |
 
 > 模板在付費方案的 Work 裡使用，技能主要在公司·學校方案裡使用。如果不適用於你，下面的內容讀一讀就好，先從像上面那樣把模板放進專案指令開始試試。
 
@@ -202,15 +202,15 @@ Word、Excel、PowerPoint 共用**同一個 ChatGPT 載入項**（add-in，附�
 
 - 可以同時開著的任務數：Free 和 Go 是3個，Plus 是5個，Business·Edu 是10個，Pro·Enterprise 是15個。這些數字可能會變（確認日期 2026-10-24）。[^tasks]
 - Free 的時間只能大致定為早上、下午、晚上。指定準確的時刻，或者每小時執行，需要付費方案。[^tasks]
-- 像收到新郵件就做出反應這樣的**應用事件任務**，要在 Work 裡建立。Free 和 Go 不能用。[^tasks]
+- 像收到新郵件就做出反應這樣的**應用程式事件任務**，要在 Work 裡建立。Free 和 Go 不能用。[^tasks]
 
 :::
 
 也有需要小心的地方。[^tasks]
 - **在專案裡建立的任務，讀不到那個專案的檔案。** 如果需要檔案內容，請直接寫進指示文字裡。
 - 在語音對話、定製 GPT、[上鎖的對話](03-chats.md#不讓別人開啟——鎖定的對話)裡，不能建立定時任務。
-- 把任務用分享連結發給別人，收到的人會原樣看到指示文字。所以請不要放入健康、金融資訊或密碼。即使分享了，我已連線的應用（例：Slack）的連線和許可權也不會傳過去。[^slack]
-- 透過已連線的應用傳送郵件、修改檔案的任務，可能會**停下來等我批准**。如果一直沒有結果，請到側邊選單「定時任務（예약）」裡看看是不是在等待批准。[^apps-trouble]
+- 把任務用分享連結發給別人，收到的人會原樣看到指示文字。所以請不要放入健康、金融資訊或密碼。即使分享了，我已連線的應用程式（例：Slack）的連線和許可權也不會傳過去。[^slack]
+- 透過已連線的應用程式傳送郵件、修改檔案的任務，可能會**停下來等我批准**。如果一直沒有結果，請到側邊選單「定時任務（예약）」裡看看是不是在等待批准。[^apps-trouble]
 
 **該把什麼工作設成定時呢？** 請用在看了結果後由我來判斷的工作上。請它定期確認、盯著看、總結後通知你就行。像傳送、釋出、刪除、批准這類會對外產生影響、或難以撤銷的事，要小心。[^academy-content]
 
@@ -247,7 +247,7 @@ Word、Excel、PowerPoint 共用**同一個 ChatGPT 載入項**（add-in，附�
 - 幫助中心說明，柱狀圖、折線圖、餅圖、散點圖可以透過「轉換為互動式圖表（대화형 차트로 전환）」親手操作。在2026-10-28的介面上，沒有看到這個按鈕，只看到「下載圖表（차트 다운로드）」「展開圖表（차트 펼치기）」。[^screen-data] 可以展開結果表格，只選需要的格子再次提問，表格可以下載成 CSV（能在 Excel 裡開啟的、用逗號分隔的檔案）（也請參考[第1階段第7章「3. 搬到 Excel 時，請用表格形式拿到」](../00-common/07-structured-prompts.md#_3-要搬到-excel-時-讓-ai-給表格)）。[^data]
 - **侷限**：分析用的 Python 不能連線網際網路。掃描的 PDF 或照片裡的表格數字可能不準確，檔案很大時只能看到一部分，所以請指定工作表或範圍。[^data]
 
-我把[接下來的練習](../00-common/practice-kit.md)裡的假會費賬本（fees.csv）上傳，原封不動地發了上面的提示詞。ChatGPT 找出了金額為空的一行和被寫了兩次的一行。然後，按照「如果沒有問題」這個條件，它在畫圖表之前停下來，請我確認。
+我把[接下來的練習](../00-common/practice-kit.md)裡的假會費帳本（fees.csv）上傳，原封不動地發了上面的提示詞。ChatGPT 找出了金額為空的一行和被寫了兩次的一行。然後，按照「如果沒有問題」這個條件，它在畫圖表之前停下來，請我確認。
 
 ![資料檢查結果表。整理了空值1條（傳送通知簡訊）、重複1對（茶點 32,500韓元）、異常值需確認、日期格式正常、數字格式1條，下面寫著計算方法和假設](../../../guide/11-chatgpt/assets/shot-30-data-check.png)
 
@@ -323,8 +323,8 @@ Word、Excel、PowerPoint 共用**同一個 ChatGPT 載入項**（add-in，附�
 | 深度研究報告 | 親自開啟引用和出處連結（[第6章「核對出處的習慣」](06-search.md#核對出處的習慣)）[^deep] |
 | Work 生成的檔案 | 在分享之前看內容、版式、公式、圖表[^docs] |
 | Work 在網站上做的事 | 確認結果和出處，重要的操作要在批准介面上親手點選[^work] |
-| 在已連線的應用裡找到的檔案 | 找到檔案的**名稱**，不等於讀過**內容**。重要的檔案，要直接貼上鍊接讓它讀[^drive] |
-| 透過已連線的應用傳送的郵件、訊息 | 任務中斷或結果含糊時，在重新讓它做之前，先親自確認已傳送郵件箱和收件對象。同一封郵件可能會發出兩次[^apps-trouble] |
+| 在已連線的應用程式裡找到的檔案 | 找到檔案的**名稱**，不等於讀過**內容**。重要的檔案，要直接貼上鍊接讓它讀[^drive] |
+| 透過已連線的應用程式傳送的郵件、訊息 | 任務中斷或結果含糊時，在重新讓它做之前，先親自確認已傳送郵件箱和收件對象。同一封郵件可能會發出兩次[^apps-trouble] |
 
 **連結也要小心。** ChatGPT 生成的連結，可能被第三方塞進了虛假資訊或惡意指示。[^links] 隱藏指示的原理，在[第1階段第9章「4. 隱藏的指示」](../00-common/09-safety.md#_4-隱藏指令——提示詞注入)裡。越是我不熟悉的領域，越要在最後加上這句話。
 ```
@@ -378,7 +378,7 @@ Academy 課程要用 ChatGPT 帳號登入才能聽，但下面的資料是**免�
 | [Introduction to Prompt Engineering](https://academy.openai.com/public/videos/introduction-to-prompt-engineering-2025-02-13)（影片） | OpenAI Academy | 英語 | 想透過 OpenAI 製作的影片，複習本指南第1階段學過的提示詞寫法的人。下一集是 [Advanced Prompt Engineering](https://academy.openai.com/public/videos/advanced-prompt-engineering-2025-02-13)[^academy-public] |
 | [ChatGPT fundamentals](https://academy.openai.com/public/clubs/work-users-ynjqu/resources/chatgpt-basics)（文章） | OpenAI Academy | 英語 | 想透過 OpenAI 親自整理的文章，重溫 ChatGPT 基礎的人[^academy-public] |
 | [ChatGPT Prompt Engineering for Developers](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/) | DeepLearning.AI。由 OpenAI 員工（Isa Fulford）和吳恩達（Andrew Ng）共同授課 | 英語，1小時40分鐘 | 好奇面向開發者的提示詞課程的人。需要 **Python**（程式語言的一種）基礎。免費一事寫著「僅限學習平臺測試版（正式釋出前的試執行）期間」，請到頁面上確認現在是否仍免費再聽[^dlai] |
-| [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners)（GitHub — 存放資料的網站） | Microsoft | 21講，**有韓語翻譯**（[韓語版](https://github.com/microsoft/generative-ai-for-beginners/tree/main/translations/ko)） | 對做生成式 AI 應用感興趣的人。先讀講解概念的「Learn」課程（「Build」課程裡有程式碼示例）[^msgenai] |
+| [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners)（GitHub — 存放資料的網站） | Microsoft | 21講，**有韓語翻譯**（[韓語版](https://github.com/microsoft/generative-ai-for-beginners/tree/main/translations/ko)） | 對做生成式 AI 應用程式感興趣的人。先讀講解概念的「Learn」課程（「Build」課程裡有程式碼示例）[^msgenai] |
 | [用 AI 學習的分步策劃書寫作法（AI로 배우는 단계별 기획서 작성법）](https://www.boostcourse.org/aix210) | Boostcourse（부스트코스） | **韓語**，3節課和實踐作業 | 想透過韓語課程學習怎樣把 AI 用在工作上的人。這是講怎樣用 AI 寫策劃書的課程，需要報名選課（註冊會員）[^boost] |
 
 英語資料可以用 Chrome 這類瀏覽器的翻譯功能（在頁面上點滑鼠右鍵 →「翻譯成中文」）來讀。
@@ -404,7 +404,7 @@ Coursera 的兩門著名課程要付費才能看課程資料，所以從這份�
 - 快速的事實用搜索，深入的調研用深度研究，成品檔案用 Work，困難的思考用推理級別。功能行不行，別去問，直接讓它做做看。
 - 做得好的回答用「新增到專案來源（프로젝트 소스에 추가）」積累起來，重複的工作按指令 → 模板（Work）→ 技能（按幫助中心所述是公司、學校方案）的順序做成模板。
 - Word、PowerPoint 的 ChatGPT 載入項也可以免費使用。大改之前先儲存副本，並先拿到計劃。
-- 定時任務透過在對話裡請求來建立，在側邊選單「定時任務（예약）」裡管理。專案裡的任務讀不到專案檔案，透過應用修改東西的任務可能會停下來等批准。
+- 定時任務透過在對話裡請求來建立，在側邊選單「定時任務（예약）」裡管理。專案裡的任務讀不到專案檔案，透過應用程式修改東西的任務可能會停下來等批准。
 - 資料分析是上傳整理好的檔案，先確認資料問題，再指定方法。學習模式用 `@study` 開啟，所有方案都能用（專案、臨時聊天除外）。
 - 想學更多，可以看 OpenAI Academy（需要登入，約70~90分鐘的三門課程）或免費公開資料（OpenAI Academy 公開影片、DeepLearning.AI、Microsoft、Boostcourse）。
 
@@ -454,10 +454,10 @@ Coursera 的兩門著名課程要付費才能看課程資料，所以從這份�
 [^drive]: OpenAI 幫助中心，「Google Drive app and setup in ChatGPT」。"Finding a filename or file details does not confirm that ChatGPT retrieved the file’s contents." https://help.openai.com/en/articles/10929079 （確認日期 2026-10-24）
 [^academy-public]: OpenAI Academy 公開頁面。「Introduction to Prompt Engineering」(Posted Mar 08, 2025)，「Advanced Prompt Engineering」，「ChatGPT fundamentals」(Last updated on May 30, 2026)。三個頁面都確認了可以在未登入的瀏覽器中開啟。https://academy.openai.com/public/videos/introduction-to-prompt-engineering-2025-02-13 · https://academy.openai.com/public/videos/advanced-prompt-engineering-2025-02-13 · https://academy.openai.com/public/clubs/work-users-ynjqu/resources/chatgpt-basics （確認日期 2026-10-25）
 [^dlai]: DeepLearning.AI，「ChatGPT Prompt Engineering for Developers」。講師 Isa Fulford "Member of Technical Staff, OpenAI"·Andrew Ng，"1h40m"，"Beginner"，"Only a basic understanding of Python is needed."，"Course access is free for a limited time during the DeepLearning.AI learning platform beta!" https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/ （確認日期 2026-10-25）
-[^msgenai]: Microsoft，「Generative AI for Beginners」GitHub 倉庫 README。"This course has 21 lessons." / "Lessons are labeled either 'Learn' lessons explaining a Generative AI concept or 'Build' lessons that explain a concept and code examples"。韓語翻譯在 `translations/ko` 資料夾。https://github.com/microsoft/generative-ai-for-beginners （確認日期 2026-10-25）
+[^msgenai]: Microsoft，「Generative AI for Beginners」GitHub 儲存庫 README。"This course has 21 lessons." / "Lessons are labeled either 'Learn' lessons explaining a Generative AI concept or 'Build' lessons that explain a concept and code examples"。韓語翻譯在 `translations/ko` 資料夾。https://github.com/microsoft/generative-ai-for-beginners （確認日期 2026-10-25）
 [^boost]: Boostcourse（부스트코스），「用 AI 學習的分步策劃書寫作法（AI로 배우는 단계별 기획서 작성법）」課程介紹。「免費課程（무료강의）」，難度「入門（입문）」，「隨時聽課（상시 수강）」，課程計劃 #1~#3 和「[作業] 自主實踐（[과제] 자율 실습 해보기）」，講師李承弼（이승필）。https://www.boostcourse.org/aix210 （確認日期 2026-10-25）
 [^coursera]: 「Prompt Engineering for ChatGPT」和「Generative AI for Everyone」。課程頁面上寫著「要檢視課程資料和作業，必須購買證書課程」。Coursera 課程頁面 FAQ。"To access course materials, assignments, and earn a Certificate, you'll need to purchase the Certificate experience when you enroll in a course." https://www.coursera.org/learn/prompt-engineering · https://www.coursera.org/learn/generative-ai-for-everyone （確認日期 2026-10-25）
 [^scheduled-name]: 幫助中心把這個選單叫作「已安排（예약됨）」，但實際的介面名稱是「定時任務（예약）」。
 [^screen-scheduled]: 親自確認了側邊選單「定時任務（예약）」介面。提示文字 "ChatGPT에게 작업 예약, 알림 설정 또는 업데이트 모니터링을 요청하세요"（請 ChatGPT 安排任務、設定通知或監控更新），輸入框「安排任務（작업 예약하기）」，任務行的「暫停（일시 중지）」「編輯（편집）」按鈕，「推薦（추천）」列表（新聞更新、郵件監控、尋找週末讀物等）。點開任務開啟的面板裡顯示的是真實的任務結果，所以沒有收入（確認日期 2026-10-28，Plus 帳號網頁介面）
-[^screen-data]: 上傳假會費賬本 fees.csv，併發送本節的提示詞後親自確認。第一次回答找出了空值和重複，並停止了彙總；第二次回答裡的圖片圖表，韓文變成了方框，請它重新畫之後，換成了畫在介面裡的圖表。圖表旁邊的按鈕是「下載圖表（차트 다운로드）」「展開圖表（차트 펼치기）」。刪除對話之後，fees.csv 仍留在資料庫裡，從資料庫裡刪除時，提示 "휴지통으로 이동되며 30일 후 영구 삭제됩니다"（將移到回收站，30天後永久刪除）（確認日期 2026-10-28，Plus 帳號網頁介面）
+[^screen-data]: 上傳假會費帳本 fees.csv，併發送本節的提示詞後親自確認。第一次回答找出了空值和重複，並停止了彙總；第二次回答裡的圖片圖表，韓文變成了方框，請它重新畫之後，換成了畫在介面裡的圖表。圖表旁邊的按鈕是「下載圖表（차트 다운로드）」「展開圖表（차트 펼치기）」。刪除對話之後，fees.csv 仍留在資料庫裡，從資料庫裡刪除時，提示 "휴지통으로 이동되며 30일 후 영구 삭제됩니다"（將移到回收站，30天後永久刪除）（確認日期 2026-10-28，Plus 帳號網頁介面）
 [^screen-study]: 在輸入框裡輸入 `@study`，親自確認了建議列表（沒有傳送）。建議名稱「學習（공부하기）」，說明 "새로운 개념을 배워보세요"（學習新概念）（確認日期 2026-10-28，Plus 帳號網頁介面）

@@ -1,16 +1,16 @@
-# 第2章 安裝應用與第一次整理——把資料夾開啟為專案
+# 第2章 安裝應用程式與第一次整理——把資料夾開啟為專案
 
 <Badge type="tip" text="必讀" /> 想跟著這個階段學下去，一定要讀這一章。
 
-> **一句話總結**：安裝 Antigravity 應用，用 Google 帳號登入，然後把整理工具資料夾作為**專案**開啟。
+> **一句話總結**：安裝 Antigravity 應用程式，用 Google 帳號登入，然後把整理工具資料夾作為**專案**開啟。
 > 一開始用 **Planning mode**（先做計劃）來交代任務，讀完計劃後點 **Proceed** 繼續。
 
-本指南還沒有在應用介面上實際練習過。介面上的按鈕名稱，原樣寫了官方文件裡的英文名稱。和你的介面有點不一樣也沒關係。找一個名稱相近的按鈕，跟著做就行。實際執行的結果在第3章（用終端執行）裡。[^tested]
+本指南還沒有在應用程式畫面上實際練習過。介面上的按鈕名稱，原樣寫了官方文件裡的英文名稱。和你的介面有點不一樣也沒關係。找一個名稱相近的按鈕，跟著做就行。實際執行的結果在第3章（用終端機執行）裡。[^tested]
 
 ## 安裝並登入
 
 1. 在 [antigravity.google/download](https://antigravity.google/download) 下載適合你電腦的安裝檔案。如果是 macOS，開啟 `Antigravity.dmg`，把它拖進 **Applications** 資料夾。[^dmg]
-2. 開啟應用，點 **Sign in**。瀏覽器開啟後，用個人 Google 帳號登入。[^signin]
+2. 開啟應用程式，點 **Sign in**。瀏覽器開啟後，用個人 Google 帳號登入。[^signin]
 
 用量和可用的模型，由登入帳號的方案（免費、Pro、Ultra）決定（[第1章](01-what-is.md)）。
 
@@ -18,10 +18,10 @@
 
 ## 把資料夾開啟為專案
 
-Antigravity 應用裡的智慧體（Agent），在**專案**（Projects）裡幹活。專案決定智慧體可以動哪些資料夾，以及擁有什麼許可權。[^projects]
+Antigravity 應用程式裡的智慧體（Agent），在**專案**（Projects）裡幹活。專案決定智慧體可以動哪些資料夾，以及擁有什麼許可權。[^projects]
 
 1. 點左側邊欄的 **New Project** 圖示（帶加號的資料夾）。[^new-project]
-2. 用 **Add Folder** 選擇整理工具資料夾。不是 Git 倉庫的普通資料夾也可以。[^new-project]
+2. 用 **Add Folder** 選擇整理工具資料夾。不是 Git 儲存庫的普通資料夾也可以。[^new-project]
 
 發出第一條指令時，要選一種工作方式。[^modes]
 
@@ -37,7 +37,7 @@ Antigravity 應用裡的智慧體（Agent），在**專案**（Projects）裡幹
 許可權（智慧體可以做什麼）在第4章講。現在不用改設定。
 
 ::: details 詳細說明（點選展開）
-- New worktree mode 只能在 Git 倉庫裡使用。想讓複雜的工作和當前資料夾分開進行時用它。[^worktree]
+- New worktree mode 只能在 Git 儲存庫裡使用。想讓複雜的工作和當前資料夾分開進行時用它。[^worktree]
 - 新專案一開始用 **Inherit Global** 許可權。這是可以讀寫專案資料夾裡全部內容的狀態。[^inherit]
 - 個人帳號的介面版面，會按第一次啟動時選擇的職業來決定。[^layout] 在 **Knowledge Work** 版面裡，看不到選擇 Local·New worktree 的地方，會直接在當前資料夾裡工作。[^knowledge] 顯示改動內容的 Review 視窗也看不到。[^knowledge-review] 想照著本章做，請在 Settings → General → **Interface Layout** 裡改成 Software Engineering。[^layout]
 :::
@@ -79,7 +79,7 @@ Antigravity 應用裡的智慧體（Agent），在**專案**（Projects）裡幹
 
 想指定檔案的話，也可以輸入 `@` 來選。指定檔案並不會把內容貼上進去，而是把檔案路徑傳給智慧體，需要時它再去讀那個檔案。[^mention]
 
-本指南用終端（`agy`）運行同樣請求得到的結果，在[第3章](03-rules-skills.md)裡。應用和終端用的是同一個智慧體（[第1章](01-what-is.md)）。
+本指南用終端機（`agy`）運行同樣請求得到的結果，在[第3章](03-rules-skills.md)裡。應用程式和終端機用的是同一個智慧體（[第1章](01-what-is.md)）。
 
 **請把結果和原件對一對。** 5個待辦都搬過來了嗎？負責人和截止日期和筆記一樣嗎？有沒有編造筆記裡沒有的內容？
 
@@ -87,11 +87,11 @@ Antigravity 應用裡的智慧體（Agent），在**專案**（Projects）裡幹
 
 ## 檢視改動內容
 
-應用的 **Review** 視窗會顯示專案 Git 倉庫裡的改動。[^review] 預設檢視是所有還沒有記錄的改動（**Uncommitted**），所以我自己改的內容也會一起顯示。選 **Agent Edits**，就只看這次對話裡智慧體改過的檔案。[^views]
+應用程式的 **Review** 視窗會顯示專案 Git 儲存庫裡的改動。[^review] 預設檢視是所有還沒有記錄的改動（**Uncommitted**），所以我自己改的內容也會一起顯示。選 **Agent Edits**，就只看這次對話裡智慧體改過的檔案。[^views]
 
-**Git** 是把檔案什麼時候、怎樣改動的記錄下來的工具。Review 視窗會把這些記錄和現在的檔案對比後顯示出來。所以把整理工具資料夾也做成 Git 倉庫（開啟了 Git 記錄的資料夾）會比較方便。
+**Git** 是把檔案什麼時候、怎樣改動的記錄下來的工具。Review 視窗會把這些記錄和現在的檔案對比後顯示出來。所以把整理工具資料夾也做成 Git 儲存庫（開啟了 Git 記錄的資料夾）會比較方便。
 
-- 如果你跟著 Claude Code 第3章或 Codex 第2章做過，它已經是 Git 倉庫了。
+- 如果你跟著 Claude Code 第3章或 Codex 第2章做過，它已經是 Git 儲存庫了。
 - 如果還不是，也不需要懂 Git 命令。拜託智慧體「給這個資料夾開啟改動記錄（Git）」的方法，寫在 [Claude Code 第3章](../20-claude-code/03-screen-tour.md)裡（選讀）。這是在 Claude Code 裡確認過的方法，在 Antigravity 裡是否同樣可行，本指南沒能確認。
 
 在不是 Git 的資料夾裡，Review 視窗是什麼樣子，官方文件裡沒有寫。
@@ -100,7 +100,7 @@ Antigravity 應用裡的智慧體（Agent），在**專案**（Projects）裡幹
 
 ## 親自動手試試
 
-1. 安裝應用並登入。
+1. 安裝應用程式並登入。
 2. 用 New Project → Add Folder 開啟整理工具資料夾。
 3. 用 Planning mode 傳送上面的請求，讀完計劃後點 Proceed。
 4. 把生成的會議記錄和原始筆記對一對，並在 Review 視窗裡檢視改動過的檔案。
@@ -109,7 +109,7 @@ Antigravity 應用裡的智慧體（Agent），在**專案**（Projects）裡幹
 
 ## 小結
 
-- 應用：Sign in → 用個人 Google 帳號登入。
+- 應用程式：Sign in → 用個人 Google 帳號登入。
 - 用 New Project → Add Folder 把資料夾開啟為專案。普通資料夾也行。
 - 剛開始，用 Planning mode 和 Request review，讀完計劃再 Proceed。
 - Review 視窗顯示 Git 改動。用 Agent Edits 可以只看智慧體的改動。
@@ -127,7 +127,7 @@ Antigravity 應用裡的智慧體（Agent），在**專案**（Projects）裡幹
 
 下一章：[第3章. 規則與技能——不用搬運也行](03-rules-skills.md)
 
-[^tested]: 本章依據 2026年11月1日確認的 Antigravity 官方文件寫成，並在 2026年12月6日重新確認，改正了有變化的地方。本指南還沒有在應用介面上實際練習過。
+[^tested]: 本章依據 2026年11月1日確認的 Antigravity 官方文件寫成，並在 2026年12月6日重新確認，改正了有變化的地方。本指南還沒有在應用程式畫面上實際練習過。
 [^dmg]: Antigravity 官方文件，「Get started」。"Open the downloaded `Antigravity.dmg` disk image and drag **Antigravity** into your **Applications** folder." https://antigravity.google/docs/getting-started （確認日期 2026-11-01）
 [^signin]: Antigravity 官方文件，「Authenticate」。"Click **Sign in** to open the browser authentication flow." / "Complete the browser-based OAuth flow using your personal Google Account (Free, Pro, or Ultra plan)." https://antigravity.google/docs/install （確認日期 2026-11-01）
 [^projects]: Antigravity 官方文件，「Get started」。"Agents operate within **Projects**, which define the repository boundaries, file scopes, and security permissions for your workspaces." https://antigravity.google/docs/getting-started （確認日期 2026-11-01）

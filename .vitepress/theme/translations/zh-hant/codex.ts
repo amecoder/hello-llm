@@ -3,7 +3,7 @@ import type { QuestionText } from '../types.ts'
 
 export const CODEX: Record<string, QuestionText> = {
   "ch501-modes": {
-    prompt: "想在 ChatGPT 桌面應用裡修改資料夾裡的檔案，還想親眼看到到底改了什麼。該選哪種方式？",
+    prompt: "想在 ChatGPT 桌面應用程式裡修改資料夾裡的檔案，還想親眼看到到底改了什麼。該選哪種方式？",
     choices: [
       "Chat — 提問並得到回答、一起打磨想法的對話方式",
       "Work — 隱藏 Git 或命令之類的技術資訊，只展示完成的成果的方式",
@@ -23,34 +23,34 @@ export const CODEX: Record<string, QuestionText> = {
     explain: "Codex 的規則檔名是 AGENTS.md。其他沒有登記的名字會被忽略，所以遷移整理工具時，要先改這個檔案。",
   },
   "ch501-where": {
-    prompt: "免費（Free）帳號的 ChatGPT 應用裡看不到 Codex。哪種說明最合適？",
+    prompt: "免費（Free）帳號的 ChatGPT 應用程式裡看不到 Codex。哪種說明最合適？",
     choices: [
       "Free 和 Go 是逐步開放的，可能還沒輪到",
       "因為 Codex 是 Windows 專用的",
       "Codex 被規定在免費帳號裡無論如何都不能用",
-      "把應用刪掉重新安裝，無論是什麼帳號，一定都會出現",
+      "把應用程式刪掉重新安裝，無論是什麼帳號，一定都會出現",
     ],
-    explain: "官方的價格說明寫的是，Free 和 Go 裡的 Codex 是「在桌面應用中提供輕量模型、逐步開放」。各帳號會依次開放。",
+    explain: "官方的價格說明寫的是，Free 和 Go 裡的 Codex 是「在桌面應用程式中提供輕量模型、逐步開放」。各帳號會依次開放。",
   },
   "ch502-install": {
     prompt: "為了使用 Codex，第一步該做什麼？哪項是對的？",
     choices: [
-      "到應用商店裡另外找 Codex 專用應用來安裝，再建立一個新帳號",
-      "安裝 ChatGPT 桌面應用，用 ChatGPT 帳號登入",
-      "開啟終端，先把 Codex 命令列表全部背下來",
-      "先註冊 GitHub 帳號，並連線一個倉庫",
+      "到應用程式商店裡另外找 Codex 專用應用程式來安裝，再建立一個新帳號",
+      "安裝 ChatGPT 桌面應用程式，用 ChatGPT 帳號登入",
+      "開啟終端機，先把 Codex 命令列表全部背下來",
+      "先註冊 GitHub 帳號，並連線一個儲存庫",
     ],
-    explain: "Codex 就在 ChatGPT 桌面應用裡。安裝應用，用 ChatGPT 帳號登入後，選擇 Codex 即可。",
+    explain: "Codex 就在 ChatGPT 桌面應用程式裡。安裝應用程式，用 ChatGPT 帳號登入後，選擇 Codex 即可。",
   },
   "ch502-open": {
     prompt: "想使用 Codex 裡檢視改動內容的視窗。事先在「整理工具」資料夾裡做好什麼比較好？",
     choices: [
       "把資料夾名稱改成英文",
       "把整個資料夾上傳到雲端儲存",
-      "把資料夾做成 Git 倉庫",
+      "把資料夾做成 Git 儲存庫",
       "把資料夾裡的筆記全部刪掉，變成空資料夾",
     ],
-    explain: "審閱視窗（檢視改動內容）只有在 Git 倉庫裡才能開啟。不是 Git 的話，應用會問要不要建一個。",
+    explain: "審閱視窗（檢視改動內容）只有在 Git 儲存庫裡才能開啟。不是 Git 的話，應用程式會問要不要建一個。",
   },
   "ch502-first": {
     prompt: "Codex 整理的會議記錄裡，日期的星期和原始筆記不一樣。怎麼做比較好？",
@@ -195,12 +195,12 @@ export const CODEX: Record<string, QuestionText> = {
   "ch506-schedule": {
     prompt: "你設定了每週五在「整理工具」資料夾裡生成每週回顧的定時。定時要執行，需要什麼？",
     choices: [
-      "電腦開著，並且應用在執行",
+      "電腦開著，並且應用程式在執行",
       "手機要開著",
-      "要建一個 GitHub 倉庫，把「整理工具」資料夾上傳上去",
+      "要建一個 GitHub 儲存庫，把「整理工具」資料夾上傳上去",
       "每次定時執行時，都要把許可權改成 Full access",
     ],
-    explain: "使用我電腦裡資料夾的定時，只有在電腦開著、應用正在執行時才會執行。",
+    explain: "使用我電腦裡資料夾的定時，只有在電腦開著、應用程式正在執行時才會執行。",
   },
   "ch506-cloud": {
     prompt: "關於 Codex 雲端任務，哪種說法是對的？",
@@ -223,7 +223,7 @@ export const CODEX: Record<string, QuestionText> = {
     explain: "已連線的手機可以操控我電腦上的 Codex。所以只連線我自己擁有的、可信的裝置。",
   },
   "ch507-install": {
-    prompt: "在終端裡執行 Codex CLI 安裝命令之前，必須確認什麼？",
+    prompt: "在終端機裡執行 Codex CLI 安裝命令之前，必須確認什麼？",
     choices: [
       "命令是不是很短",
       "命令是不是和官方文件上寫的一模一樣",

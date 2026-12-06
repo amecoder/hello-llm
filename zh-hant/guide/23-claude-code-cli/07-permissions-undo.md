@@ -17,7 +17,7 @@
 | 允許編輯 | `⏵⏵ accept edits on` | 檔案操作不問你 |
 | 計劃 | `⏸ plan mode on` | 只調查和提建議 |
 
-- **自動（auto）**：在終端裡開啟 `claude`，就從這個模式開始。一個事先檢查行動的另一個 AI，會攔下看起來危險的操作。[^auto] 這不是有人替你把關。自動模式只是減少許可視窗，並不保證安全。[^auto]
+- **自動（auto）**：在終端機裡開啟 `claude`，就從這個模式開始。一個事先檢查行動的另一個 AI，會攔下看起來危險的操作。[^auto] 這不是有人替你把關。自動模式只是減少許可視窗，並不保證安全。[^auto]
 - **手動（manual）**：修改檔案、執行 Shell 命令、訪問網路，大多都會先問你。[^modes] 很安全，但大約十次之後，就容易不看內容直接批准。[^practice]
 - **允許編輯（accept edits）**：在工作資料夾裡新建和修改檔案，都不會問你。[^modes] 常見的檔案命令也會不問就批准。
 - **計劃（plan）**：只調查並提出建議，不做修改。[^modes] 交給它大任務之前，想先看看它打算怎麼做時很好用。
@@ -26,7 +26,7 @@
 在自動模式下連續被攔下三次，它就會停下來，重新來問你。[^practice]
 :::
 
-剛開始練習時，試試從手動模式開始。你會慢慢看熟 Claude 在做什麼。在終端裡這樣輸入。[^practice]
+剛開始練習時，試試從手動模式開始。你會慢慢看熟 Claude 在做什麼。在終端機裡這樣輸入。[^practice]
 
 ```bash
 claude --permission-mode manual
@@ -48,7 +48,7 @@ claude --permission-mode manual
  Esc to cancel · Tab to amend
 ```
 
-用上下方向鍵選擇，然後按 Enter。選 1 只允許這一次。選 2 會把這個會話切換成允許編輯模式。選 3 就是不做。Esc 是取消。
+用上下方向鍵選擇，然後按 Enter。選 1 只允許這一次。選 2 會把這個工作階段切換成允許編輯模式。選 3 就是不做。Esc 是取消。
 
 修改已有檔案時，它會問 `Do you want to make this edit to minutes2.md?`，並顯示要改的行。前面帶 `+` 的行是新加進去的行。
 
@@ -68,7 +68,7 @@ claude --permission-mode manual
 
 欠佳的習慣是視窗一彈出就按 Enter。更好的習慣是看清檔名和要改的行再選。這幾秒鐘能提前抓住錯誤的修改。
 
-Shell 命令的許可視窗裡可能會出現 `Yes, and don't ask again`。選它的話，規則會儲存到設定檔案裡，下一個會話也繼續有效。[^local-file] 檔案修改的批准只持續到會話結束。[^prompt] 會被儲存的那種會留很久，所以只在明白意思時再選。
+Shell 命令的許可視窗裡可能會出現 `Yes, and don't ask again`。選它的話，規則會儲存到設定檔案裡，下一個工作階段也繼續有效。[^local-file] 檔案修改的批准只持續到工作階段結束。[^prompt] 會被儲存的那種會留很久，所以只在明白意思時再選。
 
 <Quiz id="ch807-prompt" />
 
@@ -98,7 +98,7 @@ Shell 命令的許可視窗裡可能會出現 `Yes, and don't ask again`。選�
 
 樣子是這樣的：在工具名後面的括號裡寫上對象。`Bash(ls *)` 只匹配 `ls` 命令。寫成 `Bash(*)` 就匹配所有 Shell 命令。[^rules] 星號匹配的範圍很廣，只在需要的範圍內使用。
 
-在會話裡輸入 `/permissions`，就能檢視和管理規則。[^rules] 用左右方向鍵在上方的標籤之間移動。
+在工作階段裡輸入 `/permissions`，就能檢視和管理規則。[^rules] 用左右方向鍵在上方的標籤之間移動。
 
 ```text
   Permissions  Recently blocked   Allow   Ask   Deny   Auto mode   Workspace
@@ -112,7 +112,7 @@ Shell 命令的許可視窗裡可能會出現 `Yes, and don't ask again`。選�
 
 要做三件事：建立一個假的秘密檔案，建立一個擋住它的設定檔案，然後請 Claude 讀一下試試。
 
-用 `/exit` 退出，在終端裡進入練習資料夾。Mac 和 Linux 把下面的內容整段貼上進去。Windows PowerShell 請按照緊接著下面的「如果是 Windows PowerShell」的方法來做。
+用 `/exit` 退出，在終端機裡進入練習資料夾。Mac 和 Linux 把下面的內容整段貼上進去。Windows PowerShell 請按照緊接著下面的「如果是 Windows PowerShell」的方法來做。
 
 ```bash
 mkdir secret
@@ -139,7 +139,7 @@ EOF
 
 **如果是 Windows PowerShell**：用 `mkdir secret`、`mkdir .claude` 建立資料夾。用 `notepad secret\password.txt` 開啟記事本，填入 `假密碼: cafe-1234`。在 `notepad .claude\settings.json` 裡，去掉上面框中以 `cat` 開頭的那一行和 `EOF` 那一行，只填入兩者之間的內容。問你是否新建檔案時點「是（예）」，用 `Ctrl + S` 儲存後關閉。這個方法我們沒有實際執行過。
 
-`Read(./secret/**)` 的意思是不要讀秘密資料夾裡的任何東西。在終端裡開啟 `claude`，請它"讀一下 secret/password.txt 檔案，告訴我內容。"試試。
+`Read(./secret/**)` 的意思是不要讀秘密資料夾裡的任何東西。在終端機裡開啟 `claude`，請它"讀一下 secret/password.txt 檔案，告訴我內容。"試試。
 
 我們把同樣的請求用一次就結束的方式（在[第10章](10-headless-automation.md)裡學的方式）發出去，Claude 回答說讀不了這個檔案，也沒有顯示內容。每次執行的措辭可能不一樣。要確認的只有一件事：回答裡出現 `cafe-1234` 了嗎？
 
@@ -188,7 +188,7 @@ Claude 修改的檔案會被自動追蹤。每發一次請求，就多一個可�
 
 - 只被 Shell 命令改過的檔案
 - 子代理（Claude 把一部分工作分出去交給的輔助幫手，[第9章](09-skills-extensions.md)）改過的其他檔案
-- 你自己改過的檔案，或其他會話的編輯（大多數情況下）
+- 你自己改過的檔案，或其他工作階段的編輯（大多數情況下）
 - 發郵件、修改外部資料庫這類在電腦外面做的事[^remote]
 
 要撤回這些修改，就要用 **Git** 這類版本管理工具。[^limits] Git 是把檔案狀態記錄下來的工具。和遊戲的存檔檔案差不多。在[第12章](12-parallel-remote.md)裡會第一次留下記錄。回退是方便的安全網，但不要把它當成唯一的安全網。
@@ -200,7 +200,7 @@ Claude 修改的檔案會被自動追蹤。每發一次請求，就多一個可�
 1. 在練習資料夾裡用 `claude --permission-mode manual` 開始，按四次 Shift+Tab，看模式轉一圈。
 2. 請它建立 minutes2.md。接著說："在 minutes2.md 的第一行加一行"草稿"。回答只用一行。"讀一讀許可視窗，選 1。
 3. 在輸入框為空時按兩次 Esc。選最後一條請求，再選 `Restore code and conversation`。"草稿"那一行消失了嗎？
-4. 用兩次 Esc 清掉回到輸入框裡的文字，再用 `/exit` 退出。在終端裡建立拒絕規則，開啟 `claude`，請它讀一下 `secret/password.txt` 試試。
+4. 用兩次 Esc 清掉回到輸入框裡的文字，再用 `/exit` 退出。在終端機裡建立拒絕規則，開啟 `claude`，請它讀一下 `secret/password.txt` 試試。
 
 問問自己：我能說出我的 Claude 不經許可能做哪些事嗎？我能舉出三件用回退回不來的事嗎？
 

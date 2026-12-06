@@ -1,9 +1,9 @@
-# 第7章 技能與已連線的應用 — 儲存常做的請求，接著用 Google 應用
+# 第7章 技能與已連線的應用程式 — 儲存常做的請求，接著用 Google 應用程式
 
 <Badge type="info" text="選讀" /> 需要的時候再讀。跳過也能跟上後面的章節。
 
 > **一句話總結**：每次都要寫很長的請求，請儲存成**技能**，用 `/` 調出來用。現在在用的 **Gems**（放進指令做成的、我自己的 Gemini）**從 2026年11月17日起會變成技能。**
-> 想問 Gmail·Drive·日曆裡的內容，就開啟**已連線的應用**。連線之前，請先了解哪些資訊會送到 Gemini 那裡。
+> 想問 Gmail·Drive·日曆裡的內容，就開啟**已連線的應用程式**。連線之前，請先了解哪些資訊會送到 Gemini 那裡。
 
 介面以 2026年10月的網頁版為準，截圖是付費方案（Google AI Pro）的韓語介面。
 
@@ -18,7 +18,7 @@
 - **也會自動使用。** 如果有適合當前問題的技能，Gemini 會識別並應用。
 - **可以疊加使用。** 一場聊天裡可以同時用多個技能。
 
-技能**不需要付費方案**，可以在網頁、手機應用、Mac 應用裡使用。[^skills] 條件有三個。[^skills]
+技能**不需要付費方案**，可以在網頁、手機應用程式、Mac 應用程式裡使用。[^skills] 條件有三個。[^skills]
 
 - 年滿 18 週歲
 - 登入
@@ -36,7 +36,7 @@
 - ② 點「建立」，會出現 ③ 三種建立方式。
   - **「用 Gemini 建立（Gemini로 만들기）」**：用對話說明想要什麼，Gemini 會和你一起做。如果是第一次，這個最容易。
   - **「手動建立（수동으로 만들기）」**：在空白表單裡親自寫下名稱·說明·指令。
-  - **「上傳（업로드하기）」**：上傳技能檔案（`SKILL.md`）或裝有該檔案的資料夾。用於把其他服務做的技能帶過來（僅限網頁和 Mac 應用）。[^transition]
+  - **「上傳（업로드하기）」**：上傳技能檔案（`SKILL.md`）或裝有該檔案的資料夾。用於把其他服務做的技能帶過來（僅限網頁和 Mac 應用程式）。[^transition]
 - ④ 是 Google 預先做好的**推薦技能。** 點「+」新增之後，也可以改成適合自己的樣子來用。[^skills]
 
 在聊天裡說一句「請用這樣的指令幫我建立一個技能」，也能建立。不過，**開啟·關閉·刪除只能在「個性化」→「技能」裡**做。[^skills]
@@ -56,7 +56,7 @@
 
 讓它用一個已經關掉的技能時，Gemini 會問是否要重新開啟。[^skills] 技能想做多少個都行。[^limit]
 
-技能並不是和所有功能都能一起用。它可以和 Gmail·Drive 這類已連線的應用一起用，但**目前還不能和 Canvas·Deep Research·影片·音樂創作·引導式學習一起用。**[^transition]
+技能並不是和所有功能都能一起用。它可以和 Gmail·Drive 這類已連線的應用程式一起用，但**目前還不能和 Canvas·Deep Research·影片·音樂創作·引導式學習一起用。**[^transition]
 
 <Quiz id="ch307-skill" />
 
@@ -71,7 +71,7 @@
 |---|---|
 | 總是重複寫同樣的長請求 | 只做一次的事 |
 | 每次都要修改答案的格式 | Gemini 本來就做得好的事 |
-| 要靠手工在多個應用之間來回銜接 | 規則經常變的事 |
+| 要靠手工在多個應用程式之間來回銜接 | 規則經常變的事 |
 
 出處：Google 幫助文件[^write]
 
@@ -121,7 +121,7 @@
 
 ::: details 詳細說明（點選展開）
 - 未滿 18 週歲的個人帳號會晚些轉換，時間另行通知。公司帳號是 2027年3月，學校帳號是 2027年6月。[^transition]
-- 用來做小應用的實驗功能 **Opal 和 Google Labs 的 Gems，也會在同一個 11月消失。**[^transition]
+- 用來做小應用程式的實驗功能 **Opal 和 Google Labs 的 Gems，也會在同一個 11月消失。**[^transition]
 :::
 
 ### 自動遷移時會丟掉的東西
@@ -147,45 +147,45 @@
 
 <Quiz id="ch307-gems" />
 
-## 已連線的應用 — 在 Gemini 裡用 Gmail·Drive·日曆
+## 已連線的應用程式 — 在 Gemini 裡用 Gmail·Drive·日曆
 
-開啟**已連線的應用**（Connected Apps）後，Gemini 會查詢我的 Gmail·Drive·日曆這類應用裡的內容來回答。得到允許的話，還會幫忙修改或管理那些應用裡的內容。[^apps]
+開啟**已連線的應用程式**（Connected Apps）後，Gemini 會查詢我的 Gmail·Drive·日曆這類應用程式裡的內容來回答。得到允許的話，還會幫忙修改或管理那些應用程式裡的內容。[^apps]
 比如可以這樣問：「幫我找一封上個月收到的、告知讀書會地點的郵件。」
 
-### 已連線的應用介面
+### 已連線的應用程式畫面
 
 在側邊選單「個性化」→「聯結器（커넥터）」標籤頁裡檢視。[^apps][^screen]
 
-![「個性化」裡的「聯結器」標籤頁。紅色編號標出：① 側邊選單「個性化」，② 上方的「探索」·「聯結器」·「技能」標籤頁，③「已安裝（설치됨）」列表（Google Workspace·Google 搜尋服務·聯絡人·YouTube Music·Gemini Notebook·Verify AI），④ 應用旁邊的三點選單，⑤「全部（전체）」列表（YouTube·AndroidDevSummit·Google 商家資料·GitHub，各有一個「+」按鈕），⑥「+ 自定義」按鈕](../../../guide/12-gemini/assets/shot-18-connectors-marked.png)
+![「個性化」裡的「聯結器」標籤頁。紅色編號標出：① 側邊選單「個性化」，② 上方的「探索」·「聯結器」·「技能」標籤頁，③「已安裝（설치됨）」列表（Google Workspace·Google 搜尋服務·聯絡人·YouTube Music·Gemini Notebook·Verify AI），④ 應用程式旁邊的三點選單，⑤「全部（전체）」列表（YouTube·AndroidDevSummit·Google 商家資料·GitHub，各有一個「+」按鈕），⑥「+ 自定義」按鈕](../../../guide/12-gemini/assets/shot-18-connectors-marked.png)
 
 **紅色編號和下面列表裡的編號是同一個位置。**[^screen]
 
-- ① 點側邊選單「個性化」，② 選擇「聯結器」標籤頁。標題是「已連線的應用（연결된 앱）」。
-- ③ **「已安裝」**是已經連線的應用。在本指南使用的帳號裡，看到的是 Google Workspace·Google 搜尋服務·聯絡人·YouTube Music·Gemini Notebook·Verify AI。
+- ① 點側邊選單「個性化」，② 選擇「聯結器」標籤頁。標題是「已連線的應用程式（연결된 앱）」。
+- ③ **「已安裝」**是已經連線的應用程式。在本指南使用的帳號裡，看到的是 Google Workspace·Google 搜尋服務·聯絡人·YouTube Music·Gemini Notebook·Verify AI。
 - ④ 點三個點，會出現「立即使用（지금 사용）」和「斷開連線（연결 해제）」。
-- ⑤ **「全部」**是還可以再連線的應用。用「+」連線。
+- ⑤ **「全部」**是還可以再連線的應用程式。用「+」連線。
 - ⑥「+ 自定義（+ 맞춤）」看起來是把列表裡沒有的其他公司服務直接接上的選單。**只有在美國的使用者才能用**[^custom]，所以初學階段不用也沒關係。
 
-點應用名稱，會開啟詳情介面。上面會寫著能做什麼、不能做什麼，還有示例問題。[^apps] 連線一個「Google Workspace」，就能一起用 **Gmail·Google Calendar·Docs·Drive·Keep·Tasks。**[^workspace][^screen]
+點應用程式名稱，會開啟詳情介面。上面會寫著能做什麼、不能做什麼，還有示例問題。[^apps] 連線一個「Google Workspace」，就能一起用 **Gmail·Google Calendar·Docs·Drive·Keep·Tasks。**[^workspace][^screen]
 
-**看到的應用因人而異。** 裝置、國家、Gemini 應用的種類不同，列表也不同。[^apps]
+**看到的應用程式因人而異。** 裝置、國家、Gemini 應用程式的種類不同，列表也不同。[^apps]
 
 ### 先確認的兩項設定
 
-- **「儲存活動記錄」必須是開著的。** 如果關著，在網頁上就用不了已連線的應用。[^apps] 這項設定會在[第9章](09-privacy.md)裡詳細講。
+- **「儲存活動記錄」必須是開著的。** 如果關著，在網頁上就用不了已連線的應用程式。[^apps] 這項設定會在[第9章](09-privacy.md)裡詳細講。
 - **Gmail 設定裡的「其他 Google 產品中的智慧功能（다른 Google 제품의 스마트 기능）」必須是開著的**，Workspace 才能連線。連線不上時，先確認這一項，開啟之後重新整理 Gemini 再重新連線。[^workspace]
 
 ### 好好提問的要領
 
-- **每開一場新對話，都要說明去哪個應用裡找。** 比如「在郵件裡」「在 Drive 裡」「在日曆裡」。同一場對話的下一個問題裡，就不用再說了。[^workspace]
-- 在輸入框裡輸入 `@` 並選擇應用，就能準確指定要用哪個應用。[^apps]
-- **不要貼上文件或郵件的地址（URL）。** 而是寫上內容裡的詞和應用名稱。[^workspace]
+- **每開一場新對話，都要說明去哪個應用程式裡找。** 比如「在郵件裡」「在 Drive 裡」「在日曆裡」。同一場對話的下一個問題裡，就不用再說了。[^workspace]
+- 在輸入框裡輸入 `@` 並選擇應用程式，就能準確指定要用哪個應用程式。[^apps]
+- **不要貼上文件或郵件的地址（URL）。** 而是寫上內容裡的詞和應用程式名稱。[^workspace]
 
 | 不夠好的提問 | 更好的提問 |
 |---|---|
 | 「總結一下這個文件（貼上地址）」 | 「在 Drive 裡找『讀書會章程』這份文件，只總結會費規定」 |
 
-更好的提問裡，應用名稱和要找的詞都有了，所以 Gemini 選錯檔案的情況就會減少。
+更好的提問裡，應用程式名稱和要找的詞都有了，所以 Gemini 選錯檔案的情況就會減少。
 
 **答案一定要核實。** 它可能給出錯誤或過時的答案，比如明明有更新的郵件，卻以舊郵件為依據回答。請點答案後面的來源，開啟原來的郵件·檔案看看。[^workspace]
 
@@ -208,7 +208,7 @@ Google 搜尋、YouTube、Google 地圖、機票·酒店的**公開資訊**，�
 
 搜尋的公開資訊，即使「儲存活動記錄」關著也能用，但地圖·YouTube·機票·酒店需要它開著。[^apps]
 
-當前使用的裝置列表裡沒有的應用，在那臺裝置上就用不了。[^apps][^dropbox]
+當前使用的裝置列表裡沒有的應用程式，在那臺裝置上就用不了。[^apps][^dropbox]
 
 <Quiz id="ch307-apps" />
 
@@ -216,14 +216,14 @@ Google 搜尋、YouTube、Google 地圖、機票·酒店的**公開資訊**，�
 
 連線很方便，但是**我的郵件和檔案內容有一部分會送到 Gemini 那裡。** 連線之前請先了解下面這些。[^connected]
 
-- **可能混有敏感內容。** 已連線應用的資料裡，可能含有健康·宗教這類敏感內容或機密。今後那個應用裡新產生的資料，Gemini 也可能看到。
-- **有一部分人可以看到。** 已連線應用的資料中有一部分，會由人工稽核員（包括受過培訓的外部公司員工）檢視。所以 Google 親自提醒：**含有稽核員看到會讓你為難的機密的應用，不要連線。**
+- **可能混有敏感內容。** 已連線應用程式的資料裡，可能含有健康·宗教這類敏感內容或機密。今後那個應用程式裡新產生的資料，Gemini 也可能看到。
+- **有一部分人可以看到。** 已連線應用程式的資料中有一部分，會由人工稽核員（包括受過培訓的外部公司員工）檢視。所以 Google 親自提醒：**含有稽核員看到會讓你為難的機密的應用程式，不要連線。**
 - **關於訓練的說明如下。**
   - 不會直接用 Gmail 收件箱或 Drive 本身來訓練 AI 模型。
   - 但是，會用生成回答時用到的**摘要·摘錄·推斷**來訓練。比如你問「幫我找一封告知讀書會地點的郵件」，為了生成回答而提取出的那封郵件的摘要，就屬於這一類。
   - 如果郵件或檔案很短，那份摘要有可能就是原文。
-  - 當「儲存活動記錄」開著時，混有已連線應用資料的活動，會用於包括 AI 訓練在內的服務改進。
-- **即使斷開連線，對話記錄也會留下。** 即使斷開應用連線，或刪除那個應用的資料，「Gemini 應用活動」裡的記錄也不會被刪除。記錄需要另外刪除（[第9章](09-privacy.md)）。
+  - 當「儲存活動記錄」開著時，混有已連線應用程式資料的活動，會用於包括 AI 訓練在內的服務改進。
+- **即使斷開連線，對話記錄也會留下。** 即使斷開應用程式連線，或刪除那個應用程式的資料，「Gemini 應用程式活動」裡的記錄也不會被刪除。記錄需要另外刪除（[第9章](09-privacy.md)）。
 
 對於公司郵件，或者含有很多別人資訊的 Drive，**一開始就不連線**是最簡單的辦法。只在需要的時候把需要的檔案上傳上去也行（[第4章](04-files-create.md#上傳檔案)）。
 
@@ -234,7 +234,7 @@ Google 搜尋、YouTube、Google 地圖、機票·酒店的**公開資訊**，�
 1. 在「個性化」→「技能」裡新增一個像「從多種視角看問題」這樣的推薦技能，在聊天裡輸入 `/` 調出來用用看。
 2. 用「手動建立」做出這一章的會議紀要整理技能，貼上練習用的會議備忘，確認結果。故意去掉負責人，看看會不會出現「需核實」。
 3. 如果你一直在用 Gems，就先把「知識」檔案下載下來，再親手把最捨不得的一個 Gem 遷移成技能。
-4. 在「聯結器」標籤頁裡確認我的帳號連線了哪些應用，不需要的應用，用三個點 →「斷開連線」斷掉。
+4. 在「聯結器」標籤頁裡確認我的帳號連線了哪些應用程式，不需要的應用程式，用三個點 →「斷開連線」斷掉。
 
 **連續任務**（[準備讀書會](../00-common/practice-kit.md)）：用任務裡的會議紀要示例來試驗第 2 項的技能。親自核對整理出的待辦事項和負責人，和會議紀要是否一致。
 
@@ -244,8 +244,8 @@ Google 搜尋、YouTube、Google 地圖、機票·酒店的**公開資訊**，�
 - 在「個性化」→「技能」→「建立」裡，用「用 Gemini 建立」·「手動建立」·「上傳」來建立。開啟、關閉、刪除只能在這個介面裡做。
 - 好的技能很簡短，名稱以要做的事開頭，說明裡寫明什麼時候用。
 - Gems 在 2026年11月17日變成只讀，12月17日消失，並自動轉換成技能。捨不得的 Gem，要提前下載它的檔案。
-- 已連線的應用在「個性化」→「聯結器」裡管理。每開新對話都要說明去哪個應用裡找，答案用來源來核實。
-- 已連線應用的資料有一部分會被人看到。含有機密的應用不要連線。即使斷開連線，對話記錄也要另外刪除。
+- 已連線的應用程式在「個性化」→「聯結器」裡管理。每開新對話都要說明去哪個應用程式裡找，答案用來源來核實。
+- 已連線應用程式的資料有一部分會被人看到。含有機密的應用程式不要連線。即使斷開連線，對話記錄也要另外刪除。
 
 ## 術語整理
 
@@ -254,16 +254,16 @@ Google 搜尋、YouTube、Google 地圖、機票·酒店的**公開資訊**，�
 | Skill | 技能 | 儲存起來、在任何聊天裡重複使用的指令 |
 | SKILL.md | SKILL.md 檔案 | 裝著技能的名稱·說明·指令的檔案 |
 | Gem | Gem | 放進指令·檔案做成的、我自己的 Gemini。正在變成技能 |
-| Connected Apps | 已連線的應用 | 把 Gmail·Drive 這類應用和 Gemini 連起來用的功能 |
-| Connector | 聯結器 | 管理已連線的應用的標籤頁名稱 |
-| Google Workspace | Google Workspace | Gmail·Docs·Drive·日曆等 Google 辦公應用的合集 |
+| Connected Apps | 已連線的應用程式 | 把 Gmail·Drive 這類應用程式和 Gemini 連起來用的功能 |
+| Connector | 聯結器 | 管理已連線的應用程式的標籤頁名稱 |
+| Google Workspace | Google Workspace | Gmail·Docs·Drive·日曆等 Google 辦公應用程式的合集 |
 | Human reviewer | 人工稽核員 | 為改進服務而閱讀一部分對話的人 |
 
 <ChapterDone :chapter="307" />
 
 下一章：[第8章. 把事情交給它做](08-tasks.md)
 
-[^screen]: 在 Gemini 網頁介面（Google AI Pro，韓語）裡親自確認。側邊選單「新聊天（새 채팅）」「資料庫（라이브러리）」「圖片（이미지）」「已安排（예약됨）」「個性化（맞춤설정）」「更多（더보기）」（展開後有「影片（동영상）」「Gems」）。「個性化」上方的標籤頁「探索（탐색）」「聯結器（커넥터）」「技能（스킬）」。「技能」標籤頁的提示語 "스킬을 추가하거나 생성하여 Gemini가 할 수 있는 작업 범위를 넓혀 보세요"（新增或建立技能，擴大 Gemini 能做的事情的範圍），「建立（만들기）」選單「用 Gemini 建立（Gemini로 만들기）」「手動建立（수동으로 만들기）」「上傳（업로드하기）」，「推薦（추천）」技能「匹配寫作風格（글쓰기 스타일 맞추기）」「最佳化能源效率（에너지 효율 최적화）」「從多種視角看問題（다양한 관점 살펴보기）」「產生新想法（새로운 아이디어 생성）」「會議準備（회의 준비）」。「聯結器」標籤頁的標題「已連線的應用（연결된 앱）」，提示語 "도구를 연결하여 더 많은 작업을 처리하세요"（連線工具，處理更多工作），「搜尋（검색）」欄和「+ 自定義（+ 맞춤）」按鈕，「已安裝（설치됨）」Google Workspace·Google 搜尋服務·聯絡人·YouTube Music·Gemini Notebook·Verify AI，「全部（전체）」YouTube·AndroidDevSummit·Google 商家資料·GitHub。已安裝應用的三點選單「立即使用（지금 사용）」「斷開連線（연결 해제）」。「Google Workspace」詳情介面的應用列表 Gmail·Google Calendar·Google Docs·Google Drive·Google Keep·Google Tasks。幫助文件裡 Gems 知識檔案欄的名稱，在韓語版是「지식」。（確認日期 2026-10-31）
+[^screen]: 在 Gemini 網頁介面（Google AI Pro，韓語）裡親自確認。側邊選單「新聊天（새 채팅）」「資料庫（라이브러리）」「圖片（이미지）」「已安排（예약됨）」「個性化（맞춤설정）」「更多（더보기）」（展開後有「影片（동영상）」「Gems」）。「個性化」上方的標籤頁「探索（탐색）」「聯結器（커넥터）」「技能（스킬）」。「技能」標籤頁的提示語 "스킬을 추가하거나 생성하여 Gemini가 할 수 있는 작업 범위를 넓혀 보세요"（新增或建立技能，擴大 Gemini 能做的事情的範圍），「建立（만들기）」選單「用 Gemini 建立（Gemini로 만들기）」「手動建立（수동으로 만들기）」「上傳（업로드하기）」，「推薦（추천）」技能「匹配寫作風格（글쓰기 스타일 맞추기）」「最佳化能源效率（에너지 효율 최적화）」「從多種視角看問題（다양한 관점 살펴보기）」「產生新想法（새로운 아이디어 생성）」「會議準備（회의 준비）」。「聯結器」標籤頁的標題「已連線的應用程式（연결된 앱）」，提示語 "도구를 연결하여 더 많은 작업을 처리하세요"（連線工具，處理更多工作），「搜尋（검색）」欄和「+ 自定義（+ 맞춤）」按鈕，「已安裝（설치됨）」Google Workspace·Google 搜尋服務·聯絡人·YouTube Music·Gemini Notebook·Verify AI，「全部（전체）」YouTube·AndroidDevSummit·Google 商家資料·GitHub。已安裝應用程式的三點選單「立即使用（지금 사용）」「斷開連線（연결 해제）」。「Google Workspace」詳情介面的應用程式列表 Gmail·Google Calendar·Google Docs·Google Drive·Google Keep·Google Tasks。幫助文件裡 Gems 知識檔案欄的名稱，在韓語版是「지식」。（確認日期 2026-10-31）
 [^at]: 幫助文件說 `/` 很快會改成 `@`。請用螢幕上看到的那個。出處是下面《Gems 轉換為技能》的幫助文件。
 [^limit]: 不過，**能同時開著的最多 100 個。** 出處是下面《Gems 轉換為技能》的幫助文件。
 [^skills]: Google 幫助文件，《Create & manage skills for Gemini Apps》（韓語版《Gemini 앱에서 스킬 만들기 및 관리하기》）。"Be 18 or over." / "Have Keep Activity on." / "Important: For now, skills are only available in the Gemini mobile app, the Gemini app on Mac, and the Gemini web app at gemini.google.com." / "Tip: Skills are available without a Google AI subscription and can be used in your chats." / "If you don’t find “Customize,” first click More ." / "On the Skills page, you can create a skill with help from Gemini, build one from a prefilled or blank template, or upload a skill file or a folder with a SKILL.md file and optional supported reference files." / "Tip: You can’t activate, deactivate, or delete a skill from a chat or task thread." / "Naming convention: The skill name inside SKILL.md must use all lowercase with words separated by a hyphen (such as my-new-skill)." / "If a skill is off and you ask Gemini to use it, Gemini will ask you if you want to turn it back on." / "Important: If you delete a skill, it can’t be undone." / "Click More   Download . This downloads your skill in a .zip file." 韓語介面名稱：「비활성화」「Gemini로 수정」「다운로드」「삭제」。 https://support.google.com/gemini/answer/17094296 （確認日期 2026-10-31）
@@ -275,7 +275,7 @@ Google 搜尋、YouTube、Google 地圖、機票·酒店的**公開資訊**，�
 [^youtube]: Google 幫助文件，《Find & ask about YouTube content in Gemini Apps》（韓語版《Gemini 앱에서 YouTube 콘텐츠를 찾고 질문하기》）。"Gemini uses public information from YouTube to help you:" / "Take actions that impact your YouTube experience, like saving a video to a playlist or adding a comment on a video." https://support.google.com/gemini/answer/16622858 （確認日期 2026-10-31）
 [^maps]: Google 幫助文件，《Find places & get directions in Gemini Apps》（韓語版《Gemini 앱에서 장소 및 경로 찾기》）。"Get directions based on mode of transport and help you avoid things like tolls" https://support.google.com/gemini/answer/16622866 （確認日期 2026-10-31）
 [^flights]: Google 幫助文件，《Search for flights & hotels in Gemini Apps》（韓語版《Gemini 앱에서 항공편 및 호텔 검색하기》）。"Gemini uses public information from Google Flights and Google Hotels to help you:" / "Book a flight or hotel for you"（不能做的事的列表） https://support.google.com/gemini/answer/16622256 （確認日期 2026-10-31）
-[^dropbox]: 幫助文件裡也出現了 Dropbox 這類其他公司的應用，但也有**只面向美國使用者**的應用。Google 幫助文件，《Manage files
+[^dropbox]: 幫助文件裡也出現了 Dropbox 這類其他公司的應用程式，但也有**只面向美國使用者**的應用程式。Google 幫助文件，《Manage files
  & folders in your Dropbox in Gemini Apps》。"Be 18 or over and in the US." https://support.google.com/gemini/answer/17211088 （確認日期 2026-10-31）
 [^custom]: Google 幫助文件，《Connect & manage custom apps for Gemini Apps》。"Be 18 or over and in the US." / "Google does not control, monitor, or secure third-party MCP servers. You’re responsible for supervising the MCP server." https://support.google.com/gemini/answer/17209137 （確認日期 2026-10-31）
 [^connected]: Google 幫助文件，《About personalization with Connected Apps》（韓語版《연결된 앱을 통한 개인화에 관한 안내》）。"Data shared may relate to topics you find sensitive, like race, religion, and health, or confidential info." / "Keep in mind that if new data is added to these apps in the future, Gemini will have access to that data." / "Gemini does not train generative AI models directly on your Gmail inbox, Drive, Contacts, Calendar or other Workspace apps, on your Google Wallet and payments services, or on imagery or audio from your Google Photos library." / "To make our responses relevant, helpful, and high quality, we train our generative AI models off of these summaries, excerpts, generated media, and inferences." / "Gemini Apps activity, which includes data from apps you connect, is used to improve Google services for everyone, including by training generative AI models, if your Keep Activity setting is on." / "In some cases, for example, where the email or file is brief or particularly relevant to respond to the prompt, the summary may just be the email or file." / "When connected to Gemini, a subset of Connected Apps data processed by Gemini is reviewed by human reviewers (including trained service providers) to debug our services, help keep them safe, and improve them." / "Important: Please don't connect your apps to Gemini Apps if they contain confidential information that you wouldn’t want a reviewer to see." / "Disconnecting an app or deleting data in a connected app doesn’t delete any data from Gemini Apps Activity." https://support.google.com/gemini/answer/16836988 （確認日期 2026-10-31）

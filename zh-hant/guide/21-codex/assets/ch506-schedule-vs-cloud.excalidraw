@@ -94,7 +94,7 @@
    "backgroundColor": "transparent",
    "fillStyle": "solid",
    "label": {
-    "text": "只在電腦開著、\n應用執行時",
+    "text": "只在電腦開著、\n應用程式執行時",
     "fontSize": 17
    }
   },
@@ -150,7 +150,7 @@
    "backgroundColor": "transparent",
    "fillStyle": "solid",
    "label": {
-    "text": "用 GitHub 倉庫建立的\n已釋出環境",
+    "text": "用 GitHub 儲存庫建立的\n已釋出環境",
     "fontSize": 17
    }
   },
