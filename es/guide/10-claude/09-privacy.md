@@ -164,7 +164,7 @@ Así soy yo quien comprueba al final qué se va a enviar.
 
 ## Mecanismos de seguridad, denuncias y reclamaciones
 
-Claude tiene mecanismos que filtran el contenido dañino. Hay un modelo que detecta contenido dañino y filtros que pueden bloquear la respuesta, y a quien infringe las normas repetidamente se le aplica durante un tiempo un filtro más fuerte. La página de ayuda reconoce por sí misma que estos mecanismos **no son perfectos**. Es decir, pueden bloquear una pregunta inocente o dejar pasar algo que debería bloquearse.[^safety]
+Claude tiene mecanismos que filtran el contenido dañino. Hay un modelo que detecta contenido dañino y filtros que pueden bloquear la respuesta, y a quien infringe las normas repetidamente se le aplica durante un tiempo un filtro más fuerte. Estos mecanismos **no son perfectos**. Pueden bloquear una pregunta inocente o dejar pasar algo que debería bloquearse.[^safety]
 
 ### Si recibes una advertencia o suspenden tu cuenta
 
@@ -185,7 +185,7 @@ Si ves contenido problemático en una conversación que compartió otra persona,
 
 ## Recibir ayuda cuando lo estás pasando mal
 
-**Si ahora estás herido o en una situación de peligro, no llames a Claude: contacta directamente con los servicios de emergencia.** También puedes ir a la urgencia más cercana. La página de ayuda pone como ejemplos el 911 de EE. UU. y Canadá y el 112 de muchos países de Europa.[^crisis]
+**Si ahora estás herido o en una situación de peligro, no llames a Claude: contacta directamente con los servicios de emergencia.** También puedes ir a la urgencia más cercana. Por ejemplo, en EE. UU. y Canadá se llama al 911, y en muchos países de Europa, al 112.[^crisis]
 
 Si la conversación toca temas como el dolor emocional o las autolesiones, puede aparecer en pantalla un **aviso con una línea de atención telefónica y un plan de seguridad**. Este aviso lo muestra un sistema de detección aparte, no Claude.[^crisis]
 

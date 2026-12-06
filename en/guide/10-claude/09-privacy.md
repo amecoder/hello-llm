@@ -179,7 +179,7 @@ Claude has safeguards that filter out harmful content.[^safety]
 - Filters that can block answers
 - Stronger filters applied temporarily to users who repeatedly break the rules
 
-The help docs openly state that these safeguards are **not foolproof**. That means they might block a harmless question or miss something they should have blocked.[^safety]
+These safeguards are **not foolproof**. They might block a harmless question or miss something they should have blocked.[^safety]
 
 ### When You Get a Warning or Your Account Is Suspended
 
@@ -204,7 +204,7 @@ If you see problematic content in a chat someone else shared, click the Report (
 
 ## Getting Help in Hard Times
 
-**If you are physically hurt or in immediate danger right now, contact emergency services right away instead of Claude.** You can also go to the nearest emergency room. The help docs give 911 in the US and Canada and 112 in much of Europe as examples.[^crisis]
+**If you are physically hurt or in immediate danger right now, contact emergency services right away instead of Claude.** You can also go to the nearest emergency room. For example, call 911 in the US and Canada, or 112 in much of Europe.[^crisis]
 
 If a chat touches on topics like emotional distress or self-harm, a **banner showing crisis helplines and a safety plan** may appear on your screen. A separate detection system brings up this banner, not Claude itself.[^crisis]
 

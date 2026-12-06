@@ -160,7 +160,7 @@ Es la pantalla del plan gratuito. **Los números rojos señalan los mismos sitio
 En esta pantalla (plan gratuito), «Manual» era el valor inicial.[^screen] La ayuda dice que el valor inicial es «Automático» en Pro, Max y Team, y «Manual» en Enterprise.[^cowork] Si tu pantalla es distinta, guíate por la tuya.
 
 - En **«Automático»**, cada acción se revisa para ver si intenta sacar datos o si la ha engañado una instrucción oculta. Bloquea lo que considera peligroso.[^cowork]
-- Según el plan y la pantalla, puede haber más opciones. Por ejemplo, la ayuda presenta «Omitir todas las aprobaciones» (모든 승인 건너뛰기), que ni pregunta ni revisa. Úsalo solo si confías por completo en todas las acciones, conectores, archivos y aplicaciones que intervienen en el trabajo.[^cowork]
+- Según el plan y la pantalla, puede haber más opciones. Por ejemplo, al parecer existe «Omitir todas las aprobaciones» (모든 승인 건너뛰기), que ni pregunta ni revisa. Úsalo solo si confías por completo en todas las acciones, conectores, archivos y aplicaciones que intervienen en el trabajo.[^cowork]
 - En cualquier modo, **siempre pregunta antes de borrar un archivo para siempre.**[^safe]
 
 **¿Cuándo cambiar a «Manual»?** Pregúntate:[^safe][^cowork]
