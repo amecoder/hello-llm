@@ -14,7 +14,7 @@ Here is what the coordinator needs to do:
 - Clean up the dues ledger and calculate the totals
 - Check the meeting venue
 
-You will do this work with AI, a little at a time across each chapter. If you have real work of your own, you can swap this out for that instead. See how to choose a task in [Chapter 11, "Choosing Your First Task to Practice"](11-expert.md#picking-your-first-task-to-practice).
+You will do this work with AI, a little at a time across each chapter. If you have real work of your own, you can swap this out for that instead (see "Doing It with Your Own Work" below).
 
 ## Sample Files
 
@@ -32,6 +32,33 @@ Click a file name to download or open it. If it opens in your browser, you can a
 CSV files are table files that open in Excel. We did not put phone numbers in the member list. When you use your own real club files, remove or replace names and contact details before uploading ([Chapter 9](09-safety.md)).
 
 **There are traps placed on purpose.** The dues ledger has a row entered twice by mistake and a row with a blank amount. Watch whether the AI catches them or just adds everything up blindly.
+
+## Doing It with Your Own Work
+
+You can use real work of your own instead of the made-up book club. Then you finish the assignment with a result you will actually use.
+At first, pick something you do often, with a clear result, that is easy for you to check, and where a mistake does little harm ([Chapter 11, "Picking Your First Task to Practice"](11-expert.md#picking-your-first-task-to-practice)).
+
+Swap the sample files for your own material like this.
+
+| Sample file | Your own material | Example |
+|---|---|---|
+| November meeting notes | Notes on what to do next | Notes for next week's client visit |
+| October minutes | Records of the last meeting or talk | Last week's team meeting notes |
+| Member list | A list of people or items | Customer list, class roster |
+| Dues ledger | Money or number records | Shop sales sheet, household budget |
+| October notes and notice | Old material and what you made from it | Last month's notes and the notice you sent |
+
+You need that last pair for the "test you know the answer to." In that test, you compare what AI makes with what you actually made.
+
+Before uploading, check three things.
+
+- Replace anything that shows who someone is, like names, phone numbers, and addresses, with labels like "Customer 1" or "Client A"
+- Leave out account numbers, ID numbers, and passwords entirely
+- If it is company or school material, first check the rules on whether you may upload it to AI
+
+How to hide information is in [Chapter 9, "How to Hide Info Before Using AI"](09-safety.md#how-to-hide-info-before-using-ai). Before uploading real material, also check the training settings in row 10 of the table below.
+
+Follow the table below as it is, reading "notice" as your own result. For a shop, "the November meeting notice" becomes "this week's sale message."
 
 ## What to Do in Each Chapter
 

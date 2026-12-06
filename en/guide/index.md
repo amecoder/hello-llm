@@ -132,3 +132,31 @@ The Stage 2 ChatGPT, Claude, and Gemini guides do not depend on each other. You 
 | 2 | [ChatGPT](/en/guide/11-chatgpt/) · [Claude](/en/guide/10-claude/) · [Gemini](/en/guide/12-gemini/) | Features and practical tips for each service |
 | 3 | [Claude Code](/en/guide/20-claude-code/) · [Claude Code Terminal](/en/guide/23-claude-code-cli/) · [Codex](/en/guide/21-codex/) · [Antigravity](/en/guide/22-antigravity/) | Coding AI tools that work right on your computer |
 | 4 | [AI-SDLC](/en/guide/30-ai-sdlc/) | From planning to deployment with AI — the full software development lifecycle (SDLC) |
+
+## Paths for Your Situation
+
+Not sure where to start? Pick the path closest to your situation. Each path lists the chapters to read first, prompts you can use right away, and one thing to try first. When you're done, move on to Stage 2 and pick the one service you use.
+
+### If You Run a Shop
+
+- **Read first**: [Chapter 4 Prompt Basics](00-common/04-prompt-basics.md) → [Chapter 7 "Asking for a Table When Moving to Excel"](00-common/07-structured-prompts.md#_3-asking-for-a-table-when-moving-to-excel) → [Chapter 11 "Handing Off Tables and Numbers"](00-common/11-expert.md#handing-off-tables-and-numbers) → [Chapter 9 "Personal Info and Secrets"](00-common/09-safety.md#_2-personal-info-and-secrets-—-think-once-before-putting-them-in)
+- **Prompts to use now**: [Politely declining a request](00-common/prompt-library.md#politely-declining-a-request), [A social post in your tone](00-common/prompt-library.md#social-media-post-that-matches-your-tone), [Comparing quotes](00-common/prompt-library.md#comparing-multiple-quotes)
+- **Try first**: Make a summary table from last week's sales records. It comes around every week, and you can check right away whether it's right ([Chapter 11 "Picking Your First Task to Practice"](00-common/11-expert.md#picking-your-first-task-to-practice)).
+
+### If You Do Paperwork at an Office
+
+- **Read first**: [Chapter 4 Prompt Basics](00-common/04-prompt-basics.md) → [Chapter 6 "How to Ask for Revisions Well"](00-common/06-conversation.md#how-to-ask-for-revisions-well) → [Chapter 7 Structured Prompts](00-common/07-structured-prompts.md) → [Chapter 9 "Personal Info and Secrets"](00-common/09-safety.md#_2-personal-info-and-secrets-—-think-once-before-putting-them-in)
+- **Prompts to use now**: [Action items from meeting notes](00-common/prompt-library.md#pulling-action-items-from-meeting-notes), [Organizing a weekly report](00-common/prompt-library.md#organizing-a-weekly-report), [Business cards into an Excel table](00-common/prompt-library.md#turning-business-cards-and-contacts-into-a-table-for-excel)
+- **Try first**: Make a to-do table from one past set of meeting notes. If it's company material, hide names and client names first. If your company has rules for using AI, those come first.
+
+### If You're a Student
+
+- **Read first**: [Chapter 1 "What It Is Bad At, and What to Watch Out For"](00-common/01-what-is-llm.md#what-it-is-bad-at-and-what-to-watch-out-for) → [Chapter 4 Prompt Basics](00-common/04-prompt-basics.md) → [Chapter 9 "Copyright"](00-common/09-safety.md#_3-copyright-—-what-you-make-and-what-you-put-in) → [Chapter 11 "Using AI to Learn"](00-common/11-expert.md#using-ai-to-learn)
+- **Prompts to use now**: [Explanations at your level](00-common/prompt-library.md#explanations-tailored-to-your-level), [Learning through questions](00-common/prompt-library.md#learning-through-questions-instead-of-answers), [Weak spots in a cover letter](00-common/prompt-library.md#finding-weak-spots-in-a-cover-letter)
+- **Try first**: Get one concept you didn't understand in class explained at your level. Check your school's and teacher's rules on using AI for assignments first.
+
+### If You Want to Use It for Home and Daily Life
+
+- **Read first**: [Chapter 4 Prompt Basics](00-common/04-prompt-basics.md) → [Chapter 5 "Have It Ask You First"](00-common/05-prompt-patterns.md#_4-have-it-ask-you-first-—-flipped-interaction) → [Chapter 9 "Checking for Hallucinations"](00-common/09-safety.md#_1-plausible-lies-—-checking-for-hallucinations)
+- **Prompts to use now**: [Three invitation messages](00-common/prompt-library.md#three-invitation-messages-with-different-vibes), [The cost of two options](00-common/prompt-library.md#calculating-the-cost-of-two-options), [Questions before making a plan](00-common/prompt-library.md#having-the-ai-ask-questions-before-making-a-plan)
+- **Try first**: Before planning a family trip or a get-together, have the AI ask you questions first. It asks about conditions you hadn't thought of.

@@ -128,3 +128,31 @@ Las guías de ChatGPT, Claude y Gemini de la etapa 2 no dependen unas de otras. 
 | 2 | [ChatGPT](/es/guide/11-chatgpt/) · [Claude](/es/guide/10-claude/) · [Gemini](/es/guide/12-gemini/) | Funciones y usos de cada servicio |
 | 3 | [Claude Code](/es/guide/20-claude-code/) · [Codex](/es/guide/21-codex/) · [Antigravity](/es/guide/22-antigravity/) | Herramientas de IA para programar que trabajan en tu computadora |
 | 4 | [AI-SDLC](/es/guide/30-ai-sdlc/) | Con la IA, desde la planificación hasta la publicación: todo el proceso del desarrollo de software (SDLC) |
+
+## Caminos según tu situación
+
+Si no sabes por dónde empezar, elige el camino más parecido a tu situación. Cada camino reúne los capítulos que conviene leer primero, prompts para usar ya mismo y una cosa para probar primero. Al terminar, pasa a la etapa 2 y elige el servicio que usas.
+
+### Si tienes una tienda
+
+- **Lee primero**: [Capítulo 4. Fundamentos del prompt](00-common/04-prompt-basics.md) → [Capítulo 7 «Si vas a llevarlo a Excel, pide una tabla»](00-common/07-structured-prompts.md#_3-si-vas-a-llevarlo-a-excel-pide-una-tabla) → [Capítulo 11 «Encargar tablas y números»](00-common/11-expert.md#encargar-tablas-y-numeros) → [Capítulo 9 «Datos personales y secretos»](00-common/09-safety.md#_2-datos-personales-y-secretos-—-pensarlo-antes-de-escribir)
+- **Prompts para usar ya**: [Rechazar un favor con cortesía](00-common/prompt-library.md#una-respuesta-que-rechaza-un-favor-con-cortesia), [Una publicación con tu tono](00-common/prompt-library.md#una-publicacion-para-redes-sociales-con-tu-tono), [Comparar presupuestos](00-common/prompt-library.md#comparar-varios-presupuestos)
+- **Prueba primero**: Hacer una tabla resumen con las ventas de la semana pasada. Se repite cada semana y puedes comprobar enseguida si está bien ([capítulo 11 «Elegir la primera tarea para practicar»](00-common/11-expert.md#elegir-la-primera-tarea-para-practicar)).
+
+### Si haces trabajo de oficina con documentos
+
+- **Lee primero**: [Capítulo 4. Fundamentos del prompt](00-common/04-prompt-basics.md) → [Capítulo 6 «Cómo pedir bien una corrección»](00-common/06-conversation.md#como-pedir-bien-una-correccion) → [Capítulo 7. Prompts estructurados](00-common/07-structured-prompts.md) → [Capítulo 9 «Datos personales y secretos»](00-common/09-safety.md#_2-datos-personales-y-secretos-—-pensarlo-antes-de-escribir)
+- **Prompts para usar ya**: [Tareas de un acta de reunión](00-common/prompt-library.md#sacar-las-tareas-de-un-acta-de-reunion), [Ordenar el informe semanal](00-common/prompt-library.md#ordenar-el-informe-semanal), [Tarjetas de visita a una tabla para Excel](00-common/prompt-library.md#pasar-tarjetas-de-visita-y-contactos-a-una-tabla-para-excel)
+- **Prueba primero**: Hacer una tabla de tareas con un acta de reunión antigua. Si es material de la empresa, oculta primero los nombres y los clientes. Si tu empresa tiene normas sobre el uso de la IA, esas normas van primero.
+
+### Si eres estudiante
+
+- **Lee primero**: [Capítulo 1 «Lo que no hace bien y puntos de atención»](00-common/01-what-is-llm.md#lo-que-no-hace-bien-y-puntos-de-atencion) → [Capítulo 4. Fundamentos del prompt](00-common/04-prompt-basics.md) → [Capítulo 9 «Derechos de autor»](00-common/09-safety.md#_3-derechos-de-autor-—-lo-que-se-crea-y-lo-que-se-introduce) → [Capítulo 11 «Usarla para aprender»](00-common/11-expert.md#usarla-para-aprender)
+- **Prompts para usar ya**: [Una explicación a tu nivel](00-common/prompt-library.md#una-explicacion-a-tu-nivel), [Aprender con preguntas](00-common/prompt-library.md#aprender-con-preguntas-en-lugar-de-con-respuestas), [Puntos débiles de una carta de presentación](00-common/prompt-library.md#encontrar-los-puntos-debiles-de-una-carta-de-presentacion)
+- **Prueba primero**: Pedir que te expliquen a tu nivel un concepto que no entendiste en clase. Antes, comprueba las normas de tu escuela y de tu profesor sobre usar la IA en los trabajos.
+
+### Si quieres usarla en casa y en el día a día
+
+- **Lee primero**: [Capítulo 4. Fundamentos del prompt](00-common/04-prompt-basics.md) → [Capítulo 5 «Hacer que te pregunte»](00-common/05-prompt-patterns.md#_4-hacer-que-te-pregunte-—-flipped-interaction) → [Capítulo 9 «Comprobar las alucinaciones»](00-common/09-safety.md#_1-mentiras-que-suenan-creibles-—-comprobar-las-alucinaciones)
+- **Prompts para usar ya**: [Tres mensajes de invitación](00-common/prompt-library.md#tres-mensajes-de-invitacion-con-distinto-ambiente), [El coste de dos opciones](00-common/prompt-library.md#calcular-el-coste-de-dos-opciones), [Preguntas antes de planear](00-common/prompt-library.md#que-te-haga-preguntas-antes-de-planear)
+- **Prueba primero**: Antes de planear un viaje en familia o una reunión, pide a la IA que te haga preguntas. Te preguntará por condiciones en las que no habías pensado.

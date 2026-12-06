@@ -132,3 +132,31 @@ features:
 | 2 | [ChatGPT](/ja/guide/11-chatgpt/) · [Claude](/ja/guide/10-claude/) · [Gemini](/ja/guide/12-gemini/) | サービス別の機能と活用法 |
 | 3 | [Claude Code](/ja/guide/20-claude-code/) · [Claude Code ターミナル](/ja/guide/23-claude-code-cli/) · [Codex](/ja/guide/21-codex/) · [Antigravity](/ja/guide/22-antigravity/) | 自分のパソコンで動くコーディングAIツール |
 | 4 | [AI-SDLC](/ja/guide/30-ai-sdlc/) | AIと一緒に企画から公開まで — ソフトウェア開発の全工程（SDLC） |
+
+## 自分の状況に合った道
+
+どこから読めばいいかわからなければ、自分の状況に近い道を選んでみましょう。道ごとに、先に読む章、すぐ使えるプロンプト、最初に試すことを1つまとめました。読み終えたら、ステップ2で自分が使うサービスを1つ選んで進みましょう。
+
+### お店をしているなら
+
+- **先に読む章**: [第4章 プロンプトの基本](00-common/04-prompt-basics.md) → [第7章「Excelに移すときは表で受け取る」](00-common/07-structured-prompts.md#_3-excelに移すときは表で受け取る) → [第11章「表と数字を任せる」](00-common/11-expert.md#表と数字を任せる) → [第9章「個人情報と秘密」](00-common/09-safety.md#_2-個人情報と秘密-—-入れる前に一度考える)
+- **すぐ使えるプロンプト**: [依頼を丁寧に断る返信](00-common/prompt-library.md#依頼を丁寧に断る返信), [自分の口調でSNS投稿](00-common/prompt-library.md#自分の口調をまねるsns投稿), [見積書の比較](00-common/prompt-library.md#複数の見積書を比較する)
+- **最初に試すこと**: 先週の売上記録から要約表を作る。毎週めぐってきて、合っているかをすぐ自分で確かめられる仕事です（[第11章「最初に練習する仕事を選ぶ」](00-common/11-expert.md#最初に練習する仕事を選ぶ)）。
+
+### 会社で文書の仕事をしているなら
+
+- **先に読む章**: [第4章 プロンプトの基本](00-common/04-prompt-basics.md) → [第6章「上手に直してもらう言い方」](00-common/06-conversation.md#上手に直してもらう言い方) → [第7章 構造化プロンプト](00-common/07-structured-prompts.md) → [第9章「個人情報と秘密」](00-common/09-safety.md#_2-個人情報と秘密-—-入れる前に一度考える)
+- **すぐ使えるプロンプト**: [議事録からやることを抜き出す](00-common/prompt-library.md#議事録からやることを抜き出す), [週報をまとめる](00-common/prompt-library.md#週報をまとめる), [名刺をExcel用の表に](00-common/prompt-library.md#名刺・連絡先をexcel用の表にする)
+- **最初に試すこと**: 過去の議事録1つからやることの表を作る。会社の資料なら、名前や取引先を先に伏せましょう。会社がAIの使い方のルールを決めているなら、そのルールが優先です。
+
+### 勉強中の学生なら
+
+- **先に読む章**: [第1章「苦手なこと、そして注意点」](00-common/01-what-is-llm.md#苦手なこと、そして注意点) → [第4章 プロンプトの基本](00-common/04-prompt-basics.md) → [第9章「著作権」](00-common/09-safety.md#_3-著作権-—-作ったものと入れるもの) → [第11章「学ぶために使う」](00-common/11-expert.md#学ぶために使う)
+- **すぐ使えるプロンプト**: [自分の目線に合わせた説明](00-common/prompt-library.md#自分の目線に合わせた説明), [答えの代わりに質問で学ぶ](00-common/prompt-library.md#答えの代わりに質問で学ぶ), [志望動機・自己PRの弱点探し](00-common/prompt-library.md#志望動機・自己prの弱点を探す)
+- **最初に試すこと**: 授業でわからなかった概念を1つ、自分の目線で説明してもらう。課題にAIを使ってよいかは、学校や先生のルールを先に確かめましょう。
+
+### 家事や暮らしに使いたいなら
+
+- **先に読む章**: [第4章 プロンプトの基本](00-common/04-prompt-basics.md) → [第5章「質問してもらう」](00-common/05-prompt-patterns.md#_4-質問してもらう-—-flipped-interaction) → [第9章「ハルシネーションを確認する」](00-common/09-safety.md#_1-もっともらしい嘘-—-ハルシネーションを確認する)
+- **すぐ使えるプロンプト**: [招待メッセージ3パターン](00-common/prompt-library.md#雰囲気の違う招待メッセージ3パターン), [2つの選択肢の費用計算](00-common/prompt-library.md#_2つの選択肢の費用を計算する), [計画の前にまず質問してもらう](00-common/prompt-library.md#計画を立てる前にまず質問してもらう)
+- **最初に試すこと**: 家族旅行や集まりの計画を立てる前に、まずAIに質問してもらう。自分が思いつかなかった条件を、AIが先に聞いてくれます。

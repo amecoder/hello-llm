@@ -132,3 +132,31 @@ features:
 | 2 | [ChatGPT](/zh-hans/guide/11-chatgpt/) · [Claude](/zh-hans/guide/10-claude/) · [Gemini](/zh-hans/guide/12-gemini/) | 各服务的功能和使用方法 |
 | 3 | [Claude Code](/zh-hans/guide/20-claude-code/) · [Claude Code 终端](/zh-hans/guide/23-claude-code-cli/) · [Codex](/zh-hans/guide/21-codex/) · [Antigravity](/zh-hans/guide/22-antigravity/) | 在我电脑上工作的编程 AI 工具 |
 | 4 | [AI-SDLC](/zh-hans/guide/30-ai-sdlc/) | 和 AI 一起从规划到发布——软件开发全过程（SDLC） |
+
+## 适合我情况的路线
+
+不知道从哪里开始读，就选一条和你情况最接近的路线。每条路线都整理了先读的章节、马上能用的提示词，以及最先试试的一件事。读完之后，到第2阶段选一个你在用的服务继续。
+
+### 如果你开店
+
+- **先读的章节**: [第4章 提示词基础](00-common/04-prompt-basics.md) → [第7章「要搬到 Excel 时，让 AI 给表格」](00-common/07-structured-prompts.md#_3-要搬到-excel-时-让-ai-给表格) → [第11章「把表格和数字交给它」](00-common/11-expert.md#把表格和数字交给它) → [第9章「个人信息和机密」](00-common/09-safety.md#_2-个人信息和机密——放进去之前先想一想)
+- **马上能用的提示词**: [礼貌地拒绝请求](00-common/prompt-library.md#礼貌地拒绝请求的回信), [用我的语气写帖子](00-common/prompt-library.md#模仿我语气的社交平台帖子), [比较报价单](00-common/prompt-library.md#比较多份报价单)
+- **最先试试**: 用上周的销售记录做一张汇总表。这件事每周都有，对不对你马上就能自己看出来（[第11章「选一件最先练习的事」](00-common/11-expert.md#选一件最先练习的事)）。
+
+### 如果你在公司做文书工作
+
+- **先读的章节**: [第4章 提示词基础](00-common/04-prompt-basics.md) → [第6章「怎样把修改要求说清楚」](00-common/06-conversation.md#怎样把修改要求说清楚) → [第7章 结构化提示词](00-common/07-structured-prompts.md) → [第9章「个人信息和机密」](00-common/09-safety.md#_2-个人信息和机密——放进去之前先想一想)
+- **马上能用的提示词**: [从会议纪要提取待办](00-common/prompt-library.md#从会议纪要里提取待办事项), [整理周报](00-common/prompt-library.md#整理周报), [名片整理成 Excel 表格](00-common/prompt-library.md#把名片、联系方式整理成适合-excel-的表格)
+- **最先试试**: 用一份以前的会议纪要做待办表。如果是公司资料，先把人名和客户名遮住。公司定了使用 AI 的规定的话，先按规定来。
+
+### 如果你是学生
+
+- **先读的章节**: [第1章「不擅长的事，以及注意点」](00-common/01-what-is-llm.md#不擅长的事-以及注意点) → [第4章 提示词基础](00-common/04-prompt-basics.md) → [第9章「著作权」](00-common/09-safety.md#_3-著作权——做出来的和放进去的) → [第11章「用来学习」](00-common/11-expert.md#用来学习)
+- **马上能用的提示词**: [按我的水平讲解](00-common/prompt-library.md#按我的水平来讲解), [通过提问来学](00-common/prompt-library.md#不要答案-而是通过提问来学), [找出自我介绍信的弱点](00-common/prompt-library.md#找出自我介绍信的弱点)
+- **最先试试**: 把课上没听懂的一个概念，请 AI 按你的水平讲一遍。作业能不能用 AI，先确认学校和老师的规定。
+
+### 如果你想用在家务和生活上
+
+- **先读的章节**: [第4章 提示词基础](00-common/04-prompt-basics.md) → [第5章「让 AI 反问」](00-common/05-prompt-patterns.md#_4-让-ai-反问-—-flipped-interaction) → [第9章「核对幻觉」](00-common/09-safety.md#_1-似是而非的谎话——核对幻觉)
+- **马上能用的提示词**: [三种风格的邀请短信](00-common/prompt-library.md#三种不同风格的邀请短信), [计算两个选择的费用](00-common/prompt-library.md#计算两个选择的费用), [做计划前先让 AI 提问](00-common/prompt-library.md#做计划之前先让-ai-提问)
+- **最先试试**: 在安排家庭旅行或聚会之前，先让 AI 向你提问。你没想到的条件，AI 会先问出来。
