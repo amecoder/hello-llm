@@ -35,7 +35,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "デスクトップ予約",
-    "fontSize": 15
+    "fontSize": 17
    }
   },
   {
@@ -49,7 +49,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "/loop\n（セッションを開いておく）",
-    "fontSize": 15
+    "fontSize": 17
    }
   },
   {
@@ -63,7 +63,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "自分のファイル\n（inboxのメモ）",
-    "fontSize": 16
+    "fontSize": 17
    }
   },
   {
@@ -147,7 +147,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "クラウド予約",
-    "fontSize": 15
+    "fontSize": 17
    }
   },
   {

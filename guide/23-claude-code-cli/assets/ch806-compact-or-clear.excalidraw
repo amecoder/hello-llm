@@ -140,7 +140,7 @@
    },
    "label": {
     "text": "예",
-    "fontSize": 16
+    "fontSize": 17
    }
   },
   {
@@ -167,7 +167,7 @@
    },
    "label": {
     "text": "아니오",
-    "fontSize": 16
+    "fontSize": 17
    }
   },
   {

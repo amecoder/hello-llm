@@ -213,7 +213,7 @@
    "backgroundColor": "transparent",
    "label": {
     "text": "허락 필요",
-    "fontSize": 16,
+    "fontSize": 18,
     "strokeColor": "#1e1e1e"
    }
   },
@@ -227,7 +227,7 @@
    "backgroundColor": "transparent",
    "label": {
     "text": "허락 필요",
-    "fontSize": 16,
+    "fontSize": 18,
     "strokeColor": "#1e1e1e"
    }
   }

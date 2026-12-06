@@ -39,7 +39,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Upload files\nand ask",
-    "fontSize": 17
+    "fontSize": 18
    }
   },
   {
@@ -53,7 +53,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Answer appears in\nthe chat window",
-    "fontSize": 17
+    "fontSize": 18
    }
   },
   {
@@ -67,7 +67,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "You copy the answer\nand paste it into a file",
-    "fontSize": 17
+    "fontSize": 18
    }
   },
   {
@@ -127,7 +127,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Hand off\nthe task",
-    "fontSize": 17
+    "fontSize": 18
    }
   },
   {
@@ -150,7 +150,7 @@
    "backgroundColor": "transparent",
    "label": {
     "text": "A folder on your computer",
-    "fontSize": 17,
+    "fontSize": 18,
     "strokeColor": "#1e1e1e"
    }
   },
@@ -206,7 +206,7 @@
    "backgroundColor": "transparent",
    "label": {
     "text": "Claude carries it out on its own",
-    "fontSize": 16,
+    "fontSize": 18,
     "strokeColor": "#1e1e1e"
    }
   },
@@ -267,7 +267,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Review\nwhat changed",
-    "fontSize": 17
+    "fontSize": 18
    }
   },
   {

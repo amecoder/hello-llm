@@ -140,7 +140,7 @@
    },
    "label": {
     "text": "はい",
-    "fontSize": 16
+    "fontSize": 17
    }
   },
   {
@@ -167,7 +167,7 @@
    },
    "label": {
     "text": "いいえ",
-    "fontSize": 16
+    "fontSize": 17
    }
   },
   {

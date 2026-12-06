@@ -150,7 +150,7 @@
    "backgroundColor": "transparent",
    "label": {
     "text": "我電腦裡的資料夾",
-    "fontSize": 17,
+    "fontSize": 18,
     "strokeColor": "#1e1e1e"
    }
   },
@@ -206,7 +206,7 @@
    "backgroundColor": "transparent",
    "label": {
     "text": "Claude 自己銜接下去",
-    "fontSize": 16,
+    "fontSize": 18,
     "strokeColor": "#1e1e1e"
    }
   },

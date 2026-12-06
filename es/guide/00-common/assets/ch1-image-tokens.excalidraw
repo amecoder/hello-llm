@@ -81,14 +81,14 @@
   {
    "type": "rectangle",
    "id": "pcap",
-   "x": -60,
+   "x": -10,
    "y": 190,
-   "width": 300,
-   "height": 30,
+   "width": 200,
+   "height": 44,
    "strokeColor": "transparent",
    "backgroundColor": "transparent",
    "label": {
-    "text": "Foto del gato cortada en casillas",
+    "text": "Foto del gato\ncortada en casillas",
     "fontSize": 16,
     "strokeColor": "#495057"
    }
@@ -166,33 +166,33 @@
    "type": "rectangle",
    "x": 532,
    "y": 65,
-   "width": 62,
+   "width": 80,
    "height": 50,
    "backgroundColor": "#d0ebff",
    "fillStyle": "solid",
    "label": {
     "text": "¿Qué es",
-    "fontSize": 14
+    "fontSize": 16
    }
   },
   {
    "type": "rectangle",
-   "x": 600,
+   "x": 618,
    "y": 65,
-   "width": 62,
+   "width": 80,
    "height": 50,
    "backgroundColor": "#d0ebff",
    "fillStyle": "solid",
    "label": {
     "text": "esto?",
-    "fontSize": 14
+    "fontSize": 16
    }
   },
   {
    "type": "rectangle",
    "x": 260,
    "y": 125,
-   "width": 402,
+   "width": 438,
    "height": 30,
    "strokeColor": "transparent",
    "backgroundColor": "transparent",
@@ -204,7 +204,7 @@
   },
   {
    "type": "arrow",
-   "x": 668,
+   "x": 704,
    "y": 90,
    "points": [
     [
@@ -212,17 +212,17 @@
      0
     ],
     [
-     70,
+     40,
      0
     ]
    ],
-   "width": 70,
+   "width": 40,
    "height": 0
   },
   {
    "type": "rectangle",
    "id": "llm",
-   "x": 740,
+   "x": 746,
    "y": 55,
    "width": 120,
    "height": 70,
@@ -235,7 +235,7 @@
   },
   {
    "type": "arrow",
-   "x": 860,
+   "x": 866,
    "y": 90,
    "points": [
     [
@@ -243,17 +243,17 @@
      0
     ],
     [
-     70,
+     40,
      0
     ]
    ],
-   "width": 70,
+   "width": 40,
    "height": 0
   },
   {
    "type": "rectangle",
    "id": "ans",
-   "x": 932,
+   "x": 908,
    "y": 50,
    "width": 200,
    "height": 80,

@@ -11,7 +11,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Answers seem\nfuzzy",
-    "fontSize": 16
+    "fontSize": 17
    }
   },
   {
@@ -25,7 +25,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "/context\nsee how full it is",
-    "fontSize": 16
+    "fontSize": 17
    }
   },
   {
@@ -53,7 +53,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "/compact\nsummarize to shrink it",
-    "fontSize": 16
+    "fontSize": 17
    }
   },
   {
@@ -67,7 +67,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "/clear\nclear it, start fresh",
-    "fontSize": 16
+    "fontSize": 17
    }
   },
   {
@@ -140,7 +140,7 @@
    },
    "label": {
     "text": "Yes",
-    "fontSize": 16
+    "fontSize": 17
    }
   },
   {
@@ -167,7 +167,7 @@
    },
    "label": {
     "text": "No",
-    "fontSize": 16
+    "fontSize": 17
    }
   },
   {

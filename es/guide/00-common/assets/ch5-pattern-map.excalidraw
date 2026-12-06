@@ -24,7 +24,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Ajustar con precisión\nel tono o el formato",
-    "fontSize": 15
+    "fontSize": 16
    }
   },
   {
@@ -67,7 +67,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Necesitas un punto\nde vista concreto",
-    "fontSize": 15
+    "fontSize": 16
    }
   },
   {
@@ -110,7 +110,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Texto largo o\ntarea grande",
-    "fontSize": 15
+    "fontSize": 16
    }
   },
   {
@@ -153,7 +153,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "No sabes qué\ninformación darle",
-    "fontSize": 15
+    "fontSize": 16
    }
   },
   {
@@ -210,7 +210,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Pegas un\nmaterial largo",
-    "fontSize": 15
+    "fontSize": 16
    }
   },
   {
@@ -253,7 +253,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "No hay una única\nrespuesta correcta",
-    "fontSize": 15
+    "fontSize": 16
    }
   },
   {
@@ -296,7 +296,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Un error sería\nun problema",
-    "fontSize": 15
+    "fontSize": 16
    }
   },
   {
@@ -339,7 +339,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Calcular, comparar\no juzgar",
-    "fontSize": 15
+    "fontSize": 16
    }
   },
   {
