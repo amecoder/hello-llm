@@ -24,7 +24,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Reuniones con 3 clientes la semana próxima\n3 años en ventas, haz listas de preguntas\n5 por empresa, el precio al final\nA canceló el año pasado, B es nueva\nC estudia renovar, trato formal",
-    "fontSize": 15
+    "fontSize": 16
    }
   },
   {
@@ -54,7 +54,7 @@
    "backgroundColor": "transparent",
    "label": {
     "text": "Dividir con\ntítulos",
-    "fontSize": 15,
+    "fontSize": 16,
     "strokeColor": "#495057"
    }
   },
@@ -82,7 +82,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "## Situación — 3 reuniones con clientes, 3 años en ventas",
-    "fontSize": 15
+    "fontSize": 16
    }
   },
   {
@@ -95,7 +95,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "## Qué hacer — lista de preguntas por reunión",
-    "fontSize": 15
+    "fontSize": 16
    }
   },
   {
@@ -108,7 +108,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "## Condiciones — 5 por empresa, precio al final, formal",
-    "fontSize": 15
+    "fontSize": 16
    }
   },
   {
@@ -121,7 +121,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "## Datos de las empresas clientes —\nA canceló / B nueva / C ¿renueva?",
-    "fontSize": 15
+    "fontSize": 16
    }
   },
   {

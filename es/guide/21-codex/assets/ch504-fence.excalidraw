@@ -50,7 +50,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Archivos de la carpeta:\nlos modifica sin preguntar",
-    "fontSize": 17
+    "fontSize": 18
    }
   },
   {
@@ -64,7 +64,7 @@
    "fillStyle": "solid",
    "label": {
     "text": ".git · .agents · .codex\nsolo de lectura",
-    "fontSize": 17
+    "fontSize": 18
    }
   },
   {
@@ -213,13 +213,13 @@
    "backgroundColor": "transparent",
    "label": {
     "text": "Hace falta permiso",
-    "fontSize": 16,
+    "fontSize": 18,
     "strokeColor": "#1e1e1e"
    }
   },
   {
    "type": "rectangle",
-   "x": 750,
+   "x": 745,
    "y": 226,
    "width": 170,
    "height": 36,
@@ -227,7 +227,7 @@
    "backgroundColor": "transparent",
    "label": {
     "text": "Hace falta permiso",
-    "fontSize": 16,
+    "fontSize": 18,
     "strokeColor": "#1e1e1e"
    }
   }

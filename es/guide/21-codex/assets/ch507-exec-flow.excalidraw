@@ -11,7 +11,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "codex exec \"…\"\n> resultado.md",
-    "fontSize": 15
+    "fontSize": 16
    }
   },
   {
@@ -25,13 +25,13 @@
    "fillStyle": "solid",
    "label": {
     "text": "Codex se ejecuta una vez\n(solo lectura por defecto)",
-    "fontSize": 15
+    "fontSize": 16
    }
   },
   {
    "type": "rectangle",
    "id": "screen",
-   "x": 840,
+   "x": 830,
    "y": 0,
    "width": 230,
    "height": 80,
@@ -39,13 +39,13 @@
    "fillStyle": "solid",
    "label": {
     "text": "Pantalla\npasa el progreso",
-    "fontSize": 15
+    "fontSize": 16
    }
   },
   {
    "type": "rectangle",
    "id": "file",
-   "x": 840,
+   "x": 830,
    "y": 220,
    "width": 230,
    "height": 80,
@@ -53,7 +53,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "resultado.md\nsolo la respuesta final",
-    "fontSize": 15
+    "fontSize": 16
    }
   },
   {
@@ -89,11 +89,11 @@
      0
     ],
     [
-     238,
+     228,
      -90
     ]
    ],
-   "width": 238,
+   "width": 228,
    "height": 90,
    "start": {
     "id": "run"
@@ -112,11 +112,11 @@
      0
     ],
     [
-     238,
+     228,
      90
     ]
    ],
-   "width": 238,
+   "width": 228,
    "height": 90,
    "start": {
     "id": "run"

@@ -127,7 +127,7 @@
    "backgroundColor": "transparent",
    "label": {
     "text": "上傳後",
-    "fontSize": 14,
+    "fontSize": 16,
     "strokeColor": "#1e1e1e"
    }
   },

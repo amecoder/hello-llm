@@ -39,7 +39,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Subo archivos\ny pregunto",
-    "fontSize": 17
+    "fontSize": 18
    }
   },
   {
@@ -53,7 +53,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "La respuesta sale\nen la ventana\nde conversación",
-    "fontSize": 17
+    "fontSize": 18
    }
   },
   {
@@ -67,7 +67,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Copio la respuesta\ny la pego en un archivo",
-    "fontSize": 17
+    "fontSize": 18
    }
   },
   {
@@ -127,7 +127,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Encargar\nla tarea",
-    "fontSize": 17
+    "fontSize": 18
    }
   },
   {
@@ -150,7 +150,7 @@
    "backgroundColor": "transparent",
    "label": {
     "text": "Una carpeta de mi computadora",
-    "fontSize": 17,
+    "fontSize": 18,
     "strokeColor": "#1e1e1e"
    }
   },
@@ -165,7 +165,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Planificar",
-    "fontSize": 17
+    "fontSize": 18
    }
   },
   {
@@ -179,7 +179,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Trabajar",
-    "fontSize": 17
+    "fontSize": 18
    }
   },
   {
@@ -193,7 +193,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Comprobar",
-    "fontSize": 17
+    "fontSize": 18
    }
   },
   {
@@ -206,7 +206,7 @@
    "backgroundColor": "transparent",
    "label": {
     "text": "Claude lo encadena por sí solo",
-    "fontSize": 16,
+    "fontSize": 18,
     "strokeColor": "#1e1e1e"
    }
   },
@@ -267,7 +267,7 @@
    "fillStyle": "solid",
    "label": {
     "text": "Revisar\nlos cambios",
-    "fontSize": 17
+    "fontSize": 18
    }
   },
   {

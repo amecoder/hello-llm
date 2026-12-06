@@ -31,7 +31,7 @@
   {
    "type": "rectangle",
    "id": "screen",
-   "x": 840,
+   "x": 830,
    "y": 0,
    "width": 230,
    "height": 80,
@@ -45,7 +45,7 @@
   {
    "type": "rectangle",
    "id": "file",
-   "x": 840,
+   "x": 830,
    "y": 220,
    "width": 230,
    "height": 80,
@@ -89,11 +89,11 @@
      0
     ],
     [
-     238,
+     228,
      -90
     ]
    ],
-   "width": 238,
+   "width": 228,
    "height": 90,
    "start": {
     "id": "run"
@@ -112,11 +112,11 @@
      0
     ],
     [
-     238,
+     228,
      90
     ]
    ],
-   "width": 238,
+   "width": 228,
    "height": 90,
    "start": {
     "id": "run"

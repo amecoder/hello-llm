@@ -140,7 +140,7 @@
    },
    "label": {
     "text": "是",
-    "fontSize": 16
+    "fontSize": 17
    }
   },
   {
@@ -167,7 +167,7 @@
    },
    "label": {
     "text": "否",
-    "fontSize": 16
+    "fontSize": 17
    }
   },
   {

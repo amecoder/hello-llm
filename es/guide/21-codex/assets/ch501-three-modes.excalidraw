@@ -103,8 +103,8 @@
    "strokeColor": "transparent",
    "backgroundColor": "transparent",
    "label": {
-    "text": "Trabaja directamente en una carpeta\ny muestra incluso\nqué ha cambiado (diff)",
-    "fontSize": 15,
+    "text": "Trabaja directamente en\nuna carpeta y muestra\nincluso qué ha cambiado\n(diff)",
+    "fontSize": 17,
     "strokeColor": "#1e1e1e"
    }
   }
