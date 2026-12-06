@@ -22,6 +22,8 @@ Antigravity는 쓰는 곳에 따라 네 가지 모양이 있습니다.[^surfaces
 
 앱과 CLI는 **같은 에이전트**를 돌려서, 기능 대부분을 둘 다에서 씁니다.[^same] 한 곳에서 로그인하면 내 컴퓨터의 다른 모양에서도 같은 로그인을 씁니다.[^auth]
 
+![Antigravity의 네 가지 모양: 앱(데스크톱)과 CLI agy(터미널)는 같은 에이전트를 돌리고, 한 곳에서 로그인하면 같은 로그인을 쓴다. 편집기 확장·Antigravity IDE와 SDK는 이 가이드에서 다루지 않는다](assets/ch601-surfaces.svg)
+
 <Quiz id="ch601-surfaces" />
 
 ## 무료로도 모든 기능

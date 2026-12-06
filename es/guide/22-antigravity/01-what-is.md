@@ -20,6 +20,8 @@ Fuente: documentación oficial de Antigravity (resumen de esta guía)[^surfaces]
 
 La aplicación y la CLI ejecutan **el mismo agente**, así que la mayoría de las funciones están en las dos.[^same] Si inicias sesión en un lugar, las demás formas de mi computadora usan el mismo inicio de sesión.[^auth]
 
+![Las cuatro formas de Antigravity: la aplicación (escritorio) y la CLI agy (terminal) ejecutan el mismo agente, y si inicias sesión en un lugar se usa el mismo inicio de sesión. La extensión de editor · Antigravity IDE y el SDK no se tratan en esta guía](assets/ch601-surfaces.svg)
+
 <Quiz id="ch601-surfaces" />
 
 ## Todas las funciones, incluso gratis

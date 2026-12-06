@@ -35,6 +35,8 @@ Antigravity 裡的定時有**兩種。**
 
 `/schedule` 可以建立只響一次的定時器或重複的日程，並且在等待期間不會堵住對話。[^schedule] 但它屬於那場對話，所以像**每週五的每週回顧**這樣要持續執行的事，要用 **Automations**。[^scoped]
 
+![兩種定時：/schedule 在建立它的對話裡，只在那場對話期間執行，每次喚醒同一場對話。Automations 在對話之外（應用側邊欄），重新開啟應用也保留，可以在 Runs in 裡選每次以新對話開始，還是每次用同一場對話（2.38.0 起，在自己電腦上執行的 Automations）](assets/ch605-schedule.svg)
+
 Automations 會在我不在的時候，也按設好的日程向代理傳送訊息。[^automations] 在應用左側邊欄的 **Automations** 裡開啟。[^sidebar]
 
 建立的方法和測試的方法是分開的。[^run-now]

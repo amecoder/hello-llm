@@ -32,6 +32,8 @@ Auto는 예전에 「Auto (Preview)」로 표시되던 시험 기능이었습니
 
 프로젝트는 기본으로 전체 설정을 따르고(**Inherit Global**), 프로젝트마다 따로 정할 수도 있습니다.[^inherit] 믿는 프로젝트는 느슨하게, 믿지 못하는 폴더는 엄격하게 둘 수 있다는 뜻입니다.[^per-project] 처음에는 **Default**가 골라져 있습니다. 울타리를 쓸 수 없는 컴퓨터에서는 Request Review로 시작합니다.[^start]
 
+![권한 프리셋 네 가지를 엄격한 쪽부터: Request Review는 모든 명령에 허락, Default는 울타리 안에서는 묻지 않고 밖으로 나갈 때 묻기(처음 골라져 있음), Auto는 안전한 명령은 알아서 하고 위험한 명령만 묻기, Turbo는 울타리 없이 제한 없이 모두 실행](assets/ch604-presets.svg)
+
 <Quiz id="ch604-presets" />
 
 ## 울타리와 기본 규칙
@@ -49,7 +51,7 @@ Auto는 예전에 「Auto (Preview)」로 표시되던 시험 기능이었습니
 - **인터넷에 나가지 못합니다.**[^no-net]
 - `~/.ssh`나 `.env`처럼 민감한 파일(비밀번호·열쇠가 든 파일)도 막힙니다.[^sensitive]
 
-예를 들어 Default에서 에이전트가 인터넷에서 무언가를 내려받는 명령을 쓰려 하면, 울타리 밖으로 나가야 합니다. 이때 앱이 그 명령을 스스로 따져 봅니다. 안전하고 되돌릴 수 있는 명령은 묻지 않고 진행하고, 위험하거나 되돌릴 수 없는 명령은 멈추고 내 허락을 묻습니다.[^presets]
+예를 들어 에이전트가 인터넷에서 무언가를 내려받는 명령을 쓰려 하면, 울타리 밖으로 나가야 합니다. Default에서는 이때 멈추고 내 허락을 묻습니다.[^outside] Auto에서는 앱이 그 명령을 스스로 따져 봅니다. 안전하고 되돌릴 수 있는 명령은 묻지 않고 진행합니다. 위험하거나 되돌릴 수 없는 명령은 멈추고 내 허락을 묻습니다.[^presets]
 
 프리셋과 상관없이 기본 규칙도 있습니다.
 
@@ -118,7 +120,7 @@ Git 명령을 몰라도 됩니다. 에이전트에게 "지금 상태를 Git으�
 
 [^tested]: 이 장은 2026년 11월 1일에 확인한 Antigravity 공식 문서를 바탕으로 썼고, 2026년 12월 6일에 다시 확인해 바뀐 곳을 고쳤습니다. 이 가이드는 아직 앱 화면으로 실습하지 못했습니다. 회사·기업 계정은 권한 화면이 다릅니다.[^business]
 [^business]: Antigravity 공식 문서, 「Agent settings」. "Business and enterprise accounts use the following settings instead of the permission presets above." https://antigravity.google/docs/agent-settings (확인일 2026-11-01)
-[^presets]: Antigravity 공식 문서, 「Agent settings」. "**Request Review** (_“Every command requires approval.”_): The sandbox is off and every terminal command requires approval." / "**Default** (_“Ask before sensitive operations.”_): Commands run without prompting inside the [Terminal sandbox](https://antigravity.google/docs/sandbox); running outside the sandbox requires approval." / "When a command needs to run outside the sandbox, Antigravity automatically evaluates it so safe, reversible commands proceed without prompting while risky or irreversible actions still pause for your approval." https://antigravity.google/docs/agent-settings (확인일 2026-11-01)
+[^presets]: Antigravity 공식 문서, 「Agent settings」. "**Request Review** (_“Every command requires approval.”_): The sandbox is off and every terminal command requires approval." / "**Default** (_“Ask before sensitive operations.”_): Commands run without prompting inside the [Terminal sandbox](https://antigravity.google/docs/sandbox); running outside the sandbox requires approval." / **Auto**: "When a command needs to run outside the sandbox, Antigravity automatically evaluates it so safe, reversible commands proceed without prompting while risky or irreversible actions still pause for your approval." https://antigravity.google/docs/agent-settings (확인일 2026-11-01)
 [^turbo]: Antigravity 공식 문서, 「Agent settings」. "**Turbo** (_“Run all commands without restrictions.”_): All commands run without prompting with no isolation or restrictions, and the agent has full read and write access to your filesystem." https://antigravity.google/docs/agent-settings (확인일 2026-11-01)
 [^auto]: Antigravity 공식 문서, 「Agent settings」. "Auto (shown as Auto (Preview) in version 2.29.0 and earlier)" https://antigravity.google/docs/agent-settings / 「Changelog」 2.30.0. "The Auto permission preset is no longer marked Preview." https://antigravity.google/docs/changelog (확인일 2026-12-06)
 [^auto-where]: Antigravity 공식 문서, 「Agent settings」. "Auto (shown as Auto (Preview) in version 2.29.0 and earlier) is available in v2.23.0+ on macOS and Linux" / "and v2.26.0+ on Windows when the sandbox is available." / "It isn’t currently available for business or enterprise accounts" https://antigravity.google/docs/agent-settings (확인일 2026-12-06)
@@ -129,6 +131,7 @@ Git 명령을 몰라도 됩니다. 에이전트에게 "지금 상태를 Git으�
 [^sandbox]: Antigravity 공식 문서, 「Terminal sandbox」. "Antigravity includes a **terminal sandbox**, enabled by default, that isolates shell commands executed by agents." https://antigravity.google/docs/sandbox (확인일 2026-11-01)
 [^no-net]: Antigravity 공식 문서, 「Agent permissions」. "**Default** (_“Ask before sensitive operations.”_): Terminal commands run inside the isolated **[Terminal sandbox](https://antigravity.google/docs/sandbox)** with access restricted to your workspace and temp directories and **no network access**." https://antigravity.google/docs/permissions (확인일 2026-11-01)
 [^sensitive]: Antigravity 공식 문서, 「Terminal sandbox」. "Sensitive files such as `~/.ssh` and `.env` are blocked, anything not explicitly mounted is invisible inside the sandbox, and network access is limited to domains you’ve approved." https://antigravity.google/docs/sandbox (확인일 2026-11-01)
+[^outside]: Antigravity 공식 문서, 「Terminal sandbox」. "**Default**: Requests to run outside the sandbox always pause for your approval" https://antigravity.google/docs/sandbox (확인일 2026-12-06)
 [^files]: Antigravity 공식 문서, 「Agent permissions」. "**Workspace files**: Reading and writing files inside your active project directory is allowed without prompting, while non-workspace files require approval." https://antigravity.google/docs/permissions (확인일 2026-11-01)
 [^web]: Antigravity 공식 문서, 「Agent permissions」. "**Web browsing defaults to Ask**: Actions for `read_url` and `execute_url` default to **Ask**." https://antigravity.google/docs/permissions (확인일 2026-11-01)
 [^order]: Antigravity 공식 문서, 「Agent permissions」. "**Precedence rule**: Conflicting rules are strictly evaluated in priority order: **Deny > Ask > Allow**." https://antigravity.google/docs/permissions (확인일 2026-11-01)

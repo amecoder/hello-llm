@@ -59,6 +59,8 @@ Antigravity 앱의 에이전트는 **프로젝트**(Projects) 안에서 일합�
 
 일을 마치면 에이전트가 **정리 보고**(Walkthrough)를 만들어 무엇이 바뀌었는지 요약합니다.[^walkthrough]
 
+![계획부터 받고 진행하는 흐름: 요청 → Planning mode로 먼저 계획 → Implementation plan(계획서) → 계획을 읽고 승인(계획 카드의 Proceed, 버튼이 없으면 proceed 입력) → 실행 → Walkthrough(정리 보고) → Review 창에서 바뀐 내용 보기](assets/ch602-plan-flow.svg)
+
 처음에는 **Request review**(내 승인을 기다리는 방식)로 두는 것이 안전합니다. 에이전트가 계획을 만들면 멈추고 내가 Proceed를 누를 때까지 기다립니다.[^review-mode] 검토 방식은 Settings → **General**의 **Plan Review Policy**에서 고릅니다. 설정 화면에는 Request review가 **Always Ask**로 보입니다.[^review-mode]
 
 ::: details 자세히 (눌러서 펼치기)

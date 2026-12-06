@@ -29,6 +29,8 @@ Antigravityは、ルールとスキルを決まったフォルダから探しま
 
 `CLAUDE.md` は、ルールファイルの一覧にありません。[^names] Claude Codeでだけ使っていたルールがあるなら、`AGENTS.md` にも書いておいてください（Codex 3章と同じ理由です）。
 
+![整理ツールのフォルダに、AGENTS.md・.agents/skillsとCLAUDE.mdがある。CodexとAntigravityはAGENTS.mdと.agents/skillsを読む。CLAUDE.mdはClaude Codeで使っていたルールファイルで、Antigravityのルールファイル一覧にはない](assets/ch603-where.svg)
+
 `AGENTS.md` は、ファイルの先頭に別の設定行を付けずに、そのまま書きます。そして、**内容全体が常にオンです**（`always_on`）。[^always] 直したルールとスキルは、次のメッセージからすぐ反映されます。[^reread]
 
 <Quiz id="ch603-where" />

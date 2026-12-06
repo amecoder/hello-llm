@@ -35,6 +35,8 @@ Antigravity에는 예약이 **두 종류** 있습니다.
 
 `/schedule`은 한 번 울리는 타이머나 반복 일정을 만들고, 기다리는 동안 대화를 막지 않습니다.[^schedule] 하지만 그 대화에 속하므로, **매주 금요일 주간 회고**처럼 계속 돌릴 일은 **Automations**를 씁니다.[^scoped]
 
+![예약 두 종류: /schedule은 만든 대화 안에 있어 그 대화 동안만 돌고 매번 같은 대화를 깨운다. Automations는 대화 밖(앱 사이드바)에 있어 앱을 다시 켜도 유지되고, Runs in에서 매번 새 대화로 시작할지 매번 같은 대화(2.38.0부터, 내 컴퓨터에서 도는 Automations)로 돌지 고른다](assets/ch605-schedule.svg)
+
 Automations는 자리를 비운 동안에도 정해 둔 일정에 따라 에이전트에게 메시지를 보냅니다.[^automations] 앱 왼쪽 사이드바의 **Automations**에서 엽니다.[^sidebar]
 
 만드는 법과 시험하는 법은 따로 있습니다.[^run-now]

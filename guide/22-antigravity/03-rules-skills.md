@@ -29,6 +29,8 @@ Antigravity는 규칙과 스킬을 정해진 폴더에서 찾습니다.[^where]
 
 `CLAUDE.md`는 규칙 파일 목록에 없습니다.[^names] Claude Code에서만 쓰던 규칙이 있다면 `AGENTS.md`에도 적어 두세요(Codex 3장과 같은 이유).
 
+![정리도구 폴더에 AGENTS.md·.agents/skills와 CLAUDE.md가 있다. Codex와 Antigravity는 AGENTS.md와 .agents/skills를 읽는다. CLAUDE.md는 Claude Code에서 쓰던 규칙 파일이고, Antigravity의 규칙 파일 목록에는 없다](assets/ch603-where.svg)
+
 `AGENTS.md`는 파일 맨 앞에 따로 설정 줄을 붙이지 않고 그냥 씁니다. 그리고 **내용 전체가 늘 켜져 있습니다**(`always_on`).[^always] 고친 규칙과 스킬은 다음 메시지부터 바로 적용됩니다.[^reread]
 
 <Quiz id="ch603-where" />

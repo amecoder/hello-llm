@@ -1,0 +1,402 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 150,
+   "width": 180,
+   "height": 80,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "agy -p\n\"やること\"",
+    "fontSize": 18
+   },
+   "id": "a"
+  },
+  {
+   "type": "rectangle",
+   "x": 250,
+   "y": 150,
+   "width": 200,
+   "height": 80,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "autoモード\n柵が自動でオン",
+    "fontSize": 18
+   },
+   "id": "b"
+  },
+  {
+   "type": "rectangle",
+   "x": 520,
+   "y": 0,
+   "width": 260,
+   "height": 90,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "作業フォルダの中の読み書き\n柵の中のコマンド",
+    "fontSize": 18
+   },
+   "id": "c1"
+  },
+  {
+   "type": "diamond",
+   "x": 520,
+   "y": 140,
+   "width": 260,
+   "height": 160,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "柵の外の\nコマンド：\n安全で元に\n戻せる？",
+    "fontSize": 16
+   },
+   "id": "c2"
+  },
+  {
+   "type": "rectangle",
+   "x": 830,
+   "y": 180,
+   "width": 170,
+   "height": 80,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "実行",
+    "fontSize": 18
+   },
+   "id": "d"
+  },
+  {
+   "type": "rectangle",
+   "x": 520,
+   "y": 380,
+   "width": 260,
+   "height": 90,
+   "backgroundColor": "#ffc9c9",
+   "fillStyle": "solid",
+   "label": {
+    "text": "聞く画面がなく\n静かに拒否（soft-deny）",
+    "fontSize": 18
+   },
+   "id": "e"
+  },
+  {
+   "type": "rectangle",
+   "x": 830,
+   "y": 380,
+   "width": 170,
+   "height": 90,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "止まらずに終わる\n終了コード0",
+    "fontSize": 18
+   },
+   "id": "f"
+  },
+  {
+   "type": "rectangle",
+   "x": 380,
+   "y": 540,
+   "width": 290,
+   "height": 70,
+   "backgroundColor": "#ffffff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "stdout（標準出力）\n答え",
+    "fontSize": 18
+   },
+   "id": "o1"
+  },
+  {
+   "type": "rectangle",
+   "x": 710,
+   "y": 540,
+   "width": 290,
+   "height": 70,
+   "backgroundColor": "#ffffff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "stderr（別の経路）\n拒否の案内",
+    "fontSize": 18
+   },
+   "id": "o2"
+  },
+  {
+   "type": "arrow",
+   "x": 180,
+   "y": 190,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     68,
+     0
+    ]
+   ],
+   "width": 68,
+   "height": 0,
+   "start": {
+    "id": "a"
+   },
+   "end": {
+    "id": "b"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 450,
+   "y": 170,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     68,
+     -115
+    ]
+   ],
+   "width": 68,
+   "height": 115,
+   "start": {
+    "id": "b"
+   },
+   "end": {
+    "id": "c1"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 450,
+   "y": 210,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     68,
+     10
+    ]
+   ],
+   "width": 68,
+   "height": 10,
+   "start": {
+    "id": "b"
+   },
+   "end": {
+    "id": "c2"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 780,
+   "y": 45,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     135,
+     133
+    ]
+   ],
+   "width": 135,
+   "height": 133,
+   "start": {
+    "id": "c1"
+   },
+   "end": {
+    "id": "d"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 780,
+   "y": 220,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     48,
+     0
+    ]
+   ],
+   "width": 48,
+   "height": 0,
+   "start": {
+    "id": "c2"
+   },
+   "end": {
+    "id": "d"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 775,
+   "y": 182,
+   "width": 60,
+   "height": 32,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "はい",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 650,
+   "y": 300,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     78
+    ]
+   ],
+   "width": 0,
+   "height": 78,
+   "start": {
+    "id": "c2"
+   },
+   "end": {
+    "id": "e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 655,
+   "y": 318,
+   "width": 100,
+   "height": 32,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "いいえ",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 780,
+   "y": 425,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     48,
+     0
+    ]
+   ],
+   "width": 48,
+   "height": 0,
+   "start": {
+    "id": "e"
+   },
+   "end": {
+    "id": "f"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 915,
+   "y": 260,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     118
+    ]
+   ],
+   "width": 0,
+   "height": 118,
+   "start": {
+    "id": "d"
+   },
+   "end": {
+    "id": "f"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 915,
+   "y": 470,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -390,
+     68
+    ]
+   ],
+   "width": 390,
+   "height": 68,
+   "start": {
+    "id": "f"
+   },
+   "end": {
+    "id": "o1"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 915,
+   "y": 470,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -60,
+     68
+    ]
+   ],
+   "width": 60,
+   "height": 68,
+   "start": {
+    "id": "f"
+   },
+   "end": {
+    "id": "o2"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 290,
+   "width": 480,
+   "height": 70,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "autoが使えなければdefaultモード:\nシェルコマンドも「聞く」なので静かに拒否",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  }
+ ]
+}

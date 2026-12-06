@@ -1,0 +1,244 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 0,
+   "width": 140,
+   "height": 90,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Petición",
+    "fontSize": 18
+   },
+   "id": "n1"
+  },
+  {
+   "type": "rectangle",
+   "x": 210,
+   "y": 0,
+   "width": 220,
+   "height": 90,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Planning mode\nprimero el plan",
+    "fontSize": 18
+   },
+   "id": "n2"
+  },
+  {
+   "type": "rectangle",
+   "x": 500,
+   "y": 0,
+   "width": 220,
+   "height": 90,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Implementation plan\nplan de trabajo",
+    "fontSize": 18
+   },
+   "id": "n3"
+  },
+  {
+   "type": "rectangle",
+   "x": 790,
+   "y": 0,
+   "width": 210,
+   "height": 90,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Lees el plan\ny lo apruebas",
+    "fontSize": 18
+   },
+   "id": "n4"
+  },
+  {
+   "type": "arrow",
+   "x": 140,
+   "y": 45,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     68,
+     0
+    ]
+   ],
+   "width": 68,
+   "height": 0,
+   "start": {
+    "id": "n1"
+   },
+   "end": {
+    "id": "n2"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 430,
+   "y": 45,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     68,
+     0
+    ]
+   ],
+   "width": 68,
+   "height": 0,
+   "start": {
+    "id": "n2"
+   },
+   "end": {
+    "id": "n3"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 720,
+   "y": 45,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     68,
+     0
+    ]
+   ],
+   "width": 68,
+   "height": 0,
+   "start": {
+    "id": "n3"
+   },
+   "end": {
+    "id": "n4"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 895,
+   "y": 90,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     158
+    ]
+   ],
+   "width": 0,
+   "height": 158,
+   "start": {
+    "id": "n4"
+   },
+   "end": {
+    "id": "n5"
+   },
+   "label": {
+    "text": "Proceed en la tarjeta\ndel plan (sin botón:\nresponde proceed)",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 790,
+   "y": 250,
+   "width": 210,
+   "height": 90,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Ejecución",
+    "fontSize": 18
+   },
+   "id": "n5"
+  },
+  {
+   "type": "rectangle",
+   "x": 500,
+   "y": 250,
+   "width": 220,
+   "height": 90,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Walkthrough\ninforme de lo ordenado",
+    "fontSize": 18
+   },
+   "id": "n6"
+  },
+  {
+   "type": "rectangle",
+   "x": 210,
+   "y": 250,
+   "width": 220,
+   "height": 90,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Ver los cambios en\nla ventana Review",
+    "fontSize": 18
+   },
+   "id": "n7"
+  },
+  {
+   "type": "arrow",
+   "x": 790,
+   "y": 295,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -68,
+     0
+    ]
+   ],
+   "width": 68,
+   "height": 0,
+   "start": {
+    "id": "n5"
+   },
+   "end": {
+    "id": "n6"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 500,
+   "y": 295,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -68,
+     0
+    ]
+   ],
+   "width": 68,
+   "height": 0,
+   "start": {
+    "id": "n6"
+   },
+   "end": {
+    "id": "n7"
+   }
+  }
+ ]
+}

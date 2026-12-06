@@ -1,0 +1,236 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 0,
+   "width": 440,
+   "height": 330,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid"
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 8,
+   "width": 440,
+   "height": 56,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "创建它的对话里",
+    "fontSize": 18,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 50,
+   "y": 72,
+   "width": 340,
+   "height": 90,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "/schedule\n定时器·重复日程",
+    "fontSize": 18
+   },
+   "id": "s"
+  },
+  {
+   "type": "arrow",
+   "x": 220,
+   "y": 162,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     61
+    ]
+   ],
+   "width": 0,
+   "height": 61,
+   "start": {
+    "id": "s"
+   },
+   "end": {
+    "id": "w"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 50,
+   "y": 225,
+   "width": 340,
+   "height": 80,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "唤醒同一场对话",
+    "fontSize": 18
+   },
+   "id": "w"
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 340,
+   "width": 440,
+   "height": 40,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "只在那场对话期间运行",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 540,
+   "y": 0,
+   "width": 460,
+   "height": 100,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Automations\n对话之外（应用侧边栏）\n重新打开应用也保留",
+    "fontSize": 18
+   },
+   "id": "a"
+  },
+  {
+   "type": "arrow",
+   "x": 660,
+   "y": 100,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -20,
+     128
+    ]
+   ],
+   "width": 20,
+   "height": 128,
+   "start": {
+    "id": "a"
+   },
+   "end": {
+    "id": "n"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 880,
+   "y": 100,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     20,
+     128
+    ]
+   ],
+   "width": 20,
+   "height": 128,
+   "start": {
+    "id": "a"
+   },
+   "end": {
+    "id": "c"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 690,
+   "y": 140,
+   "width": 160,
+   "height": 36,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Runs in",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 540,
+   "y": 230,
+   "width": 200,
+   "height": 100,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "每次以新对话\n开始",
+    "fontSize": 16
+   },
+   "id": "n"
+  },
+  {
+   "type": "rectangle",
+   "x": 760,
+   "y": 230,
+   "width": 240,
+   "height": 100,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "每次用同一场对话\n（Same conversation\neach run · 2.38.0 起）",
+    "fontSize": 16
+   },
+   "id": "c"
+  },
+  {
+   "type": "rectangle",
+   "x": 540,
+   "y": 340,
+   "width": 460,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "“同一场对话”可在自己电脑上\n运行的 Automations 里选",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 400,
+   "width": 440,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "例：等待期间\n不会堵住对话的定时器",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 540,
+   "y": 400,
+   "width": 460,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "例：每周五的每周回顾",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  }
+ ]
+}

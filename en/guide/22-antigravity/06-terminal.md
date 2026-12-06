@@ -59,6 +59,8 @@ In the terminal window, you usually see both together. Don't be surprised if the
 
 If you don't set a mode, `-p` also runs in auto mode from 1.5.7 on. It runs in default mode only when auto is not available.[^headless-auto] In any mode, an action that needs permission it cannot get is **silently denied** (soft-deny). In default mode, shell commands default to "Ask," so they get denied this way.[^policy] A silent denial does not stop the run; it finishes with **exit code 0** and only reports what was blocked to stderr.[^soft]
 
+![How agy -p runs: request → auto mode (the fence turns on) → reads and writes in the folder and commands inside the fence run → a command outside the fence runs if it is safe and reversible; otherwise there is no prompt window, so it is silently denied (soft-deny) → the run doesn't stop and ends with exit code 0, with the answer on stdout and the denial notice on stderr](assets/ch606-agy-p.svg)
+
 <Quiz id="ch606-headless" />
 
 ## Four Pitfalls We Ran Into

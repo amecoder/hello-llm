@@ -1,0 +1,224 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "x": 255,
+   "y": 0,
+   "width": 235,
+   "height": 34,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "最初に選ばれている",
+    "fontSize": 16,
+    "strokeColor": "#1971c2"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 40,
+   "width": 235,
+   "height": 60,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Request Review",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 255,
+   "y": 40,
+   "width": 235,
+   "height": 60,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Default",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 510,
+   "y": 40,
+   "width": 235,
+   "height": 60,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Auto",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 765,
+   "y": 40,
+   "width": 235,
+   "height": 60,
+   "backgroundColor": "#ffc9c9",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Turbo",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 110,
+   "width": 235,
+   "height": 100,
+   "backgroundColor": "#ffffff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "すべてのコマンドで\n許可を求める",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 255,
+   "y": 110,
+   "width": 235,
+   "height": 100,
+   "backgroundColor": "#ffffff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "柵の中では聞かず、\n外に出るときに\n聞く",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 510,
+   "y": 110,
+   "width": 235,
+   "height": 100,
+   "backgroundColor": "#ffffff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "安全なコマンドは\n任せ、危険な\nコマンドだけ聞く",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 765,
+   "y": 110,
+   "width": 235,
+   "height": 100,
+   "backgroundColor": "#ffffff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "制限なしに\nすべて実行（柵なしで\nパソコン全体）",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 218,
+   "width": 235,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "最初、慎重にしたい仕事",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 255,
+   "y": 218,
+   "width": 235,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "慣れてから",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 510,
+   "y": 218,
+   "width": 235,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "慣れてから",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 765,
+   "y": 218,
+   "width": 235,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "ほとんど使わない",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 0,
+   "y": 290,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     1000,
+     0
+    ]
+   ],
+   "width": 1000,
+   "height": 0,
+   "startArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 300,
+   "width": 400,
+   "height": 36,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "← 多く聞く（厳しい）",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 600,
+   "y": 300,
+   "width": 400,
+   "height": 36,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "聞かない（緩い）→",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  }
+ ]
+}

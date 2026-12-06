@@ -59,6 +59,8 @@ At first, we recommend **Planning mode**. When the **Implementation plan** comes
 
 When the agent finishes a task, it creates a **Walkthrough** to summarize what changed.[^walkthrough]
 
+![Getting a plan first: request → Planning mode makes a plan first → Implementation plan → read the plan and approve (Proceed on the plan card; with no button, reply proceed) → run → Walkthrough (summary of changes) → check changes in the Review pane](assets/ch602-plan-flow.svg)
+
 At first, it is safe to leave it on **Request review** (waiting for your approval). When the agent makes a plan, it stops and waits until you click Proceed.[^review-mode] You choose how you review work under **Plan Review Policy** in Settings → **General**. On the settings screen, Request review appears as **Always Ask**.[^review-mode]
 
 ::: details More details (click to expand)

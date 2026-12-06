@@ -1,0 +1,224 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "x": 255,
+   "y": 0,
+   "width": 235,
+   "height": 34,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Elegido al principio",
+    "fontSize": 16,
+    "strokeColor": "#1971c2"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 40,
+   "width": 235,
+   "height": 60,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Request Review",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 255,
+   "y": 40,
+   "width": 235,
+   "height": 60,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Default",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 510,
+   "y": 40,
+   "width": 235,
+   "height": 60,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Auto",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 765,
+   "y": 40,
+   "width": 235,
+   "height": 60,
+   "backgroundColor": "#ffc9c9",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Turbo",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 110,
+   "width": 235,
+   "height": 100,
+   "backgroundColor": "#ffffff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Pide permiso para\ntodos los comandos",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 255,
+   "y": 110,
+   "width": 235,
+   "height": 100,
+   "backgroundColor": "#ffffff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Dentro del vallado\nno pregunta; pregunta\nal salir fuera",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 510,
+   "y": 110,
+   "width": 235,
+   "height": 100,
+   "backgroundColor": "#ffffff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Los seguros los hace\nsolo; pregunta solo\npor los peligrosos",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 765,
+   "y": 110,
+   "width": 235,
+   "height": 100,
+   "backgroundColor": "#ffffff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Ejecuta todo sin\nlímites (sin vallado,\ntoda la computadora)",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 218,
+   "width": 235,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Al principio,\ntareas delicadas",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 255,
+   "y": 218,
+   "width": 235,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Cuando ya te has\nacostumbrado",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 510,
+   "y": 218,
+   "width": 235,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Cuando ya te has\nacostumbrado",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 765,
+   "y": 218,
+   "width": 235,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Casi no se usa",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 0,
+   "y": 290,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     1000,
+     0
+    ]
+   ],
+   "width": 1000,
+   "height": 0,
+   "startArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 300,
+   "width": 400,
+   "height": 36,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "← Pregunta más (estricto)",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 600,
+   "y": 300,
+   "width": 400,
+   "height": 36,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "No pregunta (flojo) →",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  }
+ ]
+}

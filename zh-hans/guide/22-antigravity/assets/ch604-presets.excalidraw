@@ -1,0 +1,224 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "x": 255,
+   "y": 0,
+   "width": 235,
+   "height": 34,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "一开始选中的",
+    "fontSize": 16,
+    "strokeColor": "#1971c2"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 40,
+   "width": 235,
+   "height": 60,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Request Review",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 255,
+   "y": 40,
+   "width": 235,
+   "height": 60,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Default",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 510,
+   "y": 40,
+   "width": 235,
+   "height": 60,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Auto",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 765,
+   "y": 40,
+   "width": 235,
+   "height": 60,
+   "backgroundColor": "#ffc9c9",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Turbo",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 110,
+   "width": 235,
+   "height": 100,
+   "backgroundColor": "#ffffff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "所有命令\n都要许可",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 255,
+   "y": 110,
+   "width": 235,
+   "height": 100,
+   "backgroundColor": "#ffffff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "在围栏内不问，\n要出围栏时才问",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 510,
+   "y": 110,
+   "width": 235,
+   "height": 100,
+   "backgroundColor": "#ffffff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "安全的命令自动\n执行，只问有\n风险的命令",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 765,
+   "y": 110,
+   "width": 235,
+   "height": 100,
+   "backgroundColor": "#ffffff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "不设限制，全部执行\n（没有围栏，\n可读写整台电脑）",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 218,
+   "width": 235,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "刚开始、需要谨慎的事",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 255,
+   "y": 218,
+   "width": 235,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "熟悉之后",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 510,
+   "y": 218,
+   "width": 235,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "熟悉之后",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 765,
+   "y": 218,
+   "width": 235,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "几乎不用",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 0,
+   "y": 290,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     1000,
+     0
+    ]
+   ],
+   "width": 1000,
+   "height": 0,
+   "startArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 300,
+   "width": 400,
+   "height": 36,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "← 问得多（收紧）",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 600,
+   "y": 300,
+   "width": 400,
+   "height": 36,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "不问（放宽）→",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  }
+ ]
+}

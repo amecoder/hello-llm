@@ -1,0 +1,232 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 0,
+   "width": 1000,
+   "height": 200,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid"
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 8,
+   "width": 1000,
+   "height": 40,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Organizer folder",
+    "fontSize": 20,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 25,
+   "y": 58,
+   "width": 460,
+   "height": 112,
+   "backgroundColor": "#ffffff",
+   "fillStyle": "solid",
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "rectangle",
+   "x": 615,
+   "y": 58,
+   "width": 260,
+   "height": 112,
+   "backgroundColor": "#ffffff",
+   "fillStyle": "solid",
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "rectangle",
+   "x": 40,
+   "y": 80,
+   "width": 200,
+   "height": 70,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "AGENTS.md",
+    "fontSize": 20
+   },
+   "id": "f1"
+  },
+  {
+   "type": "rectangle",
+   "x": 270,
+   "y": 80,
+   "width": 200,
+   "height": 70,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": ".agents/skills",
+    "fontSize": 20
+   },
+   "id": "f2"
+  },
+  {
+   "type": "rectangle",
+   "x": 645,
+   "y": 80,
+   "width": 200,
+   "height": 70,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "CLAUDE.md",
+    "fontSize": 20
+   },
+   "id": "f3"
+  },
+  {
+   "type": "rectangle",
+   "x": 40,
+   "y": 300,
+   "width": 200,
+   "height": 70,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Codex",
+    "fontSize": 20
+   },
+   "id": "r1"
+  },
+  {
+   "type": "rectangle",
+   "x": 270,
+   "y": 300,
+   "width": 200,
+   "height": 70,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Antigravity",
+    "fontSize": 20
+   },
+   "id": "r2"
+  },
+  {
+   "type": "rectangle",
+   "x": 645,
+   "y": 300,
+   "width": 200,
+   "height": 70,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Claude Code",
+    "fontSize": 20
+   },
+   "id": "r3"
+  },
+  {
+   "type": "arrow",
+   "x": 140,
+   "y": 298,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     -126
+    ]
+   ],
+   "width": 0,
+   "height": 126,
+   "start": {
+    "id": "r1"
+   },
+   "end": {
+    "id": "f1"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 370,
+   "y": 298,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     -126
+    ]
+   ],
+   "width": 0,
+   "height": 126,
+   "start": {
+    "id": "r2"
+   },
+   "end": {
+    "id": "f2"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 745,
+   "y": 298,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     -126
+    ]
+   ],
+   "width": 0,
+   "height": 126,
+   "start": {
+    "id": "r3"
+   },
+   "end": {
+    "id": "f3"
+   },
+   "label": {
+    "text": "Rules used in\nClaude Code",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 385,
+   "width": 500,
+   "height": 60,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Both read the same files\nno need to move anything",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 500,
+   "y": 385,
+   "width": 500,
+   "height": 60,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "CLAUDE.md is not on\nAntigravity's rule-file list",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  }
+ ]
+}

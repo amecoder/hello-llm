@@ -48,6 +48,8 @@ Si no puedes usar auto, arranca en el modo `default`. En ese caso pregunta antes
 
 Si no fijas un modo, desde la 1.5.7 `-p` también funciona en modo auto, y solo usa el modo default cuando auto no está disponible.[^headless-auto] En cualquier modo, una acción que necesita permiso y no puede obtenerlo se **rechaza en silencio** (soft-deny). En el modo default, los comandos de shell tienen por defecto «preguntar», así que se rechazan de esta forma.[^policy] El rechazo silencioso no detiene la ejecución: termina con **código de salida 0** y solo avisa por stderr de qué se ha bloqueado.[^soft]
 
+![Cómo funciona agy -p: petición → modo auto (se activa la valla) → leer y escribir en la carpeta y los comandos dentro de la valla se ejecutan → un comando fuera de la valla se ejecuta si es seguro y reversible; si no, como no hay ventana que pregunte, se rechaza en silencio (soft-deny) → la ejecución no se detiene y termina con código de salida 0: la respuesta sale por stdout y el aviso del rechazo por stderr](assets/ch606-agy-p.svg)
+
 <Quiz id="ch606-headless" />
 
 ## Las cuatro trampas que encontró esta guía

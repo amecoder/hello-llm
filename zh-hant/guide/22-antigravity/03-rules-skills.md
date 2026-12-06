@@ -29,6 +29,8 @@ Antigravity 會在固定的資料夾裡查詢規則和技能。[^where]
 
 `CLAUDE.md` 不在規則檔案列表裡。[^names] 如果有只在 Claude Code 裡用過的規則，也請寫進 `AGENTS.md`（和 Codex 第3章的理由相同）。
 
+![整理工具資料夾裡有 AGENTS.md、.agents/skills 和 CLAUDE.md。Codex 和 Antigravity 讀 AGENTS.md 和 .agents/skills。CLAUDE.md 是在 Claude Code 裡用過的規則檔案，不在 Antigravity 的規則檔案列表裡](assets/ch603-where.svg)
+
 `AGENTS.md` 不用在檔案最前面另加設定行，直接寫就行。而且**整個內容始終是開啟的**（`always_on`）。[^always] 修改過的規則和技能，從下一條訊息起立刻生效。[^reread]
 
 <Quiz id="ch603-where" />

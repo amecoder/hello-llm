@@ -1,0 +1,236 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 0,
+   "width": 440,
+   "height": 330,
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid"
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 8,
+   "width": 440,
+   "height": 56,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "만든 대화 안",
+    "fontSize": 18,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 50,
+   "y": 72,
+   "width": 340,
+   "height": 90,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "/schedule\n타이머·반복 일정",
+    "fontSize": 18
+   },
+   "id": "s"
+  },
+  {
+   "type": "arrow",
+   "x": 220,
+   "y": 162,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     61
+    ]
+   ],
+   "width": 0,
+   "height": 61,
+   "start": {
+    "id": "s"
+   },
+   "end": {
+    "id": "w"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 50,
+   "y": 225,
+   "width": 340,
+   "height": 80,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "같은 대화를 깨움",
+    "fontSize": 18
+   },
+   "id": "w"
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 340,
+   "width": 440,
+   "height": 40,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "그 대화 동안만 돈다",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 540,
+   "y": 0,
+   "width": 460,
+   "height": 100,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Automations\n대화 밖(앱 사이드바)\n앱을 다시 켜도 유지",
+    "fontSize": 18
+   },
+   "id": "a"
+  },
+  {
+   "type": "arrow",
+   "x": 660,
+   "y": 100,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -20,
+     128
+    ]
+   ],
+   "width": 20,
+   "height": 128,
+   "start": {
+    "id": "a"
+   },
+   "end": {
+    "id": "n"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 880,
+   "y": 100,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     20,
+     128
+    ]
+   ],
+   "width": 20,
+   "height": 128,
+   "start": {
+    "id": "a"
+   },
+   "end": {
+    "id": "c"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 690,
+   "y": 140,
+   "width": 160,
+   "height": 36,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Runs in",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 540,
+   "y": 230,
+   "width": 200,
+   "height": 100,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "매번 새 대화로\n시작",
+    "fontSize": 16
+   },
+   "id": "n"
+  },
+  {
+   "type": "rectangle",
+   "x": 760,
+   "y": 230,
+   "width": 240,
+   "height": 100,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "매번 같은 대화\n(Same conversation\neach run · 2.38.0부터)",
+    "fontSize": 16
+   },
+   "id": "c"
+  },
+  {
+   "type": "rectangle",
+   "x": 540,
+   "y": 340,
+   "width": 460,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "「같은 대화」는 내 컴퓨터에서 도는\nAutomations에서 고를 수 있음",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 0,
+   "y": 400,
+   "width": 440,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "예: 기다리는 동안 대화를\n막지 않는 타이머",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 540,
+   "y": 400,
+   "width": 460,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "예: 매주 금요일 주간 회고",
+    "fontSize": 16,
+    "strokeColor": "#495057"
+   }
+  }
+ ]
+}
