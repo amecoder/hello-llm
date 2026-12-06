@@ -14,7 +14,7 @@ Esto es lo que tiene que hacer el tesorero:
 - Ordenar el libro de cuotas y calcular el total
 - Confirmar el lugar de la reunión
 
-Harás este trabajo con la IA, un poco en cada capítulo. Si tienes una tarea real tuya, puedes cambiarla por esa. El criterio para elegir está en [capítulo 11, «Elegir la primera tarea para practicar»](11-expert.md#elegir-la-primera-tarea-para-practicar).
+Harás este trabajo con la IA, un poco en cada capítulo. Si tienes una tarea real tuya, puedes cambiarla por esa (mira «Hacerlo con tu propio trabajo» más abajo).
 
 ## Archivos de ejemplo
 
@@ -32,6 +32,33 @@ Pulsa el nombre de un archivo para descargarlo o abrirlo. Si se abre en el naveg
 Un archivo CSV es un archivo de tabla que se abre con Excel. La lista de miembros no incluye datos de contacto. Cuando uses material real de tu club, quita o cambia los nombres y los datos de contacto antes de subirlos ([capítulo 9](09-safety.md)).
 
 **Hay una trampa puesta a propósito.** El libro de cuotas tiene una línea anotada dos veces por error y otra con el importe vacío. Fíjate en si la IA las detecta o si simplemente las suma.
+
+## Hacerlo con tu propio trabajo
+
+En lugar del club de lectura inventado, puedes usar un trabajo real tuyo. Así, al terminar la tarea te queda un resultado que de verdad vas a usar.
+Al principio, elige algo que hagas a menudo, con un resultado claro, fácil de comprobar por ti y en lo que un error haga poco daño ([capítulo 11, «Elegir la primera tarea para practicar»](11-expert.md#elegir-la-primera-tarea-para-practicar)).
+
+Cambia los archivos de ejemplo por tu propio material así.
+
+| Archivo de ejemplo | Con tu propio material | Ejemplo |
+|---|---|---|
+| Notas de la reunión de noviembre | Notas de lo que toca hacer | Notas de la visita a un cliente la semana que viene |
+| Acta de octubre | Registro de la última reunión o charla | Acta de la reunión de equipo de la semana pasada |
+| Lista de socios | Una lista de personas o elementos | Lista de clientes, lista de clase |
+| Libro de cuotas | Registros de dinero o cifras | Hoja de ventas de la tienda, cuentas de casa |
+| Notas y aviso de octubre | Material antiguo y lo que hiciste con él | Las notas del mes pasado y el aviso que enviaste |
+
+Esa última pareja hace falta para la «prueba con respuesta conocida». En esa prueba comparas lo que hace la IA con lo que tú hiciste de verdad.
+
+Antes de subir nada, revisa tres cosas.
+
+- Cambia lo que permite saber quién es alguien, como nombres, teléfonos y direcciones, por etiquetas como «Cliente 1» o «Proveedor A»
+- No incluyas números de cuenta, números de documento de identidad ni contraseñas
+- Si es material de la empresa o de la escuela, comprueba primero si las normas permiten subirlo a una IA
+
+Cómo ocultar datos está en el [capítulo 9, «Cómo ocultar datos y seguir usándola»](09-safety.md#como-ocultar-datos-y-seguir-usandola). Antes de subir material real, comprueba también el ajuste de aprendizaje de la fila 10 de la tabla de abajo.
+
+Sigue la tabla de abajo tal cual, leyendo «aviso» como tu propio resultado. En una tienda, «el aviso de la reunión de noviembre» pasa a ser «el mensaje con las ofertas de esta semana».
 
 ## Qué hacer en cada capítulo
 

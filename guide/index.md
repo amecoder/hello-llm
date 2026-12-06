@@ -132,3 +132,31 @@ features:
 | 2 | [ChatGPT](/guide/11-chatgpt/) · [Claude](/guide/10-claude/) · [Gemini](/guide/12-gemini/) | 서비스별 기능과 활용법 |
 | 3 | [Claude Code](/guide/20-claude-code/) · [Claude Code 터미널](/guide/23-claude-code-cli/) · [Codex](/guide/21-codex/) · [Antigravity](/guide/22-antigravity/) | 내 컴퓨터에서 일하는 코딩 AI 도구 |
 | 4 | [AI-SDLC](/guide/30-ai-sdlc/) | AI와 함께 기획부터 배포까지 — 소프트웨어 개발 전 과정(SDLC) |
+
+## 내 상황에 맞는 길
+
+어디서부터 읽을지 모르겠다면 내 상황과 가까운 길을 골라 보세요. 길마다 먼저 읽을 장, 바로 쓸 프롬프트, 처음 해 볼 일 하나를 모았습니다. 다 읽은 뒤에는 2단계에서 내가 쓰는 서비스 하나로 넘어가면 됩니다.
+
+### 가게를 한다면
+
+- **먼저 읽을 장**: [4장 프롬프트 기초](00-common/04-prompt-basics.md) → [7장 「엑셀로 옮길 때는 표로 받기」](00-common/07-structured-prompts.md#_3-엑셀로-옮길-때는-표로-받기) → [11장 「표와 숫자 맡기기」](00-common/11-expert.md#표와-숫자-맡기기) → [9장 「개인정보와 비밀」](00-common/09-safety.md#_2-개인정보와-비밀-—-넣기-전에-한-번-생각하기)
+- **바로 쓸 프롬프트**: [정중하게 거절하는 답장](00-common/prompt-library.md#부탁을-정중하게-거절하는-답장), [내 말투로 SNS 게시글](00-common/prompt-library.md#내-말투를-따라-하는-sns-게시글), [견적서 비교](00-common/prompt-library.md#견적서-여러-개-비교하기)
+- **처음 해 볼 일**: 지난주 판매 기록으로 요약표 만들기. 매주 돌아오고, 맞는지 내가 바로 볼 수 있는 일입니다([11장 「처음 연습할 일 고르기」](00-common/11-expert.md#처음-연습할-일-고르기)).
+
+### 회사에서 문서 일을 한다면
+
+- **먼저 읽을 장**: [4장 프롬프트 기초](00-common/04-prompt-basics.md) → [6장 「고쳐 달라고 잘 말하는 법」](00-common/06-conversation.md#고쳐-달라고-잘-말하는-법) → [7장 구조화 프롬프트](00-common/07-structured-prompts.md) → [9장 「개인정보와 비밀」](00-common/09-safety.md#_2-개인정보와-비밀-—-넣기-전에-한-번-생각하기)
+- **바로 쓸 프롬프트**: [회의록에서 할 일 뽑기](00-common/prompt-library.md#회의록에서-할-일-뽑기), [주간 보고 정리](00-common/prompt-library.md#주간-보고-정리하기), [명함을 엑셀용 표로](00-common/prompt-library.md#명함·연락처를-엑셀용-표로)
+- **처음 해 볼 일**: 지난 회의록 하나로 할 일 표 만들기. 회사 자료라면 이름과 거래처를 먼저 가리세요. 회사가 AI 사용 규칙을 정해 두었다면 그 규칙이 먼저입니다.
+
+### 공부하는 학생이라면
+
+- **먼저 읽을 장**: [1장 「못하는 것, 그리고 주의할 점」](00-common/01-what-is-llm.md#못하는-것-그리고-주의할-점) → [4장 프롬프트 기초](00-common/04-prompt-basics.md) → [9장 「저작권」](00-common/09-safety.md#_3-저작권-—-만든-것과-넣는-것) → [11장 「배우는 데 쓰기」](00-common/11-expert.md#배우는-데-쓰기)
+- **바로 쓸 프롬프트**: [내 눈높이에 맞춘 설명](00-common/prompt-library.md#내-눈높이에-맞춘-설명), [답 대신 질문으로 배우기](00-common/prompt-library.md#답-대신-질문으로-배우기), [자기소개서 약점 찾기](00-common/prompt-library.md#자기소개서-약점-찾기)
+- **처음 해 볼 일**: 수업에서 이해가 안 된 개념 하나를 내 눈높이로 설명받기. 과제에 AI를 써도 되는지는 학교와 선생님의 규칙을 먼저 확인하세요.
+
+### 집안일과 생활에 쓰고 싶다면
+
+- **먼저 읽을 장**: [4장 프롬프트 기초](00-common/04-prompt-basics.md) → [5장 「되묻게 하기」](00-common/05-prompt-patterns.md#_4-되묻게-하기-—-flipped-interaction) → [9장 「환각 확인하기」](00-common/09-safety.md#_1-그럴듯한-거짓말-—-환각-확인하기)
+- **바로 쓸 프롬프트**: [초대 문자 세 가지](00-common/prompt-library.md#분위기가-다른-초대-문자-세-가지), [두 선택지 비용 계산](00-common/prompt-library.md#두-선택지-비용-계산하기), [계획 전에 질문부터 받기](00-common/prompt-library.md#계획-세우기-전에-질문부터-받기)
+- **처음 해 볼 일**: 가족 여행이나 모임 계획을 세우기 전에 AI에게 질문부터 받기. 내가 미처 생각 못 한 조건을 AI가 먼저 물어봅니다.
