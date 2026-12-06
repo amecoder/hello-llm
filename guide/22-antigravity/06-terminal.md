@@ -65,13 +65,13 @@ auto를 쓸 수 없으면 `default` 모드로 시작합니다. 이때는 파일 
 
 ## 이 가이드가 겪은 함정
 
-이 가이드는 `agy -p`를 두 번 실제로 돌려 봤습니다. 2026년 11월에는 macOS에서 `agy` 1.4.12로, 2026년 12월 6일에는 Linux에서 `agy` 1.5.25로 돌렸습니다. 12월에는 정리도구 폴더와 같은 모양의 임시 폴더를 만들고, 실험마다 한 번씩 돌렸습니다.
+이 가이드는 `agy -p`를 두 차례(11월·12월) 실제로 돌려 봤습니다. 2026년 11월에는 macOS에서 `agy` 1.4.12로, 2026년 12월 6일에는 Linux에서 `agy` 1.5.25로 돌렸습니다. 12월에는 정리도구 폴더와 같은 모양의 임시 폴더를 만들고, 실험마다 한 번씩 돌렸습니다.
 
 먼저 알아 둘 점이 있습니다. 12월에 쓴 Linux 컴퓨터에서는 auto 모드를 쓸 수 없어서 `default` 모드로 돌았습니다. `--mode`를 붙이지 않으면 화면에는 아무 알림도 없었습니다. `--mode auto`를 붙였을 때만 "auto를 쓸 수 없어 default 모드로 계속한다"는 경고가 stderr에 나왔습니다.[^noauto] 그래서 auto 모드에서 어떻게 되는지는 재지 못했습니다.
 
 1. **빈 결과인데 성공 — 지금도 나옴.** 폴더 목록을 보려는 셸 명령(`ls`, 터미널에 치는 명령)이 거절되자, 아무 답도 내지 않고 종료 코드 0으로 끝났습니다. 1.4.12에서 세 번, 1.5.25에서는 네 번 모두 그랬습니다. `--mode accept-edits`를 붙여도 같았습니다. 1.5.25는 stderr에 "셸 명령 허락이 필요했지만 물을 수 없어 거절했다"는 안내를 남겼습니다.[^denied]
    - 할 일: 결과가 비면 stderr의 안내부터 읽으세요. 결과 파일이 실제로 생겼는지도 확인하세요.
-2. **옛 해결책이 안 통함 — 달라짐.** 1.4.12에서는 `--mode accept-edits`를 붙이고 "셸 명령은 쓰지 말고 파일 읽기만 해 줘"를 더하자 모두 성공했습니다. 1.5.25에서는 같은 명령에 표가 나오지 않았습니다. 대신 "셸 명령 없이는 폴더 목록을 볼 도구가 없다"며, 파일 이름을 알려 주거나 `ls`를 허락해 달라는 답이 왔습니다. 종료 코드는 0이었습니다.
+2. **옛 해결책이 안 통함 — 달라짐.** 1.4.12에서는 `--mode accept-edits`를 붙이고 "셸 명령은 쓰지 말고 파일 읽기만 해 줘"를 더하자 모두 성공했습니다. 1.5.25에서는 같은 명령에 파일 목록 표가 나오지 않았습니다. 대신 "폴더 목록을 볼 도구가 없다"는 이유와 함께, `ls`를 허락하거나 파일 이름을 알려 주면 표를 만들겠다는 답이 왔습니다. `--mode` 없이 같은 문장으로 돌렸을 때도 같은 답이 왔습니다. 두 번 모두 종료 코드는 0이었습니다.
    - 할 일: 필요한 명령 하나만 이번 실행에 허락하세요(아래 명령).
    - 모든 것을 허락하는 `--dangerously-skip-permissions` 옵션은 쓰지 마세요.
 3. **믿지 않은 폴더에서 읽기·쓰기 거절 — 이번엔 안 나옴.** 1.4.12에서는 연습 폴더에서 파일 읽기·쓰기까지 거절된 적이 있습니다. 1.5.25에서는 믿는 폴더로 등록하지 않은 임시 폴더에서도 파일을 읽고 새 파일을 쓰는 일이 성공했습니다(한 번 측정).
@@ -96,7 +96,7 @@ agy -p "notes 폴더의 파일 목록을 보여 주고, 각 파일이 어떤 양
 
 - `--`로 시작하는 이런 글자를 **옵션**이라고 합니다. 명령 뒤에 붙여 실행 방식을 바꿉니다.
 - `--settings '…'`는 이번 실행에만 쓸 설정을 붙이는 옵션입니다. 설정 파일에는 저장되지 않습니다.[^settings]
-- 그 안의 `"allow":["command(ls)"]`는 `ls` 명령 하나만 묻지 않고 허락한다는 뜻입니다.[^perm] 다른 셸 명령은 여전히 조용히 거절됩니다.
+- 그 안의 `"allow":["command(ls)"]`는 `ls`로 시작하는 명령만 묻지 않고 허락한다는 뜻입니다.[^perm] default 모드에서는 다른 셸 명령은 여전히 허락이 필요합니다(이 조합은 이 가이드가 따로 재지 않았습니다).
 
 결과: [agy -p 출력(1.5.25, Linux)](/practice/notes/results/antigravity/6장-agy-p-출력-1.5.25.txt)(임시 폴더 경로는 `<임시 폴더>`로 바꿈) · [11월 결과(1.4.12, macOS)](/practice/notes/results/antigravity/6장-agy-p-출력.txt)(`--mode accept-edits`와 "셸 명령은 쓰지 말고" 문장으로 실행, 내 컴퓨터의 경로는 `~`로 바꿈)
 
@@ -142,7 +142,7 @@ agy -p "notes 폴더의 파일 목록을 보여 주고, 각 파일이 어떤 양
 - `agy`는 대화형, `agy -p`는 한 번 실행하고 끝. 대화 기록은 폴더별.
 - `-p`에서 허락이 필요한 일은 조용히 거절되고 종료 코드는 0. 결과 파일을 직접 확인한다.
 - 1.5.7부터 기본 실행 모드는 auto다. 울타리가 자동으로 켜지고 안전한 명령은 묻지 않는다.
-- auto를 쓸 수 없는 컴퓨터에서는 알림 없이 default 모드로 돈다. 1.5.25(Linux)에서 실제로 그랬다.
+- auto를 쓸 수 없으면 default 모드로 돈다. 이 가이드의 Linux 컴퓨터(1.5.25)에서는 `--mode`를 붙이지 않으면 아무 알림이 없었다.
 - 셸 명령이 막히면 `--settings`로 필요한 명령 하나만 이번 실행에 허락한다. 답의 범위는 직접 센다.
 
 ## 용어 정리
@@ -180,4 +180,4 @@ agy -p "notes 폴더의 파일 목록을 보여 주고, 각 파일이 어떤 양
 [^noauto]: 이 가이드가 2026년 12월 6일 Linux에서 `agy` 1.5.25를 실행한 결과입니다. `--mode auto`를 붙이자 stderr에 `warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (…); continuing in the default mode.`가 나왔습니다. `--mode`를 붙이지 않았을 때는 화면에 아무것도 나오지 않고, `agy`의 기록 파일에만 `auto mode is unavailable because the terminal sandbox is unavailable, falling back to default`가 남았습니다.
 [^denied]: 이 가이드가 2026년 12월 6일 Linux에서 `agy` 1.5.25를 실행한 결과입니다. stdout은 비어 있었고 stderr에는 `jetski: no output produced — a tool required the "command" permission that headless mode cannot prompt for, so it was auto-denied. Add an allow-rule under permissions.allow in settings.json (e.g. command(<target>)).`가 나왔습니다. 종료 코드는 0이었습니다.
 [^settings]: `agy --help`(1.5.25)의 `--settings` 설명. `Settings for this session only, never saved: a JSON object of settings.json keys, inline or as a file path` (확인일 2026-12-06)
-[^perm]: Antigravity 공식 문서, 「Permissions」. "Every sensitive operation the agent performs is represented as a **permission resource** formatted as `action(target)`." https://antigravity.google/docs/permissions (확인일 2026-11-01)
+[^perm]: Antigravity 공식 문서, 「Permissions」. "Every sensitive operation the agent performs is represented as a **permission resource** formatted as `action(target)`." / "Matches command prefixes word-by-word literally by default on POSIX shells." https://antigravity.google/docs/permissions (확인일 2026-12-06)

@@ -65,13 +65,13 @@ autoが使えない場合は、`default`モードで始まります。このと�
 
 ## このガイドが体験した落とし穴
 
-このガイドは`agy -p`を2回、実際に動かしてみました。2026年11月にはmacOSで`agy` 1.4.12を、2026年12月6日にはLinuxで`agy` 1.5.25を使いました。12月は整理ツールフォルダと同じ形の一時フォルダを作り、実験ごとに1回ずつ動かしました。
+このガイドは`agy -p`を2度（11月・12月）、実際に動かしてみました。2026年11月にはmacOSで`agy` 1.4.12を、2026年12月6日にはLinuxで`agy` 1.5.25を使いました。12月は整理ツールフォルダと同じ形の一時フォルダを作り、実験ごとに1回ずつ動かしました。
 
 先に知っておいてほしいことがあります。12月に使ったLinuxのコンピューターではautoモードが使えず、`default`モードで動きました。`--mode`をつけないと、画面には何の知らせも出ませんでした。`--mode auto`をつけたときだけ、「autoが使えないのでdefaultモードで続ける」という警告がstderrに出ました。[^noauto] そのため、autoモードでどうなるかは測れませんでした。
 
 1. **空の結果なのに成功 — 今も起きる。** フォルダの一覧を見るシェルコマンド（`ls`、ターミナルに打つコマンド）が拒否されると、何も答えずに終了コード0で終わりました。1.4.12では3回、1.5.25では4回すべてでそうなりました。`--mode accept-edits`をつけても同じでした。1.5.25は、「シェルコマンドの許可が必要だったが聞けないので拒否した」という案内をstderrに残しました。[^denied]
    - やること: 結果が空なら、まずstderrの案内を読んでください。結果ファイルが本当にできたかも確かめてください。
-2. **昔の解決策が効かない — 変わった。** 1.4.12では、`--mode accept-edits`をつけ、「シェルコマンドは使わずに、ファイルの読み取りだけして」を加えると、すべて成功しました。1.5.25では、同じコマンドで表が出ませんでした。代わりに「シェルコマンドなしではフォルダの一覧を見る道具がない」として、ファイル名を教えるか`ls`を許可してほしいという答えが返ってきました。終了コードは0でした。
+2. **昔の解決策が効かない — 変わった。** 1.4.12では、`--mode accept-edits`をつけ、「シェルコマンドは使わずに、ファイルの読み取りだけして」を加えると、すべて成功しました。1.5.25では、同じコマンドでファイル一覧の表が出ませんでした。代わりに「フォルダの一覧を見る道具がない」という理由とともに、`ls`を許可するかファイル名を教えてくれれば表を作る、という答えが返ってきました。`--mode`なしで同じ文で動かしたときも同じ答えでした。2回とも終了コードは0でした。
    - やること: 必要なコマンドを1つだけ、この実行にかぎって許可してください（下のコマンド）。
    - すべてを許可する`--dangerously-skip-permissions`オプションは使わないでください。
 3. **信頼していないフォルダで読み書きを拒否 — 今回は起きなかった。** 1.4.12では、練習フォルダでファイルの読み書きまで拒否されたことがありました。1.5.25では、信頼するフォルダとして登録していない一時フォルダでも、ファイルを読んで新しいファイルを書くことに成功しました（1回の測定）。
@@ -96,7 +96,7 @@ agy -p "notesフォルダのファイル一覧を見せて、各ファイルが�
 
 - `--`で始まるこういう文字を**オプション**といいます。コマンドの後ろにつけて、実行のしかたを変えます。
 - `--settings '…'`は、この実行だけに使う設定をつけるオプションです。設定ファイルには保存されません。[^settings]
-- その中の`"allow":["command(ls)"]`は、`ls`コマンド1つだけを聞かずに許可するという意味です。[^perm] ほかのシェルコマンドは、これまでどおり静かに拒否されます。
+- その中の`"allow":["command(ls)"]`は、`ls`で始まるコマンドだけを聞かずに許可するという意味です。[^perm] defaultモードでは、ほかのシェルコマンドには今までどおり許可が必要です（この組み合わせは、このガイドでは別に測っていません）。
 
 結果: [agy -p 出力（1.5.25、Linux）](/practice/ja/notes/results/antigravity/ch6-agy-p-output-1.5.25.txt)（一時フォルダのパスは`<一時フォルダ>`に置き換えました） · [11月の結果（1.4.12、macOS）](/practice/ja/notes/results/antigravity/ch6-agy-p-output.txt)（`--mode accept-edits`と「シェルコマンドは使わずに」の一文で実行、自分のコンピューターのパスは`~`に置き換えました）
 
@@ -142,7 +142,7 @@ agy -p "notesフォルダのファイル一覧を見せて、各ファイルが�
 - `agy`は対話型、`agy -p`は1回実行して終わり。会話履歴はフォルダごと。
 - `-p`で許可が必要な作業は静かに拒否され、終了コードは0。結果のファイルを自分で確認する。
 - 1.5.7から、標準の実行モードはauto。柵が自動でオンになり、安全なコマンドは聞かない。
-- autoが使えないコンピューターでは、知らせなしにdefaultモードで動く。1.5.25（Linux）で実際にそうなった。
+- autoが使えないとdefaultモードで動く。このガイドのLinuxのコンピューター（1.5.25）では、`--mode`をつけないと何の知らせもなかった。
 - シェルコマンドが止められたら、`--settings`で必要なコマンド1つだけをこの実行にかぎって許可する。答えの範囲は自分で数える。
 
 ## 用語まとめ
@@ -179,4 +179,4 @@ agy -p "notesフォルダのファイル一覧を見せて、各ファイルが�
 [^noauto]: このガイドが2026年12月6日にLinuxで`agy` 1.5.25を実行した結果です。`--mode auto`をつけると、stderrに`warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (…); continuing in the default mode.`が出ました。`--mode`をつけなかったときは画面に何も出ず、`agy`の記録ファイルにだけ`auto mode is unavailable because the terminal sandbox is unavailable, falling back to default`が残りました。
 [^denied]: このガイドが2026年12月6日にLinuxで`agy` 1.5.25を実行した結果です。stdoutは空で、stderrには`jetski: no output produced — a tool required the "command" permission that headless mode cannot prompt for, so it was auto-denied. Add an allow-rule under permissions.allow in settings.json (e.g. command(<target>)).`が出ました。終了コードは0でした。
 [^settings]: `agy --help`（1.5.25）の`--settings`の説明。`Settings for this session only, never saved: a JSON object of settings.json keys, inline or as a file path`（確認日 2026-12-06）
-[^perm]: Antigravity公式ドキュメント、「Permissions」。"Every sensitive operation the agent performs is represented as a **permission resource** formatted as `action(target)`." https://antigravity.google/docs/permissions （確認日 2026-11-01）
+[^perm]: Antigravity公式ドキュメント、「Permissions」。"Every sensitive operation the agent performs is represented as a **permission resource** formatted as `action(target)`." / "Matches command prefixes word-by-word literally by default on POSIX shells." https://antigravity.google/docs/permissions （確認日 2026-12-06）

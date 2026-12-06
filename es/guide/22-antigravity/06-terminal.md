@@ -54,12 +54,12 @@ Si no fijas un modo, desde la 1.5.7 `-p` también funciona en modo auto, y solo 
 
 ## Las trampas que encontró esta guía
 
-Esta guía ejecutó `agy -p` de verdad dos veces. En noviembre de 2026 usó `agy` 1.4.12 en macOS, y el 6 de diciembre de 2026 usó `agy` 1.5.25 en Linux. En diciembre creó una carpeta temporal con la misma forma que la carpeta de la herramienta de orden y ejecutó cada experimento una vez.
+Esta guía ejecutó `agy -p` de verdad en dos ocasiones (noviembre y diciembre). En noviembre de 2026 usó `agy` 1.4.12 en macOS, y el 6 de diciembre de 2026 usó `agy` 1.5.25 en Linux. En diciembre creó una carpeta temporal con la misma forma que la carpeta de la herramienta de orden y ejecutó cada experimento una vez.
 
 Antes, una cosa que conviene saber. En el ordenador Linux de diciembre no se podía usar el modo auto, así que `agy` funcionó en el modo `default`. Sin `--mode`, la pantalla no avisó de nada. Solo al añadir `--mode auto` apareció en stderr un aviso de que auto no estaba disponible y seguiría en el modo default.[^noauto] Por eso no se pudo medir qué pasa en el modo auto.
 
 1. **Resultado vacío, pero éxito: sigue pasando.** Cuando se rechazó el comando de shell (`ls`) para ver la lista de la carpeta, `agy` no respondió nada y terminó con código de salida 0. Pasó tres veces con la 1.4.12 y en los cuatro intentos con la 1.5.25. Añadir `--mode accept-edits` no cambió nada. La 1.5.25 dejó en stderr un aviso de que un comando de shell necesitaba un permiso que no podía pedir y por eso se rechazó.[^denied] Si el resultado sale vacío, lee primero el aviso de stderr y comprueba que el archivo de resultado se haya creado de verdad.
-2. **La solución antigua ya no funciona: ha cambiado.** Con la 1.4.12, al añadir `--mode accept-edits` y la frase «no uses comandos de shell; solo lee archivos», todo salió bien. Con la 1.5.25, el mismo comando no dio ninguna tabla. En su lugar respondió que sin comandos de shell no tenía herramienta para ver la lista de una carpeta, y pidió los nombres de los archivos o permiso para `ls`. El código de salida fue 0. Permite solo el comando que necesitas y solo para esta ejecución (comando de abajo). No uses `--dangerously-skip-permissions`, que lo permite todo.
+2. **La solución antigua ya no funciona: ha cambiado.** Con la 1.4.12, al añadir `--mode accept-edits` y la frase «no uses comandos de shell; solo lee archivos», todo salió bien. Con la 1.5.25, el mismo comando no dio la tabla con la lista de archivos. En su lugar dio como motivo que no tenía herramienta para ver la lista de una carpeta, y dijo que haría la tabla si se permitía `ls` o se le daban los nombres de los archivos. Al ejecutar la misma frase sin `--mode`, la respuesta fue la misma. Las dos veces el código de salida fue 0. Permite solo el comando que necesitas y solo para esta ejecución (comando de abajo). No uses `--dangerously-skip-permissions`, que lo permite todo.
 3. **En una carpeta en la que no se confía, se rechaza leer y escribir: esta vez no pasó.** Con la 1.4.12, en la carpeta de práctica se llegaron a rechazar la lectura y la escritura de archivos. Con la 1.5.25, leer un archivo y escribir uno nuevo funcionó incluso en una carpeta temporal que no se había registrado como de confianza (medido una vez). Aun así, no ejecutes `agy` en una carpeta cuyo contenido no conoces.
 4. **La respuesta se saltó un archivo: esta vez no pasó.** Con la 1.4.12, de los 3 archivos ordenados de la carpeta notes, faltaba en la tabla el acta de la reunión improvisada y en su lugar aparecía el archivo vacío `.gitkeep`. Con la 1.5.25 salieron bien los 3 (medido una vez). Acertar una vez no significa acertar siempre: cuenta tú mismo el alcance de la comprobación.
 
@@ -74,7 +74,7 @@ cd ~/hello-ai-연습/정리도구
 agy -p "Muéstrame la lista de archivos de la carpeta notes y dime en una línea cada uno con qué formulario (cuál de templates) está escrito. No modifiques ningún archivo. Responde brevemente, solo con una tabla." --settings '{"permissions":{"allow":["command(ls)"]}}'
 ```
 
-`--settings '…'` añade ajustes solo para esta ejecución; no se guardan en el archivo de ajustes.[^settings] El `"allow":["command(ls)"]` de dentro significa «permite solo el comando `ls` sin preguntar».[^perm] Los demás comandos de shell se siguen rechazando en silencio.
+`--settings '…'` añade ajustes solo para esta ejecución; no se guardan en el archivo de ajustes.[^settings] El `"allow":["command(ls)"]` de dentro significa «permite sin preguntar solo los comandos que empiezan por `ls`».[^perm] En el modo default, los demás comandos de shell siguen necesitando permiso (esta guía no midió esta combinación por separado).
 
 Resultado: [salida de agy -p (1.5.25, Linux)](/practice/notes/results/antigravity/6장-agy-p-출력-1.5.25.txt) (la ruta de la carpeta temporal se cambió por `<임시 폴더>`) · [resultado de noviembre (1.4.12, macOS)](/practice/notes/results/antigravity/6장-agy-p-출력.txt) (ejecutado con `--mode accept-edits` y la frase «no uses comandos de shell»; la ruta de mi computadora se cambió por `~`)
 
@@ -120,7 +120,7 @@ Son vídeos de presentación hechos por la propia empresa. Las pantallas y los n
 - `agy` es interactivo, y `agy -p` se ejecuta una vez y termina. El historial de conversaciones es por carpeta.
 - Con `-p`, lo que necesita permiso se rechaza en silencio y el código de salida es 0. El archivo de resultado se comprueba directamente.
 - Desde la 1.5.7, el modo de ejecución por defecto es auto. La valla se activa sola y no pregunta por los comandos seguros.
-- En un ordenador que no puede usar auto, `agy` funciona en el modo default sin avisar. Con la 1.5.25 (Linux) pasó de verdad.
+- Si no puede usar auto, `agy` funciona en el modo default. En el ordenador Linux de esta guía (1.5.25), sin `--mode` no hubo ningún aviso.
 - Si se bloquea un comando de shell, usa `--settings` para permitir solo el comando que necesitas, y solo en esta ejecución. El alcance de la respuesta lo cuentas tú.
 
 ## Glosario
@@ -157,4 +157,4 @@ Siguiente capítulo: [Capítulo 7. Costes, datos y seguridad, y cómo elegir ent
 [^noauto]: Resultado de esta guía al ejecutar `agy` 1.5.25 en Linux el 6 de diciembre de 2026. Con `--mode auto`, stderr mostró `warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (…); continuing in the default mode.` Sin `--mode`, no apareció nada en pantalla y solo el archivo de registro de `agy` guardó `auto mode is unavailable because the terminal sandbox is unavailable, falling back to default`.
 [^denied]: Resultado de esta guía al ejecutar `agy` 1.5.25 en Linux el 6 de diciembre de 2026. stdout salió vacío y stderr mostró `jetski: no output produced — a tool required the "command" permission that headless mode cannot prompt for, so it was auto-denied. Add an allow-rule under permissions.allow in settings.json (e.g. command(<target>)).` El código de salida fue 0.
 [^settings]: Descripción de `--settings` en `agy --help` (1.5.25). `Settings for this session only, never saved: a JSON object of settings.json keys, inline or as a file path` (consultado el 2026-12-06)
-[^perm]: Documentación oficial de Antigravity, «Permissions». "Every sensitive operation the agent performs is represented as a **permission resource** formatted as `action(target)`." https://antigravity.google/docs/permissions (consultado el 2026-11-01)
+[^perm]: Documentación oficial de Antigravity, «Permissions». "Every sensitive operation the agent performs is represented as a **permission resource** formatted as `action(target)`." / "Matches command prefixes word-by-word literally by default on POSIX shells." https://antigravity.google/docs/permissions (consultado el 2026-12-06)

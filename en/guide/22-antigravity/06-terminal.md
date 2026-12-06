@@ -65,13 +65,13 @@ If you don't set a mode, `-p` also runs in auto mode from 1.5.7 on. It runs in d
 
 ## Pitfalls We Ran Into
 
-This guide has actually run `agy -p` twice. In November 2026 we used `agy` 1.4.12 on macOS, and on December 6, 2026 we used `agy` 1.5.25 on Linux. In December we made a temporary folder shaped like the organizer folder and ran each experiment once.
+This guide has actually run `agy -p` on two occasions (November and December). In November 2026 we used `agy` 1.4.12 on macOS, and on December 6, 2026 we used `agy` 1.5.25 on Linux. In December we made a temporary folder shaped like the organizer folder and ran each experiment once.
 
 One thing to know first. On the Linux computer we used in December, auto mode was not available, so `agy` ran in `default` mode. Without `--mode`, nothing on screen said so. Only when we added `--mode auto` did a warning appear on stderr saying auto was unavailable and it would continue in default mode.[^noauto] So we could not measure what happens in auto mode.
 
 1. **Empty result, yet success — still happens.** When a shell command (`ls`, a command you type in the terminal) for listing the folder was denied, `agy` gave no answer at all and ended with exit code 0. This happened three times on 1.4.12 and in all four tries on 1.5.25. Adding `--mode accept-edits` did not change it. On 1.5.25, stderr carried a notice saying a shell command needed permission it could not ask for, so it was denied.[^denied]
    - What to do: If the result is empty, read the notice on stderr first. Also check whether the output file was actually created.
-2. **The old fix no longer works — changed.** On 1.4.12, adding `--mode accept-edits` and the sentence "Do not use shell commands; only read files" made every run succeed. On 1.5.25 the same command produced no table. Instead the answer said there was no tool for listing a folder without shell commands, and asked us to give the file names or allow `ls`. The exit code was 0.
+2. **The old fix no longer works — changed.** On 1.4.12, adding `--mode accept-edits` and the sentence "Do not use shell commands; only read files" made every run succeed. On 1.5.25 the same command produced no file-list table. Instead it gave the reason that there was no tool for listing a folder, and said it would make the table if we allowed `ls` or gave the file names. Running the same sentence without `--mode` gave the same answer. Both times the exit code was 0.
    - What to do: Allow just the one command you need, for this run only (command below).
    - Do not use the `--dangerously-skip-permissions` option, which approves everything.
 3. **Reads and writes denied in an untrusted folder — not seen this time.** On 1.4.12, even reading and writing files in the practice folder were denied once. On 1.5.25, reading a file and writing a new one succeeded even in a temporary folder we had not registered as trusted (measured once).
@@ -96,7 +96,7 @@ agy -p "Show the list of files in the notes folder, and tell me in one line each
 
 - Text like this that starts with `--` is called an **option**. You add it after a command to change how it runs.
 - `--settings '…'` adds settings for this run only. They are not saved to the settings file.[^settings]
-- The `"allow":["command(ls)"]` inside it means "allow only the `ls` command without asking."[^perm] Other shell commands are still quietly denied.
+- The `"allow":["command(ls)"]` inside it means "allow, without asking, only commands that start with `ls`."[^perm] In default mode, other shell commands still need permission (this guide did not measure this combination separately).
 
 Result: [agy -p output (1.5.25, Linux)](/practice/en/notes/results/antigravity/ch6-agy-p-output-1.5.25.txt) (the temporary folder path replaced with `<temp folder>`) · [November result (1.4.12, macOS)](/practice/en/notes/results/antigravity/ch6-agy-p-output.txt) (run with `--mode accept-edits` and the "Do not use shell commands" sentence; paths on our computer replaced with `~`)
 
@@ -142,7 +142,7 @@ These are official intro videos made by the company. The screens and feature nam
 - `agy` is interactive; `agy -p` runs once and exits. Chat history is kept per folder.
 - In `-p`, actions that need permission are silently denied with exit code 0. Always check the output files yourself.
 - From 1.5.7 on, the default execution mode is auto. The fence turns on automatically, and safe commands run without asking.
-- On a computer that can't use auto, `agy` runs in default mode without telling you. That actually happened on 1.5.25 (Linux).
+- If auto is not available, `agy` runs in default mode. On this guide's Linux computer (1.5.25), nothing told us so unless we added `--mode`.
 - If a shell command is blocked, use `--settings` to allow just the one command you need, for this run only. Count the scope of the answer yourself.
 
 ## Glossary
@@ -180,4 +180,4 @@ Next chapter: [Chapter 7. Cost, Data, Safety, and Choosing Among the Three Tools
 [^noauto]: Result of this guide running `agy` 1.5.25 on Linux on December 6, 2026. With `--mode auto`, stderr showed `warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (…); continuing in the default mode.` Without `--mode`, nothing appeared on screen, and only `agy`'s log file recorded `auto mode is unavailable because the terminal sandbox is unavailable, falling back to default`.
 [^denied]: Result of this guide running `agy` 1.5.25 on Linux on December 6, 2026. stdout was empty and stderr showed `jetski: no output produced — a tool required the "command" permission that headless mode cannot prompt for, so it was auto-denied. Add an allow-rule under permissions.allow in settings.json (e.g. command(<target>)).` The exit code was 0.
 [^settings]: The `--settings` description in `agy --help` (1.5.25). `Settings for this session only, never saved: a JSON object of settings.json keys, inline or as a file path` (checked 2026-12-06)
-[^perm]: Antigravity official docs, "Permissions". "Every sensitive operation the agent performs is represented as a **permission resource** formatted as `action(target)`." https://antigravity.google/docs/permissions (checked 2026-11-01)
+[^perm]: Antigravity official docs, "Permissions". "Every sensitive operation the agent performs is represented as a **permission resource** formatted as `action(target)`." / "Matches command prefixes word-by-word literally by default on POSIX shells." https://antigravity.google/docs/permissions (checked 2026-12-06)

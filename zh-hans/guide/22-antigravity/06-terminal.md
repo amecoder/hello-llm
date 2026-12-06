@@ -65,13 +65,13 @@ auto 不能用时，会以 `default` 模式启动。这时写文件·命令·网
 
 ## 这本指南遇到的陷阱
 
-这本指南实际运行过两次 `agy -p`。2026 年 11 月在 macOS 上用 `agy` 1.4.12，2026 年 12 月 6 日在 Linux 上用 `agy` 1.5.25。12 月建了一个和整理工具文件夹结构相同的临时文件夹，每个实验各运行一次。
+这本指南分两次（11 月、12 月）实际运行过 `agy -p`。2026 年 11 月在 macOS 上用 `agy` 1.4.12，2026 年 12 月 6 日在 Linux 上用 `agy` 1.5.25。12 月建了一个和整理工具文件夹结构相同的临时文件夹，每个实验各运行一次。
 
 先说一件要知道的事。12 月用的 Linux 电脑不能用 auto 模式，所以是以 `default` 模式运行的。不加 `--mode` 时，屏幕上没有任何提示。只有加上 `--mode auto` 时，stderr 才出现“auto 不能用，以 default 模式继续”的警告。[^noauto] 所以没能测到 auto 模式下会怎样。
 
 1. **结果是空的却显示成功——现在仍会出现。** 想看文件夹列表的 shell 命令（`ls`，在终端里输入的命令）被拒绝后，它什么也没回答，以退出码 0 结束。1.4.12 出现了三次，1.5.25 四次全都这样。加上 `--mode accept-edits` 也一样。1.5.25 在 stderr 里留下了“shell 命令需要许可，但无法询问，所以拒绝了”的提示。[^denied]
    - 要做的事：结果是空的，就先读 stderr 的提示。也要确认结果文件是否真的生成了。
-2. **以前的解决办法不管用了——有变化。** 在 1.4.12 里，加上 `--mode accept-edits`，再加一句“不要用 shell 命令，只读取文件”，全部成功了。在 1.5.25 里，同样的命令没有出表格。它回答说“不用 shell 命令就没有查看文件夹列表的工具”，请我们告诉它文件名或允许 `ls`。退出码是 0。
+2. **以前的解决办法不管用了——有变化。** 在 1.4.12 里，加上 `--mode accept-edits`，再加一句“不要用 shell 命令，只读取文件”，全部成功了。在 1.5.25 里，同样的命令没有出文件列表的表格。它给出“没有查看文件夹列表的工具”这个理由，并说只要允许 `ls` 或告诉它文件名，就会做出表格。不加 `--mode`、用同样的话运行时，也是同样的回答。两次的退出码都是 0。
    - 要做的事：只在这次运行里允许需要的那一个命令（见下面的命令）。
    - 不要用允许一切的 `--dangerously-skip-permissions` 选项。
 3. **在没有信任的文件夹里拒绝读写——这次没出现。** 在 1.4.12 里，练习文件夹里连读写文件都被拒绝过。在 1.5.25 里，即使在没有登记为信任的临时文件夹里，读取文件和写新文件也都成功了（测了一次）。
@@ -96,7 +96,7 @@ agy -p "列出 notes 文件夹的文件，并用一行告诉我每个文件是�
 
 - 像这样以 `--` 开头的字叫作**选项**。加在命令后面，改变运行方式。
 - `--settings '…'` 是只给这次运行加设置的选项。不会保存到设置文件里。[^settings]
-- 里面的 `"allow":["command(ls)"]` 意思是只允许 `ls` 这一个命令，不用询问。[^perm] 其他 shell 命令仍然会被悄悄拒绝。
+- 里面的 `"allow":["command(ls)"]` 意思是只允许以 `ls` 开头的命令，不用询问。[^perm] 在 default 模式下，其他 shell 命令仍然需要许可（这本指南没有另外测这种组合）。
 
 结果：[agy -p 输出（1.5.25，Linux）](/practice/zh-hans/notes/results/antigravity/ch6-agy-p-output-1.5.25.txt)（临时文件夹的路径换成了 `<临时文件夹>`）· [11 月的结果（1.4.12，macOS）](/practice/zh-hans/notes/results/antigravity/ch6-agy-p-output.txt)（用 `--mode accept-edits` 和“不要用 shell 命令”这句话运行，我电脑里的路径换成了 `~`）
 
@@ -142,7 +142,7 @@ agy -p "列出 notes 文件夹的文件，并用一行告诉我每个文件是�
 - `agy` 是交互式，`agy -p` 是运行一次就结束。对话记录按文件夹分开。
 - 在 `-p` 下，需要许可的事会被悄悄拒绝，退出码是 0。要亲自确认结果文件。
 - 从 1.5.7 起，默认运行模式是 auto。围栏会自动打开，安全的命令不会询问。
-- 在不能用 auto 的电脑上，它会不打招呼地以 default 模式运行。1.5.25（Linux）上实际就是这样。
+- auto 不能用时，会以 default 模式运行。在这本指南的 Linux 电脑（1.5.25）上，不加 `--mode` 就没有任何提示。
 - shell 命令被拦住时，用 `--settings` 只在这次运行里允许需要的那一个命令。回答的范围要自己数。
 
 ## 术语整理
@@ -180,4 +180,4 @@ agy -p "列出 notes 文件夹的文件，并用一行告诉我每个文件是�
 [^noauto]: 这是这本指南 2026 年 12 月 6 日在 Linux 上运行 `agy` 1.5.25 的结果。加上 `--mode auto` 后，stderr 出现了 `warning: --mode auto is not available: AppArmor restricts unprivileged user namespaces (…); continuing in the default mode.`。不加 `--mode` 时，屏幕上什么也没出现，只有 `agy` 的记录文件里留下了 `auto mode is unavailable because the terminal sandbox is unavailable, falling back to default`。
 [^denied]: 这是这本指南 2026 年 12 月 6 日在 Linux 上运行 `agy` 1.5.25 的结果。stdout 是空的，stderr 出现了 `jetski: no output produced — a tool required the "command" permission that headless mode cannot prompt for, so it was auto-denied. Add an allow-rule under permissions.allow in settings.json (e.g. command(<target>)).`。退出码是 0。
 [^settings]: `agy --help`（1.5.25）里 `--settings` 的说明。`Settings for this session only, never saved: a JSON object of settings.json keys, inline or as a file path`（确认日 2026-12-06）
-[^perm]: Antigravity 官方文档，《Permissions》。"Every sensitive operation the agent performs is represented as a **permission resource** formatted as `action(target)`." https://antigravity.google/docs/permissions （确认日 2026-11-01）
+[^perm]: Antigravity 官方文档，《Permissions》。"Every sensitive operation the agent performs is represented as a **permission resource** formatted as `action(target)`." / "Matches command prefixes word-by-word literally by default on POSIX shells." https://antigravity.google/docs/permissions （确认日 2026-12-06）
