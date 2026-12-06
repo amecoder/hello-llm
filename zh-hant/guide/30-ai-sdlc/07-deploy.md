@@ -71,7 +71,7 @@ Pages 是放**靜態網站**（Static site）的地方。靜態網站不需要�
 
 你在第3階段學到的 Claude Code 回退（檢查點），是**會話內部的快速恢復工具**。永久的記錄由 Git 負責。[^checkpoint] 而像資料庫、外部服務、**部署**這樣會影響外部系統的行為，檢查點是撤銷不了的。[^remote]
 
-![回退（檢查點）能管到的只有會話內部 Claude 改過的檔案，永久的記錄由 Git 負責。部署是在這之外的外部系統：上傳到 main 後，GitHub Pages 會把網站公開在 https://我的ID.github.io/倉庫名/，這無法用回退撤銷](assets/ch707-deploy-boundary.svg)
+![回退（檢查點）是會話內部的快速恢復工具，永久的記錄由 Git 負責。部署是在這之外的外部系統：上傳到 main 後，GitHub Pages 會把網站公開在 https://我的ID.github.io/倉庫名/，這無法用回退撤銷](assets/ch707-deploy-boundary.svg)
 
 所以部署之前，要由人來確認。官方文件也寫明，檢查建議的命令是否安全、**批准之前要先審閱，這是使用者的責任**。[^responsible]
 

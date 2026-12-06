@@ -38,7 +38,7 @@
    "backgroundColor": "#a5d8ff",
    "fillStyle": "solid",
    "label": {
-    "text": "2. Build\nget a plan on\na new branch",
+    "text": "2. Build\nget a plan,\nthen build",
     "fontSize": 17
    }
   },
