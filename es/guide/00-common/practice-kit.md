@@ -100,4 +100,25 @@ Al terminar el proyecto tendrás estas cuatro cosas:
 
 Cuando lo hayas marcado todo, repite el mismo orden el mes que viene con tu trabajo real.
 
+### Ponte nota tú mismo
+
+La lista de arriba mira si hiciste cada paso. La tabla de abajo mira lo bien que quedó el resultado. Úsala con el aviso, la tabla resumen de cuotas y la lista de tareas. «Muy bien» es «Bien» más una cosa.
+
+| Criterio | Todavía no | Bien | Muy bien |
+|---|---|---|---|
+| ¿Es correcto? | Hay una fecha o un importe mal | Coincide con el material original | Dice lo que aún no está decidido |
+| ¿Falta algo? | Falta algo importante | Está todo lo necesario | Responde lo que preguntarán los miembros |
+| ¿Le sirve a quien lo lee? | El tono o la extensión no encajan | Los miembros lo leen con facilidad | Lo entiende hasta alguien nuevo |
+| ¿Puedes mostrar cómo lo comprobaste? | No lo comprobé | Cuadré cifras y fechas con el material | Anoté dónde lo comprobé |
+
+Primero ponle nota tú a tu resultado. Después dale a la IA la misma tabla, pídele que lo puntúe y compara. Donde las notas no coincidan, vuelve a abrir el acta o el libro de cuentas y mira cuál tiene razón.
+
+```
+Puntúa mi aviso con la tabla de abajo. Para cada criterio, elige «Todavía no», «Bien» o «Muy bien» y da el motivo en una línea. No lo reescribas: solo puntúalo.
+[Pega aquí la tabla]
+[Pega aquí el aviso]
+```
+
+La nota de la IA también puede fallar. Si las notas no coinciden, decide el material original. Al principio no hace falta «Muy bien» en todas las casillas. Empieza por arreglar un «Todavía no».
+
 Siguiente capítulo: vuelve al [capítulo 11. Usarla como un experto](11-expert.md) y empieza el primer paso del proyecto.

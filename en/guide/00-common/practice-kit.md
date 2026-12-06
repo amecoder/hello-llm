@@ -100,4 +100,25 @@ When you finish the project, you will have these four things in your hands:
 
 Once everything is checked off, try following the same steps next month with your own real work.
 
+### Score Your Own Work
+
+The checklist above asks whether you did each step. The rubric below asks how good the result is. Use it on the notice, the dues summary table, and the action item list. "Very good" means "Good" plus one thing more.
+
+| Criterion | Not yet | Good | Very good |
+|---|---|---|---|
+| Is it accurate? | A wrong date or amount | Matches the source | Says what is still undecided |
+| Is anything missing? | Something important is missing | Everything needed is there | Answers what members will ask |
+| Does it suit the reader? | Wrong tone or length | Easy for members to read | Clear even to a newcomer |
+| Can you show how you checked? | Not checked | Numbers and dates checked against the source | Notes where you checked |
+
+Score your own result first. Then give the AI the same rubric, ask it to score your result, and compare. Where your scores differ, open the minutes or the ledger again and see which one is right.
+
+```
+Score my notice using the rubric below. For each criterion, pick one of "Not yet," "Good," or "Very good," and give a one-line reason. Do not rewrite it. Just score it.
+[Paste the rubric]
+[Paste the notice]
+```
+
+The AI's score can be wrong too. When you disagree, the source decides. You do not need "Very good" everywhere at first. Start by fixing one "Not yet."
+
 Next chapter: Go back to [Chapter 11. Using AI Like an Expert](11-expert.md) and start the first step of the project.
