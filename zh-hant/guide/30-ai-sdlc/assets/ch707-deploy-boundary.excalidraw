@@ -19,7 +19,7 @@
    "strokeColor": "transparent",
    "backgroundColor": "transparent",
    "label": {
-    "text": "回退（檢查點）能管到的\n範圍：會話內部",
+    "text": "回退（檢查點）能管到的\n範圍：工作階段內部",
     "fontSize": 16,
     "strokeColor": "#1e1e1e"
    }
@@ -141,7 +141,7 @@
    "backgroundColor": "#ffec99",
    "fillStyle": "solid",
    "label": {
-    "text": "https://我的ID.github.io/倉庫名/\n公開在網際網路上的網站",
+    "text": "https://我的ID.github.io/儲存庫名/\n公開在網際網路上的網站",
     "fontSize": 18
    }
   },

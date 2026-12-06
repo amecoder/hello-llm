@@ -19,7 +19,7 @@ Codex 的規則檔名叫 `AGENTS.md`。[^agents] 如果想把其他名字的檔�
 
 ## 把 CLAUDE.md 搬到 AGENTS.md
 
-搬的工作也交給 Codex。本章的執行和第2章一樣，是在終端裡運行同一個 Codex。這次**新增**了一條規則。之後看這條規則有沒有被遵守，就能相當可信地推斷它有沒有讀 `AGENTS.md`。
+搬的工作也交給 Codex。本章的執行和第2章一樣，是在終端機裡運行同一個 Codex。這次**新增**了一條規則。之後看這條規則有沒有被遵守，就能相當可信地推斷它有沒有讀 `AGENTS.md`。
 
 ```
 CLAUDE.md 是 Claude Code 讀取的規則檔案。請把同樣的規則搬到 AGENTS.md，讓 Codex 也能讀到。規則內容不要改，只增加一條規則：'在整理好的檔案最下面設一節「與原件核對」，把數字、名字、日期中需要再次確認的內容寫在 3 條以內。' CLAUDE.md 保持原樣。
@@ -93,15 +93,15 @@ Codex 把 `CLAUDE.md` 的五條規則原樣搬了過來，並把新規則作為�
 
 如果改了規則卻好像沒有生效，請**開始一個新對話**，或者重新啟動 Codex。Codex 每次開始執行時都會重新讀取規則。[^restart]
 
-如果資料夾裡還沒有 `AGENTS.md`，也可以在應用輸入框裡輸入 `/init`，生成一個框架。[^init]
+如果資料夾裡還沒有 `AGENTS.md`，也可以在應用程式輸入框裡輸入 `/init`，生成一個框架。[^init]
 
 <Quiz id="ch503-order" />
 
 ## 匯入（Import）和記憶
 
-也有一次性完成本章手動做的這些事的功能。**匯入**是把其他智慧體的設定一次性搬過來的功能。在應用裡，可以從 Claude Code、Claude Cowork、Cursor 匯入。[^import-from] 從應用設定裡的 **Import** 選單開始。[^import-menu]
+也有一次性完成本章手動做的這些事的功能。**匯入**是把其他智慧體的設定一次性搬過來的功能。在應用程式裡，可以從 Claude Code、Claude Cowork、Cursor 匯入。[^import-from] 從應用程式設定裡的 **Import** 選單開始。[^import-menu]
 
-![ChatGPT 應用的 Settings → Import 介面：「Import from another AI app」下面有 Claude Code、Claude Cowork、Cursor，每個都有 Import 按鈕](../../../guide/21-codex/assets/shot-02-import.png)
+![ChatGPT 應用程式的 Settings → Import 介面：「Import from another AI app」下面有 Claude Code、Claude Cowork、Cursor，每個都有 Import 按鈕](../../../guide/21-codex/assets/shot-02-import.png)
 
 在本指南的介面（2026-11-01）中，設定左側列表裡有 **Import**，在這臺電腦上找到的 Claude Code、Claude Cowork、Cursor 各自帶著 **Import** 按鈕顯示出來。本指南沒有點這些按鈕。
 

@@ -14,7 +14,7 @@
 2. **按任務的「動手試試」來做。** 複製灰色框裡的文字來用就行。
 3. **把「確認做好了沒有」逐項勾選。** 如果有沒做到的項，就到「回頭再看」裡的那一章，只把那一部分重做一遍。
 
-Mac 和 Linux 在終端裡這樣輸入。筆記從之前用的練習資料夾裡複製過來。
+Mac 和 Linux 在終端機裡這樣輸入。筆記從之前用的練習資料夾裡複製過來。
 
 ```bash
 mkdir -p ~/hello-ai-practice/again/inbox
@@ -66,12 +66,12 @@ cp ..\terminal\inbox\meeting-2026-10-27-weekly.txt inbox\
 
 **適用情況**：想讓需要幾天才能做完的事，下次能找到並接著做時。
 
-**動手試試**：用 `/rename 週會-整理` 起個名字，再用 `/exit` 退出。然後用 `claude -r` 找到並開啟那個會話。
+**動手試試**：用 `/rename 週會-整理` 起個名字，再用 `/exit` 退出。然後用 `claude -r` 找到並開啟那個工作階段。
 
 **確認做好了沒有**
 
-- ☐ 在列表裡按名字找到了會話
-- ☐ 接著開啟的會話記得剛才的對話
+- ☐ 在列表裡按名字找到了工作階段
+- ☐ 接著開啟的工作階段記得剛才的對話
 - ☐ 用 `/context` 看了上下文佔了多少
 
 **回頭再看**：[第6章](06-sessions-context.md)
@@ -82,7 +82,7 @@ cp ..\terminal\inbox\meeting-2026-10-27-weekly.txt inbox\
 
 **動手試試**：按下面的順序做。
 
-1. 看最下面一行。從列表裡選的會話，可能會和新啟動的會話一樣以自動模式開始。如果是 `auto mode on`，按一次 `Shift + Tab` 換成 `manual mode on`。
+1. 看最下面一行。從列表裡選的工作階段，可能會和新啟動的工作階段一樣以自動模式開始。如果是 `auto mode on`，按一次 `Shift + Tab` 換成 `manual mode on`。
 2. 傳送下面的請求，在許可視窗裡讀一讀要改的行。
 3. 做完後，在輸入框為空的狀態下按兩次 Esc，打開回退選單。
 4. 點 `Restore code and conversation` 恢復。這是練習資料夾，放心試吧。本指南也點到了這一步，確認了檔案會恢復回來。
@@ -104,7 +104,7 @@ cp ..\terminal\inbox\meeting-2026-10-27-weekly.txt inbox\
 
 **適用情況**：同樣的規則和步驟總是一遍遍重複說時。
 
-**動手試試**：把會議記錄的規則用 3~5 行寫進 CLAUDE.md。然後製作技能 `meeting-notes`，在**新會話**裡不說規則、直接呼叫它。參考樣例：[CLAUDE.md](/practice/zh-hant/cli/results/ch8-CLAUDE.md.txt) · [技能](/practice/zh-hant/cli/results/ch9-skill-meeting-notes.txt)
+**動手試試**：把會議記錄的規則用 3~5 行寫進 CLAUDE.md。然後製作技能 `meeting-notes`，在**新工作階段**裡不說規則、直接呼叫它。參考樣例：[CLAUDE.md](/practice/zh-hant/cli/results/ch8-CLAUDE.md.txt) · [技能](/practice/zh-hant/cli/results/ch9-skill-meeting-notes.txt)
 
 ```text
 /meeting-notes inbox/meeting-2026-10-27-weekly.txt
@@ -113,7 +113,7 @@ cp ..\terminal\inbox\meeting-2026-10-27-weekly.txt inbox\
 **確認做好了沒有**
 
 - ☐ 輸入 `/` 時，列表裡能看到 `meeting-notes`
-- ☐ 新會話的結果遵守了規則
+- ☐ 新工作階段的結果遵守了規則
 - ☐ 檔案生成在了 `notes` 資料夾裡
 
 **回頭再看**：[第8章](08-memory-settings.md)、[第9章](09-skills-extensions.md)
@@ -122,7 +122,7 @@ cp ..\terminal\inbox\meeting-2026-10-27-weekly.txt inbox\
 
 **適用情況**：不想開啟對話就把整理做完時。
 
-**動手試試**：執行之前，先在會話裡看一下 `/usage`。然後用 `/exit` 退出，在終端裡做。用[第10章](10-headless-automation.md)的貼上框做出 `weekly-summary.sh`（每週整理），再用 `bash weekly-summary.sh` 執行。Windows 貼上第10章的 PowerShell 框。
+**動手試試**：執行之前，先在工作階段裡看一下 `/usage`。然後用 `/exit` 退出，在終端機裡做。用[第10章](10-headless-automation.md)的貼上框做出 `weekly-summary.sh`（每週整理），再用 `bash weekly-summary.sh` 執行。Windows 貼上第10章的 PowerShell 框。
 
 **確認做好了沒有**
 
@@ -247,7 +247,7 @@ Move-Item inbox\meeting-*.txt done\
 
 ## 專家的習慣
 
-Claude Code 的設計是：不做任何設定，只在新會話裡發一個普通的第一個請求，大多數時候也能做得很好。[^plain] 所以，習慣比複雜的設定更重要。
+Claude Code 的設計是：不做任何設定，只在新工作階段裡發一個普通的第一個請求，大多數時候也能做得很好。[^plain] 所以，習慣比複雜的設定更重要。
 
 **從小處開始。** 大的事情先用一個檔案試試。這樣它理解錯了的時候，你能早點發現。
 

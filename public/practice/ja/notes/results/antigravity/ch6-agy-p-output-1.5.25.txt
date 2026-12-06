@@ -1,0 +1,5 @@
+| ファイル | 使われた様式 | 説明 |
+| --- | --- | --- |
+| [weekly-review-2026-10-27.md](file://<一時フォルダ>/organizer/notes/weekly-review-2026-10-27.md) | [weekly-review.md](file://<一時フォルダ>/organizer/templates/weekly-review.md) | Keep / Problem / Try 形式の週間振り返りの様式 |
+| [minutes-2026-10-27-weekly.md](file://<一時フォルダ>/organizer/notes/minutes-2026-10-27-weekly.md) | [minutes.md](file://<一時フォルダ>/organizer/templates/minutes.md) | 決めたこと / やること / 次に話し合うこと / 次の会議 形式の議事録の様式 |
+| [minutes-2026-10-29-adhoc.md](file://<一時フォルダ>/organizer/notes/minutes-2026-10-29-adhoc.md) | [minutes.md](file://<一時フォルダ>/organizer/templates/minutes.md) | 決めたこと / やること / 次に話し合うこと / 次の会議 形式の議事録の様式 |

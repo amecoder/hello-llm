@@ -1,16 +1,16 @@
-# 第2章 在 ChatGPT 應用裡開始使用 Codex — 開啟資料夾，交出第一次整理
+# 第2章 在 ChatGPT 應用程式裡開始使用 Codex — 開啟資料夾，交出第一次整理
 
 <Badge type="tip" text="必讀" /> 想跟著這個階段學下去，一定要讀這一章。
 
-> **一句話總結**：安裝 ChatGPT 桌面應用，在左上角選擇 **Codex**，再用輸入框上方的 **Choose project** 開啟 `organizer` 資料夾。
+> **一句話總結**：安裝 ChatGPT 桌面應用程式，在左上角選擇 **Codex**，再用輸入框上方的 **Choose project** 開啟 `organizer` 資料夾。
 > 然後用和 Claude Code 第2章一樣的請求讓它整理會議備忘，並把結果和原件對照。
 
-這一章依據 2026年11月1日確認的 Codex 官方文件和 macOS 版 ChatGPT 桌面應用介面編寫。本指南的截圖是**英語**介面。如果你的介面是中文，請找同一位置的按鈕。
+這一章依據 2026年11月1日確認的 Codex 官方文件和 macOS 版 ChatGPT 桌面應用程式畫面編寫。本指南的截圖是**英語**介面。如果你的介面是中文，請找同一位置的按鈕。
 
 ## 安裝並登入
 
-1. 在 [chatgpt.com/download](https://chatgpt.com/download/) 下載適合我電腦的 ChatGPT 應用並安裝。Linux 請按官方文件的單獨說明操作。[^install]
-2. 開啟應用，用 ChatGPT 帳號登入。[^signin]
+1. 在 [chatgpt.com/download](https://chatgpt.com/download/) 下載適合我電腦的 ChatGPT 應用程式並安裝。Linux 請按官方文件的單獨說明操作。[^install]
+2. 開啟應用程式，用 ChatGPT 帳號登入。[^signin]
 
 如果在第2階段用過 ChatGPT，用同一個帳號進入就行。帳號和方案在[第2階段 ChatGPT 第1章](../11-chatgpt/01-getting-started.md)裡講過。
 
@@ -18,7 +18,7 @@
 
 ## 選擇 Codex 並開啟資料夾
 
-點應用**左上角的名稱標籤**，可以在 ChatGPT 和 Codex 之間選擇。Chat 和 Work，要先選 ChatGPT，再用輸入框上方的開關切換。[^toggle] 官方文件也說，需要開發工具的事，請在這個選單裡選擇 **Codex**。[^select] 選了 Codex 後，中間會出現 "What should we build?"（我們要做點什麼？）。
+點應用程式**左上角的名稱標籤**，可以在 ChatGPT 和 Codex 之間選擇。Chat 和 Work，要先選 ChatGPT，再用輸入框上方的開關切換。[^toggle] 官方文件也說，需要開發工具的事，請在這個選單裡選擇 **Codex**。[^select] 選了 Codex 後，中間會出現 "What should we build?"（我們要做點什麼？）。
 
 輸入框正上方有兩個選項。
 
@@ -37,12 +37,12 @@
 
 工作的位置請保持 **This computer**（我的電腦）不變。本指南不使用 Cloud。因為我電腦裡的檔案不會傳到雲端。[^cloud-files] Cloud 在第6章裡簡單介紹。
 
-也請確認資料夾是不是 **Git 倉庫**（留存改動記錄的裝置）。Codex 裡檢視改動內容的視窗，只在 Git 倉庫裡才能開啟。如果不是 Git，應用會問是否要建一個。[^review-git]
+也請確認資料夾是不是 **Git 儲存庫**（留存改動記錄的裝置）。Codex 裡檢視改動內容的視窗，只在 Git 儲存庫裡才能開啟。如果不是 Git，應用程式會問是否要建一個。[^review-git]
 
-- 如果跟著 Claude Code 第3章做過，那它已經是 Git 倉庫了。
-- 如果是用練習資料重新開始的，那麼**應用問是否建立倉庫時**照著做就行。[^review-git]
+- 如果跟著 Claude Code 第3章做過，那它已經是 Git 儲存庫了。
+- 如果是用練習資料重新開始的，那麼**應用程式問是否建立儲存庫時**照著做就行。[^review-git]
 
-也可以用對話拜託 Codex：「把它做成 Git 倉庫。」不過，裝著 Git 記錄的 `.git` 資料夾是被保護起來的，Codex 不能隨意修改。所以它可能會詢問許可，或者中途停下來。這類資料夾在[第4章](04-permissions-undo.md)裡詳細看。
+也可以用對話拜託 Codex：「把它做成 Git 儲存庫。」不過，裝著 Git 記錄的 `.git` 資料夾是被保護起來的，Codex 不能隨意修改。所以它可能會詢問許可，或者中途停下來。這類資料夾在[第4章](04-permissions-undo.md)裡詳細看。
 
 <Quiz id="ch502-open" />
 
@@ -54,7 +54,7 @@
 把 inbox/meeting-2026-10-27-weekly.txt 這份備忘整理成會議紀要，儲存為 notes/ 資料夾裡的新檔案。
 ```
 
-在本指南裡實際執行後，Codex 是這樣工作的。這次執行不是在應用裡，而是在**終端**（用文字輸入命令來操作電腦的視窗，[第7章](07-terminal.md)）裡運行同一個 Codex。官方文件說明，應用也會在所選資料夾裡自動查詢規則檔案和技能。[^discovery] 不過，本指南沒有在應用介面裡確認過同樣的結果。
+在本指南裡實際執行後，Codex 是這樣工作的。這次執行不是在應用程式裡，而是在**終端機**（用文字輸入命令來操作電腦的視窗，[第7章](07-terminal.md)）裡運行同一個 Codex。官方文件說明，應用程式也會在所選資料夾裡自動查詢規則檔案和技能。[^discovery] 不過，本指南沒有在應用程式畫面裡確認過同樣的結果。
 
 1. 在資料夾裡查找了規則檔案（`AGENTS.md`）和模板。規則檔案還沒有，所以**只讀了模板。**
 2. 按模板的欄順序，填入了已決定的 2 項、待辦事項 5 項、下次要討論的事、下次會議。
@@ -77,7 +77,7 @@
 
 ## 親手試一試
 
-1. 安裝 ChatGPT 應用並登入。
+1. 安裝 ChatGPT 應用程式並登入。
 2. 在左上角選擇 **Codex**，用 **Choose project** 開啟 `organizer` 資料夾。
 3. 用上面的請求讓它整理會議備忘。
 4. 把待辦事項數量·負責人·期限·日期和原始備忘對照。
@@ -86,9 +86,9 @@
 
 ## 小結
 
-- 在應用左上角選擇 Codex，用輸入框上方的 Choose project 開啟資料夾。
+- 在應用程式左上角選擇 Codex，用輸入框上方的 Choose project 開啟資料夾。
 - 工作位置保持 This computer。我的檔案不會傳到 Cloud。
-- 檢視改動內容只有在 Git 倉庫裡才行。先把資料夾做成 Git 倉庫。
+- 檢視改動內容只有在 Git 儲存庫裡才行。先把資料夾做成 Git 儲存庫。
 - 結果要和原件對照。Codex 自己改過的部分（這次是星期）尤其要確認。
 
 ## 術語整理
@@ -111,5 +111,5 @@
 [^cloud-files]: Codex 官方文件，《Codex environments》。"Use **Work in** to choose **This computer** or **Cloud**." / "Your computer's local files, running processes, browser sign-ins, and VPN access aren't automatically transferred to it." https://learn.chatgpt.com/docs/environments/modes （確認日期 2026-11-01）
 [^review-git]: Codex 官方文件，《Code review》。"The review pane requires a project inside a Git repository. If your project isn't a Git repository yet, the app prompts you to create one." https://learn.chatgpt.com/docs/code-review （確認日期 2026-11-01）
 [^review]: Codex 官方文件，《Use ChatGPT》。"A polished response can still be incomplete or wrong, so review the details that matter before you use or share it." https://learn.chatgpt.com/docs/use-chatgpt （確認日期 2026-11-01）
-[^discovery]: 本指南沒有在應用介面裡親自確認過同樣的結果。Codex 官方文件，《Projects and chats》。"New chats start in the primary folder. Codex also uses that folder as the default for Git operations and automatic discovery of `AGENTS.md`, skills, and `config.toml`." https://learn.chatgpt.com/docs/projects （確認日期 2026-11-01）
+[^discovery]: 本指南沒有在應用程式畫面裡親自確認過同樣的結果。Codex 官方文件，《Projects and chats》。"New chats start in the primary folder. Codex also uses that folder as the default for Git operations and automatic discovery of `AGENTS.md`, skills, and `config.toml`." https://learn.chatgpt.com/docs/projects （確認日期 2026-11-01）
 [^toggle]: Codex 官方文件，《ChatGPT desktop app》。"Choose ChatGPT or Codex. In ChatGPT, use the toggle above the composer to select Chat or Work. In Codex, start with New chat." https://learn.chatgpt.com/docs/app （確認日期 2026-11-01）

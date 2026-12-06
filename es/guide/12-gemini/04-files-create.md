@@ -202,6 +202,16 @@ No te fíes solo de la herramienta: mira también tú mismo. Fíjate en si hay l
 
 <Quiz id="ch304-verify" />
 
+## Ver más en vídeo
+
+Son vídeos de presentación hechos por la propia empresa. Las pantallas y los nombres de las funciones pueden ser distintos de los de la explicación de este capítulo.
+
+> Todos los vídeos de abajo están en **inglés**. En YouTube, ve a la configuración del vídeo (la rueda dentada) → Subtítulos → **Traducción automática → Español** y podrás verlos con subtítulos en español. Los vídeos se reproducen directamente en esta página.
+
+**[What is Nano Banana?](https://www.youtube.com/watch?v=TglEnUdBb3o)** · Google · Para quien quiere ver con ejemplos qué imágenes se pueden crear con Nano Banana: imágenes en 3D, planos y un cuento infantil. Presenta el modelo de imágenes, no cómo usar la aplicación Gemini (junio de 2026, 1 min 21 s)
+
+<YouTube id="TglEnUdBb3o" title="What is Nano Banana?" />
+
 ## Pruébalo tú
 
 1. Sube un archivo de tabla que tengas en casa (por ejemplo, de cuentas domésticas) y pide "Dibuja un gráfico de barras por concepto". Usa un archivo sin datos personales.

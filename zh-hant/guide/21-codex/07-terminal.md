@@ -1,11 +1,11 @@
-# 第7章 在終端裡使用——用一行 `codex exec` 檢查整理工具
+# 第7章 在終端機裡使用——用一行 `codex exec` 檢查整理工具
 
 <Badge type="info" text="選讀" /> 需要的時候再讀。跳過也能跟上後面的章節。
 
-> **一句話總結**：Codex CLI 是在終端裡使用的 Codex。它會讀取執行所在資料夾裡的 `AGENTS.md` 和技能。
+> **一句話總結**：Codex CLI 是在終端機裡使用的 Codex。它會讀取執行所在資料夾裡的 `AGENTS.md` 和技能。
 > `codex exec "要做的事"` 只執行一次就結束，而且**預設是唯讀的**。它和 Claude Code 的 `claude -p` 很像，但這一點不同。
 
-這一章依據 2026年11月1日確認的 Codex 官方文件，以及在 macOS 終端裡執行 Codex CLI 的結果[^version]寫成。**如果你是第一次用終端，可以跳過這一章。** 終端是什麼，在 [Claude Code 第10章](../20-claude-code/10-terminal.md)裡講過了。
+這一章依據 2026年11月1日確認的 Codex 官方文件，以及在 macOS 終端機裡執行 Codex CLI 的結果[^version]寫成。**如果你是第一次用終端機，可以跳過這一章。** 終端機是什麼，在 [Claude Code 第10章](../20-claude-code/10-terminal.md)裡講過了。
 
 ## 安裝並開始使用
 
@@ -37,7 +37,7 @@ cd ~/hello-ai-practice/organizer
 codex
 ```
 
-終端裡的 Codex，把**執行它的資料夾**當作這次對話的專案。[^cwd] 在應用裡用 Choose project 選資料夾的事，這裡由 `cd` 來代替。
+終端機裡的 Codex，把**執行它的資料夾**當作這次對話的專案。[^cwd] 在應用程式裡用 Choose project 選資料夾的事，這裡由 `cd` 來代替。
 
 <Quiz id="ch507-install" />
 
@@ -75,7 +75,7 @@ codex exec "列出 notes 資料夾裡的檔案，並用一行告訴我每個檔�
 codex exec --sandbox workspace-write '$weekly-review'
 ```
 
-`codex exec` 是**預先定好**許可方式再執行的方式。[^preset] 本指南第5章的練習裡，寫入 `.agents` 資料夾被攔住時，Codex 沒法詢問，就那樣停住了。需要許可的事，在應用或互動式 `codex` 裡做會更方便。
+`codex exec` 是**預先定好**許可方式再執行的方式。[^preset] 本指南第5章的練習裡，寫入 `.agents` 資料夾被攔住時，Codex 沒法詢問，就那樣停住了。需要許可的事，在應用程式或互動式 `codex` 裡做會更方便。
 
 也有把沙箱和許可全部關掉的危險選項，但整理備忘時請不要用。
 
@@ -93,7 +93,7 @@ codex exec --sandbox workspace-write '$weekly-review'
 
 | 命令 | 做什麼 |
 |---|---|
-| `/permissions` | 更改許可權（應用裡的許可權選單） |
+| `/permissions` | 更改許可權（應用程式裡的許可權選單） |
 | `/import` | 匯入 Claude Code、Cursor 的設定 |
 | `/resume` | 繼續已儲存的對話 |
 | `/status` | 檢視對話資訊和剩餘額度 |
@@ -103,7 +103,7 @@ codex exec --sandbox workspace-write '$weekly-review'
 
 結束互動式介面後，想在外面繼續，就輸入 `codex resume`。[^resume]
 
-`/permissions` 和 `/import` 是**終端這邊的命令**。在應用裡，用的是輸入框下面的許可權選單（第4章）和設定裡的 Import 選單（第3章）。
+`/permissions` 和 `/import` 是**終端機這邊的命令**。在應用程式裡，用的是輸入框下面的許可權選單（第4章）和設定裡的 Import 選單（第3章）。
 
 <Quiz id="ch507-commands" />
 
@@ -118,16 +118,16 @@ codex exec --sandbox workspace-write '$weekly-review'
 
 ## 總結
 
-- 終端裡的 Codex 把執行它的資料夾當作專案，讀取那個資料夾裡的 `AGENTS.md` 和技能。
+- 終端機裡的 Codex 把執行它的資料夾當作專案，讀取那個資料夾裡的 `AGENTS.md` 和技能。
 - 安裝命令要確認和官方文件一致再執行。
 - `codex exec` 執行一次就結束，預設是唯讀的。想修改，就加 `--sandbox workspace-write`。
-- `codex exec` 是預先定好許可方式再執行的。需要許可的事，在應用或互動式介面裡做。
+- `codex exec` 是預先定好許可方式再執行的。需要許可的事，在應用程式或互動式介面裡做。
 
 ## 術語整理
 
 | 術語 | 中文名稱 | 一句話解釋 |
 |---|---|---|
-| Codex CLI | Codex 命令列版 | 在終端裡使用的 Codex |
+| Codex CLI | Codex 命令列版 | 在終端機裡使用的 Codex |
 | `codex exec` | codex 一次性執行 | 執行一次就結束的方式 |
 | stdout / stderr | 標準輸出 / 標準錯誤 | 正式輸出 / 輸出進度和錯誤的旁路 |
 

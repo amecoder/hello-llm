@@ -386,14 +386,14 @@ export const GEMINI_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     explain: "Disconnecting an app or deleting data inside that app does not delete your history in \"Gemini Apps Activity.\" You have to delete that history separately. It is safer not to connect apps with confidential info in the first place.",
   },
   "ch308-task": {
-    prompt: "Someone on a free account wants to use \"Tasks\" below the prompt box to tidy up their inbox. What will happen?",
+    prompt: "Someone on a free account wants Tasks to tidy up their inbox every day. Which statement is correct?",
     choices: [
-      "Free accounts can use it up to 3 times a day",
-      "Anyone can use it for free as long as they are signed in to a Google Account",
-      "Tasks requires a Google AI Pro or Ultra subscription",
-      "It is free to use on the mobile app",
+      "Tasks can be used only with a Google AI Pro or Ultra subscription",
+      "Free accounts can also set an exact time and run it several times a day",
+      "Free accounts can use it, and schedules can run up to once a day",
+      "Free accounts can create and use tasks only in the mobile app",
     ],
-    explain: "Using Tasks requires being 18 or older, a personal account, a Google AI Pro or Ultra subscription, \"Keep Activity\" turned on, and \"Personal Intelligence\" turned on.",
+    explain: "Tasks works with a free account too. To set an exact time or run a task several times a day, you need a Google AI Pro or Ultra subscription.",
   },
   "ch308-schedule": {
     prompt: "You want to set up a scheduled task (watch) that says, \"Tell me right away the moment concert tickets go on sale.\" According to the help guide, which statement is true?",
@@ -403,7 +403,7 @@ export const GEMINI_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
       "You can set unlimited chat schedules, so just set several of them",
       "Schedules can only be set inside Gmail",
     ],
-    explain: "Watch schedules are not meant for fast-changing info or urgent tasks, and their run times are approximate. You can keep up to 10 chat schedules and 50 task schedules active.",
+    explain: "Watch schedules are not meant for fast-changing info or urgent tasks, and their run times are approximate. You can keep up to 10 chat schedules active, and up to 10 task schedules on free or Plus or 50 on Pro or Ultra.",
   },
   "ch308-permission": {
     prompt: "During a task, Gemini asks for permission: \"Can I access this website?\" It is your first time delegating this, so you want to be careful. Which choice is best?",

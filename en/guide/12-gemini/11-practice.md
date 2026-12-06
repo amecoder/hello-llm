@@ -16,7 +16,7 @@ The screens are based on the web version as of October 2026. Gemini changes menu
 3. **Check off each item under "Check Your Work."** If you miss an item, read the chapter listed under "Where to Review" and try just that part again.
 
 You do not have to do the exercises in order. However, **do Exercise 10 last**. It cleans up the traces of your practice.
-"Actions (작업)" in Exercise 8 is only for **Google AI Pro and Ultra**. If you are on the free plan, just try scheduled chats.
+"Actions (작업)" in Exercise 8 can be tried with a free account too. If you do not see the menu yet, just try scheduled chats.
 
 **If you do not see a menu, just read through and move on.** Some menus may be hidden depending on your account, your plan, or whether they have rolled out to you yet.
 
@@ -183,7 +183,7 @@ If an owner or due date is missing, do not make one up—write "Needs confirmati
 
 **When to use this**: When you want to get the same update every day or every week.
 
-**What to Try**: Send the prompt below in a regular chat. Check if the schedule appears under "Scheduled (예약됨)" in the side menu, then delete it using "More (더보기)". If you are on a paid plan, also click "Actions (작업)" below the input box and send the "Ask me" option. Scheduled chats are rolling out gradually, so this might not work for you yet.
+**What to Try**: Send the prompt below in a regular chat. Check if the schedule appears under "Scheduled (예약됨)" in the side menu, then delete it using "More (더보기)". If you see "Actions (작업)" below the input box, also click it and send the "Ask me" option. Scheduled chats are rolling out gradually, so this might not work for you yet.
 
 ```
 Every Monday at 8 AM, summarize this week's weather in Seoul in three lines.
@@ -243,7 +243,7 @@ Delete your practice chats from the chat list in the side menu ([Chapter 3](03-c
 
 - You cannot get used to features just by reading about them. Click each button yourself at least once.
 - Practice in a Temporary chat whenever possible, and do exercises covering history, skills, and schedules in a regular chat using fake data.
-- "Actions" in Exercise 8 requires a paid plan. If other menus are hidden for your account, just read through and move on.
+- "Actions" in Exercise 8 works with a free account too, but the menu may not appear if it has not opened for you yet. If other menus are hidden for your account, just read through and move on.
 - Check your own progress with the checklist in each exercise, and if you miss anything, read "Where to Review" and try again.
 - When you finish practicing, check "Keep Activity", auto-delete, public links, and connected apps, and delete your practice chats.
 

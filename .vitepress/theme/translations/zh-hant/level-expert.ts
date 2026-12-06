@@ -503,7 +503,7 @@ export const LEVEL_EXPERT: Record<string, QuestionText> = {
     explain: "OWASP LLM01 指出，RAG 和微調的目的是提高輸出的相關性和準確性，但據研究，它們並不能完全緩解提示詞注入漏洞。",
   },
   "expert-s5-least-privilege": {
-    prompt: "要做一個能讀郵件、回信甚至轉賬的智慧體。哪種設計即使注入成功也能減輕損失？",
+    prompt: "要做一個能讀郵件、回信甚至轉帳的智慧體。哪種設計即使注入成功也能減輕損失？",
     choices: [
       "把所有工具都給它，但用系統提示詞禁止危險行動",
       "用一個管理員帳號處理所有工作，減少許可權錯誤",

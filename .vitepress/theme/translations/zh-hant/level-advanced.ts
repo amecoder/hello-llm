@@ -317,7 +317,7 @@ export const LEVEL_ADVANCED: Record<string, QuestionText> = {
     choices: [
       "模型自己連上公司伺服器，直接執行程式",
       "使用者每次在對話方塊裡親手計算，再把結果告訴它",
-      "模型只發出調用請求，由應用或伺服器執行",
+      "模型只發出調用請求，由應用程式或伺服器執行",
       "工具裝在模型引數裡，不需要另外執行",
     ],
     explain: "Anthropic 的文件說明，模型自己什麼都不執行，只發出結構化的請求，由應用程式程式碼（或 Anthropic 伺服器）執行，再把結果以對話的形式送回來。",
@@ -573,17 +573,17 @@ export const LEVEL_ADVANCED: Record<string, QuestionText> = {
     explain: "OWASP LLM01 把藏在網站或檔案這類外部資料裡的指示改變模型行為，歸為間接提示詞注入。外部資料要當作資料，而不是指示來對待。",
   },
   "advanced-s5-mcp-usb-c": {
-    prompt: "官方文件把 MCP（Model Context Protocol，連線 AI 應用與外部系統的公開協議）比作什麼？",
+    prompt: "官方文件把 MCP（Model Context Protocol，連線 AI 應用程式與外部系統的公開協議）比作什麼？",
     choices: [
       "由一家公司壟斷管理世界上所有 AI 模型的中央伺服器",
       "AI 在寫回答之前整理思路的個人記事本",
       "用一個標準介面連線多種裝置的 USB-C 埠",
       "把模型引數壓縮後裝起來的儲存箱",
     ],
-    explain: "MCP 官方文件把 MCP 介紹為一個把 AI 應用連線到檔案、資料庫、搜尋引擎等外部系統的開源標準，並把它比作 USB-C 埠。",
+    explain: "MCP 官方文件把 MCP 介紹為一個把 AI 應用程式連線到檔案、資料庫、搜尋引擎等外部系統的開源標準，並把它比作 USB-C 埠。",
   },
   "advanced-s5-mcp-primitives": {
-    prompt: "做一個面向公司內部資料庫的 MCP 伺服器（MCP server，為 AI 應用提供功能和資料的程式）時，MCP 規定伺服器的三種基本提供要素是哪一組？",
+    prompt: "做一個面向公司內部資料庫的 MCP 伺服器（MCP server，為 AI 應用程式提供功能和資料的程式）時，MCP 規定伺服器的三種基本提供要素是哪一組？",
     choices: [
       "使用者名稱（帳號）、密碼（認證）、支付方式（費用）",
       "溫度（隨機性）、top-p（候選範圍）、最大輸出長度（回答限額）",

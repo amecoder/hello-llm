@@ -155,7 +155,7 @@ AI 寫出的候選，是為了說明而舉的例子。並不是把它內部實�
 [AI] ← 模型從這裡開始續寫
 ```
 
-最前面的說明文叫做**系統提示詞**（system prompt）。例如 Claude 的網頁和應用，每次開始對話時，都會把今天的日期這樣的最新資訊和回答的方式，作為系統提示詞放進去。而且它公開了這些內容。[^system-prompts]
+最前面的說明文叫做**系統提示詞**（system prompt）。例如 Claude 的網頁和應用程式，每次開始對話時，都會把今天的日期這樣的最新資訊和回答的方式，作為系統提示詞放進去。而且它公開了這些內容。[^system-prompts]
 模型把這一大段文字整體當作上下文，在"[AI]"後面續寫下一個詞。對話變長，這段文字也會變長。所以一次能看的文字量（下面的「上下文視窗」）就變得重要了。
 
 <Quiz id="ch1-next-word" />
@@ -191,7 +191,7 @@ AI 寫出的候選，是為了說明而舉的例子。並不是把它內部實�
 - **讀網頁**：給它一個連結，它就把那個頁面取來讀。
 - **計算、執行程式碼**：複雜的計算，不是靠"選下一個詞"去估算，而是真的執行計算程式來完成。
 - **生成檔案**：幫你做 Excel、Word、PowerPoint 這樣的檔案。
-- **連線應用**：把我的郵件、日曆、雲端硬碟連線好，它就會到裡面去找。
+- **連線應用程式**：把我的郵件、日曆、雲端硬碟連線好，它就會到裡面去找。
 
 能用哪些工具，因服務和方案而異。各服務的用法，在第2階段的 [ChatGPT 指南](../11-chatgpt/README.md)和 [Claude 指南](../10-claude/README.md)裡講。
 
@@ -339,7 +339,7 @@ LLM 用海量的文章練習這樣的填空，練著練著，就在裡面學會�
 
 ::: details 瞭解更多——研究人員是怎麼窺探 AI 內部的？（點選展開）
 
-**讀之前**：這裡介紹的研究，有相當一部分是 AI 公司自己公開的研究報告。也有在學會或期刊評審之前就先公開的論文（預印本，preprint）。
+**讀之前**：這裡介紹的研究，有相當一部分是 AI 公司自己公開的研究報告。也有在學會或期刊同儕審查之前就先公開的論文（預印本，preprint）。
 所以請不要把它當作"確定的事實"，而是讀成**"到目前為止觀察到的是這樣"**。這個領域幾個月之內就會有新的結果。
 
 **替換實驗。** 在 AI 內部，"得克薩斯"這樣的概念也是以一串數字的形式儲存的。研究人員把這串數字換成了"加利福尼亞"的那串數字。然後看回答會怎樣。
@@ -368,7 +368,7 @@ LLM 用海量的文章練習這樣的填空，練著練著，就在裡面學會�
   代表性的謎題是**漢諾塔**。要把大小不同的圓盤移到另一根柱子上。必須遵守"大圓盤不能放在小圓盤上面"的規則。每多一個圓盤，移動的次數大約增加一倍。
   隨後馬上出現了反駁的論文。說是答案太長，超過了 AI 一次能寫的文字長度（輸出上限），或者混進了原本無解的題。
   再次做了實驗的論文則認為雙方各對一部分。圓盤到8個左右就已經卡住了。但是據說只出有解的題，連很大的題它也解出來了。[^rethinking]
-  這三篇論文都是評審之前先公開的論文，這場爭論還在進行中。
+  這三篇論文都是審查之前先公開的論文，這場爭論還在進行中。
 
 :::
 
@@ -670,7 +670,7 @@ LLM 不知道我是誰，在哪家公司上班，為什麼問這個問題。
 [^system-prompts]: Anthropic「System prompts」。"Claude's web interface (claude.ai) and mobile apps use a system prompt to provide up-to-date information, such as the current date, to Claude at the start of every conversation." https://platform.claude.com/docs/en/release-notes/system-prompts/overview （確認日期 2026-10-30）
 [^tool-use]: Anthropic「Tool use with Claude」。"Claude determines when to call a tool based on the user's request and the tool's description." / "It calls a tool when the request maps to that tool's described capability and the answer isn't already in context." https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview （確認日期 2026-10-30）
 [^tool-contract]: Anthropic「How tool use works」。"The model never runs anything on its own. It emits a structured request, your code (or Anthropic's servers) runs the operation, and the result flows back into the conversation." https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works （確認日期 2026-10-30）
-[^openai-tools]: OpenAI「Function calling」。模型 "may decide that it needs data or functionality provided by a tool"，應用 "Execute code on the application side with input from the tool call"，接著 "Make a second request to the model with the tool output"。https://developers.openai.com/api/docs/guides/function-calling （確認日期 2026-10-30）
+[^openai-tools]: OpenAI「Function calling」。模型 "may decide that it needs data or functionality provided by a tool"，應用程式 "Execute code on the application side with input from the tool call"，接著 "Make a second request to the model with the tool output"。https://developers.openai.com/api/docs/guides/function-calling （確認日期 2026-10-30）
 [^cite-check]: Claude 幫助 8525154。"When working with web search results, users should review Claude's cited sources." https://support.claude.com/en/articles/8525154 （確認日期 2026-10-26，`docs/reports/2026-10-26_Claude-공식-자료.md` E126）
 [^search-ask]: Claude 幫助 10684626。"If you want to ensure that Claude uses web search, include \"Search the web\" or \"Use web search\" in your prompt to Claude." https://support.claude.com/en/articles/10684626 （確認日期 2026-10-26，同一份報告 D10）
 [^pdf]: Anthropic「PDF support」。"The system converts each page of the document into an image." / "The text from each page is extracted and provided alongside each page's image." https://platform.claude.com/docs/en/build-with-claude/pdf-support （確認日期 2026-10-30）

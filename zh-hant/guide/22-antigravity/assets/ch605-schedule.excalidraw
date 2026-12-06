@@ -97,7 +97,7 @@
    "backgroundColor": "#a5d8ff",
    "fillStyle": "solid",
    "label": {
-    "text": "Automations\n對話之外（應用側邊欄）\n重新開啟應用也保留",
+    "text": "Automations\n對話之外（應用程式側邊欄）\n重新開啟應用程式也保留",
     "fontSize": 18
    },
    "id": "a"

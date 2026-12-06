@@ -23,7 +23,7 @@ Do not pick a menu first. Look at the shape of the task in front of you first. O
 | Collect materials on one topic over time | Notebook | [Chapter 6](06-search.md#notebooks-—-organizing-sources-and-chats-by-topic) |
 | Keep making the same request | Skills | [Chapter 7](07-skills-apps.md#skills-—-save-your-frequent-requests) |
 | Search inside your own emails and files | Connected Apps | [Chapter 7](07-skills-apps.md#connected-apps-—-use-gmail-drive-and-calendar-in-gemini) |
-| Get a finished result after multiple steps | Tasks (paid) | [Chapter 8](08-tasks.md#tasks-—-handing-off-a-whole-job-instead-of-chatting) |
+| Get a finished result after multiple steps | Tasks (some schedules paid) | [Chapter 8](08-tasks.md#tasks-—-handing-off-a-whole-job-instead-of-chatting) |
 | Repeat at set times | Scheduled actions | [Chapter 8](08-tasks.md#running-on-its-own-at-a-set-time-—-schedules) |
 
 This table brings together what you learned in earlier chapters in one place.

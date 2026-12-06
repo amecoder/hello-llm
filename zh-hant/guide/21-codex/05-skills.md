@@ -5,7 +5,7 @@
 > **一句話總結**：Codex 的技能和 Claude Code 是**同一種格式**（`SKILL.md`），只是存放的位置和呼叫的符號不同。資料夾是 `.agents/skills`，呼叫時用 `$名稱`。
 > 把整理工具裡的 3 個技能搬過來，用一行 `$weekly-review` 做出每週回顧，再和原件對一對。
 
-這一章依據 2026年11月1日確認的 Codex 官方文件，以及本指南的實際操作（在 Codex 終端裡執行）寫成。技能是什麼、為什麼要用，在 [Claude Code 第7章](../20-claude-code/07-skills-plugins.md)裡講過了。
+這一章依據 2026年11月1日確認的 Codex 官方文件，以及本指南的實際操作（在 Codex 終端機裡執行）寫成。技能是什麼、為什麼要用，在 [Claude Code 第7章](../20-claude-code/07-skills-plugins.md)裡講過了。
 
 ## 同樣的格式，不同的位置
 
@@ -45,9 +45,9 @@ cp -R .claude/skills/meeting-notes .claude/skills/study-notes .claude/skills/wee
 - `mkdir -p .agents/skills`：建立 `.agents/skills` 資料夾。`mkdir` 是「建立資料夾」，`-p` 是「把中間的資料夾也一次建好，已經有了就直接跳過」。
 - `cp -R 原件1 原件2 原件3 .agents/skills/`：把三個技能資料夾複製到 `.agents/skills/` 裡面。`cp` 是「複製」，`-R` 是「連資料夾裡的檔案一起整個複製」。原來的資料夾會原樣保留。
 
-本指南的練習不是在應用裡，而是在**終端**裡執行的。這是預先定好許可方式、讓它不來詢問的執行方式，所以 Codex 沒法詢問，就那樣停住了（這種方式在第7章裡講）。在應用裡這一步看起來是什麼樣，本指南沒能親自確認。如果出現徵求許可的畫面，請讀清楚**要往哪裡寫什麼**，再做判斷。
+本指南的練習不是在應用程式裡，而是在**終端機**裡執行的。這是預先定好許可方式、讓它不來詢問的執行方式，所以 Codex 沒法詢問，就那樣停住了（這種方式在第7章裡講）。在應用程式裡這一步看起來是什麼樣，本指南沒能親自確認。如果出現徵求許可的畫面，請讀清楚**要往哪裡寫什麼**，再做判斷。
 
-本指南是把 Codex 告訴我的命令**親自**執行，才完成複製的。開啟 macOS 終端，用 `cd ~/hello-ai-practice/organizer` 進入資料夾，然後輸入上面的兩行。如果是第一次用終端，請先看 [Claude Code 第10章](../20-claude-code/10-terminal.md)。
+本指南是把 Codex 告訴我的命令**親自**執行，才完成複製的。開啟 macOS 終端機，用 `cd ~/hello-ai-practice/organizer` 進入資料夾，然後輸入上面的兩行。如果是第一次用終端機，請先看 [Claude Code 第10章](../20-claude-code/10-terminal.md)。
 
 搬完之後，`.agents/skills` 下面有 `meeting-notes`、`study-notes`、`weekly-review` 三個資料夾就行了。
 
@@ -98,7 +98,7 @@ $weekly-review
 
 ## 動手試試
 
-1. 請 Codex 把 `.claude/skills` 裡的 3 個技能複製到 `.agents/skills`。如果它徵求許可，讀過內容後判斷；如果被攔住，就在終端裡（應用選單「View → Open Terminal」也行）親自輸入正文裡的兩行命令。
+1. 請 Codex 把 `.claude/skills` 裡的 3 個技能複製到 `.agents/skills`。如果它徵求許可，讀過內容後判斷；如果被攔住，就在終端機裡（應用程式選單「View → Open Terminal」也行）親自輸入正文裡的兩行命令。
 2. 開啟一個新對話，在輸入框裡輸入 `$`，確認三個技能是否出現。
 3. 傳送 `$weekly-review`，把結果和原始備忘對一對。把錯的和漏的分開數一數。
 4. 有漏掉的，就在技能裡加一行，再執行一次。
@@ -108,7 +108,7 @@ $weekly-review
 ## 總結
 
 - 技能格式（`SKILL.md`）和 Claude Code 相同。位置是 `.agents/skills`，呼叫用 `$名稱`。
-- `.agents` 是受保護資料夾，搬運時可能被攔住，或者需要許可（本指南只確認了在終端裡被攔住）。
+- `.agents` 是受保護資料夾，搬運時可能被攔住，或者需要許可（本指南只確認了在終端機裡被攔住）。
 - 一行 `$weekly-review` 就出了每週回顧。5 個專案是對的，漏了 3 個。
 - 不只確認錯的，也要確認漏的。反覆出現的話，就修改技能。
 

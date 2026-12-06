@@ -5,7 +5,7 @@
 > **一句話總結**：`/plan` 是修改之前先做計劃，`/schedule` 是**只在這場對話裡**執行的定時器，要跨對話持續執行的定時是 **Automations**。
 > `/browser` 會操作瀏覽器來做網頁上的事，`/goal` 在完成之前不會停下來。這兩個都可能消耗很多用量。
 
-本指南還沒有在應用介面上實際練習過。和你的介面不同時，以你的介面為準。[^tested]
+本指南還沒有在應用程式畫面上實際練習過。和你的介面不同時，以你的介面為準。[^tested]
 
 ## 先要計劃 — `/plan`
 
@@ -25,19 +25,19 @@ Antigravity 裡的定時有**兩種。**
 
 | | `/schedule` | Automations |
 |---|---|---|
-| 所在位置 | 建立它的對話裡 | 對話之外（應用側邊欄） |
-| 持續多久 | 在那場對話期間 | 重新開啟應用也保留 |
+| 所在位置 | 建立它的對話裡 | 對話之外（應用程式側邊欄） |
+| 持續多久 | 在那場對話期間 | 重新開啟應用程式也保留 |
 | 每次 | 喚醒同一場對話 | 以新對話開始 |
 
 出處：Antigravity 官方文件（僅摘錄一部分）[^compare]
 
-從應用 2.38.0（2026年12月3日）起，建立或修改在自己電腦上執行的 Automations 時，也可以在 **Runs in** 裡選「Same conversation each run」（每次都用同一場對話）。[^runs-in] 所以表裡的「以新對話開始」成了可選的方式之一。
+從應用程式 2.38.0（2026年12月3日）起，建立或修改在自己電腦上執行的 Automations 時，也可以在 **Runs in** 裡選「Same conversation each run」（每次都用同一場對話）。[^runs-in] 所以表裡的「以新對話開始」成了可選的方式之一。
 
 `/schedule` 可以建立只響一次的定時器或重複的日程，並且在等待期間不會堵住對話。[^schedule] 但它屬於那場對話，所以像**每週五的每週回顧**這樣要持續執行的事，要用 **Automations**。[^scoped]
 
-![兩種定時：/schedule 在建立它的對話裡，只在那場對話期間執行，每次喚醒同一場對話。Automations 在對話之外（應用側邊欄），重新開啟應用也保留，可以在 Runs in 裡選每次以新對話開始，還是每次用同一場對話（2.38.0 起，在自己電腦上執行的 Automations）](assets/ch605-schedule.svg)
+![兩種定時：/schedule 在建立它的對話裡，只在那場對話期間執行，每次喚醒同一場對話。Automations 在對話之外（應用程式側邊欄），重新開啟應用程式也保留，可以在 Runs in 裡選每次以新對話開始，還是每次用同一場對話（2.38.0 起，在自己電腦上執行的 Automations）](assets/ch605-schedule.svg)
 
-Automations 會在我不在的時候，也按設好的日程向代理傳送訊息。[^automations] 在應用左側邊欄的 **Automations** 裡開啟。[^sidebar]
+Automations 會在我不在的時候，也按設好的日程向代理傳送訊息。[^automations] 在應用程式左側邊欄的 **Automations** 裡開啟。[^sidebar]
 
 建立的方法和測試的方法是分開的。[^run-now]
 
@@ -52,7 +52,7 @@ Automations 會在我不在的時候，也按設好的日程向代理傳送訊�
 2. 建好定時後，用 Run Now 試一次。
 3. 結果沒問題，就保留這個日程。
 
-代理工作期間，會阻止電腦進入睡眠。[^sleep] 但是，**應用關著或電腦睡眠期間 Automations 還會不會執行，官方文件裡沒有寫。** 把應用開著、讓電腦保持喚醒會更穩妥（本指南的建議，和 Claude Code·Codex 的桌面定時一樣）。
+代理工作期間，會阻止電腦進入睡眠。[^sleep] 但是，**應用程式關著或電腦睡眠期間 Automations 還會不會執行，官方文件裡沒有寫。** 把應用程式開著、讓電腦保持喚醒會更穩妥（本指南的建議，和 Claude Code·Codex 的桌面定時一樣）。
 
 ::: details 詳細說明（點選展開）
 - 每次執行，可以選擇模型檔次（Flash Lite·Flash·Pro）。預設是 Flash。一開始保持預設值就行。[^tier]
@@ -67,10 +67,10 @@ Automations 會在我不在的時候，也按設好的日程向代理傳送訊�
 
 用的是哪個瀏覽器，因使用的地方而不同。[^engine]
 
-- 個人帳號的應用（2.30.0 以後）：應用旁邊面板裡的**內建瀏覽器**
-- 終端（`agy`）·IDE·公司帳號的應用：在我電腦上開著的 **Google Chrome**
+- 個人帳號的應用程式（2.30.0 以後）：應用程式旁邊面板裡的**內建瀏覽器**
+- 終端機（`agy`）·IDE·公司帳號的應用程式：在我電腦上開著的 **Google Chrome**
 
-操作頁面時，也有把會話錄下來儲存的功能（可選）。[^recorded] 使用 Chrome 時，在頁面裡執行指令碼的操作，預設會詢問許可。[^js]
+操作頁面時，也有把工作階段錄下來儲存的功能（可選）。[^recorded] 使用 Chrome 時，在頁面裡執行指令碼的操作，預設會詢問許可。[^js]
 
 `/goal` 會讓它在達成目標之前，中途不停地工作。[^goal] 它沒有重複次數的上限，會一直執行，直到它判斷做完了，或者我讓它停下。[^no-cap] 相應地可能消耗很多用量，所以請把**「做完了」的標準寫清楚。** 例如：
 
@@ -86,7 +86,7 @@ Automations 會在我不在的時候，也按設好的日程向代理傳送訊�
 
 整理工具的練習用不到這個功能。只有想在手機或別的電腦上接著看時再讀。
 
-在應用的 **Settings → Application → Enable Remote Control** 裡開啟，就可以在其他裝置的網頁瀏覽器裡操控我電腦上的 Antigravity。[^remote][^any-browser] 在其他裝置上，也要用**和桌面端相同的 Google 帳號**登入。[^same-account]
+在應用程式的 **Settings → Application → Enable Remote Control** 裡開啟，就可以在其他裝置的網頁瀏覽器裡操控我電腦上的 Antigravity。[^remote][^any-browser] 在其他裝置上，也要用**和桌面端相同的 Google 帳號**登入。[^same-account]
 
 即使遠端使用，事情也是用**我電腦**裡的檔案·工具·登入資訊來做的。[^local] 雖然方便，但遠端操控只請在可信的裝置上開啟。
 
@@ -99,14 +99,14 @@ Automations 會在我不在的時候，也按設好的日程向代理傳送訊�
 3. 如果要建立定時，先用平時的對話和 Run Now 試一試。
 4. 如果用 `/goal`，要把「完成標準」一起寫上。
 
-**連續任務**：在第6章裡，我們用終端的 `agy` 來確認同一個整理工具，並看看本指南實際遇到過的陷阱。
+**連續任務**：在第6章裡，我們用終端機的 `agy` 來確認同一個整理工具，並看看本指南實際遇到過的陷阱。
 
 ## 小結
 
 - `/plan` 先做計劃，`/grill-me` 一次問一個問題，把需求引出來。
 - `/schedule` 只在那場對話裡；要持續執行的事用 Automations。
-- Automations 在應用關著時還會不會執行，文件裡沒有寫。把應用開著、讓電腦保持喚醒更穩妥。
-- `/browser` 會操作瀏覽器（個人帳號的應用用內建瀏覽器）。`/goal` 不會停，所以要給它完成標準。
+- Automations 在應用程式關著時還會不會執行，文件裡沒有寫。把應用程式開著、讓電腦保持喚醒更穩妥。
+- `/browser` 會操作瀏覽器（個人帳號的應用程式用內建瀏覽器）。`/goal` 不會停，所以要給它完成標準。
 - 遠端操控用同一個帳號，事情在我的電腦上做。
 
 ## 術語整理
@@ -119,9 +119,9 @@ Automations 會在我不在的時候，也按設好的日程向代理傳送訊�
 
 <ChapterDone :chapter="605" />
 
-下一章：[第6章. 在終端裡使用](06-terminal.md)
+下一章：[第6章. 在終端機裡使用](06-terminal.md)
 
-[^tested]: 這一章依據 2026年11月1日確認的 Antigravity 官方文件編寫，並在 2026年12月6日重新確認，改正了有變化的地方。本指南還沒有在應用介面上實際練習過。也沒有真正儲存定時。因為會暴露實際的工作內容，而且會消耗用量（和 [Claude Code 第8章](../20-claude-code/08-parallel-cloud-schedule.md)是同樣的原因）。
+[^tested]: 這一章依據 2026年11月1日確認的 Antigravity 官方文件編寫，並在 2026年12月6日重新確認，改正了有變化的地方。本指南還沒有在應用程式畫面上實際練習過。也沒有真正儲存定時。因為會暴露實際的工作內容，而且會消耗用量（和 [Claude Code 第8章](../20-claude-code/08-parallel-cloud-schedule.md)是同樣的原因）。
 [^plan]: Antigravity 官方文件，《Plan (/plan)》。"While standard prompts immediately begin modifying files, `/plan` introduces an intentional planning phase that explores the workspace, identifies dependencies, and surfaces architectural decisions for your review." https://antigravity.google/docs/plan （確認日期 2026-11-01）
 [^proceed]: Antigravity 官方文件，《Plan (/plan)》。"**Proceed**: Click **Proceed** to transition the agent into execution mode." https://antigravity.google/docs/plan （確認日期 2026-11-01）
 [^grill]: Antigravity 官方文件，《Slash commands overview》。"The agent asks one question at a time and recommends an answer for each." https://antigravity.google/docs/slash-commands （確認日期 2026-11-01）

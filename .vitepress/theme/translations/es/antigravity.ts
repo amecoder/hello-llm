@@ -240,7 +240,7 @@ export const ANTIGRAVITY: Record<string, QuestionText> = {
       "Añadir enseguida --dangerously-skip-permissions",
       "Esperar a que el archivo aparezca, porque terminó con éxito",
     ],
-    explain: "Con agy 1.4.12, cuando se rechazaba un comando de shell, a veces terminaba con 0 sin crear nada. Lee el aviso de rechazo y arréglalo acotando el alcance con el modo o con la redacción de la petición.",
+    explain: "Tanto con agy 1.4.12 como con la 1.5.25, cuando se rechazó un comando de shell, terminó con 0 sin crear nada. Lee el aviso de rechazo, permite solo el comando que indica y vuelve a ejecutarlo.",
   },
   "ch606-resume": {
     prompt: "En agy, ¿cómo continúas al momento la última conversación de esta carpeta?",

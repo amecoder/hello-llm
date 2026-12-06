@@ -21,8 +21,9 @@ Gemini 会用已连接的应用、技能、过去的对话、我登录过的网�
 要使用，必须同时满足下面的条件。[^tasks]
 
 - 年满 18 周岁，**个人 Google 账号**（公司·学校账号暂时不行）
-- 订阅 **Google AI Pro 或 Ultra**
-- 「保留活动记录」开启，使用「个人智能」（[第5章](05-memory.md)）
+- 「保留活动记录」开启[^history]
+- **免费账号也能用。** 从 2026年11月17日起，包括韩国在内的 6 个国家正在陆续免费开放。如果还看不到菜单，过几天再看看。[^free] 订阅 Google AI Pro·Ultra 后，使用上限会提高。[^tasks]
+- 「个人智能」（[第5章](05-memory.md)）不在 2026年12月帮助文档的条件列表里。开启后，任务可以参考你的信息。[^tasks]
 - 只能在网页、手机应用、Mac 应用上使用。这本指南使用的韩国账号里，「任务」是可以打开的。[^screen][^region]
 
 ### 开始任务
@@ -63,11 +64,13 @@ Gemini 会用已连接的应用、技能、过去的对话、我登录过的网�
 | | 聊天里的日程 | 任务里的日程 |
 |---|---|---|
 | 作用 | 在固定时间收到摘要·消息 | 在固定时间运行任务 |
-| 需要的套餐 | 条件里没有（正在逐步开放） | Google AI Pro·Ultra |
+| 需要的套餐 | 条件里没有（正在逐步开放） | 一天一次以内免费 · 指定时间或一天多次需 Pro·Ultra |
 
 出处：Google 帮助文档[^chatschedule][^schedule]
 
-能开着的数量也有上限。聊天里的日程最多 10 个，任务里的日程最多 50 个。[^chatschedule][^schedule]
+免费账号（和 Google AI Plus）给任务设日程，一天最多一次。在夜间、白天、傍晚中选一个大致的时段，任务会在这个时段里差不多同一时间运行。要指定准确时间，或一天运行多次，需要 Google AI Pro 或 Ultra。[^schedule]
+
+能开着的数量也有上限。聊天里的日程最多 10 个。任务里的日程，免费账号和 Google AI Plus 最多 10 个，Google AI Pro·Ultra 最多 50 个。[^chatschedule][^schedule]
 
 ### 在聊天里设置日程
 
@@ -82,7 +85,7 @@ Gemini 会用已连接的应用、技能、过去的对话、我登录过的网�
 
 ### 给任务设置日程
 
-在任务里，用三种方式决定时间。[^schedule]
+在任务里，用三种方式决定时间。三种都要用的话，需要 Google AI Pro 或 Ultra。[^schedule]
 
 - **时间**：一次、每小时、每天、每周、每月、每年
 - **盯着 Gmail**：来了符合条件的邮件时
@@ -188,9 +191,23 @@ Gemini 在使用浏览器、修改应用里的内容，或发送可能敏感的�
 
 <Quiz id="ch308-chrome" />
 
+## 通过视频了解更多
+
+这是公司自己制作的介绍视频。画面和功能名称，可能和这一章的说明不同。
+
+> 下面的视频全部是**英文**。在 YouTube 视频的设置（齿轮）→字幕→**自动翻译→中文（简体）**，就能看到中文字幕。视频会直接在这个页面里播放。
+
+**[Go From Chaos to Calm with Tasks in Gemini](https://www.youtube.com/watch?v=BcSGxlw6dSg)** · Google Gemini · 适合想快速了解什么时候用「聊天」、什么时候用「任务」的人（2026年11月，52秒）
+
+<YouTube id="BcSGxlw6dSg" title="Go From Chaos to Calm with Tasks in Gemini" />
+
+**[Keep Projects Moving in the Background with Tasks in Gemini](https://www.youtube.com/watch?v=u2Ct6j7_Fvk)** · Google Gemini · 适合想通过例子看看能把哪些事交给任务的人。视频里有查看汽车网站、留意公寓房源、整理学校邮件（2026年11月，1分钟）
+
+<YouTube id="u2Ct6j7_Fvk" title="Keep Projects Moving in the Background with Tasks in Gemini" />
+
 ## 亲自试一试
 
-1. 点输入框下面的「任务」，发送“采访我”，看看 Gemini 会建议什么任务（付费套餐）。
+1. 点输入框下面的「任务」，发送“采访我”，看看 Gemini 会建议什么任务（免费账号也可以）。
 2. 在聊天里设置日程“每周一早上 8 点总结本周天气”，在侧边菜单的「已预约」里确认后，用「更多」试着让它暂停或删除。
 3. 打开设置 → 「任务设置」，读一读三个项目的名称和说明（不用点击）。
 4. 在电脑的 Chrome 里点「向 Gemini 提问」，让它把你正在读的一篇文章总结成三行。
@@ -199,8 +216,8 @@ Gemini 在使用浏览器、修改应用里的内容，或发送可能敏感的�
 
 ## 整理
 
-- 「任务」是把多步骤的事整件交出去的地方。需要年满 18 周岁·个人账号·Google AI Pro 或 Ultra·「保留活动记录」·「个人智能」。最多同时运行 15 个。
-- 日程有两种。聊天日程最多开 10 个，任务日程最多开 50 个。在侧边菜单的「已预约」里管理。
+- 「任务」是把多步骤的事整件交出去的地方。需要年满 18 周岁·个人账号·「保留活动记录」，免费账号也能用。只有指定时间或一天多次的日程需要 Google AI Pro·Ultra。最多同时运行 15 个。
+- 日程有两种。聊天日程最多开 10 个，任务日程免费·Plus 最多 10 个，Pro·Ultra 最多 50 个。在侧边菜单的「已预约」里管理。
 - 使用网络的任务默认会征求许可。刚开始只用「允许一次」，有异常就用「停止回答」或「亲自控制」让它停下来。
 - 登录·付款信息不要写进对话，敏感的事不要设日程。小心隐藏的指示（提示词注入），并盯着它运行的样子。
 - Chrome 里的 Gemini 在电脑的最新版 Chrome 中，年满 18 周岁的人在韩国也能用。正在分阶段开放，所以可能还看不到。自动浏览目前只限美国。
@@ -222,9 +239,11 @@ Gemini 在使用浏览器、修改应用里的内容，或发送可能敏感的�
 
 [^screen]: 在 Gemini 网页界面（Google AI Pro，韩语）上亲自确认。输入框下面的「채팅」「작업」切换按钮，点「작업」后标题 "시작할 준비가 됐어요! 어떤 작업인가요?" 和输入框提示 "작업을 설명하세요"（帮助文档韩语版把按钮叫作「할 일」）。侧边菜单「예약됨」界面的「베타」标示、按状态筛选的菜单、「예약 작업 만들기」按钮（帮助文档韩语版「예약된 작업 만들기」），提示 "비활성 상태의 일부 예약된 작업이 일시중지되었습니다"。设置 → 「작업 설정」界面的「작업 모드를 사용하여 작업 전달」（说明 "이 기능을 사용 중지하면 인터넷 사용 기록과 원격 코드 실행 파일이 삭제되고 예약된 작업이 중지됩니다"，按钮「사용 중지」）、「원격 브라우저 데이터 삭제」（说明 "쿠키가 삭제되고 웹사이트에서 로그아웃됩니다"，按钮「삭제」）、「원격 코드 실행 데이터 삭제」（按钮「삭제」）。帮助文档写的是在「设置 > 浏览器」里删除远程浏览器数据，但这个界面的设置菜单里没有「브라우저」。（确认日期 2026-10-31）
 [^region]: 欧洲经济区·尼日利亚·瑞士·英国不能使用。出处是下面《Gemini 앱에서 작업 및 워크플로 관리하기》这份帮助文档。
-[^tasks]: Google 帮助文档，《Manage your tasks & workflows in Gemini Apps》（韩语版《Gemini 앱에서 작업 및 워크플로 관리하기》）. "Assign Gemini tasks to automate complex workflows and manage schedules for ongoing tasks." / "Save you money: Gemini can monitor and alert you when the prices of flights and hotels drop within your budget." / "Be 18 or over." / "Have a Google AI Pro or Ultra subscription. Learn how to upgrade." / "Have Keep Activity on." / "Opt in to Personal Intelligence." / "Available wherever Gemini Apps are supported, except in the European Economic Area, Nigeria, Switzerland, and the United Kingdom." / "Only available in the Gemini mobile app, the Gemini app on Mac, and the Gemini web app at gemini.google.com." / "Just enter “set up,” “get started,” or “interview me” in a task." 韩语版 "작업에 '설정', '시작' 또는 '물어봐 줘'를 입력하기만 하면 됩니다." / "If you close or turn off your device before the task is finished, or the device isn’t available, Gemini might use a remote browser to complete the task." / "Your schedules and tasks are paused and not deleted." / "직접 제어 모드: Gemini는 작업을 일시적으로 중지하고 사용자에게 브라우저를 '직접 제어'해 특정 유형의 정보(예: 비밀번호 또는 결제 세부정보) 입력 등 일부 작업을 직접 수행해 달라고 요청할 수 있습니다." / "Gemini updates its work without losing progress." / "You can have up to 15 tasks running at a given time." / "To interact with websites, Gemini can connect to the local Chrome browser on your desktop or use a separate remote browser in the cloud." / "If you use your local browser: Gemini has access to all the same sites that you do, including sites you’re signed into." / "If you use the remote browser: Gemini continues to work on your task even if you close your device, and only uses the remote browser on mobile devices. For certain steps, like signing in to a website, the task pauses until you take over and complete that step." / "After that, for every task that involves web browsing, Gemini will ask for confirmation first." / "Do not enter sign-in info, payment details, or info you may find sensitive directly into the task thread. If needed, take control of Gemini’s browser or the local browser. Then, enter relevant details directly on the webpage." / "If a schedule runs when you are offline, you may not be able to stop Gemini from completing an unintended action." / "Sending communications, modifying or deleting your data, making purchases, completing financial transactions, and filling out and submitting web forms." / "Gemini pauses and asks for your permission before it shares info you may find sensitive, such as your health information, financial details, or government ID numbers, with a website or connected app." / "If an AI agent reads these instructions while doing a task, it may be misled into doing unintended things." / "Deny or don’t allow an action: If you deny an action in a task thread, Gemini stops and doesn’t try another way to complete it." / "Gemini’s ability to handle tasks is experimental." / "Your active supervision is the most important way to protect against risk when you assign tasks to Gemini. Review confirmation requests and clarifying questions closely. Assign tasks to Gemini carefully and safely, and only give it tasks you're comfortable with." / "If Gemini is doing something you don't like, you can stop it by selecting Stop response  in the chat or Take control  over Gemini’s browser." / "Your tasks, threads, schedules, or any related files that Gemini updated or created will not be deleted." 韩语界面名称 「대답 중지」「직접 제어」. https://support.google.com/gemini/answer/17094507 （确认日期 2026-10-31）
+[^tasks]: Google 帮助文档，《Manage your tasks & workflows in Gemini Apps》（韩语版《Gemini 앱에서 작업 및 워크플로 관리하기》）. "Assign Gemini tasks to automate complex workflows and manage schedules for ongoing tasks." / "Save you money: Gemini can monitor and alert you when the prices of flights and hotels drop within your budget." / "Be 18 or over." / "Have History on." / "These usage limits increase with higher Google AI subscriptions." / "Gemini can use Personal Intelligence for your tasks" / "Available everywhere Gemini Apps are supported, except in the European Economic Area, Nigeria, Switzerland, and the United Kingdom." / "Only available in the Gemini mobile app, the Gemini app on Mac, and the Gemini web app at gemini.google.com." / "Just enter “set up,” “get started,” or “interview me” in a task." 韩语版 "작업에 '설정', '시작' 또는 '물어봐 줘'를 입력하기만 하면 됩니다." / "If you close or turn off your device before the task is finished, or the device isn’t available, Gemini might use a remote browser to complete the task." / "Your schedules and tasks are paused and not deleted." / "직접 제어 모드: Gemini는 작업을 일시적으로 중지하고 사용자에게 브라우저를 '직접 제어'해 특정 유형의 정보(예: 비밀번호 또는 결제 세부정보) 입력 등 일부 작업을 직접 수행해 달라고 요청할 수 있습니다." / "Gemini updates its work without losing progress." / "You can have up to 15 tasks running at a given time." / "To interact with websites, Gemini can connect to the local Chrome browser on your desktop or use a separate remote browser in the cloud." / "If you use your local browser: Gemini has access to all the same sites that you do, including sites you’re signed into." / "If you use the remote browser: Gemini continues to work on your task even if you close your device, and only uses the remote browser on mobile devices. For certain steps, like signing in to a website, the task pauses until you take over and complete that step." / "After that, for every task that involves web browsing, Gemini will ask for confirmation first." / "Do not enter sign-in info, payment details, or info you may find sensitive directly into the task thread. If needed, take control of Gemini’s browser or the local browser. Then, enter relevant details directly on the webpage." / "If a schedule runs when you are offline, you may not be able to stop Gemini from completing an unintended action." / "Sending communications, modifying or deleting your data, making purchases, completing financial transactions, and filling out and submitting web forms." / "Gemini pauses and asks for your permission before it shares info you may find sensitive, such as your health information, financial details, or government ID numbers, with a website or connected app." / "If an AI agent reads these instructions while doing a task, it may be misled into doing unintended things." / "Deny or don’t allow an action: If you deny an action in a task thread, Gemini stops and doesn’t try another way to complete it." / "Gemini’s ability to handle tasks is experimental." / "Your active supervision is the most important way to protect against risk when you assign tasks to Gemini. Review confirmation requests and clarifying questions closely. Assign tasks to Gemini carefully and safely, and only give it tasks you're comfortable with." / "If Gemini is doing something you don't like, you can stop it by selecting Stop response  in the chat or Take control  over Gemini’s browser." / "Your tasks, threads, schedules, or any related files that Gemini updated or created will not be deleted." 韩语界面名称 「대답 중지」「직접 제어」. https://support.google.com/gemini/answer/17094507 （确认日期 2026-10-31，再次确认 2026-12-06）
+[^free]: Google 博客，Tasks in Gemini 免费提供的公告（2026-11-17）。"rolling out free of charge for hundreds of millions of people across the U.S., Japan, Korea, Canada, Australia, and India" https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/ （确认日期 2026-12-06）
+[^history]: 截至 2026-12-06，英文帮助文档把这个设置叫作 "History"（"Have History on."）。如果画面上的名称看起来不一样，请确认是不是同一个设置。https://support.google.com/gemini/answer/17094507 （确认日期 2026-12-06）
 [^threads]: Google 帮助文档，《Find & manage your tasks in Gemini Apps》（韩语版《Gemini 앱에서 할 일 확인 및 관리하기》）. "Next to your task threads, check the icon for the progress of your tasks." / "Tasks are only listed in the side bar if you have Keep Activity on." / "If you delete a task thread, it also deletes the following:" https://support.google.com/gemini/answer/17094196 （确认日期 2026-10-31）
-[^schedule]: Google 帮助文档，《Create & manage schedules for tasks in Gemini》（韩语版《Gemini에서 작업 일정 만들기 및 관리하기》）. "A schedule acts as the automated trigger for a task, telling Gemini exactly when to step in and execute your instructions." / "Time-based: schedule tasks to run once, hourly, daily, weekly, monthly, or yearly." / "While Gemini has improved at monitoring and responding to events more quickly, monitors are still not ideal for tracking fast-moving data or performing time-critical tasks like “Let me know when tickets go on sale immediately so I can buy it.”" / "The option to create a schedule manually is only available for time-based schedules." / "Tip: To test your new schedule, hover over the schedule, then click More   Run now ." / "Active schedules limit reached: The current limit for how many active schedules you can have for tasks is 50." / "Schedule run times vary: Scheduled tasks run times are approximate and may not run at the exact moment a time or event condition is met." https://support.google.com/gemini/answer/17094710 （确认日期 2026-10-31）
+[^schedule]: Google 帮助文档，《Create & manage schedules for tasks in Gemini》（韩语版《Gemini에서 작업 일정 만들기 및 관리하기》）. "A schedule acts as the automated trigger for a task, telling Gemini exactly when to step in and execute your instructions." / "Time-based: schedule tasks to run once, hourly, daily, weekly, monthly, or yearly." / "While Gemini has improved at monitoring and responding to events more quickly, monitors are still not ideal for tracking fast-moving data or performing time-critical tasks like “Let me know when tickets go on sale immediately so I can buy it.”" / "The option to create a schedule manually is only available for time-based schedules." / "Tip: To test your new schedule, hover over the schedule, then click More   Run now ." / "Active schedules limit reached: The current limit for how many active schedules you can have for tasks is 50 with Google AI Pro or Ultra and 10 with Google AI Plus or without a subscription." / "Schedule run times vary: Scheduled tasks run times are approximate and may not run at the exact moment a time or event condition is met." / "With a Google AI Pro or Ultra subscription, you can create three types of schedules." / "To schedule a task to run at a specific time and more than once a day, you need a Google AI Pro or Ultra subscription." / "Without a Google AI subscription, or with Google AI Plus, you can schedule tasks to run up to once a day during a general time window: overnight, daytime, or evening." / "Once set up, your task runs around the same time within your scheduled time window." https://support.google.com/gemini/answer/17094710 （确认日期 2026-10-31，再次确认 2026-12-06）
 [^chatschedule]: Google 帮助文档，《Schedules in Gemini Apps》（韩语版《Gemini 앱의 일정》）. "You can set a delivery time that works for your schedule. Gemini will prepare your content in the background so it’s ready by the scheduled time." / "Important: We’re gradually making this feature available to all personal Google Accounts, so it might not be available to you just yet." / "Have Keep Activity on. This feature isn't available when this setting is off." / "Important: You can have up to 10 active schedules at a time." / "If you aren’t receiving responses for a schedule, it may have been automatically turned off due to inactivity. You can turn the schedule on again at any time." / "Tip: In your prompt, provide details about when and how often you want to schedule the action." / "Responses for schedules are prepared in advance to guarantee timely delivery. As a result, rapidly changing data, like stock prices, won’t be the latest when you receive them. Schedules work best for daily summaries and wrap-ups." https://support.google.com/gemini/answer/16316416 （确认日期 2026-10-31）
 [^permission]: Google 帮助文档，《Manage browser & app permissions for tasks in Gemini》（韩语版《Gemini에서 작업에 대한 브라우저 및 앱 권한 관리하기》）. "Gemini is designed to ask for your permission in the task thread before it uses a browser, makes a change in an app, or performs an action or shares info that you may find sensitive." / "Allow for this chat: Approves the action automatically for the rest of the current thread without changing your Connected Apps settings." / "This option is only available for connected Google products." / "Always allow: Gemini uses the web without asking." / "Always allow: Approves the action for the current thread and all future task threads. Selecting this automatically updates your preference to “Always allow” in your settings." / "Under “App actions,” next to the action, click the dropdown and select your permission preference:" / "To help prevent unintended actions and protect your data, Gemini is designed to apply built-in safeguards that confirm some actions with you even if you set a permission to “Always allow.”" 韩语版 선택지 이름 「허용 안함」「한 번 허용」「이 채팅에 허용」「항상 허용」「항상 확인」. https://support.google.com/gemini/answer/18766567 （确认日期 2026-10-31）
 [^mac]: Google 帮助文档，《Assign tasks in the Gemini app on Mac》（韩语版《Mac의 Gemini 앱에서 작업 할당하기》）. "Gemini can only view files or directories that you specifically add to the Connected folders toolbar." / "Don’t include any files that you don’t want Gemini to work with or which are too sensitive to lose. You may not be able to recover files once Gemini completes a task for them or is instructed to delete them." https://support.google.com/gemini/answer/17208717 （确认日期 2026-10-31）

@@ -1,6 +1,6 @@
 # 第3階段 · Codex 使用指南
 
-Codex 是 OpenAI 做的、**直接在你電腦的資料夾裡幹活**的 AI 工具。現在，你在 ChatGPT 桌面應用裡選擇「Codex」就能使用。
+Codex 是 OpenAI 做的、**直接在你電腦的資料夾裡幹活**的 AI 工具。現在，你在 ChatGPT 桌面應用程式裡選擇「Codex」就能使用。
 這份指南會把你在 [Claude Code 指南](../20-claude-code/)裡做好的「按我的方式整理筆記的工具」搬到 Codex 上，並且**只學習和 Claude Code 不同的地方**。
 
 > **這份指南依據 2026年11月1日確認的 Codex 官方文件（learn.chatgpt.com）和實際執行結果寫成。** 功能和選單名稱經常變化。
@@ -8,13 +8,13 @@ Codex 是 OpenAI 做的、**直接在你電腦的資料夾裡幹活**的 AI 工�
 
 | 章 | 閱讀 | 標題 | 你會學到什麼 |
 |---|---|---|---|
-| 1 | 必讀 | [Codex 是什麼，和 Claude Code 有什麼不同](01-what-is.md) | ChatGPT 應用裡的 Chat、Work、Codex，與 Claude Code 的對應關係，方案 |
-| 2 | 必讀 | [在 ChatGPT 應用裡開始使用 Codex](02-first-task.md) | 安裝、選擇 Codex、開啟資料夾、交給它做第一次整理 |
+| 1 | 必讀 | [Codex 是什麼，和 Claude Code 有什麼不同](01-what-is.md) | ChatGPT 應用程式裡的 Chat、Work、Codex，與 Claude Code 的對應關係，方案 |
+| 2 | 必讀 | [在 ChatGPT 應用程式裡開始使用 Codex](02-first-task.md) | 安裝、選擇 Codex、開啟資料夾、交給它做第一次整理 |
 | 3 | 必讀 | [規則檔案 AGENTS.md](03-agents-md.md) | 搬運 CLAUDE.md、不說出規則來測試它、匯入與記憶 |
 | 4 | 必讀 | [許可權與撤銷](04-permissions-undo.md) | 三種許可權選單、受保護的資料夾、審閱視窗、用 Git 撤銷 |
 | 5 | 必讀 | [搬運技能](05-skills.md) | .agents/skills、一行 $weekly-review、錯的和漏掉的 |
 | 6 | 選讀 | [定時任務、雲端、手機](06-schedule-cloud.md) | 定時條件與許可權、和雲端的區別、連線手機 |
-| 7 | 選讀 | [在終端裡使用](07-terminal.md) | 安裝、codex exec（預設只讀）、互動式命令 |
+| 7 | 選讀 | [在終端機裡使用](07-terminal.md) | 安裝、codex exec（預設只讀）、互動式命令 |
 | 8 | 必讀 | [費用、資料、安全，以及如何選擇工具](08-safety-choose.md) | 用量、資料設定、隱藏指令實驗、兩個工具一起用、練習作業 |
 
 ## 練習資料

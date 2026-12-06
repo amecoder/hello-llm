@@ -6,7 +6,7 @@
 
 本章的畫面是 2026 年 11 月 6 日在 Linux 上用 Claude Code 2.1.318 執行的結果。
 
-正如在[第6章](06-sessions-context.md)裡看到的，新會話不知道以前的對話。所以"會議記錄用表格寫"這句話，你每次都得重新說。這一章我們把這句話寫進檔案裡。
+正如在[第6章](06-sessions-context.md)裡看到的，新工作階段不知道以前的對話。所以"會議記錄用表格寫"這句話，你每次都得重新說。這一章我們把這句話寫進檔案裡。
 
 ## CLAUDE.md 裡寫什麼
 
@@ -33,7 +33,7 @@
 
 ## 建立並確認 CLAUDE.md
 
-這是練習用的規則（檢視檔案：[ch8-CLAUDE.md.txt](/practice/zh-hant/cli/results/ch8-CLAUDE.md.txt)）。用 `/exit` 退出，在終端裡進入練習資料夾。Mac 和 Linux 把下面的內容整段貼上進去。`notes` 資料夾也會一起建立。
+這是練習用的規則（檢視檔案：[ch8-CLAUDE.md.txt](/practice/zh-hant/cli/results/ch8-CLAUDE.md.txt)）。用 `/exit` 退出，在終端機裡進入練習資料夾。Mac 和 Linux 把下面的內容整段貼上進去。`notes` 資料夾也會一起建立。
 
 ```bash
 mkdir notes
@@ -52,7 +52,7 @@ EOF
 
 Windows PowerShell 用 `mkdir notes` 之後，再用 `notepad CLAUDE.md` 開啟記事本。去掉以 `cat` 開頭的那一行和 `EOF` 那一行，只填入兩者之間的內容。問你是否新建檔案時點「是（예）」，用 `Ctrl + S` 儲存後關閉。這個方法我們沒有實際執行過。
 
-在終端裡確認一下新會話是否知道這些規則。這次用 `claude -p`。加上 `-p`，就不會開啟對話視窗。它只把一個問題的回答列印在終端裡，然後馬上結束。想快速確認一下時很方便。詳細內容在[第10章](10-headless-automation.md)裡講。
+在終端機裡確認一下新工作階段是否知道這些規則。這次用 `claude -p`。加上 `-p`，就不會開啟對話視窗。它只把一個問題的回答列印在終端機裡，然後馬上結束。想快速確認一下時很方便。詳細內容在[第10章](10-headless-automation.md)裡講。
 
 ```bash
 claude -p "這個資料夾的會議記錄規則是什麼？用三行回答。"
@@ -76,7 +76,7 @@ claude -p "這個資料夾的會議記錄規則是什麼？用三行回答。"
 
 ## /memory 與自動記憶
 
-在會話裡輸入 `/memory`，會顯示指令檔案的列表。[^memory]
+在工作階段裡輸入 `/memory`，會顯示指令檔案的列表。[^memory]
 
 ```text
   ❯ Auto-memory  true
@@ -86,7 +86,7 @@ claude -p "這個資料夾的會議記錄規則是什麼？用三行回答。"
     Open auto-memory folder
 ```
 
-第一行的**自動記憶**（Auto memory）是 Claude 根據你的糾正和偏好自己寫下的筆記。`CLAUDE.md` 由你來寫，自動記憶由 Claude 來寫。在本地會話裡它預設是開啟的。[^memory]
+第一行的**自動記憶**（Auto memory）是 Claude 根據你的糾正和偏好自己寫下的筆記。`CLAUDE.md` 由你來寫，自動記憶由 Claude 來寫。在本地工作階段裡它預設是開啟的。[^memory]
 
 它按專案儲存在 `~/.claude/projects/<project>/memory/` 資料夾裡。都是普通的 Markdown 檔案，隨時可以修改或刪除。想關掉的話，用 `/memory` 裡的開關。[^memory]
 
@@ -108,7 +108,7 @@ claude -p "這個資料夾的會議記錄規則是什麼？用三行回答。"
 
 拒絕規則是例外。在任何一級被拒絕的工具，其他級都不能允許。[^permissions]
 
-- 儲存後，大多數情況下不用重啟，就會作用到正在執行的會話。[^settings]
+- 儲存後，大多數情況下不用重啟，就會作用到正在執行的工作階段。[^settings]
 - 載入了哪些檔案，可以在 `/status` 的 Setting sources 一行裡檢視。[^settings]
 - 不能用結尾逗號和註釋。[^json-rule] 手動修改後如果不生效，先檢查逗號。
 
@@ -168,12 +168,12 @@ Claude Code 會從專案資料夾和你主資料夾裡的 `~/.claude` 讀取指�
 
 ## 動手試試
 
-1. 在終端裡建立上面的 `CLAUDE.md` 和 `notes` 資料夾，用 `claude -p` 問一下規則。
+1. 在終端機裡建立上面的 `CLAUDE.md` 和 `notes` 資料夾，用 `claude -p` 問一下規則。
 2. 開啟 `claude`，請它"把 @inbox/meeting-2026-10-27-weekly.txt 這份記錄整理成會議記錄。"你沒說要用表格，表格出來了嗎？檔案儲存到 `notes` 裡了嗎？
 3. 開啟 `/memory` 和 `/status` 看看，再按 Esc 關閉。
-4. 用 `/exit` 退出，在終端裡用 `ls -a`（PowerShell 用 `ls -Force`）找到 `.claude` 資料夾。
+4. 用 `/exit` 退出，在終端機裡用 `ls -a`（PowerShell 用 `ls -Force`）找到 `.claude` 資料夾。
 
-問問自己：新會話遵守規則了嗎？我的規則裡，有沒有只是口頭說說就會出問題的？
+問問自己：新工作階段遵守規則了嗎？我的規則裡，有沒有只是口頭說說就會出問題的？
 
 ## 小結
 
