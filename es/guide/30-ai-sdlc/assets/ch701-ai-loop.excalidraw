@@ -1,0 +1,203 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "id": "p",
+   "x": 0,
+   "y": 110,
+   "width": 150,
+   "height": 70,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Persona",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c",
+   "x": 400,
+   "y": 0,
+   "width": 220,
+   "height": 70,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "reunir contexto",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "a",
+   "x": 780,
+   "y": 0,
+   "width": 220,
+   "height": 70,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "actuar",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "v",
+   "x": 590,
+   "y": 230,
+   "width": 220,
+   "height": 70,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "comprobar\nel resultado",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 620,
+   "y": 35,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     158,
+     0
+    ]
+   ],
+   "width": 158,
+   "height": 0,
+   "start": {
+    "id": "c"
+   },
+   "end": {
+    "id": "a"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 890,
+   "y": 70,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -150,
+     158
+    ]
+   ],
+   "width": 150,
+   "height": 158,
+   "start": {
+    "id": "a"
+   },
+   "end": {
+    "id": "v"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 610,
+   "y": 230,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -140,
+     -158
+    ]
+   ],
+   "width": 140,
+   "height": 158,
+   "start": {
+    "id": "v"
+   },
+   "end": {
+    "id": "c"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 150,
+   "y": 125,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     248,
+     -90
+    ]
+   ],
+   "width": 248,
+   "height": 90,
+   "start": {
+    "id": "p"
+   },
+   "end": {
+    "id": "c"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 140,
+   "y": -12,
+   "width": 210,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "información\n(SPEC.md, capítulo 3)",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 150,
+   "y": 165,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     438,
+     100
+    ]
+   ],
+   "width": 438,
+   "height": 100,
+   "start": {
+    "id": "p"
+   },
+   "end": {
+    "id": "v"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 170,
+   "y": 230,
+   "width": 260,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "mecanismo de\ncomprobación (capítulo 5)",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  }
+ ]
+}

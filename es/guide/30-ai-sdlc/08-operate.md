@@ -49,6 +49,8 @@ Cuando termina una vuelta, creas la función siguiente como una **incidencia nue
 4. **Revisar**: escribe `fixes #número` en el PR y recibe la revisión (capítulo 6).
 5. **Desplegar**: al fusionar, se vuelve a publicar en Pages (capítulo 7).
 
+![Incidencia nueva → 1. Planificar (escribir en la incidencia qué vas a cambiar) → 2. Crear (recibir el plan en una rama nueva y crear) → 3. Comprobar (pasar la comprobación y recibir pruebas) → 4. Revisar (escribir fixes #número en el PR) → 5. Desplegar (al fusionar, se vuelve a publicar en Pages) → la función siguiente empieza otra vez como incidencia nueva](assets/ch708-next-cycle.svg)
+
 También puedes pasarle la incidencia tal cual a Claude Code.
 
 ```

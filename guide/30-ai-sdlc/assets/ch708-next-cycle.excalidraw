@@ -1,0 +1,240 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "id": "n0",
+   "x": 0,
+   "y": 0,
+   "width": 250,
+   "height": 80,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "새 이슈",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n1",
+   "x": 375,
+   "y": 0,
+   "width": 250,
+   "height": 80,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "1. 계획\n이슈에 바꿀 것 적기",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n2",
+   "x": 750,
+   "y": 0,
+   "width": 250,
+   "height": 80,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "2. 만들기\n계획 받고 만들기",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n3",
+   "x": 750,
+   "y": 210,
+   "width": 250,
+   "height": 80,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "3. 확인\n확인 장치 돌리고 증거 받기",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n4",
+   "x": 375,
+   "y": 210,
+   "width": 250,
+   "height": 80,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "4. 리뷰\nPR에 fixes #번호",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n5",
+   "x": 0,
+   "y": 210,
+   "width": 250,
+   "height": 80,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "5. 배포\n합치면 Pages에 다시 게시",
+    "fontSize": 17
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 250,
+   "y": 40,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     123,
+     0
+    ]
+   ],
+   "width": 123,
+   "height": 0,
+   "start": {
+    "id": "n0"
+   },
+   "end": {
+    "id": "n1"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 625,
+   "y": 40,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     123,
+     0
+    ]
+   ],
+   "width": 123,
+   "height": 0,
+   "start": {
+    "id": "n1"
+   },
+   "end": {
+    "id": "n2"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 875,
+   "y": 80,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     128
+    ]
+   ],
+   "width": 0,
+   "height": 128,
+   "start": {
+    "id": "n2"
+   },
+   "end": {
+    "id": "n3"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 750,
+   "y": 250,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -123,
+     0
+    ]
+   ],
+   "width": 123,
+   "height": 0,
+   "start": {
+    "id": "n3"
+   },
+   "end": {
+    "id": "n4"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 375,
+   "y": 250,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -123,
+     0
+    ]
+   ],
+   "width": 123,
+   "height": 0,
+   "start": {
+    "id": "n4"
+   },
+   "end": {
+    "id": "n5"
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 125,
+   "y": 210,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     -128
+    ]
+   ],
+   "width": 0,
+   "height": 128,
+   "start": {
+    "id": "n5"
+   },
+   "end": {
+    "id": "n0"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 135,
+   "y": 120,
+   "width": 300,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "다음 기능은\n새 이슈로",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  }
+ ]
+}

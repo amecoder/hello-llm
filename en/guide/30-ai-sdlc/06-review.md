@@ -89,6 +89,8 @@ If you learned in Stage 3 to "separate the writer from the checker," it is bette
 
 Once the review is done and the verification checks pass, **merge** the PR. The final step of GitHub flow is deleting the branch. Even if you delete the branch, **your PR and commit history are not deleted**, so you do not need to worry.[^delete]
 
+![Branch → open a PR → automated checks and review (you, AI). If it needs changes (Request changes), fix it and go through the checks and review again. When it passes, merge and delete the branch. Deleting the branch keeps the PR and commit history](assets/ch706-pr-flow.svg)
+
 Later, as more people join, you can set **branch protection rules** such as "require approvals before merging."[^protect] You do not need to know about this while you practice alone.
 
 <Quiz id="ch706-merge" />

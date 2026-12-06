@@ -71,6 +71,8 @@ Bandwidth is the amount of data sent to visitors.
 
 Claude Code's rewind (checkpointing), which you learned about in Part 3, is for **quick recovery within a session**. Git handles permanent history.[^checkpoint] And actions that affect outside systems—like databases, external services, or **deployments**—cannot be undone by a checkpoint.[^remote]
 
+![Rewind (checkpointing) is for quick recovery within a session, and Git handles permanent history. Deployment is an outside system: pushing to main makes GitHub Pages publish the site at https://your-username.github.io/repository-name/ on the internet, and rewind cannot undo that](assets/ch707-deploy-boundary.svg)
+
 That is why a human checks right before deploying. The official docs also state that **you are responsible for reviewing** whether proposed commands are safe before approving them.[^responsible]
 
 Ask yourself these questions before deploying:

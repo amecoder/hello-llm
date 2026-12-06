@@ -31,6 +31,8 @@ A **branch** lets you build a feature in its own separate space. Your main versi
 
 GitHub's introductory tutorial sums up the building process like this: **set up a workspace → make and save changes → propose them for review**. The tools for this are branches, commits, and PRs.[^core] A PR (Pull Request) is a proposal you put forward saying "Please merge what I changed on the branch into `main`." You will make one yourself in Chapter 6.
 
+![The first-board branch splits off the main line (set up a workspace). You make several commits on the branch (make and save changes), then propose them for review (PR) and merge into main in Chapter 6. Meanwhile main, your main version, stays untouched](assets/ch704-branch.svg)
+
 Give your branch a **short name that shows what it does**.[^name] For the first screen of our to-do board, `first-board` is plenty.
 
 ```

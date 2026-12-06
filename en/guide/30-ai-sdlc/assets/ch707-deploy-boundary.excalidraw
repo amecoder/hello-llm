@@ -1,0 +1,172 @@
+{
+ "skeleton": [
+  {
+   "type": "rectangle",
+   "id": "zone",
+   "x": 0,
+   "y": 0,
+   "width": 300,
+   "height": 300,
+   "backgroundColor": "transparent",
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "rectangle",
+   "x": 10,
+   "y": 10,
+   "width": 280,
+   "height": 70,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Where rewind (checkpoints)\nreaches: inside the session",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "files",
+   "x": 40,
+   "y": 110,
+   "width": 220,
+   "height": 80,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "Files Claude\nedited",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 10,
+   "y": 210,
+   "width": 280,
+   "height": 70,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Git handles\npermanent history",
+    "fontSize": 16,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 360,
+   "y": 0,
+   "width": 640,
+   "height": 50,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "Deployment is an outside system — rewind cannot undo it",
+    "fontSize": 18,
+    "strokeColor": "#c92a2a"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "main",
+   "x": 360,
+   "y": 80,
+   "width": 140,
+   "height": 70,
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "label": {
+    "text": "main",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "pages",
+   "x": 640,
+   "y": 80,
+   "width": 220,
+   "height": 70,
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "label": {
+    "text": "GitHub Pages",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 500,
+   "y": 115,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     138,
+     0
+    ]
+   ],
+   "width": 138,
+   "height": 0,
+   "start": {
+    "id": "main"
+   },
+   "end": {
+    "id": "pages"
+   }
+  },
+  {
+   "type": "rectangle",
+   "x": 500,
+   "y": 70,
+   "width": 140,
+   "height": 40,
+   "strokeColor": "transparent",
+   "backgroundColor": "transparent",
+   "label": {
+    "text": "push",
+    "fontSize": 14,
+    "strokeColor": "#1e1e1e"
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "url",
+   "x": 360,
+   "y": 220,
+   "width": 640,
+   "height": 80,
+   "backgroundColor": "#ffec99",
+   "fillStyle": "solid",
+   "label": {
+    "text": "https://your-username.github.io/repository-name/\na site published on the internet",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "arrow",
+   "x": 750,
+   "y": 150,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     68
+    ]
+   ],
+   "width": 0,
+   "height": 68,
+   "start": {
+    "id": "pages"
+   },
+   "end": {
+    "id": "url"
+   }
+  }
+ ]
+}

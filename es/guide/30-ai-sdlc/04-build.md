@@ -29,6 +29,8 @@ Una **rama** te permite construir la función en un espacio aparte. La versión 
 
 El tutorial de introducción de GitHub resume así el proceso de construir. **Preparar un espacio de trabajo → hacer cambios y guardarlos → proponerlos para que los revisen**, y las herramientas para eso son las ramas, los commits y el PR (capítulo 6).[^core]
 
+![La rama first-board sale de la línea main (preparar un espacio de trabajo). En la rama se hacen varios commits (hacer cambios y guardarlos), luego se proponen para revisión (PR) y se fusionan en main en el capítulo 6. Mientras tanto, la versión principal (main) no cambia](assets/ch704-branch.svg)
+
 El nombre de la rama se pone **corto y descriptivo**.[^name] Para la primera pantalla del tablero de tareas basta con algo como `first-board`.
 
 ```

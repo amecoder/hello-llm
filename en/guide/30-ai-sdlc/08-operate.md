@@ -53,6 +53,8 @@ Here is how you run the workflow you learned in Chapters 3–7 again with a sing
 4. **Review**: Write `fixes #number` in the PR and review it (Chapter 6).
 5. **Deploy**: Merge it so it publishes to Pages again (Chapter 7).
 
+![New issue → 1. Plan (write the change in an issue) → 2. Build (get a plan on a new branch, then build) → 3. Check (run checks, get proof) → 4. Review (write fixes #number in the PR) → 5. Deploy (merge, and Pages publishes again) → the next feature starts again as a new issue](assets/ch708-next-cycle.svg)
+
 You can also hand the issue directly to Claude Code.
 
 ```

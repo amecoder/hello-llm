@@ -89,6 +89,8 @@ Claude Code 里有评审命令 `/code-review`。在工作中的会话里输入�
 
 评审完毕、确认手段也通过了，就把 PR **合并**（Merge）。GitHub flow 的最后一步是删除分支。就算删了分支，**PR 和提交记录也不会被删除**，所以不用担心。[^delete]
 
+![分支 → 创建 PR → 自动检查（Checks）和评审（我·AI）。需要修改（Request changes）就修改，再接受检查和评审。通过后合并（Merge）并删除分支。就算删了分支，PR 和提交记录也不会被删除](assets/ch706-pr-flow.svg)
+
 以后人多了，可以设置"必须有批准才能合并"这样的**保护规则**。[^protect] 现在一个人练习，不用管它。
 
 <Quiz id="ch706-merge" />

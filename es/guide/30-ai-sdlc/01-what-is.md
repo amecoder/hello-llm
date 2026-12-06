@@ -22,6 +22,8 @@ Fuente: documentación oficial de GitHub (resumen de esta guía)[^six]
 
 Esta guía trata primero la comprobación (capítulo 5) y después la revisión (capítulo 6). Es para ver juntos los resultados de la comprobación cuando revisas. «Operar», en GitHub, tiene un sentido amplio que incluye la monitorización, la gestión de dependencias y la seguridad, pero esta guía solo llega hasta mejorar con incidencias (capítulo 8) y la seguridad (capítulo 9).
 
+![Las seis etapas del SDLC forman un ciclo: Planificar (Plan, capítulo 3) → Crear (Create, capítulo 4) → Comprobar (Test, capítulo 5) → Revisar (Review, capítulo 6) → Publicar (Deploy, capítulo 7) → Operar (Operate, capítulos 8 y 9) → de nuevo Planificar. Esta guía trata la comprobación antes que la revisión](assets/ch701-sdlc-cycle.svg)
+
 **No hace falta usar todas las etapas desde el principio.** GitHub también dice que mucha gente empieza con un repositorio y unas cuantas tareas y lo va ampliando según crece el proyecto.[^start-small] Esta guía también da una vuelta por las seis etapas con una sola página web pequeña.
 
 <Quiz id="ch701-sdlc" />
@@ -38,6 +40,8 @@ El documento oficial de buenas prácticas señala estas causas típicas de que e
 - **Dijo que había terminado, pero faltaba.** No tenía forma de comprobarlo por sí misma. → Se trata en el capítulo 5, «Comprobación y pruebas».
 
 En los dos casos se puede reducir el problema si la persona le entrega **información y un mecanismo de comprobación.** Por eso, en la etapa 4 aprenderás, más que a escribir código, **qué entregarle a la IA y qué pedirle a cambio para comprobarlo.**
+
+![Claude Code da vueltas a reunir contexto → actuar → comprobar el resultado, y vuelve a reunir contexto. La persona entrega información (SPEC.md, capítulo 3) a la fase de reunir contexto y un mecanismo de comprobación (capítulo 5) a la fase de comprobar el resultado](assets/ch701-ai-loop.svg)
 
 <Quiz id="ch701-ai" />
 
