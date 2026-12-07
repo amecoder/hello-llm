@@ -208,8 +208,8 @@ export const zhHantContent: Content = {
     },
     expert: {
       label: '專家',
-      audience: '開發、運營 AI 服務的人',
-      subjects: ['Transformer 與模型結構', '訓練、微調與最佳化', '檢索系統設計', 'LLM 應用程式的運營與評估', '安全、對齊與治理'],
+      audience: '開發、營運 AI 服務的人',
+      subjects: ['Transformer 與模型結構', '訓練、微調與最佳化', '檢索系統設計', 'LLM 應用程式的營運與評估', '安全、對齊與治理'],
     },
   },
   levelBadge: {
