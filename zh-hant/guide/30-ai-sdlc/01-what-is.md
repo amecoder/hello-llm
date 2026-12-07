@@ -2,7 +2,7 @@
 
 <Badge type="tip" text="必讀" /> 想跟著這個階段學下去，一定要讀這一章。
 
-> **一句話總結**：軟體要經過**計劃 → 製作 → 審查 → 確認 → 釋出 → 運營**，才會走向世界。這個流程叫作 SDLC。
+> **一句話總結**：軟體要經過**計劃 → 製作 → 審查 → 確認 → 釋出 → 營運**，才會走向世界。這個流程叫作 SDLC。
 > AI 可以成為每個步驟裡的雙手，但**決定做什麼、確認結果，是人的事**。第4階段就是學習這種分工。
 
 這一章是根據 2026 年 11 月 1 日確認的 GitHub 官方文件和 Claude Code 官方文件寫的。這是為在第3階段用 Claude Code·Codex·Antigravity 操作過資料夾的讀者準備的階段。如果還沒有看第3階段，請先看[第3階段 · Claude Code](../20-claude-code/)。
@@ -18,13 +18,13 @@ SDLC（軟體開發生命週期，Software Development Life Cycle）指的是專
 | 審查（Review） | 提出改動並收集意見 | 第6章 |
 | 確認（Test） | 合併之前自動檢查 | 第5章 |
 | 釋出（Deploy） | 釋出出去讓人們使用 | 第7章 |
-| 運營（Operate） | 盯著它並持續改進 | 第 8·9 章 |
+| 營運（Operate） | 盯著它並持續改進 | 第 8·9 章 |
 
 出處：GitHub 官方文件（這本指南的整理）[^six]
 
 表裡的章節順序有一點不同。這本指南把確認（第5章）放在審查（第6章）前面講。這是為了在審查時能一併看到確認的結果。[^operate]
 
-![SDLC 的六個步驟像圓環一樣相連：計劃（Plan，第3章）→ 製作（Create，第4章）→ 確認（Test，第5章）→ 審查（Review，第6章）→ 釋出（Deploy，第7章）→ 運營（Operate，第 8·9 章）→ 再回到計劃。這本指南把確認放在審查前面講](assets/ch701-sdlc-cycle.svg)
+![SDLC 的六個步驟像圓環一樣相連：計劃（Plan，第3章）→ 製作（Create，第4章）→ 確認（Test，第5章）→ 審查（Review，第6章）→ 釋出（Deploy，第7章）→ 營運（Operate，第 8·9 章）→ 再回到計劃。這本指南把確認放在審查前面講](assets/ch701-sdlc-cycle.svg)
 
 **不需要從一開始就用到所有步驟。** GitHub 也說，很多人是從一個儲存庫和幾個待辦事項開始，隨著專案成長再逐步擴充套件。[^start-small] 這本指南也是用一個小網頁，把六個步驟走一圈。
 
@@ -95,7 +95,7 @@ GitHub 的官方入門系列也是一路跟著做出一個小網站，**計劃�
 
 ## 整理
 
-- SDLC 是從想法到真正運轉起來的軟體的步驟。GitHub 把它分為計劃·製作·審查·確認·釋出·運營六個步驟。
+- SDLC 是從想法到真正運轉起來的軟體的步驟。GitHub 把它分為計劃·製作·審查·確認·釋出·營運六個步驟。
 - 不需要從一開始就全用。小處著手，逐步擴充套件。
 - Claude Code 按收集上下文 → 行動 → 確認結果的方式工作。失敗的常見原因是缺少資訊和缺少確認裝置。
 - 決定做什麼、看證據做判斷、決定合併和釋出，是人的事。
@@ -104,7 +104,7 @@ GitHub 的官方入門系列也是一路跟著做出一個小網站，**計劃�
 
 | 術語 | 中文名稱 | 一句話解釋 |
 |---|---|---|
-| SDLC | 軟體開發生命週期 | 軟體從想法到運營所經歷的步驟 |
+| SDLC | 軟體開發生命週期 | 軟體從想法到營運所經歷的步驟 |
 | Repository | 儲存庫 | 存放專案檔案和改動記錄的地方 |
 | Deploy | 釋出（部署） | 把做好的東西釋出出去讓人們使用 |
 | Plan mode | 計劃模式 | 修改之前只展示計劃的 Claude Code 工作方式 |
@@ -121,5 +121,5 @@ GitHub 的官方入門系列也是一路跟著做出一個小網站，**計劃�
 [^fail]: Claude Code 官方文件，《Best practices for Claude Code》。"It's missing information it can't get from reading the repo." / "Claude said it was done and it wasn't quite, usually because it had no way to check its own work." https://code.claude.com/docs/en/best-practices （確認日期 2026-11-01）
 [^responsible]: Claude Code 官方文件，《Security》。"You're responsible for reviewing proposed code and commands for safety before approval." https://code.claude.com/docs/en/security （確認日期 2026-11-01）
 [^no-checkpoint]: Claude Code 官方文件，《How Claude Code works》。"Actions that affect remote systems (databases, APIs, deployments) can't be checkpointed." https://code.claude.com/docs/en/how-claude-code-works （確認日期 2026-11-01）
-[^operate]: 「運營」在 GitHub 裡的含義很寬，包括監控、依賴管理、安全。這本指南只講到用議題（issue）來改進（第8章）和安全（第9章）。
+[^operate]: 「營運」在 GitHub 裡的含義很寬，包括監控、依賴管理、安全。這本指南只講到用議題（issue）來改進（第8章）和安全（第9章）。
 [^journey]: GitHub 官方文件，《Creating a repository for your project on GitHub》。"By the end of the journey, you'll plan work, write code, review changes, and deploy your code to a live website." https://docs.github.com/en/get-started/start-your-journey/creating-a-repository-for-your-project-on-github （確認日期 2026-11-01）

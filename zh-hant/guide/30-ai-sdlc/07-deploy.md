@@ -124,7 +124,7 @@ Pages 是放**靜態網站**（Static site）的地方。靜態網站不需要�
 
 <ChapterDone :chapter="707" />
 
-下一章：[第8章. 運營與改進](08-operate.md)
+下一章：[第8章. 營運與改進](08-operate.md)
 
 [^pages]: GitHub 官方文件，「What is GitHub Pages?」。"GitHub Pages is a static site hosting service that takes HTML, CSS, and JavaScript files straight from a repository on GitHub, optionally runs the files through a build process, and publishes a website." https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages （確認日期 2026-11-01）
 [^free]: GitHub 官方文件，「What is GitHub Pages?」。"GitHub Pages is available in public repositories with GitHub Free and GitHub Free for organizations, and in public and private repositories with GitHub Pro, GitHub Team, GitHub Enterprise Cloud, and GitHub Enterprise Server." https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages （確認日期 2026-11-01）

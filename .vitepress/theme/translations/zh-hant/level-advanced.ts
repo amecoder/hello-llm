@@ -543,7 +543,7 @@ export const LEVEL_ADVANCED: Record<string, QuestionText> = {
     explain: "文章建議先找最簡單的解決辦法，只在需要時才提高複雜度。智慧體適合難以預測步驟數的開放性問題，成本和延遲會增加，還有錯誤累積的風險。",
   },
   "advanced-s5-human-approval": {
-    prompt: "運營一個能代發郵件、甚至付款的智慧體（agent，用工具進行實際行動的 AI）時，符合 OWASP（整理網路和 AI 安全風險的國際組織）建議的設計是哪個？",
+    prompt: "營運一個能代發郵件、甚至付款的智慧體（agent，用工具進行實際行動的 AI）時，符合 OWASP（整理網路和 AI 安全風險的國際組織）建議的設計是哪個？",
     choices: [
       "為了快速處理，所有行動都不經人確認，自動執行",
       "模型自己說「安全」的行動，直接執行",

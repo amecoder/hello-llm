@@ -513,7 +513,7 @@ export const LEVEL_INTERMEDIATE: Record<string, QuestionText> = {
     explain: "對來源不太可信的文字，用 XML 標籤框起來，邊界會更清楚。不過兩種辦法都不是完全的防禦，所以結果有異樣時，要親自看原文。",
   },
   "intermediate-s5-human-approval": {
-    prompt: "打算讓 AI 助手讀收到的郵件，給客戶回信，甚至負責付款。最接近 OWASP 建議的運營方式是哪個？",
+    prompt: "打算讓 AI 助手讀收到的郵件，給客戶回信，甚至負責付款。最接近 OWASP 建議的營運方式是哪個？",
     choices: [
       "傳送郵件、付款這類影響大的行動，要在人批准之後才執行",
       "為了讓 AI 處理得快，所有行動都不經人確認，自動執行",
