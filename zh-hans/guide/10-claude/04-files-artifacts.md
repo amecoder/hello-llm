@@ -209,7 +209,16 @@ Claude 的回答不只有文字，也可以**生成文件**给你。可以下载
 2. 选择谁可以看。Pro·Max 套餐可以在「仅自己」和「任何拿到链接的人」之间选择。免费套餐能选的可能不一样，请以你的「分享」窗口里显示的选项为准。
 3. 复制链接并发出去。
 
-<!-- 需要截图：工件「分享」窗口——「仅自己」「任何拿到链接的人」和权限选择（网页） -->
+![点工件的「分享」后打开的「分享此工件」窗口。① 右上角的「分享」按钮，② 填写邮箱地址的栏，③ 「常规访问」里的「只有我」按钮，④ 展开列表里的「仅受邀者」和「所有拥有链接的用户」都标有红色编号](../../../guide/10-claude/assets/shot-18-artifact-share-marked.png)
+
+这是新界面（Ultra 套餐）。名字、邮箱和工件标题都换成了示例。**红色编号和下面列表的编号指的是同一个地方。**
+
+- ① **「分享（공유）」**：打开这个窗口。[^screen-share]
+- ② **邮箱栏**：只想给特定的人看时，在这里填邮箱地址。[^screen-share]
+- ③ **「常规访问（일반 액세스）」**：一开始是「只有我（나만）」。点它就能选择。[^screen-share]
+- ④ **选项**：「仅受邀者（초대받은 사람만）」和「所有拥有链接的用户（링크가 있는 모든 사용자）」。通过链接打开的人只能看，不能编辑。[^screen-share]
+
+这个界面上的名称，和帮助文档里的「仅自己」「任何拿到链接的人」不一样。请以你的界面上显示的名称为准。
 
 权限有三级。根据工件的种类，只能选其中一部分。[^share]
 
@@ -413,6 +422,8 @@ Claude **不会像画图 AI（图像生成工具）那样生成照片或插画�
 [^math]: Anthropic 帮助文档，「How does Claude handle mathematical equations and calculations?」. "complex or mission-critical calculations should be verified using specialized mathematical software or manual methods." https://support.claude.com/en/articles/10366421 (确认日期 2026-10-26)
 [^artifacts]: Anthropic 帮助文档，「What are artifacts and how do I use them?」. "It opens beside your conversation, and you can edit it, come back to it, and share it with others." / "Artifacts are available on Free, Pro, Max, Team, and Enterprise plans" / "Important: Artifacts require Cloud code execution and file creation (called Create and edit files in the updated Settings layout) to be turned on in Settings > Capabilities (Free, Pro, Max)" / "Ask for one in any chat, select "Output" in the message box and choose a template, or pick one in the Artifacts tab." / "Everything you make is saved to the Artifacts tab in your Claude sidebar, so you can find it again from any conversation." / "highlight the text you want changed, click "Edit with Claude," and type your request." / "Edit an earlier message to create a different version of the chat, with its own artifacts" / "Docs export to Word, PDF, Markdown, and Google Docs." / "Export the result as an MP4 video. Available on Team and Enterprise plans." / "Claude will attempt to fix the error, but success isn't guaranteed." / "To change sharing settings, use Claude on the web or Claude Desktop." / "Note: Legacy artifacts are artifacts made in a chat before September 16, 2026." https://support.claude.com/en/articles/17153992 (确认日期 2026-10-26)
 [^share]: Anthropic 帮助文档，「Share artifacts」. "Artifacts start private to you. Nothing is shared until you share it." / "Open the artifact and click "Share."" / "Pro and Max plans: "Only you" or "Anyone with the link."" / "Everything in Commenter, plus make changes." / "Everyone needs a Claude account. People without one can't open a shared artifact, even with the link." / "choose "Only you" (Pro and Max) or "Only people invited" (Team and Enterprise)." / "Treat someone else's artifact the way you'd treat a file from an unknown sender." https://support.claude.com/en/articles/9547008 (确认日期 2026-10-26)
+
+[^screen-share]: 在 Claude 网页界面（Ultra 套餐，韩语，新界面）中直接确认。「이 아티팩트 공유」窗口："이메일 주소를 쉼표로 구분하여 추가하세요" / "일반 액세스" / "나만" / "초대받은 사람만" / "링크가 있는 모든 사용자" / "링크가 있는 사람은 볼 수 있지만 편집할 수는 없습니다." (确认日期 2026-12-07)
 [^visual]: Anthropic 帮助文档，「Visual and interactive content」. "Data display widgets (weather and recipes) require web search to be enabled." / "On mobile (iOS and Android), Claude provides weather information as text in the conversation." / "change the number of servings or the units of measurement, or click “Get cooking” to launch a step-by-step interface" / "Claude may present interactive options you can click or tap — like multiple choice questions, multi-select options, or a ranking interface." / "Claude decides when a visual response is appropriate based on your question. Just ask naturally." https://support.claude.com/en/articles/13641943 (确认日期 2026-10-26)
 [^custom]: Anthropic 帮助文档，「Custom visuals in chat and Cowork」. "Note: Custom visuals are currently in beta and available to all Claude users on web and desktop, in both chat and Cowork." / "Custom visuals are ephemeral by default." / "Download — save the visual as an .svg or .html file." / "They don’t render on Claude for iOS or Claude for Android." https://support.claude.com/en/articles/13979539 (确认日期 2026-10-26)
 [^images]: Anthropic 帮助文档，「Can Claude produce images?」. "Claude doesn’t generate photos or illustrations the way image-generation tools do." / "These are generated using HTML and SVG—so you can interact with them, ask follow-up questions, and have Claude adjust them as you go." / "Claude can also view and analyze images you upload." https://support.claude.com/en/articles/9002504 (确认日期 2026-10-26)

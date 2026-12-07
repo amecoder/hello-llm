@@ -222,9 +222,15 @@ Todos los lunes a las 9 de la mañana, resume los mensajes de la semana pasada d
 En el Cowork de la pantalla antigua, pulsa «Scheduled» en el menú lateral → «New task» arriba a la derecha. Si eliges «Create with Claude», se crea por conversación; si eliges «Set up manually», lo rellenas tú.[^scheduled] Al rellenarlo tú, eliges la periodicidad entre cada hora, cada día, cada semana, días laborables o manual.[^scheduled]
 :::
 
-En la pantalla «Scheduled» (tareas programadas) puedes pausar un trabajo, volver a activarlo, borrarlo o ejecutarlo una vez ahora mismo.[^scheduled]
+Las tareas programadas que creas se gestionan en la pantalla «Scheduled» (tareas programadas). En la pantalla antigua está en «Scheduled» del menú lateral, y en la pantalla nueva, en «Programadas» (예약됨) del menú lateral.[^screen-ultra] En esa pantalla puedes pausar un trabajo, volver a activarlo, borrarlo o ejecutarlo una vez ahora mismo.[^scheduled]
 
-<!-- Captura de pantalla necesaria: la lista de trabajos de la pantalla «Scheduled» del menú lateral y los botones de pausar y ejecutar ahora -->
+![Pantalla «Tareas programadas» (예약된 작업) que se abre al pulsar «Programadas» (예약됨) en el menú lateral. Con números rojos: ① «Programadas» (예약됨) en el menú lateral, ② el menú «⋯» de la tarjeta de una tarea («Ejecutar ahora» (지금 실행), «Pausar» (일시중지), «Editar» (편집), «Abrir en una pestaña nueva» (새 탭에서 열기), «Copiar enlace» (링크 복사), «Eliminar» (삭제)) y ③ el botón «Nueva tarea» (새 작업) arriba a la derecha](../../../guide/10-claude/assets/shot-18-scheduled-marked.png)
+
+Es la pantalla nueva (plan Ultra). Los nombres y el contenido de las tareas se cambiaron por ejemplos. **Los números rojos señalan los mismos sitios que los números de la lista de abajo.**
+
+- ① **«Programadas»** (예약됨): abre la pantalla de tareas programadas.[^screen-ultra]
+- ② **El «⋯» de la tarjeta de una tarea**: aquí están «Ejecutar ahora» (지금 실행), «Pausar» (일시중지) y «Eliminar» (삭제).[^screen-ultra]
+- ③ **«Nueva tarea»** (새 작업): crea una tarea programada nueva.[^screen-ultra]
 
 > Si creaste una tarea programada que necesita tus archivos, comprueba sin falta que el resultado de la primera ejecución haya llegado bien.[^scheduled-where]
 
@@ -426,6 +432,8 @@ Siguiente capítulo: [Capítulo 9. Privacidad y seguridad](09-privacy.md)
 [^chrome-perm]: Ayuda de Anthropic, «Claude in Chrome permissions guide». "Completing instructions from emails or web content" https://support.claude.com/en/articles/12902446 (consultado el 2026-10-26)
 [^chrome-trouble]: Ayuda de Anthropic, «Claude in Chrome troubleshooting». "Browser interactions are more compute-intensive than regular chats with Claude, so you can expect the extension to use more of your limit." https://support.claude.com/en/articles/12902405 (consultado el 2026-10-26)
 [^screen]: Comprobado directamente en la pantalla web de Claude (plan gratuito, en coreano). "수동: Claude는 새 도구를 사용하거나 새 사이트를 열기 전에 확인을 요청합니다." (Manual: Claude pide confirmación antes de usar una herramienta nueva o de abrir un sitio nuevo.) / "자동: Claude가 자체적으로 실행되며 안전하지 않아 보이는 것이 있으면 일시 중지하고 확인합니다." (Automático: Claude se ejecuta por sí mismo y, si ve algo que parece poco seguro, se pausa y pide confirmación.) (consultado el 2026-10-26)
+
+[^screen-ultra]: Comprobado directamente en la pantalla web de Claude (plan Ultra, en coreano, pantalla nueva). Menú lateral «예약됨» (Programadas) → pantalla «예약된 작업» (Tareas programadas); menú «⋯» de la tarjeta de una tarea: "지금 실행" (Ejecutar ahora) / "일시중지" (Pausar) / "편집" (Editar) / "새 탭에서 열기" (Abrir en una pestaña nueva) / "링크 복사" (Copiar enlace) / "삭제" (Eliminar); «새 작업» (Nueva tarea) arriba a la derecha (consultado el 2026-12-07)
 [^memory]: Ayuda de Anthropic, «Use Claude’s chat search and memory to build on previous context». "Memory is shared between Chat and Claude Cowork when Cowork runs in the cloud; Cowork sessions that run locally on your computer don't use memory." https://support.claude.com/en/articles/11817273 (consultado el 2026-10-26)
 [^academy-shapes]: Claude Academy, curso «Introduction to Claude Cowork», lección «What is Claude Cowork». "Chat is for thinking with Claude. Cowork is for delegating to Claude. Code is for building software with Claude." https://academy.claude.com/courses/introduction-to-claude-cowork/what-is-cowork (consultado el 2026-10-26)
 [^academy-desktop]: Claude Academy, curso «Claude 101», lección «How you'll work with Claude on your desktop». "You describe an outcome — a finished brief, a formatted deliverable, a task that runs every Monday — and Claude plans it, does it, and comes back with the result." / "The task has several steps you'd normally do in sequence." / "The output is finished files, where you need them." / "The work spans your tools." / "It should happen on a schedule, or while you're doing something else." / "If yes to any, it's a hand-off — write down the outcome you'd describe to Claude, not the first question you'd ask." https://academy.claude.com/courses/claude-101/claude-desktop-app-chat-cowork-code (consultado el 2026-10-26)

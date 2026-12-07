@@ -197,7 +197,14 @@ Free·Go 套餐也能看到目录（插件列表界面）和推荐。但是不�
 2. 官方的迁移方法，请在帮助文档「Custom GPT retirement and migration FAQ」[^gpts]里确认。
 3. 如果是我一个人用的 GPT，用保存下来的指令和文件建一个**项目**，也能差不多地使用（这是本指南的建议）。
 
-<!-- 需要截图：定制 GPT 编辑界面中能看到指令和文件的部分 -->
+![GPT 编辑界面的「配置」标签页。① 「指令」栏，② 「知识」里的「上传文件」标有红色编号。所有栏都是灰色的，已被锁定](../../../guide/11-chatgpt/assets/shot-gpt-config-marked.png)
+
+这是 Plus 套餐的网页界面。**红色编号和下面列表的编号指的是同一个地方。** 在编辑界面里打开自己的 GPT 时，照顾好这两处就行。
+
+- ① **「指令（지침）」**：放着创建 GPT 时写的指令文字的栏。请把这段文字复制下来。[^screen-gpt]
+- ② **「知识（지식）」**：能看到放进去的参考文件的地方。[^screen-gpt]
+
+在新建 GPT 的编辑界面里，所有栏都被锁定了，什么都写不进去。[^screen-gpt]
 
 **智能体模式**（agent mode，ChatGPT 自己处理多步骤工作的旧功能）**现在已经不能使用了。** 它的位置由 Work 取代。[^agent]
 即使帮助文档下面还留着旧的使用方法，也不要照着做。
@@ -267,6 +274,8 @@ Free·Go 套餐也能看到目录（插件列表界面）和推荐。但是不�
 [^rn]: OpenAI 帮助文档，「ChatGPT release notes」 2026-07-09 条目。 https://help.openai.com/en/articles/6825453 (确认日期 2026-10-23)
 [^pricing]: OpenAI，「套餐与价格（플랜 및 가격）」。 https://openai.com/chatgpt/pricing (确认日期 2026-10-23)
 [^gpts]: OpenAI 帮助文档，「Custom GPT retirement and migration FAQ」. https://help.openai.com/en/articles/20001519 (确认日期 2026-10-23)
+
+[^screen-gpt]: 在 ChatGPT 网页界面（Plus 套餐，韩语）中直接确认。`chatgpt.com/gpts/editor` 的「配置（구성）」标签页："지침" / "지식" / "사용자의 GPT와 대화를 나누면 업로드한 파일 내용의 일부 또는 전체가 공개될 수 있습니다" / "파일 업로드"。新建 GPT 编辑界面里的输入栏和按钮全部是禁用（disabled）状态 (确认日期 2026-12-07)
 [^gpt-enterprise]: 获得批准的 Enterprise 可以宽限到 2027-02-11。OpenAI 帮助文档，「Custom GPT retirement and migration FAQ」. https://help.openai.com/en/articles/20001519 (确认日期 2026-10-23)
 [^agent]: OpenAI 帮助文档，「ChatGPT agent」. "ChatGPT agent is no longer available. Use ChatGPT Work" https://help.openai.com/en/articles/11752874 (确认日期 2026-10-23)
 [^screen]: 在 ChatGPT 网页界面（Plus 套餐，韩语）中直接确认。侧边菜单和输入框的 + 菜单（确认日期 2026-10-23）

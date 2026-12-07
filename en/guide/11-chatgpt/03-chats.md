@@ -94,10 +94,16 @@ To clean up everything at once, go to Settings → "Data controls (데이터 관
 
 ## Showing a Conversation — Shared Links
 
-If you want to show a conversation to someone else, click "Share (공유)" on the chat screen. Click "Create link (링크 만들기)" or "Copy link (링크 복사)" on the screen, then paste it into a messenger.
+If you want to show a conversation to someone else, click "Share (공유)" in the upper right of the chat screen. On the screen this guide checked, a public link was created and copied the moment it was clicked.[^screen-share] So **before you click it**, scan the conversation for personal information first. Then paste the copied link into a messenger. Depending on your screen, there may be one more step, such as "Create link (링크 만들기)" or "Copy link (링크 복사)".
 The link address looks like `https://chatgpt.com/share/…`.[^share]
 
-<!-- Screenshot needed: Link creation window after clicking "Share" on the chat screen (web) -->
+![Right after clicking "Share (공유)" on the chat screen. Red numbers mark ① the "Share (공유)" button in the upper right, ② the notice "Public link copied — anyone with the link can view this conversation. (공개 링크가 복사되었습니다 — 링크가 있으면 누구나 이 대화를 볼 수 있습니다.)", and ③ the "Manage links (링크 관리)" button inside the notice](../../../guide/11-chatgpt/assets/shot-share-toast-marked.png)
+
+This is the web screen on the Plus plan. **The red numbers match the numbered list below.**
+
+- ① **"Share (공유)"**: Clicking it creates a link right away.[^screen-share]
+- ② **Notice**: It means the link was copied. Anyone who has the link can view this conversation.[^screen-share]
+- ③ **"Manage links (링크 관리)"**: Takes you to where you can delete links you created.[^screen-share]
 
 Remember that a shared link is a **snapshot of that exact moment**, like taking a photo.[^share]
 
@@ -210,6 +216,8 @@ Next chapter: [Chapter 4. Working with Files, Photos, and Creating Images](04-fi
 [^search]: OpenAI Help Center, "Finding your chats, projects, and files in ChatGPT". "press Ctrl+K on Windows or Cmd+K on macOS" / "Sidebar search finds your existing content. It does not search the web." https://help.openai.com/en/articles/10056348 (checked on 2026-10-23)
 [^delete]: OpenAI Help Center, "Deleting and archiving chats in ChatGPT". "schedules it for permanent deletion from its systems within 30 days" / "You cannot restore a deleted chat" / "No confirmation is required." / "Archived chats remain searchable." / "The Delete all chats action cannot be undone." / "Deleting a chat does not delete files saved separately in Library." https://help.openai.com/en/articles/8809935 (checked on 2026-10-23)
 [^share]: OpenAI Help Center, "Sharing conversations and scheduled tasks in ChatGPT". "Messages added later are not included automatically." / "Shared links do not have configurable expiration dates." / "Personal-account links are available to anyone who has the link." / "anonymous by default" / "Shared conversation links begin with https://chatgpt.com/share/." https://help.openai.com/en/articles/7925741 (checked on 2026-10-23)
+
+[^screen-share]: Verified directly on the ChatGPT web screen (Plus plan, Korean UI). Clicking "Share (공유)" in the upper right of the chat screen showed a notice instead of a window: "공개 링크가 복사되었습니다" (Public link copied) / "링크가 있으면 누구나 이 대화를 볼 수 있습니다." (Anyone with the link can view this conversation.) / "링크 관리" (Manage links). The shared link for the example chat used in the screenshot was deleted right after capturing, under Settings → "Data controls (데이터 관리)" → "Shared links (공유 링크)" (checked on 2026-12-07)
 [^temp]: OpenAI Help Center, "Temporary chat in ChatGPT". "OpenAI may keep a copy of a temporary chat for up to 30 days for safety purposes." / "Saving converts it into a regular chat" / "Choose Personalized or Unpersonalized before you send your first message." / "Neither option creates or updates memories while the chat remains temporary. You cannot change personalization after the conversation starts." https://help.openai.com/en/articles/8914046 (checked on 2026-10-24)
 [^screen-temp]: Verified directly on the ChatGPT web screen (Plus plan, Korean UI). Temporary Chat "Personalized (개인화됨)" menu — "이 채팅은 메모리, 플러그인, 사용자 지정 지침을 참조할 수 있습니다" (This chat may reference memories, plugins, and custom instructions) / "이 채팅에서는 메모리, 플러그인, 사용자 지정 지침을 무시합니다" (This chat ignores memories, plugins, and custom instructions) (checked on 2026-10-24)
 [^library]: OpenAI Help Center, "Using Library to manage files in ChatGPT". "files uploaded while using Temporary Chat are not saved to your account or Library". https://help.openai.com/en/articles/20001052 (checked on 2026-10-23)

@@ -159,7 +159,14 @@ Si tienes un GPT que hiciste tú, prepárate así antes de que termine.
 2. Comprueba el método oficial para trasladarlo en la ayuda «Custom GPT retirement and migration FAQ»[^gpts].
 3. Si el GPT lo usabas solo tú, también puedes crear un **proyecto** con las instrucciones y los archivos guardados y usarlo de forma parecida (es una sugerencia de esta guía).
 
-<!-- Falta captura de pantalla: parte de la pantalla de edición de un GPT personalizado en la que se ven las instrucciones y los archivos -->
+![Pestaña «Configurar» (구성) de la pantalla de edición de un GPT. Con números rojos: ① la casilla «Instrucciones» (지침) y ② «Subir archivos» (파일 업로드) de «Conocimiento» (지식). Todas las casillas están en gris y bloqueadas](../../../guide/11-chatgpt/assets/shot-gpt-config-marked.png)
+
+Es la pantalla web del plan Plus. **Los números rojos señalan los mismos sitios que los números de la lista de abajo.** Cuando abras tu GPT en la pantalla de edición, basta con fijarte en estos dos sitios.
+
+- ① **«Instrucciones»** (지침): es la casilla donde está el texto de instrucciones que escribiste al crear el GPT. Copia este texto y guárdalo.[^screen-gpt]
+- ② **«Conocimiento»** (지식): es donde se ven los archivos de consulta que metiste.[^screen-gpt]
+
+En la pantalla de edición que se abre para un GPT nuevo, todas las casillas estaban bloqueadas y no se podía escribir nada.[^screen-gpt]
 
 El **modo agente** (agent mode, la antigua función con la que ChatGPT resolvía por sí mismo tareas de varios pasos) **ya no se puede usar.** Su lugar lo ocupa Work.[^agent]
 Aunque en la parte de abajo de la ayuda quede el modo de uso antiguo, no lo sigas.
@@ -225,6 +232,8 @@ Siguiente capítulo: [Capítulo 8. Privacidad y gestión de datos](08-privacy.md
 [^rn]: Ayuda de OpenAI, «ChatGPT release notes», entrada del 2026-07-09. https://help.openai.com/en/articles/6825453 (consultado el 2026-10-23)
 [^pricing]: OpenAI, «Planes y precios». https://openai.com/chatgpt/pricing (consultado el 2026-10-23)
 [^gpts]: Ayuda de OpenAI, «Custom GPT retirement and migration FAQ». https://help.openai.com/en/articles/20001519 (consultado el 2026-10-23)
+
+[^screen-gpt]: Comprobado directamente en la pantalla web de ChatGPT (plan Plus, en coreano). Pestaña «구성» (Configurar) de `chatgpt.com/gpts/editor`: "지침" (Instrucciones) / "지식" (Conocimiento) / "사용자의 GPT와 대화를 나누면 업로드한 파일 내용의 일부 또는 전체가 공개될 수 있습니다" (Al conversar con tu GPT, puede revelarse parte o todo el contenido de los archivos subidos) / "파일 업로드" (Subir archivos). En la pantalla de edición de un GPT nuevo, todas las casillas y botones estaban desactivados (disabled) (consultado el 2026-12-07)
 [^agent]: Ayuda de OpenAI, «ChatGPT agent». "ChatGPT agent is no longer available. Use ChatGPT Work" https://help.openai.com/en/articles/11752874 (consultado el 2026-10-23)
 [^screen]: Comprobado directamente en la pantalla web de ChatGPT (plan Plus, en coreano). El menú lateral y el menú + del cuadro de escritura (consultado el 2026-10-23)
 [^screen-plugin]: Comprobado directamente en la lista de «Configuración» → «Complementos» → «Permisos predeterminados» de la web de ChatGPT (plan Plus, en coreano). "항상 묻기 — 읽거나 변경하기 전에 묻기" (Preguntar siempre: pregunta antes de leer o cambiar) / "읽기 전용 도구 허용 — 묻지 않고 읽되, 변경 전에는 확인하기" (Permitir herramientas de solo lectura: lee sin preguntar, pero confirma antes de cambiar) / "위험도가 낮은 도구 허용 — 위험도가 낮은 도구를 자동으로 승인하되, 민감한 도구는 거부될 수 있습니다" (Permitir herramientas de bajo riesgo: aprueba automáticamente las de bajo riesgo, pero las delicadas pueden rechazarse) (consultado el 2026-10-24)

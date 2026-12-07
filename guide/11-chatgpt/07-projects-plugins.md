@@ -197,7 +197,14 @@ Gmail·Google Drive 같은 앱을 연결하면, ChatGPT는 그 안을 **읽기�
 2. 공식 옮기는 방법은 도움말 「Custom GPT retirement and migration FAQ」[^gpts]에서 확인합니다.
 3. 나 혼자 쓰던 GPT라면, 저장한 지침과 파일로 **프로젝트**를 하나 만들어도 비슷하게 쓸 수 있습니다(이 가이드의 제안).
 
-<!-- 스크린샷 필요: 맞춤형 GPT 편집 화면에서 지침과 파일이 보이는 부분 -->
+![GPT 편집 화면의 「구성」 탭. ① 「지침」 칸, ② 「지식」의 「파일 업로드」에 빨간 번호가 붙어 있다. 칸은 모두 회색으로 잠겨 있다](assets/shot-gpt-config-marked.png)
+
+Plus 요금제 웹 화면입니다. **빨간 번호는 아래 목록의 번호와 같은 곳입니다.** 내 GPT를 편집 화면에서 열었을 때 이 두 곳을 챙기면 됩니다.
+
+- ① **「지침」**: GPT를 만들 때 적은 지침 글이 들어 있는 칸입니다. 이 글을 복사해 두세요.[^screen-gpt]
+- ② **「지식」**: 넣어 둔 참고 파일이 보이는 곳입니다.[^screen-gpt]
+
+새 GPT를 여는 편집 화면에서는 칸이 모두 잠겨 있어 아무것도 적을 수 없었습니다.[^screen-gpt]
 
 **에이전트 모드**(agent mode, ChatGPT가 여러 단계의 일을 스스로 처리하던 예전 기능)는 **이제 쓸 수 없습니다.** 그 자리는 Work가 대신합니다.[^agent]
 도움말 아래쪽에 옛 사용법이 남아 있어도 따라 하지 마세요.
@@ -267,6 +274,8 @@ Gmail·Google Drive 같은 앱을 연결하면, ChatGPT는 그 안을 **읽기�
 [^rn]: OpenAI 도움말, 「ChatGPT release notes」 2026-07-09 항목. https://help.openai.com/en/articles/6825453 (확인일 2026-10-23)
 [^pricing]: OpenAI, 「플랜 및 가격」. https://openai.com/chatgpt/pricing (확인일 2026-10-23)
 [^gpts]: OpenAI 도움말, 「Custom GPT retirement and migration FAQ」. https://help.openai.com/en/articles/20001519 (확인일 2026-10-23)
+
+[^screen-gpt]: ChatGPT 웹 화면(Plus 요금제, 한국어)에서 직접 확인(2026-12-07). `chatgpt.com/gpts/editor` 의 「구성」 탭: "지침" / "지식" / "사용자의 GPT와 대화를 나누면 업로드한 파일 내용의 일부 또는 전체가 공개될 수 있습니다" / "파일 업로드". 새 GPT 편집 화면의 입력 칸과 버튼이 모두 비활성(disabled)이었다.
 [^gpt-enterprise]: 승인받은 Enterprise는 2027-02-11까지 유예됩니다. OpenAI 도움말, 「Custom GPT retirement and migration FAQ」. https://help.openai.com/en/articles/20001519 (확인일 2026-10-23)
 [^agent]: OpenAI 도움말, 「ChatGPT agent」. "ChatGPT agent is no longer available. Use ChatGPT Work" https://help.openai.com/en/articles/11752874 (확인일 2026-10-23)
 [^screen]: ChatGPT 웹 화면(Plus 요금제, 한국어)에서 직접 확인. 옆 메뉴와 입력창 + 메뉴 (확인일 2026-10-23)

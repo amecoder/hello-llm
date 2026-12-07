@@ -197,7 +197,14 @@ If you have a GPT you made yourself, prepare like this before it retires:
 2. Check the official migration steps in the help article "Custom GPT retirement and migration FAQ".[^gpts]
 3. If it was a GPT you only used by yourself, you can get a similar setup by creating a **Project** with your saved instructions and files (this guide's suggestion).
 
-<!-- 스크린샷 필요: 맞춤형 GPT 편집 화면에서 지침과 파일이 보이는 부분 -->
+![The "Configure (구성)" tab of the GPT editor. Red numbers mark ① the "Instructions (지침)" field and ② "Upload files (파일 업로드)" under "Knowledge (지식)". All fields are grayed out and locked](../../../guide/11-chatgpt/assets/shot-gpt-config-marked.png)
+
+This is the web screen on the Plus plan. **The red numbers match the numbered list below.** When you open your GPT in the editor, these are the two places to check.
+
+- ① **"Instructions (지침)"**: The field that holds the instruction text you wrote when making the GPT. Copy this text and keep it.[^screen-gpt]
+- ② **"Knowledge (지식)"**: Where the reference files you added are shown.[^screen-gpt]
+
+On the editor screen for a new GPT, all fields were locked, so nothing could be typed.[^screen-gpt]
 
 **Agent mode** (an older feature where ChatGPT handled multi-step jobs on its own) is **no longer available.** Work takes its place.[^agent]
 Even if old instructions remain at the bottom of help pages, do not follow them.
@@ -267,6 +274,8 @@ Next chapter: [Chapter 8. Privacy and Data Controls](08-privacy.md)
 [^rn]: OpenAI Help Center, "ChatGPT release notes" 2026-07-09 entry. https://help.openai.com/en/articles/6825453 (checked on 2026-10-23)
 [^pricing]: OpenAI, "Plans and Pricing". https://openai.com/chatgpt/pricing (checked on 2026-10-23)
 [^gpts]: OpenAI Help Center, "Custom GPT retirement and migration FAQ". https://help.openai.com/en/articles/20001519 (checked on 2026-10-23)
+
+[^screen-gpt]: Verified directly on the ChatGPT web screen (Plus plan, Korean). "Configure (구성)" tab of `chatgpt.com/gpts/editor`: "지침" (Instructions) / "지식" (Knowledge) / "사용자의 GPT와 대화를 나누면 업로드한 파일 내용의 일부 또는 전체가 공개될 수 있습니다" (Conversations with your GPT may reveal part or all of the uploaded files) / "파일 업로드" (Upload files). On the new GPT editor screen, all input fields and buttons were disabled (checked on 2026-12-07)
 [^gpt-enterprise]: Approved Enterprise accounts have an extension until 2027-02-11. OpenAI Help Center, "Custom GPT retirement and migration FAQ". https://help.openai.com/en/articles/20001519 (checked on 2026-10-23)
 [^agent]: OpenAI Help Center, "ChatGPT agent". "ChatGPT agent is no longer available. Use ChatGPT Work" https://help.openai.com/en/articles/11752874 (checked on 2026-10-23)
 [^screen]: Verified directly on the ChatGPT web screen (Plus plan, Korean). Side menu and input box + menu (checked on 2026-10-23)

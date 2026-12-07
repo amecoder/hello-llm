@@ -94,10 +94,16 @@ ChatGPT에서도 그대로 통합니다. 긴 대화를 옮길 때는 이렇게 �
 
 ## 대화 보여 주기 — 공유 링크
 
-대화를 다른 사람에게 보여 주고 싶으면 대화 화면의 「공유」를 누르세요. 화면에 보이는 「링크 만들기」 또는 「링크 복사」를 누른 뒤 메신저에 붙여 넣으면 됩니다.
+대화를 다른 사람에게 보여 주고 싶으면 대화 화면 오른쪽 위의 「공유」를 누르세요. 이 가이드가 확인한 화면에서는 누르자마자 공개 링크가 만들어지고 복사됐습니다.[^screen-share] 그러니 **누르기 전에** 대화에 개인정보가 없는지 먼저 훑어보세요. 복사된 링크는 메신저에 붙여 넣으면 됩니다. 화면에 따라 「링크 만들기」나 「링크 복사」 단계가 한 번 더 나올 수도 있습니다.
 링크 주소는 `https://chatgpt.com/share/…` 모양입니다.[^share]
 
-<!-- 스크린샷 필요: 대화 화면에서 「공유」를 눌러 나온 링크 만들기 창 (웹) -->
+![대화 화면에서 「공유」를 누른 직후. ① 오른쪽 위 「공유」 버튼, ② 「공개 링크가 복사되었습니다 — 링크가 있으면 누구나 이 대화를 볼 수 있습니다.」 알림, ③ 알림 안의 「링크 관리」 버튼에 빨간 번호가 붙어 있다](assets/shot-share-toast-marked.png)
+
+Plus 요금제 웹 화면입니다. **빨간 번호는 아래 목록의 번호와 같은 곳입니다.**
+
+- ① **「공유」**: 누르면 바로 링크가 만들어집니다.[^screen-share]
+- ② **알림**: 링크가 복사됐다는 뜻입니다. 링크가 있으면 누구나 이 대화를 볼 수 있습니다.[^screen-share]
+- ③ **「링크 관리」**: 만든 링크를 지우는 곳으로 갑니다.[^screen-share]
 
 공유 링크는 **사진 찍듯 그 순간을 남긴 것**(스냅샷, snapshot)이라는 점을 기억하세요.[^share]
 
@@ -210,6 +216,8 @@ ChatGPT에서도 그대로 통합니다. 긴 대화를 옮길 때는 이렇게 �
 [^search]: OpenAI 도움말, 「Finding your chats, projects, and files in ChatGPT」. "press Ctrl+K on Windows or Cmd+K on macOS" / "Sidebar search finds your existing content. It does not search the web." https://help.openai.com/en/articles/10056348 (확인일 2026-10-23)
 [^delete]: OpenAI 도움말, 「Deleting and archiving chats in ChatGPT」. "schedules it for permanent deletion from its systems within 30 days" / "You cannot restore a deleted chat" / "No confirmation is required." / "Archived chats remain searchable." / "The Delete all chats action cannot be undone." / "Deleting a chat does not delete files saved separately in Library." https://help.openai.com/en/articles/8809935 (확인일 2026-10-23)
 [^share]: OpenAI 도움말, 「Sharing conversations and scheduled tasks in ChatGPT」. "Messages added later are not included automatically." / "Shared links do not have configurable expiration dates." / "Personal-account links are available to anyone who has the link." / "anonymous by default" / "Shared conversation links begin with https://chatgpt.com/share/." https://help.openai.com/en/articles/7925741 (확인일 2026-10-23)
+
+[^screen-share]: ChatGPT 웹 화면(Plus 요금제, 한국어)에서 직접 확인(2026-12-07). 대화 화면 오른쪽 위 「공유」를 누르자 창 없이 알림이 떴다: "공개 링크가 복사되었습니다" / "링크가 있으면 누구나 이 대화를 볼 수 있습니다." / "링크 관리". 캡처에 쓴 예시 대화의 공유 링크는 찍은 직후 설정 → 「데이터 관리」 → 「공유 링크」에서 지웠다.
 [^temp]: OpenAI 도움말, 「Temporary chat in ChatGPT」. "OpenAI may keep a copy of a temporary chat for up to 30 days for safety purposes." / "Saving converts it into a regular chat" / "Choose Personalized or Unpersonalized before you send your first message." / "Neither option creates or updates memories while the chat remains temporary. You cannot change personalization after the conversation starts." https://help.openai.com/en/articles/8914046 (확인일 2026-10-24)
 [^screen-temp]: ChatGPT 웹 화면(Plus 요금제, 한국어)에서 직접 확인. 임시 채팅 화면 「개인화됨」 메뉴 — "이 채팅은 메모리, 플러그인, 사용자 지정 지침을 참조할 수 있습니다" / "이 채팅에서는 메모리, 플러그인, 사용자 지정 지침을 무시합니다" (확인일 2026-10-24)
 [^library]: OpenAI 도움말, 「Using Library to manage files in ChatGPT」. "files uploaded while using Temporary Chat are not saved to your account or Library". https://help.openai.com/en/articles/20001052 (확인일 2026-10-23)

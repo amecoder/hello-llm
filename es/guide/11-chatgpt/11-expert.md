@@ -123,7 +123,12 @@ En el [capítulo 7, «Proyectos»](07-projects-plugins.md#proyectos-conversacion
 - **Guarda las buenas respuestas como materiales.** En una conversación del proyecto, abre el menú del mensaje debajo de la respuesta y elige «Guardar en el proyecto» (프로젝트에 저장) o «Añadir a las fuentes del proyecto» (프로젝트 소스에 추가). Esa respuesta pasa a las «Fuentes» (소스) del proyecto. El nombre del menú puede variar según la pantalla.[^projects]
 - **También puedes conectar materiales de otros servicios.** En el área de fuentes de un proyecto personal, pulsa «Add sources» e introduce un canal de Slack o el enlace de un archivo o carpeta de Google Drive.[^projects] Los archivos que subiste antes los puedes volver a traer desde la [«Biblioteca» del capítulo 4](04-files-images.md#biblioteca-donde-se-reunen-los-archivos-que-subes).
 
-<!-- Falta captura de pantalla: pantalla de una conversación de proyecto con el menú del mensaje de la respuesta desplegado, donde se vea «Añadir a las fuentes del proyecto» -->
+![Pantalla tras pulsar «⋯» (Más acciones, 추가 액션) debajo de una respuesta en una conversación de un proyecto. Con números rojos: ① el botón «⋯» y ② «Añadir a las fuentes del proyecto» (프로젝트 소스에 추가) en el menú desplegado](../../../guide/11-chatgpt/assets/shot-project-source-marked.png)
+
+Es la pantalla web del plan Plus, capturada en un proyecto de ejemplo. **Los números rojos señalan los mismos sitios que los números de la lista de abajo.**
+
+- ① **«⋯»** (Más acciones, 추가 액션): está al final de la fila de botones que hay justo debajo de la respuesta.[^screen-source]
+- ② **«Añadir a las fuentes del proyecto»** (프로젝트 소스에 추가): al pulsarlo, esa respuesta pasa a las fuentes del proyecto.[^screen-source]
 
 Conviene escribir en las instrucciones del proyecto que "mire primero los materiales acumulados".
 ```
@@ -409,6 +414,8 @@ Siguiente capítulo: has terminado la etapa 2. Comprueba tu nivel con el [examen
 [^deep]: Ayuda de OpenAI, «Deep research in ChatGPT». "Use search for quick facts, and use deep research for depth and thoroughness." https://help.openai.com/en/articles/10500283 (consultado el 2026-10-24)
 [^ask]: Ayuda de OpenAI, «How to Ask ChatGPT About Its Features». https://help.openai.com/en/articles/12548278 (consultado el 2026-10-24)
 [^projects]: Ayuda de OpenAI, «Projects in ChatGPT». https://help.openai.com/en/articles/10169521 (consultado el 2026-10-24)
+
+[^screen-source]: Comprobado directamente en la pantalla web de ChatGPT (plan Plus, en coreano). Menú «Más acciones» (추가 액션) debajo de una respuesta en una conversación de un proyecto: "다시 시도" (Reintentar) / "대화 브랜치" (Ramificar conversación) / "프로젝트 소스에 추가" (Añadir a las fuentes del proyecto). El proyecto de ejemplo usado para la captura se borró después (consultado el 2026-12-07)
 [^skills]: Ayuda de OpenAI, «Skills in ChatGPT». "Skills are available to eligible ChatGPT Business, Enterprise, Healthcare, and Edu users" https://help.openai.com/en/articles/20001066 (consultado el 2026-10-24)
 [^tasks]: Ayuda de OpenAI, «Scheduled tasks in ChatGPT». Número de tareas por plan, restricción de acceso a archivos en las tareas dentro de un proyecto y advertencias al compartir. https://help.openai.com/en/articles/10291617 (consultado el 2026-10-24)
 [^data]: Ayuda de OpenAI, «Data analysis with ChatGPT» https://help.openai.com/en/articles/8437071 · «Extracting Insights with ChatGPT Data Analysis» "Check this data for common issues." https://help.openai.com/en/articles/9213685 (consultado el 2026-10-24)
