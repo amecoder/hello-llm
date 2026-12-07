@@ -209,7 +209,16 @@ Claude 안에서 계속 고치거나 링크로 나눌 결과물이면 아티팩�
 2. 누가 볼지 고릅니다. Pro·Max 요금제는 「본인만」과 「링크가 있는 누구나」 중에서 고릅니다. 무료 요금제는 고를 수 있는 것이 다를 수 있으니, 내 화면의 「공유」 창에 보이는 선택지를 따르세요.
 3. 링크를 복사해 보냅니다.
 
-<!-- 스크린샷 필요: 아티팩트 「공유」 창 — 「본인만」「링크가 있는 누구나」와 권한 선택 (웹) -->
+![아티팩트 「공유」를 누르면 열리는 「이 아티팩트 공유」 창. ① 오른쪽 위 「공유」 버튼, ② 이메일 주소를 넣는 칸, ③ 「일반 액세스」의 「나만」 버튼, ④ 펼친 목록의 「초대받은 사람만」과 「링크가 있는 모든 사용자」에 빨간 번호가 붙어 있다](assets/shot-18-artifact-share-marked.png)
+
+새 화면(Ultra 요금제)입니다. 이름, 이메일, 아티팩트 제목은 예시로 바꿨습니다. **빨간 번호는 아래 목록의 번호와 같은 곳입니다.**
+
+- ① **「공유」**: 이 창을 엽니다.[^screen-share]
+- ② **이메일 칸**: 특정 사람에게만 보여 줄 때 이메일 주소를 넣습니다.[^screen-share]
+- ③ **「일반 액세스」**: 처음에는 「나만」입니다. 누르면 고를 수 있습니다.[^screen-share]
+- ④ **선택지**: 「초대받은 사람만」과 「링크가 있는 모든 사용자」입니다. 링크로 연 사람은 볼 수만 있고 고칠 수는 없습니다.[^screen-share]
+
+이 화면의 이름은 도움말의 「본인만」·「링크가 있는 누구나」와 다릅니다. 내 화면에 보이는 이름을 따르세요.
 
 권한은 세 단계입니다. 아티팩트 종류에 따라 일부만 고를 수 있습니다.[^share]
 
@@ -413,6 +422,8 @@ Claude는 그림 그리는 AI(이미지 생성 도구)가 하는 방식으로 **
 [^math]: Anthropic 도움말, 「How does Claude handle mathematical equations and calculations?」. "complex or mission-critical calculations should be verified using specialized mathematical software or manual methods." https://support.claude.com/en/articles/10366421 (확인일 2026-10-26)
 [^artifacts]: Anthropic 도움말, 「What are artifacts and how do I use them?」. "It opens beside your conversation, and you can edit it, come back to it, and share it with others." / "Artifacts are available on Free, Pro, Max, Team, and Enterprise plans" / "Important: Artifacts require Cloud code execution and file creation (called Create and edit files in the updated Settings layout) to be turned on in Settings > Capabilities (Free, Pro, Max)" / "Ask for one in any chat, select "Output" in the message box and choose a template, or pick one in the Artifacts tab." / "Everything you make is saved to the Artifacts tab in your Claude sidebar, so you can find it again from any conversation." / "highlight the text you want changed, click "Edit with Claude," and type your request." / "Edit an earlier message to create a different version of the chat, with its own artifacts" / "Docs export to Word, PDF, Markdown, and Google Docs." / "Export the result as an MP4 video. Available on Team and Enterprise plans." / "Claude will attempt to fix the error, but success isn't guaranteed." / "To change sharing settings, use Claude on the web or Claude Desktop." / "Note: Legacy artifacts are artifacts made in a chat before September 16, 2026." https://support.claude.com/en/articles/17153992 (확인일 2026-10-26)
 [^share]: Anthropic 도움말, 「Share artifacts」. "Artifacts start private to you. Nothing is shared until you share it." / "Open the artifact and click "Share."" / "Pro and Max plans: "Only you" or "Anyone with the link."" / "Everything in Commenter, plus make changes." / "Everyone needs a Claude account. People without one can't open a shared artifact, even with the link." / "choose "Only you" (Pro and Max) or "Only people invited" (Team and Enterprise)." / "Treat someone else's artifact the way you'd treat a file from an unknown sender." https://support.claude.com/en/articles/9547008 (확인일 2026-10-26)
+
+[^screen-share]: Claude 웹 화면(Ultra 요금제, 한국어, 새 화면)에서 직접 확인(2026-12-07). 「이 아티팩트 공유」 창: "이메일 주소를 쉼표로 구분하여 추가하세요" / "일반 액세스" / "나만" / "초대받은 사람만" / "링크가 있는 모든 사용자" / "링크가 있는 사람은 볼 수 있지만 편집할 수는 없습니다."
 [^visual]: Anthropic 도움말, 「Visual and interactive content」. "Data display widgets (weather and recipes) require web search to be enabled." / "On mobile (iOS and Android), Claude provides weather information as text in the conversation." / "change the number of servings or the units of measurement, or click “Get cooking” to launch a step-by-step interface" / "Claude may present interactive options you can click or tap — like multiple choice questions, multi-select options, or a ranking interface." / "Claude decides when a visual response is appropriate based on your question. Just ask naturally." https://support.claude.com/en/articles/13641943 (확인일 2026-10-26)
 [^custom]: Anthropic 도움말, 「Custom visuals in chat and Cowork」. "Note: Custom visuals are currently in beta and available to all Claude users on web and desktop, in both chat and Cowork." / "Custom visuals are ephemeral by default." / "Download — save the visual as an .svg or .html file." / "They don’t render on Claude for iOS or Claude for Android." https://support.claude.com/en/articles/13979539 (확인일 2026-10-26)
 [^images]: Anthropic 도움말, 「Can Claude produce images?」. "Claude doesn’t generate photos or illustrations the way image-generation tools do." / "These are generated using HTML and SVG—so you can interact with them, ask follow-up questions, and have Claude adjust them as you go." / "Claude can also view and analyze images you upload." https://support.claude.com/en/articles/9002504 (확인일 2026-10-26)

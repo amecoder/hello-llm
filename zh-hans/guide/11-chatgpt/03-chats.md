@@ -94,10 +94,16 @@
 
 ## 把对话给别人看——分享链接
 
-想把对话给别人看，请点对话界面里的「分享」。点界面上出现的「创建链接」或「复制链接」，再粘贴到聊天软件里就可以了。
+想把对话给别人看，请点对话界面右上角的「分享（공유）」。在本指南确认过的界面里，一点就生成了公开链接，并且已经复制好了。[^screen-share] 所以**点之前**，请先把对话浏览一遍，看看有没有个人信息。复制好的链接，粘贴到聊天软件里就可以了。根据界面不同，也可能还会多出一步「创建链接」或「复制链接」。
 链接地址的样子是 `https://chatgpt.com/share/…`。[^share]
 
-<!-- 需要截图：在对话界面点「分享」后出现的创建链接窗口（网页版） -->
+![在对话界面点「分享（공유）」之后的画面。① 右上角的「分享（공유）」按钮，② 「已复制公开链接——拥有链接的任何人都可以查看此对话。（공개 링크가 복사되었습니다 — 링크가 있으면 누구나 이 대화를 볼 수 있습니다.）」通知，③ 通知里的「管理链接（링크 관리）」按钮上标有红色编号](../../../guide/11-chatgpt/assets/shot-share-toast-marked.png)
+
+这是 Plus 套餐的网页界面。**红色编号和下面列表的编号指的是同一个地方。**
+
+- ① **「分享」**：一点就会马上生成链接。[^screen-share]
+- ② **通知**：表示链接已经复制好了。拥有链接的任何人都可以查看这段对话。[^screen-share]
+- ③ **「管理链接」**：会转到删除已创建链接的地方。[^screen-share]
 
 请记住，分享链接是**像拍照一样留下那个瞬间**（快照，snapshot）。[^share]
 
@@ -210,6 +216,8 @@
 [^search]: OpenAI 帮助，「Finding your chats, projects, and files in ChatGPT」。"press Ctrl+K on Windows or Cmd+K on macOS" / "Sidebar search finds your existing content. It does not search the web." https://help.openai.com/en/articles/10056348 （确认日期 2026-10-23）
 [^delete]: OpenAI 帮助，「Deleting and archiving chats in ChatGPT」。"schedules it for permanent deletion from its systems within 30 days" / "You cannot restore a deleted chat" / "No confirmation is required." / "Archived chats remain searchable." / "The Delete all chats action cannot be undone." / "Deleting a chat does not delete files saved separately in Library." https://help.openai.com/en/articles/8809935 （确认日期 2026-10-23）
 [^share]: OpenAI 帮助，「Sharing conversations and scheduled tasks in ChatGPT」。"Messages added later are not included automatically." / "Shared links do not have configurable expiration dates." / "Personal-account links are available to anyone who has the link." / "anonymous by default" / "Shared conversation links begin with https://chatgpt.com/share/." https://help.openai.com/en/articles/7925741 （确认日期 2026-10-23）
+
+[^screen-share]: 在 ChatGPT 网页界面（Plus 套餐，韩语）上亲自确认。点对话界面右上角的「分享（공유）」后，没有弹出窗口，而是出现了通知："공개 링크가 복사되었습니다" / "링크가 있으면 누구나 이 대화를 볼 수 있습니다." / "링크 관리"。截图用的示例对话的分享链接，在拍完之后马上从设置 →「数据管理（데이터 관리）」→「分享链接（공유 링크）」里删除了（确认日期 2026-12-07）
 [^temp]: OpenAI 帮助，「Temporary chat in ChatGPT」。"OpenAI may keep a copy of a temporary chat for up to 30 days for safety purposes." / "Saving converts it into a regular chat" / "Choose Personalized or Unpersonalized before you send your first message." / "Neither option creates or updates memories while the chat remains temporary. You cannot change personalization after the conversation starts." https://help.openai.com/en/articles/8914046 （确认日期 2026-10-24）
 [^screen-temp]: 在 ChatGPT 网页界面（Plus 套餐，韩语）上亲自确认。临时聊天界面的「个性化」菜单——"이 채팅은 메모리, 플러그인, 사용자 지정 지침을 참조할 수 있습니다" / "이 채팅에서는 메모리, 플러그인, 사용자 지정 지침을 무시합니다" （确认日期 2026-10-24）
 [^library]: OpenAI 帮助，「Using Library to manage files in ChatGPT」。"files uploaded while using Temporary Chat are not saved to your account or Library". https://help.openai.com/en/articles/20001052 （确认日期 2026-10-23）

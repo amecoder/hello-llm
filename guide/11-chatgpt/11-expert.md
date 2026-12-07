@@ -130,7 +130,12 @@ Word·Excel·PowerPoint는 **ChatGPT 추가 기능**(add-in, 프로그램 안에
 - **잘 된 답은 자료로 저장하세요.** 프로젝트 대화에서 답 아래 메시지 메뉴를 열고 「프로젝트에 저장」 또는 「프로젝트 소스에 추가」를 고르면 됩니다. 그 답이 프로젝트의 「소스」에 들어갑니다. 메뉴 이름은 화면에 따라 다를 수 있습니다.[^projects]
 - **다른 서비스의 자료도 연결할 수 있습니다.** 개인 프로젝트의 소스 영역에서 「Add sources」를 누르고 Slack 채널이나 Google Drive 파일·폴더 링크를 넣으세요.[^projects] 전에 올린 파일은 [4장 「라이브러리」](04-files-images.md#라이브러리-—-올린-파일을-모아-두는-곳)에서 다시 불러오면 됩니다.
 
-<!-- 스크린샷 필요: 프로젝트 대화에서 답의 메시지 메뉴를 펼쳐 「프로젝트 소스에 추가」가 보이는 화면 -->
+![프로젝트 안 대화에서 답 아래 「⋯」(추가 액션)을 누른 화면. ① 「⋯」 버튼, ② 펼친 메뉴의 「프로젝트 소스에 추가」에 빨간 번호가 붙어 있다](assets/shot-project-source-marked.png)
+
+Plus 요금제 웹 화면입니다. 예시 프로젝트에서 찍었습니다. **빨간 번호는 아래 목록의 번호와 같은 곳입니다.**
+
+- ① **「⋯」(추가 액션)**: 답 바로 아래 버튼 줄의 맨 끝에 있습니다.[^screen-source]
+- ② **「프로젝트 소스에 추가」**: 누르면 그 답이 프로젝트의 소스에 들어갑니다.[^screen-source]
 
 프로젝트 지침에 "쌓인 자료를 먼저 보라"고 적어 두면 좋습니다.
 ```
@@ -435,6 +440,8 @@ Coursera의 유명 강좌 두 개는 돈을 내야 강의 자료를 볼 수 있�
 [^deep]: OpenAI 도움말, 「Deep research in ChatGPT」. "Use search for quick facts, and use deep research for depth and thoroughness." https://help.openai.com/en/articles/10500283 (확인일 2026-10-24)
 [^ask]: OpenAI 도움말, 「How to Ask ChatGPT About Its Features」. https://help.openai.com/en/articles/12548278 (확인일 2026-10-24)
 [^projects]: OpenAI 도움말, 「Projects in ChatGPT」. https://help.openai.com/en/articles/10169521 (확인일 2026-10-24)
+
+[^screen-source]: ChatGPT 웹 화면(Plus 요금제, 한국어)에서 직접 확인(2026-12-07). 프로젝트 안 대화의 답 아래 「추가 액션」 메뉴: "다시 시도" / "대화 브랜치" / "프로젝트 소스에 추가". 캡처에 쓴 예시 프로젝트는 찍은 뒤 지웠다.
 [^skills]: OpenAI 도움말, 「Skills in ChatGPT」. "Skills are available to eligible ChatGPT Business, Enterprise, Healthcare, and Edu users" https://help.openai.com/en/articles/20001066 (확인일 2026-10-24)
 [^tasks]: OpenAI 도움말, 「Scheduled tasks in ChatGPT」. 요금제별 작업 수, 프로젝트 안 작업의 파일 접근 제한, 공유 주의. https://help.openai.com/en/articles/10291617 (확인일 2026-10-24)
 [^data]: OpenAI 도움말, 「Data analysis with ChatGPT」 https://help.openai.com/en/articles/8437071 · 「Extracting Insights with ChatGPT Data Analysis」 "Check this data for common issues." https://help.openai.com/en/articles/9213685 (확인일 2026-10-24)

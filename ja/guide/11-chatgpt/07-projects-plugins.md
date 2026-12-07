@@ -197,7 +197,14 @@ GmailやGoogle Driveのようなアプリを接続すると、ChatGPTはその�
 2. 公式の移行方法は、ヘルプ「Custom GPT retirement and migration FAQ」[^gpts]で確認します。
 3. 自分1人で使っていたGPTなら、保存した指示とファイルで**プロジェクト**を1つ作っても、似た使い方ができます（このガイドの提案です）。
 
-<!-- スクリーンショットが必要: カスタムGPTの編集画面で、指示とファイルが見える部分 -->
+![GPTの編集画面の「構成（구성）」タブ。①「指示（지침）」欄、②「知識（지식）」の「ファイルをアップロード（파일 업로드）」に赤い番号がついている。欄はすべて灰色でロックされている](../../../guide/11-chatgpt/assets/shot-gpt-config-marked.png)
+
+PlusプランのWeb画面です。**赤い番号は、下の一覧の番号と同じ場所です。** 自分のGPTを編集画面で開いたら、この2か所を押さえておけば大丈夫です。
+
+- ① **「指示（지침）」**: GPTを作るときに書いた指示の文章が入っている欄です。この文章をコピーしておきましょう。[^screen-gpt]
+- ② **「知識（지식）」**: 入れておいた参考ファイルが表示されるところです。[^screen-gpt]
+
+新しいGPTを開く編集画面では、欄がすべてロックされていて、何も書き込めませんでした。[^screen-gpt]
 
 **エージェントモード**（agent mode、ChatGPTが複数の手順の作業を自分で処理していた以前の機能）は、**もう使えません。** その役目は、Workが引き継ぎました。[^agent]
 ヘルプの下のほうに古い使い方が残っていても、そのとおりにはやらないでください。
@@ -267,6 +274,8 @@ GmailやGoogle Driveのようなアプリを接続すると、ChatGPTはその�
 [^rn]: OpenAIヘルプ「ChatGPT release notes」の2026-07-09の項目。https://help.openai.com/en/articles/6825453 (確認日 2026-10-23)
 [^pricing]: OpenAI「プランと料金」（플랜 및 가격）。https://openai.com/chatgpt/pricing (確認日 2026-10-23)
 [^gpts]: OpenAIヘルプ「Custom GPT retirement and migration FAQ」。https://help.openai.com/en/articles/20001519 (確認日 2026-10-23)
+
+[^screen-gpt]: ChatGPTのWeb画面（Plusプラン、韓国語）で直接確認。`chatgpt.com/gpts/editor` の「構成（구성）」タブ: "지침" / "지식" / "사용자의 GPT와 대화를 나누면 업로드한 파일 내용의 일부 또는 전체가 공개될 수 있습니다" / "파일 업로드"。新しいGPTの編集画面の入力欄とボタンは、すべて無効（disabled）だった (確認日 2026-12-07)
 [^gpt-enterprise]: 承認されたEnterpriseは、2027-02-11まで猶予されます。OpenAIヘルプ「Custom GPT retirement and migration FAQ」。https://help.openai.com/en/articles/20001519 (確認日 2026-10-23)
 [^agent]: OpenAIヘルプ「ChatGPT agent」。"ChatGPT agent is no longer available. Use ChatGPT Work" https://help.openai.com/en/articles/11752874 (確認日 2026-10-23)
 [^screen]: ChatGPTのWeb画面（Plusプラン、韓国語）で直接確認。横のメニューと、入力欄の＋メニュー (確認日 2026-10-23)

@@ -230,9 +230,15 @@ Pro·Max의 **새** Cowork 작업은 모두 클라우드(내 컴퓨터가 아니
 옛 화면의 Cowork에서는 옆 메뉴 「Scheduled」 → 오른쪽 위 「New task」를 누릅니다. 「Create with Claude」를 고르면 대화로 만들고, 「Set up manually」를 고르면 직접 채웁니다.[^scheduled] 직접 채울 때 주기는 매시간·매일·매주·평일·수동 중에서 고릅니다.[^scheduled]
 :::
 
-만든 예약 작업은 「Scheduled」(예약 작업) 화면에서 관리합니다. 옛 화면에서는 옆 메뉴에 있고, 새 화면에서는 위치가 다를 수 있습니다. 이 화면에서 작업을 일시 중지하고, 다시 켜고, 지우고, 지금 바로 한 번 돌릴 수 있습니다.[^scheduled]
+만든 예약 작업은 「Scheduled」(예약 작업) 화면에서 관리합니다. 옛 화면에서는 옆 메뉴 「Scheduled」에 있고, 새 화면에서는 옆 메뉴 「예약됨」에 있습니다.[^screen-ultra] 이 화면에서 작업을 일시 중지하고, 다시 켜고, 지우고, 지금 바로 한 번 돌릴 수 있습니다.[^scheduled]
 
-<!-- 스크린샷 필요: 옆 메뉴 「Scheduled」 화면의 작업 목록과 일시 중지·지금 실행 버튼 -->
+![옆 메뉴 「예약됨」을 눌러 연 「예약된 작업」 화면. ① 옆 메뉴 「예약됨」, ② 작업 카드의 「⋯」 메뉴(지금 실행, 일시중지, 편집, 새 탭에서 열기, 링크 복사, 삭제), ③ 오른쪽 위 「새 작업」 버튼에 빨간 번호가 붙어 있다](assets/shot-18-scheduled-marked.png)
+
+새 화면(Ultra 요금제)입니다. 작업 이름과 내용은 예시로 바꿨습니다. **빨간 번호는 아래 목록의 번호와 같은 곳입니다.**
+
+- ① **「예약됨」**: 예약 작업 화면을 여는 곳입니다.[^screen-ultra]
+- ② **작업 카드의 「⋯」**: 「지금 실행」, 「일시중지」, 「삭제」가 여기 있습니다.[^screen-ultra]
+- ③ **「새 작업」**: 예약 작업을 새로 만듭니다.[^screen-ultra]
 
 > 내 파일이 필요한 예약 작업을 만들었다면, 첫 실행 결과가 제대로 왔는지 꼭 확인하세요.[^scheduled-where]
 
@@ -441,6 +447,8 @@ Claude가 내 대신 한 일의 책임은 **나에게** 있습니다. 보낸 메
 [^chrome-perm]: Anthropic 도움말, 「Claude in Chrome permissions guide」. "Completing instructions from emails or web content" https://support.claude.com/en/articles/12902446 (확인일 2026-10-26)
 [^chrome-trouble]: Anthropic 도움말, 「Claude in Chrome troubleshooting」. "Browser interactions are more compute-intensive than regular chats with Claude, so you can expect the extension to use more of your limit." https://support.claude.com/en/articles/12902405 (확인일 2026-10-26)
 [^screen]: Claude 웹 화면(무료 요금제, 한국어)에서 직접 확인. "수동: Claude는 새 도구를 사용하거나 새 사이트를 열기 전에 확인을 요청합니다." / "자동: Claude가 자체적으로 실행되며 안전하지 않아 보이는 것이 있으면 일시 중지하고 확인합니다." (확인일 2026-10-26)
+
+[^screen-ultra]: Claude 웹 화면(Ultra 요금제, 한국어, 새 화면)에서 직접 확인(2026-12-07). 옆 메뉴 「예약됨」 → 「예약된 작업」 화면, 작업 카드의 「⋯」 메뉴: "지금 실행" / "일시중지" / "편집" / "새 탭에서 열기" / "링크 복사" / "삭제", 오른쪽 위 「새 작업」.
 [^memory]: Anthropic 도움말, 「Use Claude’s chat search and memory to build on previous context」. "Memory is shared between Chat and Claude Cowork when Cowork runs in the cloud; Cowork sessions that run locally on your computer don't use memory." https://support.claude.com/en/articles/11817273 (확인일 2026-10-26)
 [^academy-shapes]: Claude Academy 「Introduction to Claude Cowork」 강의 「What is Claude Cowork」. "Chat is for thinking with Claude. Cowork is for delegating to Claude. Code is for building software with Claude." https://academy.claude.com/courses/introduction-to-claude-cowork/what-is-cowork (확인일 2026-10-26)
 [^academy-desktop]: Claude Academy 「Claude 101」 강의 「How you'll work with Claude on your desktop」. "You describe an outcome — a finished brief, a formatted deliverable, a task that runs every Monday — and Claude plans it, does it, and comes back with the result." / "The task has several steps you'd normally do in sequence." / "The output is finished files, where you need them." / "The work spans your tools." / "It should happen on a schedule, or while you're doing something else." / "If yes to any, it's a hand-off — write down the outcome you'd describe to Claude, not the first question you'd ask." https://academy.claude.com/courses/claude-101/claude-desktop-app-chat-cowork-code (확인일 2026-10-26)

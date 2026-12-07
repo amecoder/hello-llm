@@ -974,5 +974,72 @@
     446
    ]
   ]
+ },
+ "shot-share-toast-marked": {
+  "src": "shot-share-toast",
+  "marks": [
+   [
+    1304,
+    8,
+    1354,
+    58
+   ],
+   [
+    18,
+    58,
+    704,
+    139
+   ],
+   [
+    551,
+    81,
+    644,
+    117
+   ]
+  ]
+ },
+ "shot-gpt-config-marked": {
+  "src": "shot-gpt-config",
+  "crop": [
+   0,
+   385,
+   969,
+   1050
+  ],
+  "marks": [
+   [
+    40,
+    422,
+    928,
+    652,
+    110,
+    406
+   ],
+   [
+    20,
+    932,
+    700,
+    1044,
+    725,
+    988
+   ]
+  ]
+ },
+ "shot-project-source-marked": {
+  "src": "shot-project-source",
+  "marks": [
+   [
+    284,
+    190,
+    328,
+    234
+   ],
+   [
+    300,
+    388,
+    514,
+    430
+   ]
+  ]
  }
 }

@@ -230,9 +230,15 @@ Every Monday at 9 AM, summarize last week's messages in our team's Slack channel
 In the older Cowork interface, click "Scheduled" in the side menu → "New task" in the upper right. Choose "Create with Claude" to build it through conversation, or "Set up manually" to fill it out yourself.[^scheduled] When filling it out manually, choose a frequency from hourly, daily, weekly, weekdays, or manual.[^scheduled]
 :::
 
-You manage the scheduled tasks you create on the "Scheduled" screen. In the older interface, it is in the side menu; in the new interface, its location may differ. On this screen, you can pause a task, turn it back on, delete it, or run it once right away.[^scheduled]
+You manage the scheduled tasks you create on the "Scheduled" screen. In the older interface, it is "Scheduled" in the side menu; in the new interface, it is "Scheduled (예약됨)" in the side menu.[^screen-ultra] On this screen, you can pause a task, turn it back on, delete it, or run it once right away.[^scheduled]
 
-<!-- Screenshot needed: Task list on the side menu "Scheduled" screen with pause and run-now buttons -->
+![The "Scheduled tasks (예약된 작업)" screen opened by clicking "Scheduled (예약됨)" in the side menu. Red numbers mark ① "Scheduled (예약됨)" in the side menu, ② the "⋯" menu on a task card (Run now (지금 실행), Pause (일시중지), Edit (편집), Open in new tab (새 탭에서 열기), Copy link (링크 복사), Delete (삭제)), and ③ the "New task (새 작업)" button in the upper right](../../../guide/10-claude/assets/shot-18-scheduled-marked.png)
+
+This is the new interface (Ultra plan). Task names and contents were replaced with examples. **The red numbers match the numbered list below.**
+
+- ① **Scheduled (예약됨)**: Opens the scheduled tasks screen.[^screen-ultra]
+- ② **The "⋯" on a task card**: "Run now (지금 실행)", "Pause (일시중지)", and "Delete (삭제)" are here.[^screen-ultra]
+- ③ **New task (새 작업)**: Creates a new scheduled task.[^screen-ultra]
 
 > If you created a scheduled task that needs your local files, make sure to check that the first run came through properly.[^scheduled-where]
 
@@ -441,6 +447,8 @@ Next chapter: [Chapter 9. Privacy and Safety](09-privacy.md)
 [^chrome-perm]: Anthropic Help Center, "Claude in Chrome permissions guide". "Completing instructions from emails or web content" https://support.claude.com/en/articles/12902446 (checked on 2026-10-26)
 [^chrome-trouble]: Anthropic Help Center, "Claude in Chrome troubleshooting". "Browser interactions are more compute-intensive than regular chats with Claude, so you can expect the extension to use more of your limit." https://support.claude.com/en/articles/12902405 (checked on 2026-10-26)
 [^screen]: Verified directly on the Claude web interface (free plan, Korean). "수동: Claude는 새 도구를 사용하거나 새 사이트를 열기 전에 확인을 요청합니다." / "자동: Claude가 자체적으로 실행되며 안전하지 않아 보이는 것이 있으면 일시 중지하고 확인합니다." (checked on 2026-10-26)
+
+[^screen-ultra]: Verified directly on the Claude web interface (Ultra plan, Korean, new interface). Side menu 「예약됨」 → 「예약된 작업」 screen; "⋯" menu on a task card: "지금 실행" / "일시중지" / "편집" / "새 탭에서 열기" / "링크 복사" / "삭제"; 「새 작업」 in the upper right. (checked on 2026-12-07)
 [^memory]: Anthropic Help Center, "Use Claude’s chat search and memory to build on previous context". "Memory is shared between Chat and Claude Cowork when Cowork runs in the cloud; Cowork sessions that run locally on your computer don't use memory." https://support.claude.com/en/articles/11817273 (checked on 2026-10-26)
 [^academy-shapes]: Claude Academy "Introduction to Claude Cowork" course, lesson "What is Claude Cowork". "Chat is for thinking with Claude. Cowork is for delegating to Claude. Code is for building software with Claude." https://academy.claude.com/courses/introduction-to-claude-cowork/what-is-cowork (checked on 2026-10-26)
 [^academy-desktop]: Claude Academy "Claude 101" course, lesson "How you'll work with Claude on your desktop". "You describe an outcome — a finished brief, a formatted deliverable, a task that runs every Monday — and Claude plans it, does it, and comes back with the result." / "The task has several steps you'd normally do in sequence." / "The output is finished files, where you need them." / "The work spans your tools." / "It should happen on a schedule, or while you're doing something else." / "If yes to any, it's a hand-off — write down the outcome you'd describe to Claude, not the first question you'd ask." https://academy.claude.com/courses/claude-101/claude-desktop-app-chat-cowork-code (checked on 2026-10-26)

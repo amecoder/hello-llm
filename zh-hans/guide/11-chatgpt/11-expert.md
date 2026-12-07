@@ -130,7 +130,12 @@ Word、Excel、PowerPoint 共用**同一个 ChatGPT 加载项**（add-in，附�
 - **做得好的回答要保存成资料。** 在项目对话里，打开回答下方的消息菜单，选「保存到项目（프로젝트에 저장）」或「添加到项目来源（프로젝트 소스에 추가）」就行。这个回答就会进入项目的「来源（소스）」。菜单名称可能因界面而不同。[^projects]
 - **其他服务的资料也可以连接。** 在个人项目的来源区域点「Add sources」，填入 Slack 频道或 Google Drive 文件、文件夹的链接。[^projects] 以前上传的文件，可以从[第4章「资料库」](04-files-images.md#资料库-—-汇集上传文件的地方)里重新调用。
 
-<!-- 需要截图：在项目对话中展开回答的消息菜单，能看到「添加到项目来源（프로젝트 소스에 추가）」的界面 -->
+![在项目里的对话中，点回答下方「⋯」（更多操作（추가 액션））后的界面。① 「⋯」按钮，② 展开的菜单里的「添加到项目来源（프로젝트 소스에 추가）」上标有红色编号](../../../guide/11-chatgpt/assets/shot-project-source-marked.png)
+
+这是 Plus 套餐的网页界面，在示例项目里截的图。**红色编号和下面列表的编号指的是同一个地方。**
+
+- ① **「⋯」（更多操作）**：在回答正下方那排按钮的最后面。[^screen-source]
+- ② **「添加到项目来源」**：点一下，这个回答就会进入项目的来源。[^screen-source]
 
 最好在项目指令里写上“先看积累下来的资料”。
 ```
@@ -435,6 +440,8 @@ Coursera 的两门著名课程要付费才能看课程资料，所以从这份�
 [^deep]: OpenAI 帮助中心，「Deep research in ChatGPT」。"Use search for quick facts, and use deep research for depth and thoroughness." https://help.openai.com/en/articles/10500283 （确认日期 2026-10-24）
 [^ask]: OpenAI 帮助中心，「How to Ask ChatGPT About Its Features」。https://help.openai.com/en/articles/12548278 （确认日期 2026-10-24）
 [^projects]: OpenAI 帮助中心，「Projects in ChatGPT」。https://help.openai.com/en/articles/10169521 （确认日期 2026-10-24）
+
+[^screen-source]: 在 ChatGPT 网页界面（Plus 套餐，韩语）上亲自确认。项目里对话的回答下方「更多操作（추가 액션）」菜单："다시 시도"（重试） / "대화 브랜치"（对话分支） / "프로젝트 소스에 추가"（添加到项目来源）。截图用的示例项目在拍完之后已删除（确认日期 2026-12-07）
 [^skills]: OpenAI 帮助中心，「Skills in ChatGPT」。"Skills are available to eligible ChatGPT Business, Enterprise, Healthcare, and Edu users" https://help.openai.com/en/articles/20001066 （确认日期 2026-10-24）
 [^tasks]: OpenAI 帮助中心，「Scheduled tasks in ChatGPT」。各套餐的任务数、项目内任务的文件访问限制、分享时的注意事项。https://help.openai.com/en/articles/10291617 （确认日期 2026-10-24）
 [^data]: OpenAI 帮助中心，「Data analysis with ChatGPT」https://help.openai.com/en/articles/8437071 · 「Extracting Insights with ChatGPT Data Analysis」"Check this data for common issues." https://help.openai.com/en/articles/9213685 （确认日期 2026-10-24）

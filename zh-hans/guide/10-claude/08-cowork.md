@@ -230,9 +230,15 @@ Pro、Max 的**新** Cowork 任务全部在云端（不是你的电脑，而是 
 在旧画面的 Cowork 里，点侧边菜单「Scheduled」→右上角的「New task」。选「Create with Claude」，就通过对话来创建；选「Set up manually」，就自己填写。[^scheduled] 自己填写时，周期可以在每小时、每天、每周、工作日、手动中选择。[^scheduled]
 :::
 
-创建好的预约任务，在「Scheduled」（预约任务）画面里管理。旧画面里它在侧边菜单中，新画面里位置可能不同。在这个画面里，可以暂停任务、重新开启、删除，也可以立刻手动运行一次。[^scheduled]
+创建好的预约任务，在「Scheduled」（预约任务）画面里管理。旧画面里它在侧边菜单的「Scheduled」里，新画面里在侧边菜单的「已预约（예약됨）」里。[^screen-ultra]在这个画面里，可以暂停任务、重新开启、删除，也可以立刻手动运行一次。[^scheduled]
 
-<!-- 需要截图：侧边菜单「Scheduled」画面里的任务列表，以及暂停、立即运行按钮 -->
+![点侧边菜单「已预约（예약됨）」后打开的「已预约的任务（예약된 작업）」画面。① 侧边菜单的「已预约（예약됨）」，② 任务卡片上的「⋯」菜单（立即运行（지금 실행）、暂停（일시중지）、编辑（편집）、在新标签页中打开（새 탭에서 열기）、复制链接（링크 복사）、删除（삭제）），③ 右上角的「新任务（새 작업）」按钮上标有红色编号](../../../guide/10-claude/assets/shot-18-scheduled-marked.png)
+
+这是新画面（Ultra 套餐）。任务名称和内容都换成了示例。**红色编号和下面列表的编号指的是同一个地方。**
+
+- ① **「已预约」**：打开预约任务画面的地方。[^screen-ultra]
+- ② **任务卡片上的「⋯」**：「立即运行」「暂停」「删除」都在这里。[^screen-ultra]
+- ③ **「新任务」**：新建一个预约任务。[^screen-ultra]
 
 > 如果你创建了需要我的文件的预约任务，请一定要确认第一次运行的结果是否正常送到了。[^scheduled-where]
 
@@ -441,6 +447,8 @@ Claude 替我做的事，责任在**我**。发出去的消息、买下的东西
 [^chrome-perm]: Anthropic 帮助文档，「Claude in Chrome permissions guide」。 "Completing instructions from emails or web content" https://support.claude.com/en/articles/12902446 （确认日期 2026-10-26）
 [^chrome-trouble]: Anthropic 帮助文档，「Claude in Chrome troubleshooting」。 "Browser interactions are more compute-intensive than regular chats with Claude, so you can expect the extension to use more of your limit." https://support.claude.com/en/articles/12902405 （确认日期 2026-10-26）
 [^screen]: 在 Claude 网页画面（免费套餐，韩文界面）上亲自确认。 "수동: Claude는 새 도구를 사용하거나 새 사이트를 열기 전에 확인을 요청합니다." / "자동: Claude가 자체적으로 실행되며 안전하지 않아 보이는 것이 있으면 일시 중지하고 확인합니다." （确认日期 2026-10-26）
+
+[^screen-ultra]: 在 Claude 网页画面（Ultra 套餐，韩文界面，新画面）上亲自确认。侧边菜单「예약됨」→「예약된 작업」画面，任务卡片上的「⋯」菜单："지금 실행" / "일시중지" / "편집" / "새 탭에서 열기" / "링크 복사" / "삭제"，右上角的「새 작업」。（确认日期 2026-12-07）
 [^memory]: Anthropic 帮助文档，「Use Claude’s chat search and memory to build on previous context」。 "Memory is shared between Chat and Claude Cowork when Cowork runs in the cloud; Cowork sessions that run locally on your computer don't use memory." https://support.claude.com/en/articles/11817273 （确认日期 2026-10-26）
 [^academy-shapes]: Claude Academy 「Introduction to Claude Cowork」 课程 「What is Claude Cowork」。 "Chat is for thinking with Claude. Cowork is for delegating to Claude. Code is for building software with Claude." https://academy.claude.com/courses/introduction-to-claude-cowork/what-is-cowork （确认日期 2026-10-26）
 [^academy-desktop]: Claude Academy 「Claude 101」 课程 「How you'll work with Claude on your desktop」。 "You describe an outcome — a finished brief, a formatted deliverable, a task that runs every Monday — and Claude plans it, does it, and comes back with the result." / "The task has several steps you'd normally do in sequence." / "The output is finished files, where you need them." / "The work spans your tools." / "It should happen on a schedule, or while you're doing something else." / "If yes to any, it's a hand-off — write down the outcome you'd describe to Claude, not the first question you'd ask." https://academy.claude.com/courses/claude-101/claude-desktop-app-chat-cowork-code （确认日期 2026-10-26）

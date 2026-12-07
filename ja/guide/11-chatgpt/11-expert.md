@@ -130,7 +130,12 @@ Word・Excel・PowerPointは、**ChatGPT追加機能**（add-in、プログラ�
 - **うまくできた答えは、資料として保存しましょう。** プロジェクトの会話で、答えの下のメッセージメニューを開いて、「プロジェクトに保存（프로젝트에 저장）」または「プロジェクトのソースに追加（프로젝트 소스에 추가）」を選べばOKです。その答えがプロジェクトの「ソース（소스）」に入ります。メニューの名前は、画面によって異なることがあります。[^projects]
 - **ほかのサービスの資料もつなげられます。** 個人プロジェクトのソース欄で「Add sources」を押して、Slackのチャンネルや、Google Driveのファイル・フォルダのリンクを入れてください。[^projects] 以前アップロードしたファイルは、[第4章「ライブラリ」](04-files-images.md#ライブラリ-—-アップロードしたファイルをまとめておく場所)からまた呼び出せばOKです。
 
-<!-- スクリーンショットが必要: プロジェクトの会話で答えのメッセージメニューを開き、「プロジェクトのソースに追加」が見える画面 -->
+![プロジェクト内の会話で、答えの下の「⋯」（その他のアクション（추가 액션））を押した画面。①「⋯」ボタン、②開いたメニューの「プロジェクトのソースに追加（프로젝트 소스에 추가）」に赤い番号がついている](../../../guide/11-chatgpt/assets/shot-project-source-marked.png)
+
+PlusプランのWeb画面です。例のプロジェクトで撮りました。**赤い番号は、下の一覧の番号と同じ場所です。**
+
+- ① **「⋯」（その他のアクション（추가 액션））**: 答えのすぐ下にあるボタンの列の、いちばん端にあります。[^screen-source]
+- ② **「プロジェクトのソースに追加（프로젝트 소스에 추가）」**: 押すと、その答えがプロジェクトのソースに入ります。[^screen-source]
 
 プロジェクトの指示に「たまった資料を先に見て」と書いておくとよいでしょう。
 ```
@@ -434,6 +439,8 @@ Courseraの有名な講座2つは、お金を払わないと講義資料を見�
 [^deep]: OpenAIヘルプ「Deep research in ChatGPT」。"Use search for quick facts, and use deep research for depth and thoroughness." https://help.openai.com/en/articles/10500283 （確認日 2026-10-24）
 [^ask]: OpenAIヘルプ「How to Ask ChatGPT About Its Features」。https://help.openai.com/en/articles/12548278 （確認日 2026-10-24）
 [^projects]: OpenAIヘルプ「Projects in ChatGPT」。https://help.openai.com/en/articles/10169521 （確認日 2026-10-24）
+
+[^screen-source]: ChatGPT Web画面（Plusプラン、韓国語）で直接確認。プロジェクト内の会話の答えの下の「その他のアクション（추가 액션）」メニュー: "다시 시도" / "대화 브랜치" / "프로젝트 소스에 추가"。キャプチャに使った例のプロジェクトは、撮影後に削除した （確認日 2026-12-07）
 [^skills]: OpenAIヘルプ「Skills in ChatGPT」。"Skills are available to eligible ChatGPT Business, Enterprise, Healthcare, and Edu users" https://help.openai.com/en/articles/20001066 （確認日 2026-10-24）
 [^tasks]: OpenAIヘルプ「Scheduled tasks in ChatGPT」。プランごとのタスク数、プロジェクト内のタスクのファイルアクセス制限、共有時の注意。https://help.openai.com/en/articles/10291617 （確認日 2026-10-24）
 [^data]: OpenAIヘルプ「Data analysis with ChatGPT」 https://help.openai.com/en/articles/8437071 · 「Extracting Insights with ChatGPT Data Analysis」 "Check this data for common issues." https://help.openai.com/en/articles/9213685 （確認日 2026-10-24）

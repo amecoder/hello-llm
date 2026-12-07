@@ -130,7 +130,12 @@ Word、Excel、PowerPoint 共用**同一個 ChatGPT 載入項**（add-in，附�
 - **做得好的回答要儲存成資料。** 在專案對話裡，打開回答下方的訊息選單，選「儲存到專案（프로젝트에 저장）」或「新增到專案來源（프로젝트 소스에 추가）」就行。這個回答就會進入專案的「來源（소스）」。選單名稱可能因介面而不同。[^projects]
 - **其他服務的資料也可以連線。** 在個人專案的來源區域點「Add sources」，填入 Slack 頻道或 Google Drive 檔案、資料夾的連結。[^projects] 以前上傳的檔案，可以從[第4章「資料庫」](04-files-images.md#資料庫-—-彙集上傳檔案的地方)裡重新呼叫。
 
-<!-- 需要截圖：在專案對話中展開回答的訊息選單，能看到「新增到專案來源（프로젝트 소스에 추가）」的介面 -->
+![在專案裡的對話中，點回答下方「⋯」（更多動作（추가 액션））後的介面。① 「⋯」按鈕，② 展開的選單裡的「新增到專案來源（프로젝트 소스에 추가）」上標有紅色編號](../../../guide/11-chatgpt/assets/shot-project-source-marked.png)
+
+這是 Plus 方案的網頁介面，在範例專案裡截的圖。**紅色編號和下面列表的編號指的是同一個地方。**
+
+- ① **「⋯」（更多動作）**：在回答正下方那排按鈕的最後面。[^screen-source]
+- ② **「新增到專案來源」**：點一下，這個回答就會進入專案的來源。[^screen-source]
 
 最好在專案指令裡寫上「先看積累下來的資料」。
 ```
@@ -435,6 +440,8 @@ Coursera 的兩門著名課程要付費才能看課程資料，所以從這份�
 [^deep]: OpenAI 幫助中心，「Deep research in ChatGPT」。"Use search for quick facts, and use deep research for depth and thoroughness." https://help.openai.com/en/articles/10500283 （確認日期 2026-10-24）
 [^ask]: OpenAI 幫助中心，「How to Ask ChatGPT About Its Features」。https://help.openai.com/en/articles/12548278 （確認日期 2026-10-24）
 [^projects]: OpenAI 幫助中心，「Projects in ChatGPT」。https://help.openai.com/en/articles/10169521 （確認日期 2026-10-24）
+
+[^screen-source]: 在 ChatGPT 網頁介面（Plus 方案，韓語）上親自確認。專案裡對話的回答下方「更多動作（추가 액션）」選單："다시 시도"（重試） / "대화 브랜치"（對話分支） / "프로젝트 소스에 추가"（新增到專案來源）。截圖用的範例專案在拍完之後已刪除（確認日期 2026-12-07）
 [^skills]: OpenAI 幫助中心，「Skills in ChatGPT」。"Skills are available to eligible ChatGPT Business, Enterprise, Healthcare, and Edu users" https://help.openai.com/en/articles/20001066 （確認日期 2026-10-24）
 [^tasks]: OpenAI 幫助中心，「Scheduled tasks in ChatGPT」。各方案的任務數、專案內任務的檔案訪問限制、分享時的注意事項。https://help.openai.com/en/articles/10291617 （確認日期 2026-10-24）
 [^data]: OpenAI 幫助中心，「Data analysis with ChatGPT」https://help.openai.com/en/articles/8437071 · 「Extracting Insights with ChatGPT Data Analysis」"Check this data for common issues." https://help.openai.com/en/articles/9213685 （確認日期 2026-10-24）
