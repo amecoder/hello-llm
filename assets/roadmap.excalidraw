@@ -6,8 +6,8 @@
   {"type": "arrow", "x": 240, "y": 55, "points": [[0, 0], [78, 0]], "width": 78, "height": 0, "start": {"id": "s1"}, "end": {"id": "s2"}},
   {"type": "arrow", "x": 560, "y": 55, "points": [[0, 0], [78, 0]], "width": 78, "height": 0, "start": {"id": "s2"}, "end": {"id": "s3"}},
   {"type": "arrow", "x": 880, "y": 55, "points": [[0, 0], [78, 0]], "width": 78, "height": 0, "start": {"id": "s3"}, "end": {"id": "s4"}},
-  {"type": "rectangle", "x": 0, "y": 120, "width": 240, "height": 40, "strokeColor": "transparent", "backgroundColor": "transparent", "label": {"text": "잘 묻는 법", "fontSize": 18, "strokeColor": "#495057"}},
-  {"type": "rectangle", "x": 320, "y": 120, "width": 240, "height": 40, "strokeColor": "transparent", "backgroundColor": "transparent", "label": {"text": "서비스별 기능", "fontSize": 18, "strokeColor": "#495057"}},
-  {"type": "rectangle", "x": 640, "y": 120, "width": 240, "height": 40, "strokeColor": "transparent", "backgroundColor": "transparent", "label": {"text": "AI에게 일 맡기기", "fontSize": 18, "strokeColor": "#495057"}},
-  {"type": "rectangle", "x": 960, "y": 120, "width": 240, "height": 40, "strokeColor": "transparent", "backgroundColor": "transparent", "label": {"text": "AI와 함께 만들기", "fontSize": 18, "strokeColor": "#495057"}}
+  {"type": "rectangle", "x": 0, "y": 120, "width": 240, "height": 40, "strokeColor": "transparent", "backgroundColor": "transparent", "label": {"text": "잘 묻는 법", "fontSize": 20, "strokeColor": "#495057"}},
+  {"type": "rectangle", "x": 320, "y": 120, "width": 240, "height": 40, "strokeColor": "transparent", "backgroundColor": "transparent", "label": {"text": "서비스별 기능", "fontSize": 20, "strokeColor": "#495057"}},
+  {"type": "rectangle", "x": 640, "y": 120, "width": 240, "height": 40, "strokeColor": "transparent", "backgroundColor": "transparent", "label": {"text": "AI에게 일 맡기기", "fontSize": 20, "strokeColor": "#495057"}},
+  {"type": "rectangle", "x": 960, "y": 120, "width": 240, "height": 40, "strokeColor": "transparent", "backgroundColor": "transparent", "label": {"text": "AI와 함께 만들기", "fontSize": 20, "strokeColor": "#495057"}}
 ]}
