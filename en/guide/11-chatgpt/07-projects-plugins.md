@@ -39,12 +39,13 @@ Once created, the project screen opens. Below ② the input box ("New chat in Ex
 
 In the ••• → Project settings (프로젝트 설정) window, you set ① Instructions (지침), ② Memory (메모리), and ③ Library access (라이브러리 액세스), or delete the project with ④ Delete project (프로젝트 삭제).
 Library (라이브러리) is the place you saw in [Chapter 4](04-files-images.md), where your uploaded files are kept. ③ is, as its name says, about whether this project can use your Library, and it starts out as Enabled (활성화됨).
+On accounts where Library has become Space (스페이스) (Plus · Pro), ③ is shown as Space access (스페이스 접근 권한) (verified on the web screen on 2026-12-07).
 
 ![The ••• → Project settings (프로젝트 설정) window. Project name (프로젝트 이름), Instructions (지침) input box, Memory — Default (메모리 — 기본: this project and outside chats can access each other's memory), Library access — Enabled (라이브러리 액세스 — 활성화됨), and the red Delete project (프로젝트 삭제) button](../../../guide/11-chatgpt/assets/shot-18-project-settings-marked.png)
 
 *Chat titles and account names in this screen have been replaced with examples, and the model name spot has been erased. "Example Project" was deleted after taking the screenshot.*
 
-> **If you delete a project**, a confirmation window says that this project and all chats inside it will be permanently deleted from Chat and Work ("이 프로젝트와 프로젝트에 포함된 모든 채팅이 Chat과 Work에서 영구적으로 삭제됩니다"). Files saved in your Library are not deleted. Move any chats you want to keep somewhere else before deleting (verified on the web screen on 2026-10-23).
+> **If you delete a project**, a confirmation window says that this project and all chats inside it will be permanently deleted from Chat and Work ("이 프로젝트와 프로젝트에 포함된 모든 채팅이 Chat과 Work에서 영구적으로 삭제됩니다"). Files saved in your Library are not deleted. On accounts that switched to Space, it says that files saved in Space are not deleted ("스페이스에 저장된 파일은 삭제되지 않습니다"). Move any chats you want to keep somewhere else before deleting (verified on the web screen on 2026-10-23 and 2026-12-07).
 
 ### Project Instructions Come First
 

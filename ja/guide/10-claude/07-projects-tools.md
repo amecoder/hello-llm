@@ -16,6 +16,7 @@
 たとえば「会社の週報」プロジェクトに報告書のフォーマットファイルを入れておきましょう。その中で開く会話は、毎回そのフォーマットを知った状態で始まります。
 
 プロジェクトは無料プランでも作成できます。無料プランでは5個までです。[^projects-how][^projects-limit]
+Pro・Max・Ultraプランでは、プロジェクトが新バージョン（ベータ）に切り替わりつつあります。[^projects]「プロジェクト」画面に「プロジェクトを始めてみましょうか？（프로젝트를 시작해 볼까요?）」が表示されていれば新バージョンです。この節の最後の[「新バージョンのプロジェクト」](#新バージョンのプロジェクト-—-仕事を分けて任せる)をご覧ください。[^screen-new-project]
 
 ### 作り方と中身の入れ方
 
@@ -72,7 +73,6 @@ RAGに切り替わると、プロジェクトに入れられる量が最大10倍
 - **スター（星印）**をつけると、左メニューからすぐに見つけられます。[^projects-how]
 - 終わったプロジェクトは**アーカイブ（保管）**できます。アーカイブしたプロジェクトはすぐには削除できません。「アーカイブを解除（보관 해제）」してから削除してください。[^projects-how]
 - プロジェクトを他の人と共有する機能は、Team・Enterprise（法人向けプラン）にのみあります。[^projects]
-- **新バージョンのプロジェクト（ベータ）**: 1つのプロジェクトを1つの会話として使う新しい方式が、一部のユーザーから順次配布されています。移行しても指示・ファイル・会話履歴はそのまま引き継がれます。[^projects] まだ一部の人にしか公開されていない機能のため、この章では現在のプロジェクトを基準に説明します。
 :::
 
 ### 繰り返し使うテンプレートを指示に入れる
@@ -100,6 +100,28 @@ RAGに切り替わると、プロジェクトに入れられる量が最大10倍
 :::
 
 これで、プロジェクト内の新しい会話には今週のメモを貼り付けるだけで済みます。
+
+### 新バージョンのプロジェクト — 仕事を分けて任せる
+
+Pro・Max・Ultraプランでは、**新バージョンのプロジェクト**（ベータ）が順番に公開されています。無料プランは、まだ上で見たプロジェクトのままです。[^projects]
+
+新バージョンでは、**1つのプロジェクトが1つの会話**です。やりたいことを思いつくままに伝えると、Claudeが仕事をいくつもの流れに分けます。この流れを**スレッド**（thread）といい、スレッドはクラウド（インターネットの向こう側にあるコンピュータ）で同時に動きます。[^projects]
+ノートパソコンを閉じても、スレッドは作業を続けます。Claudeは、何が終わって何が自分の返事を待っているのかを知らせてくれます。[^projects] そのため、1日以上かかる大きな仕事を任せるのに向いています。
+
+![新バージョンの「プロジェクト」画面で「新しいプロジェクト（새 프로젝트）」を押したところ。背後に「プロジェクトを始めてみましょうか？（프로젝트를 시작해 볼까요?）」の案内が見え、中央のウィンドウに①「名前（이름）」、②「どんな作業をしたいですか？（選択）（어떤 작업을 하고 싶으신가요? (선택 사항)）」、③「コンテキスト（選択）（컨텍스트 (선택 사항)）」の欄と「プロジェクトを作成（프로젝트 생성）」ボタンがある](../../../guide/10-claude/assets/shot-new-project-marked.png)
+
+*UltraプランのWeb画面です（2026-12-08）。プロジェクトは作らず、ウィンドウだけを開いて撮影しました。*[^screen-new-project]
+
+- ①「名前（이름）」 — プロジェクトの名前
+- ②「どんな作業をしたいですか？（어떤 작업을 하고 싶으신가요?）」 — 任せる仕事を書く欄。空欄のままでも大丈夫です
+- ③「コンテキスト（컨텍스트）」 — ファイルやフォルダを入れる場所。自分が入れたファイルと、Claudeが作ったファイルがここに集まります[^projects]
+
+旧バージョンとの違いです。
+
+- **指示とファイルはそのまま使えます。** すべてのスレッドが、プロジェクトの指示を知った状態で始まります。[^projects]
+- **旧プロジェクトは順番に移行されます。** 指示、ファイル、会話履歴、予約タスクがすべて一緒に移り、失われるものはありません。最近30日以内に使ったプロジェクトは、移行の前にメールで知らせてくれます。[^projects]
+- **他の人と共有できません。**[^projects]
+- **使用量が早く減ります。** 複数のスレッドを同時に動かすためです。最初は小さな仕事1つから始めてみてください。[^projects]
 
 <Quiz id="ch207-projects" />
 
@@ -371,7 +393,7 @@ Claudeが1つの会話で一度に読める文章の量には上限がありま�
 次の章: [第8章 Cowork — 仕事をまるごと任せる](08-cowork.md)
 
 [^screen]: Claude Web画面（無料プラン、韓国語）で直接確認。左メニュー「프로젝트」・「사용자 지정」 / 「프로젝트」画面の「새 프로젝트」と「예제 프로젝트」表示 / 「+」メニューの「Skills」・「커넥터 추가」・「플러그인 추가」 / 「사용자 지정」画面の「Skills」・「커넥터」・「플러그인」タブ、「내 항목」・「탐색」、「+ 추가」、「체험」（確認日 2026-10-26）
-[^projects]: Anthropic ヘルプ、「What are projects?」。"Projects allow you to create self-contained workspaces with their own chat histories and knowledge bases." / "For users on Team and Enterprise plans, projects can be shared with other members of your organization" / "Nothing is lost or deleted in the move." https://support.claude.com/en/articles/9517075 （確認日 2026-10-26）
+[^projects]: Anthropic ヘルプ、「What are projects?」。"Projects allow you to create self-contained workspaces with their own chat histories and knowledge bases." / "For users on Team and Enterprise plans, projects can be shared with other members of your organization" / "Nothing is lost or deleted in the move." / "The new version of projects is rolling out in beta on Pro, Max, and Ultra plans in chat, Cowork, and Claude Code." / "a project is one conversation: you say what you need as it comes to you, and Claude breaks the work into parallel threads that run in the cloud." / "if you close your laptop, the threads keep going." / "Every thread starts with the project's instructions" / "Context collects the files you add and the files Claude produces." / "we’ll email you before we move your projects." / "Projects on the new version (beta) can't be shared with other members." / "running several threads at once uses it faster." https://support.claude.com/en/articles/9517075 （確認日 2026-10-26、新バージョンの内容は 2026-12-08）
 [^projects-how]: Anthropic ヘルプ、「How can I create and manage projects?」。"Free users can create a maximum of five projects." / "Click "+ New Project" in the upper right corner." / "Give your project a name and description (note that Claude will not have access to these details)." / "Anything you upload to this space will be used across all of your chats within that project." / "Claude will use these instructions for all the chats within the project." / "Note: Context is not shared across chats within a project unless the information is added into the project knowledge base." / "While working in a project, Claude uses the project's memory alongside your memory from chats outside of projects, but not memory from other projects." / "There is no way to delete archived projects at this time (you must unarchive it first)." https://support.claude.com/en/articles/9519177 （確認日 2026-10-26）
 [^personal]: Anthropic ヘルプ、「Understanding Claude's personalization features」。"These instructions only apply to chats within that project." https://support.claude.com/en/articles/10185728 （確認日 2026-10-26）
 [^rag]: Anthropic ヘルプ、「Retrieval augmented generation (RAG) for projects」。"RAG for projects is available on paid plans (Pro, Max, Team, and Enterprise)." / "When your project knowledge approaches the context window limit, Claude will automatically enable RAG mode to expand your project's capacity by up to 10x while maintaining quality responses." / "When asking questions, you can reference specific documents by name to help Claude focus its search." https://support.claude.com/en/articles/11473015 （確認日 2026-10-26）
@@ -400,4 +422,5 @@ Claudeが1つの会話で一度に読める文章の量には上限がありま�
 [^create-name]: 新しい設定画面では名前が「ファイルの作成と編集（파일 생성 및 편집）」になっています。
 [^discover-name]: ヘルプには「発見（발견）」タブとして出てきます。
 [^skill-upload-name]: ヘルプには「+ スキルを作成（+ 스킬 만들기）」→「スキルをアップロード（스킬 업로드）」と記載されています。
+[^screen-new-project]: Claude Web画面（Ultraプラン、韓国語）で直接確認。`claude.ai/projects` と `claude.ai/cowork/projects` のどちらも「프로젝트를 시작해 볼까요?」画面と「Claude에게 더 큰 작업을 맡겨 보세요. Claude가 작업을 나누고, 여러 스레드를 동시에 실행하며, 백그라운드에서 계속 작업합니다.」（Claudeにもっと大きな仕事を任せてみましょう。Claudeが仕事を分け、複数のスレッドを同時に実行し、バックグラウンドで作業を続けます。）という案内が表示される / 「새 프로젝트」ウィンドウの「이름」・「어떤 작업을 하고 싶으신가요? (선택 사항)」・「컨텍스트 (선택 사항)」。ヘルプには、新しいプロジェクトを作るときに「Project coordinator」をオフにすると旧バージョンが作られると書かれていますが、この画面にはそのスイッチがありませんでした（確認日 2026-12-08）
 [^screen-connectors]: 入力欄「+」→「커넥터 추가」サブメニューを直接確認。項目は「커넥터 둘러보기」「커스텀 커넥터 추가」（薄く表示）（確認日 2026-10-28、Web、無料（Free）プラン）

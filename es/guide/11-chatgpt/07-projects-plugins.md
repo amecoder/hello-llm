@@ -29,12 +29,13 @@ Cuando lo creas, se abre la pantalla del proyecto. Debajo del ② cuadro de escr
 ![Pantalla del «Proyecto de ejemplo» recién creado. A la derecha del título están «Compartir» y el botón •••, debajo del cuadro de escritura «Archivos» y «Complementos», y debajo las pestañas «Chats» y «Fuentes» con el aviso «Todavía no hay chats» (아직 채팅이 없습니다)](../../../guide/11-chatgpt/assets/shot-17-project-home-marked.png)
 
 En la ventana ••• → «Configuración del proyecto» se fijan ① las instrucciones, ② la memoria y ③ el acceso a la biblioteca, y con ④ «Eliminar proyecto» (프로젝트 삭제) se borra el proyecto.
+En las cuentas donde la biblioteca ha pasado a ser «Space» (스페이스) (Plus y Pro), ③ aparece como «Permiso de acceso a Space» (스페이스 접근 권한) (comprobado en la pantalla web el 2026-12-07).
 
 ![Ventana ••• → «Configuración del proyecto». «Nombre del proyecto», la casilla «Instrucciones» (지침), «Memoria — Predeterminada (este proyecto y los chats externos pueden acceder a la memoria del otro)», «Acceso a la biblioteca — Activado» y el botón rojo «Eliminar proyecto»](../../../guide/11-chatgpt/assets/shot-18-project-settings-marked.png)
 
 *Los títulos de las conversaciones y el nombre de la cuenta están cambiados a ejemplos, y el sitio donde sale el nombre del modelo está borrado. El «Proyecto de ejemplo» se eliminó después de hacer la captura.*
 
-> **Si eliminas el proyecto**, la ventana de confirmación dice «Este proyecto y todos los chats que contiene se eliminarán de forma permanente de Chat y Work». Los archivos guardados en la biblioteca no se borran. Las conversaciones que quieras conservar, muévelas a otro sitio antes de eliminar (comprobado en la pantalla web el 2026-10-23).
+> **Si eliminas el proyecto**, la ventana de confirmación dice «Este proyecto y todos los chats que contiene se eliminarán de forma permanente de Chat y Work». Los archivos guardados en la biblioteca no se borran. En las cuentas que ya tienen Space, dice «Los archivos guardados en Space no se eliminarán» (스페이스에 저장된 파일은 삭제되지 않습니다). Las conversaciones que quieras conservar, muévelas a otro sitio antes de eliminar (comprobado en la pantalla web el 2026-10-23 y el 2026-12-07).
 
 ### Las instrucciones del proyecto van primero
 
