@@ -55,7 +55,7 @@ Si no fijas una **licencia**, se aplica la ley de derechos de autor por defecto,
 
 Sobre **los derechos del código creado por la IA**, esta guía no encontró una postura oficial. Lo que comprobé es esta cláusula de los términos para consumidores de Anthropic, que se aplican a las cuentas personales de Claude (Codex y Antigravity siguen los términos de sus respectivas empresas). Como condición de cumplir los términos, Anthropic cede al usuario los derechos que tenga sobre los resultados (Outputs) **«si los hay»**.[^outputs] Eso no es una respuesta a si «el código creado por IA tiene derechos de autor». Si lo vas a usar en algo importante, consúltalo con un profesional.
 
-Comprueba también **si tus datos se usan para el entrenamiento**. La documentación de Claude Code dice que, en las cuentas Free, Pro, Max y Ultra, si ese ajuste está activado se entrenan nuevos modelos con datos que incluyen el uso de Claude Code.[^training] Dónde ver el ajuste se explicó en el [capítulo 9 de Claude, en la etapa 2](../10-claude/09-privacy.md).
+Comprueba también **si tus datos se usan para el entrenamiento**. La documentación de Claude Code dice que, en las cuentas Free, Pro, Max y Ultra, si ese ajuste está activado se entrenan nuevos modelos con datos que incluyen el uso de Claude Code.[^training] Dónde ver el ajuste se explicó en el [capítulo 11 de Claude, en la etapa 2](../10-claude/11-privacy.md).
 
 <Quiz id="ch709-license" />
 

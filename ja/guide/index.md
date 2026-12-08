@@ -76,7 +76,7 @@ features:
     link: /ja/guide/11-chatgpt/
     linkText: ステップ2を始める
   - title: ステップ2 · Claude 使い方ガイド
-    details: 始め方、画面、会話の管理、ファイルとアーティファクト、メモリ、検索とリサーチ、プロジェクト・コネクタ、Cowork、プライバシー設定、専門家のように使う方法まで — 公式ヘルプ確認済みの全12章
+    details: 始め方、画面、会話の管理、ファイルとアーティファクト、メモリ、検索とリサーチ、プロジェクト・コネクタ、Cowork、プライバシー設定、専門家のように使う方法まで — 公式ヘルプ確認済みの全14章
     link: /ja/guide/10-claude/
     linkText: Claudeガイドを始める
   - title: ステップ2 · Gemini 使い方ガイド

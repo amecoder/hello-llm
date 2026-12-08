@@ -76,7 +76,7 @@ features:
     link: /en/guide/11-chatgpt/
     linkText: Start Stage 2
   - title: Stage 2 · Claude User Guide
-    details: Getting started, the screen, managing chats, files and Artifacts, memory, search and Research, Projects and connectors, Cowork, privacy settings, and working like an expert — 12 chapters verified against official help docs
+    details: Getting started, the screen, managing chats, files and Artifacts, memory, search and Research, Projects and connectors, Cowork, privacy settings, and working like an expert — 14 chapters verified against official help docs
     link: /en/guide/10-claude/
     linkText: Start Claude Guide
   - title: Stage 2 · Gemini User Guide

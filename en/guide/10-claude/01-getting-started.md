@@ -110,7 +110,7 @@ It is easier to choose when you focus on **what changes**, rather than on the nu
 | **Web search & creating files** | Included[^pricing] | Included |
 | **Research** (long research reports) | Not included | Included ([Chapter 6](06-search.md))[^pricing] |
 | **Larger model** (Opus) | Not selectable | Selectable ([Chapter 2](02-screen-tour.md))[^pricing] |
-| **Cowork** (handing off whole tasks) | Not included | Included ([Chapter 8](08-cowork.md))[^desktop] |
+| **Cowork** (handing off whole tasks) | Not included | Included ([Chapter 9](09-cowork.md))[^desktop] |
 
 Here is what the unfamiliar words in the table mean. You do not need to remember them all now. Later chapters cover them one by one.
 
@@ -126,7 +126,7 @@ You can see for yourself what is included in the Free plan under Settings → "B
 This is the web screen for the Free plan. **The red numbers match the numbered list below.**
 
 - ① Current plan: "Free plan" (무료 플랜)
-- ② Included in the Free plan: chat on web, iOS, Android, and desktop; code generation and data visualization; writing and editing; web search; memory across conversations; file creation and code execution; desktop extensions; Slack and Google Workspace connections; connectors (a feature that links other services; see [Chapter 7](07-projects-tools.md)); and extended thinking for complex tasks[^screen]
+- ② Included in the Free plan: chat on web, iOS, Android, and desktop; code generation and data visualization; writing and editing; web search; memory across conversations; file creation and code execution; desktop extensions; Slack and Google Workspace connections; connectors (a feature that links other services; see [Chapter 7](07-projects.md)); and extended thinking for complex tasks[^screen]
 - ③ "Upgrade plan" (플랜 업그레이드): button to switch to a paid plan (see "What to Know Before Switching to a Paid Plan" below)
 
 It is fine if the names in ② look unfamiliar. Here are just the ones you will use often:
@@ -189,7 +189,7 @@ Here are a few tips to save your usage limit.[^best]
 
 - **Group related questions into a single message.** Asking once uses less than splitting the same thing across three messages.
 - **Read your message once more before sending.** You will need fewer follow-up questions.
-- **Put reference materials you use often into a Project** ([Chapter 7](07-projects-tools.md)). A Project is a workspace that gathers the materials and conversations you use for one piece of work. Reusing materials stored in a Project counts less against your limits.
+- **Put reference materials you use often into a Project** ([Chapter 8](08-connectors-skills.md)). A Project is a workspace that gathers the materials and conversations you use for one piece of work. Reusing materials stored in a Project counts less against your limits.
 
 For example, instead of sending three separate questions, bundle them like this:
 

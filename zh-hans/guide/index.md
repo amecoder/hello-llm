@@ -76,7 +76,7 @@ features:
     link: /zh-hans/guide/11-chatgpt/
     linkText: 开始第2阶段
   - title: 第2阶段 · Claude 使用指南
-    details: 从开始使用、画面、对话管理、文件与工件、记忆、搜索与调研、项目与连接器、Cowork、个人信息设置到像专家一样使用——以官方帮助确认为准，共 12 章
+    details: 从开始使用、画面、对话管理、文件与工件、记忆、搜索与调研、项目与连接器、Cowork、个人信息设置到像专家一样使用——以官方帮助确认为准，共 14 章
     link: /zh-hans/guide/10-claude/
     linkText: 开始 Claude 指南
   - title: 第2阶段 · Gemini 使用指南

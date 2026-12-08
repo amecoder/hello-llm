@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>이 장은 옮겼어요</title>
+  <style>body{font-family:system-ui,sans-serif;max-width:40rem;margin:4rem auto;padding:0 1rem;line-height:1.6}</style>
+</head>
+<body>
+  <h1>이 장은 옮겼어요</h1>
+  <p>Claude 가이드의 장 순서가 바뀌면서 이 장은 새 주소로 옮겼습니다.</p>
+  <p>이 장의 내용은 이제 두 장에 나뉘어 있습니다.</p>
+  <ul>
+    <li><a href="07-projects.html">7장. 프로젝트 — 자료와 지침을 한곳에</a></li>
+    <li><a href="08-connectors-skills.html">8장. 커넥터·스킬·플러그인 — 다른 앱과 일하는 방식을 붙이기</a></li>
+  </ul>
+  <script>
+    const MAP = {"프로젝트-—-자료와-지침을-한곳에": "07-projects", "만들고-채우는-법": "07-projects", "같은-프로젝트라도-대화-내용을-그대로-나누지는-않는다": "07-projects", "자료가-많아지면-—-rag": "07-projects", "정리할-때": "07-projects", "다시-쓸-틀을-지침에-넣기": "07-projects", "새-버전-프로젝트-—-일을-나눠-맡기기": "07-projects", "커넥터-—-다른-앱과-연결하기": "08-connectors-skills", "연결하는-법": "08-connectors-skills", "연결하기-전에-알아-둘-것": "08-connectors-skills", "대표-예-—-google·microsoft-365": "08-connectors-skills", "대화-안에-화면이-뜨는-커넥터": "08-connectors-skills", "도구-권한-—-무엇을-얼마나-쓰게-할까": "08-connectors-skills", "쓰지-않을-도구는-끄기": "08-connectors-skills", "커넥터가-많을-때-—-「도구-액세스」": "08-connectors-skills", "리서치를-쓸-때": "08-connectors-skills", "스킬-—-일하는-방식을-넣어-두기": "08-connectors-skills", "기본-스킬과-내-스킬": "08-connectors-skills", "내-스킬-만들기-—-말로-부탁하기": "08-connectors-skills", "지침·프로젝트·커넥터와-무엇이-다른가": "08-connectors-skills", "조심할-점": "08-connectors-skills", "플러그인-—-업무별-꾸러미": "08-connectors-skills", "넣고-쓰는-법": "08-connectors-skills", "영상으로-더-보기": "07-projects", "직접-해-보기": "07-projects", "정리": "07-projects", "용어-정리": "07-projects"};
+    const key = decodeURIComponent(location.hash.slice(1));
+    if (MAP[key]) location.replace(MAP[key].includes('#') ? MAP[key].replace('#', '.html#') : MAP[key] + '.html' + location.hash)
+  </script>
+</body>
+</html>

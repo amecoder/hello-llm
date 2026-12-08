@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>本章已移動</title>
+  <style>body{font-family:system-ui,sans-serif;max-width:40rem;margin:4rem auto;padding:0 1rem;line-height:1.6}</style>
+</head>
+<body>
+  <h1>本章已移動</h1>
+  <p>Claude 指南的章節順序調整了，本章已移到新地址。</p>
+  <p>本章的內容現在分到了兩章裡。</p>
+  <ul>
+    <li><a href="09-cowork.html">第9章 Cowork——把整件事交給它</a></li>
+    <li><a href="10-cowork-browser-safety.html">第10章 把瀏覽器和電腦交給它，以及安全守則</a></li>
+  </ul>
+  <script>
+    const MAP = {"什麼是-cowork——交給它的是事-不是對話": "09-cowork", "適合對話的事-和適合交給它的事": "09-cowork", "開始使用-cowork": "09-cowork", "交代任務的要領": "09-cowork", "需要知道的事": "09-cowork", "檢查拿到的結果": "09-cowork", "選擇確認方式——許可權模式": "09-cowork", "在哪裡執行-各裝置有什麼不同": "09-cowork", "從2026年10月6日起——在雲端": "09-cowork", "各裝置的差別": "09-cowork", "到固定時間自動做——預約任務": "09-cowork", "建立方法": "09-cowork", "預約什麼好": "09-cowork", "把瀏覽器和電腦交給它時": "10-cowork-browser-safety", "內建瀏覽器": "10-cowork-browser-safety", "claude-in-chrome": "10-cowork-browser-safety", "使用電腦": "10-cowork-browser-safety", "安全守則——交給它之前再看一遍": "10-cowork-browser-safety", "決定損失大小的兩件事": "10-cowork-browser-safety", "小心隱藏的指示": "10-cowork-browser-safety", "交給它之前的檢查清單": "10-cowork-browser-safety", "用拜託的話來防止出錯": "10-cowork-browser-safety", "任務進行中要盯著什麼": "10-cowork-browser-safety", "責任在我": "10-cowork-browser-safety", "透過影片瞭解更多": "09-cowork", "動手試試": "09-cowork", "總結": "09-cowork", "術語整理": "09-cowork"};
+    const key = decodeURIComponent(location.hash.slice(1));
+    if (MAP[key]) location.replace(MAP[key].includes('#') ? MAP[key].replace('#', '.html#') : MAP[key] + '.html' + location.hash)
+  </script>
+</body>
+</html>

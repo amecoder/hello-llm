@@ -3,7 +3,7 @@
 <Badge type="warning" text="Advanced" /> Read this once you are comfortable with the earlier chapters and want to use it even better.
 
 > **One-line summary**: Using AI well takes more than knowing extra buttons. It takes the ability to **judge what to hand off, test before you hand it off, and save what you repeat**.
-> This chapter collects ways of working that apply to any AI service. Menu locations and service-specific features are covered in Stage 2: [ChatGPT Chapter 11](/en/guide/11-chatgpt/11-expert.md) and [Claude Chapter 12](/en/guide/10-claude/12-expert.md).
+> This chapter collects ways of working that apply to any AI service. Menu locations and service-specific features are covered in Stage 2: [ChatGPT Chapter 11](/en/guide/11-chatgpt/11-expert.md) and [Claude Chapter 14](/en/guide/10-claude/14-expert.md).
 
 This chapter is about when and how to pull out what you learned in Chapters 1–10. Features you will learn in Stage 2 (such as Projects and Skills) are only mentioned by name here, with detailed instructions in each service's chapters. You can read this chapter before Stage 2, or come back to it after finishing Stage 2.
 
@@ -88,9 +88,9 @@ Even if feature names differ from service to service, the features that fit each
 | Ask, refine, and think together | Regular chat | Regular chat |
 | Quick facts, things that happened today | [Web search](/en/guide/11-chatgpt/06-search.md#web-search-—-having-chatgpt-search-the-internet) | [Web search](/en/guide/10-claude/06-search.md#when-to-use-what) |
 | Gather lots of sources into a report | [Deep research](/en/guide/11-chatgpt/06-search.md#deep-research-—-handing-off-a-report) | [Research](/en/guide/10-claude/06-search.md#when-to-use-what) (paid) |
-| Keep working on the same ongoing topic | [Projects](/en/guide/11-chatgpt/07-projects-plugins.md#projects-—-conversations-files-and-instructions-in-one-folder) | [Projects](/en/guide/10-claude/07-projects-tools.md#projects-—-materials-and-instructions-in-one-place) |
-| Get a finished file after multiple steps | [Work](/en/guide/11-chatgpt/07-projects-plugins.md#the-difference-between-chat-and-work) (paid) | [Cowork](/en/guide/10-claude/08-cowork.md#what-is-cowork-—-delegating-work-not-just-chatting) (paid) |
-| Repeat on a set schedule | [Scheduled tasks](/en/guide/11-chatgpt/11-expert.md#on-its-own-at-a-set-time-—-scheduled-tasks) | [Scheduled tasks](/en/guide/10-claude/08-cowork.md#running-automatically-on-time-—-scheduled-tasks) (paid) |
+| Keep working on the same ongoing topic | [Projects](/en/guide/11-chatgpt/07-projects-plugins.md#projects-—-conversations-files-and-instructions-in-one-folder) | [Projects](/en/guide/10-claude/07-projects.md#projects-—-materials-and-instructions-in-one-place) |
+| Get a finished file after multiple steps | [Work](/en/guide/11-chatgpt/07-projects-plugins.md#the-difference-between-chat-and-work) (paid) | [Cowork](/en/guide/10-claude/09-cowork.md#what-is-cowork-—-delegating-work-not-just-chatting) (paid) |
+| Repeat on a set schedule | [Scheduled tasks](/en/guide/11-chatgpt/11-expert.md#on-its-own-at-a-set-time-—-scheduled-tasks) | [Scheduled tasks](/en/guide/10-claude/09-cowork.md#running-automatically-on-time-—-scheduled-tasks) (paid) |
 
 The feature names and plans in the table were checked in each service's chapters. Since they can change, check the relevant chapter before using them.
 
@@ -155,7 +155,7 @@ It is okay if you are not comfortable with numbers. Ask the AI to write Excel fo
 
 Even if the AI passes your comparison test, the responsibility is still yours. Check whether the numbers make common sense. Also, do not hide the fact that AI helped with the analysis.[^academy-data] Double-check important math with a calculator or Excel.
 
-How you upload files and get charts differs by service. See [ChatGPT Chapter 11, "Handing Off Tables and Numbers"](/en/guide/11-chatgpt/11-expert.md#handing-off-tables-and-numbers-—-data-analysis) and [Claude Chapter 12, "Handing Off Tables and Numbers"](/en/guide/10-claude/12-expert.md#handing-off-tables-and-numbers).
+How you upload files and get charts differs by service. See [ChatGPT Chapter 11, "Handing Off Tables and Numbers"](/en/guide/11-chatgpt/11-expert.md#handing-off-tables-and-numbers-—-data-analysis) and [Claude Chapter 14, "Handing Off Tables and Numbers"](/en/guide/10-claude/14-expert.md#handing-off-tables-and-numbers).
 
 <Quiz id="ch11-data" />
 

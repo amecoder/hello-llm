@@ -9,12 +9,14 @@ export const CLAUDE_CHAPTERS: Record<number, { title: string; link: string }> = 
   204: { title: 'Claude 4장. 파일과 아티팩트', link: '/guide/10-claude/04-files-artifacts' },
   205: { title: 'Claude 5장. 기억과 맞춤 설정', link: '/guide/10-claude/05-memory' },
   206: { title: 'Claude 6장. 검색과 리서치', link: '/guide/10-claude/06-search' },
-  207: { title: 'Claude 7장. 프로젝트·커넥터·스킬', link: '/guide/10-claude/07-projects-tools' },
-  208: { title: 'Claude 8장. Cowork — 일을 통째로 맡기기', link: '/guide/10-claude/08-cowork' },
-  209: { title: 'Claude 9장. 개인정보와 안전', link: '/guide/10-claude/09-privacy' },
-  210: { title: 'Claude 10장. 음성과 휴대폰', link: '/guide/10-claude/10-voice-mobile' },
-  211: { title: 'Claude 11장. 실습 과제', link: '/guide/10-claude/11-practice' },
-  212: { title: 'Claude 12장. 전문가처럼 쓰기', link: '/guide/10-claude/12-expert' },
+  207: { title: 'Claude 7장. 프로젝트', link: '/guide/10-claude/07-projects' },
+  208: { title: 'Claude 8장. 커넥터·스킬·플러그인', link: '/guide/10-claude/08-connectors-skills' },
+  209: { title: 'Claude 9장. Cowork — 일을 통째로 맡기기', link: '/guide/10-claude/09-cowork' },
+  210: { title: 'Claude 10장. 브라우저·컴퓨터와 안전', link: '/guide/10-claude/10-cowork-browser-safety' },
+  211: { title: 'Claude 11장. 개인정보와 안전', link: '/guide/10-claude/11-privacy' },
+  212: { title: 'Claude 12장. 음성과 휴대폰', link: '/guide/10-claude/12-voice-mobile' },
+  213: { title: 'Claude 13장. 실습 과제', link: '/guide/10-claude/13-practice' },
+  214: { title: 'Claude 14장. 전문가처럼 쓰기', link: '/guide/10-claude/14-expert' },
 }
 
 export const CLAUDE_QUESTIONS: readonly Question[] = [
@@ -559,8 +561,22 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     explain: '프로젝트 지침과 프로젝트 지식은 그 프로젝트의 모든 대화에서 쓰입니다. 프로젝트 이름과 설명은 Claude가 읽지 못합니다. 같은 프로젝트라도 대화 내용이 다음 대화로 통째로 넘어가지는 않습니다.',
   },
   {
-    id: 'ch207-connectors',
+    id: 'ch207-new-version',
     chapter: 207,
+    prompt: "친구가 Pro 요금제에서 새 버전 프로젝트를 쓰기 시작했습니다. 알맞은 조언은 무엇일까요?",
+    choices: [
+      "노트북을 닫으면 스레드가 멈추니 일이 끝날 때까지 켜 둔다",
+      "옛 프로젝트를 옮기면 대화 기록이 사라지니 미리 복사해 둔다",
+      "여러 스레드가 한꺼번에 돌아 사용량이 빨리 주니 작은 일부터 맡긴다",
+      "새 버전 프로젝트는 팀원과 공유되니 개인 자료는 넣지 않는다",
+    ],
+    answer: 2,
+    explain: "새 버전은 여러 스레드를 한꺼번에 돌려서 사용량이 더 빨리 줄어듭니다. 그래서 처음에는 작은 일 하나로 시작하는 것이 좋습니다. 노트북을 닫아도 스레드는 계속 일하고, 옛 프로젝트를 옮길 때 잃는 것은 없으며, 새 버전 프로젝트는 다른 사람과 공유할 수 없습니다.",
+  },
+  // chapter 208
+  {
+    id: 'ch208-connectors',
+    chapter: 208,
     prompt: 'Claude를 다른 앱과 잇는 커넥터를 처음 써 보려 합니다. 어떻게 연결하는 것이 안전할까요?',
     choices: [
       '원래 못 열던 회사 파일도 보게 되니 다 연결한다',
@@ -572,8 +588,8 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     explain: '연결하면 Claude가 내 계정 권한 안에서 자료를 읽고 바꿀 수도 있으니, 믿는 서비스만 필요한 것만 연결하세요. 원래 못 보던 것은 연결해도 못 보고, 연결한 앱의 자료로는 학습하지 않으며, 커넥터는 무료에서도 씁니다.',
   },
   {
-    id: 'ch207-tool-access',
-    chapter: 207,
+    id: 'ch208-tool-access',
+    chapter: 208,
     prompt: '앱을 열 개 넘게 연결했더니 대화가 금방 길이 한도에 걸립니다. 어떻게 하면 좋을까요?',
     choices: [
       '쓰지 않는 앱의 연결을 끊어야만 방법이 생긴다',
@@ -585,8 +601,8 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     explain: '앱 연결은 하나하나가 대화 공간을 차지합니다. 열 개 이상이면 「필요할 때」로 바꿔 필요한 것만 불러오게 하세요. 「항상 사용 가능」은 처음부터 공간을 더 씁니다. 이 설정은 그 대화에만 적용됩니다.',
   },
   {
-    id: 'ch207-skills',
-    chapter: 207,
+    id: 'ch208-skills',
+    chapter: 208,
     prompt: '인터넷에서 누가 만든 "보고서 자동 작성" 스킬(일하는 방식을 담아 두는 파일)을 받았습니다. 설치하기 전에 생각할 것은 무엇일까요?',
     choices: [
       '믿을 수 있는 곳에서 만든 스킬인지 따져 본다',
@@ -598,8 +614,8 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     explain: '스킬의 가장 큰 위험은 숨은 지시로 Claude를 조종하는 프롬프트 인젝션과 자료 유출입니다. 믿을 수 있는 곳의 스킬만 설치하세요. 스킬은 관련 있는 일을 할 때만 불러오므로 여러 개 넣어도 대화 공간을 덜 차지합니다.',
   },
   {
-    id: 'ch207-plugins',
-    chapter: 207,
+    id: 'ch208-plugins',
+    chapter: 208,
     prompt: '영업 플러그인을 넣었는데, 만들어 주는 견적서가 우리 팀 양식과 다릅니다. 어떻게 하면 좋을까요?',
     choices: [
       '플러그인은 못 고치니 지우고 다른 것을 찾는다',
@@ -610,10 +626,10 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     answer: 1,
     explain: '받은 플러그인은 일반적인 일 처리 방식을 담고 있어 내 일과 다를 수 있습니다. 내가 실제로 쓰는 예를 보여 주며 고쳐 달라고 하세요. 플러그인은 유료 요금제 전용이고, 믿을 수 있는 곳의 것만 설치하세요.',
   },
-  // chapter 208
+  // chapter 209
   {
-    id: 'ch208-what',
-    chapter: 208,
+    id: 'ch209-what',
+    chapter: 209,
     prompt: '「3분기 매출」 폴더의 표를 비교해 한 쪽짜리 요약 문서로 받고 싶습니다. 일을 통째로 맡기는 Cowork에 어떻게 부탁할까요?',
     choices: [
       '매출 숫자만 먼저 묻고 다음 일을 하나씩 묻는다',
@@ -625,8 +641,8 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     explain: '맡길 일은 질문 대신 받고 싶은 결과를 적으세요. 결과를 말하면 단계를 Claude가 밟습니다. 터미널은 필요 없고, 작업 자체는 남과 공유할 수 없습니다.',
   },
   {
-    id: 'ch208-start',
-    chapter: 208,
+    id: 'ch209-start',
+    chapter: 209,
     prompt: '이번 일 하나만 Claude의 기억(메모리) 없이 Cowork로 맡기고 싶습니다. 언제 무엇을 해야 할까요?',
     choices: [
       '작업이 끝난 뒤 그 작업을 지우면 메모리도 같이 꺼진다',
@@ -638,8 +654,8 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     explain: 'Cowork는 채팅과 메모리를 함께 씁니다. 한 작업만 메모리 없이 하려면 첫 메시지 전에 「+」에서 「Memory」를 끄세요. 작업을 시작한 뒤에는 바꿀 수 없습니다.',
   },
   {
-    id: 'ch208-modes',
-    chapter: 208,
+    id: 'ch209-modes',
+    chapter: 209,
     prompt: '처음 써 보는 사이트에서 내 이름으로 메시지를 보내는 일을 맡기려 합니다. 어떤 확인 방식이 알맞을까요?',
     choices: [
       '새 도구·사이트 전에 먼저 묻는 「수동」',
@@ -651,8 +667,8 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     explain: '처음 쓰는 도구·사이트, 내 이름으로 나가는 메시지, 되돌리기 어려운 일은 「수동」으로 두고 가까이서 지켜보세요. 「자동」은 위험해 보일 때만 멈추고 묻습니다.',
   },
   {
-    id: 'ch208-devices',
-    chapter: 208,
+    id: 'ch209-devices',
+    chapter: 209,
     prompt: 'Pro 요금제의 데스크톱 앱에서 Cowork에 내 컴퓨터 폴더 정리를 맡겼습니다. 작업이 내 파일에 닿게 하려면 어떻게 해야 할까요?',
     choices: [
       '설정에서 「내 컴퓨터에서만」을 고른다',
@@ -664,8 +680,8 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     explain: '2026년 10월 6일부터 Pro·Max의 새 Cowork 작업은 클라우드에서 돌고, 「내 컴퓨터에서만」 옵션은 없어졌습니다. 폴더는 내 컴퓨터에 그대로 있고, 데스크톱 앱이 켜져 있을 때만 닿습니다. 앱을 닫아도 작업은 돌지만 내 파일에는 닿지 못합니다.',
   },
   {
-    id: 'ch208-scheduled',
-    chapter: 208,
+    id: 'ch209-scheduled',
+    chapter: 209,
     prompt: '정해 둔 주기마다 알아서 도는 예약 작업으로 처음 맡기기에 가장 알맞은 일은 무엇일까요?',
     choices: [
       '매주 거래처에 내 이름으로 안내 메일 보내기',
@@ -676,9 +692,10 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     answer: 1,
     explain: '예약 작업은 돌 때 내가 지켜볼 수 없으니 요약처럼 위험이 낮은 일부터 맡기세요. 메시지 보내기·구매·되돌리기 어려운 일은 예약하지 않습니다.',
   },
+  // chapter 210
   {
-    id: 'ch208-browser',
-    chapter: 208,
+    id: 'ch210-browser',
+    chapter: 210,
     prompt: 'Claude가 내 화면을 보고 직접 클릭하고 입력하는 "컴퓨터 사용"을 켜기 전에 할 일로 알맞은 것은 무엇일까요?',
     choices: [
       '은행 앱을 열어 두어 바로 쓸 수 있게 한다',
@@ -690,8 +707,8 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     explain: '컴퓨터 사용은 화면을 스크린샷으로 보기 때문에 화면에 떠 있는 것은 다 보입니다. 시작하기 전에 민감한 파일과 앱을 닫고, 은행·의료·정부 앱에는 권한을 주지 마세요.',
   },
   {
-    id: 'ch208-safety',
-    chapter: 208,
+    id: 'ch210-safety',
+    chapter: 210,
     prompt: 'Cowork로 메일을 정리하던 Claude가 갑자기 묻지도 않은 계좌 정보를 달라고 합니다. 어떻게 해야 할까요?',
     choices: [
       '바로 작업을 멈추고 피드백 버튼으로 알린다',
@@ -702,10 +719,10 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     answer: 0,
     explain: '읽은 메일이나 웹페이지 속에 숨은 지시(프롬프트 인젝션)일 수 있습니다. 엉뚱한 이야기를 하거나 묻지도 않은 민감한 정보를 달라고 하면 바로 멈추고 알리세요. 안전 장치가 있어도 공격 가능성은 0이 아니고, 책임은 나에게 있습니다.',
   },
-  // chapter 209
+  // chapter 211
   {
-    id: 'ch209-training',
-    chapter: 209,
+    id: 'ch211-training',
+    chapter: 211,
     prompt: '가족 건강 이야기를 자주 나누다 보니, 앞으로 내 대화가 AI 학습에 쓰이지 않았으면 합니다. 어떻게 할까요?',
     choices: [
       '「개인정보보호」의 학습 허용 스위치를 끈다',
@@ -717,8 +734,8 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     explain: '「설정」 → 「개인정보보호」의 「Help improve our AI models」(한국어 도움말 「AI 모델 개선 지원」)가 학습 사용 여부를 정합니다. 처음 값은 직접 열어 확인하세요. 좋아요/싫어요를 보내면 그 대화가 최대 5년 저장됩니다.',
   },
   {
-    id: 'ch209-retention',
-    chapter: 209,
+    id: 'ch211-retention',
+    chapter: 211,
     prompt: '남기고 싶지 않은 대화가 있습니다. 앞으로의 학습에도 쓰이지 않게 하고 싶습니다. 무엇을 할까요?',
     choices: [
       '그 대화에 싫어요를 눌러 표시해 둔다',
@@ -730,8 +747,8 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     explain: '지운 대화는 서버에서 30일 안에 지워지고 앞으로의 학습에 쓰이지 않습니다. 좋아요/싫어요를 보낸 대화는 오히려 최대 5년 남습니다. 그 대화에서 생긴 메모리는 남으니 따로 지우세요.',
   },
   {
-    id: 'ch209-access',
-    chapter: 209,
+    id: 'ch211-access',
+    chapter: 211,
     prompt: '진료 기록과 주민등록번호를 대화창에 붙여 넣고 정리해 달라고 하려 합니다. 어떻게 하는 게 좋을까요?',
     choices: [
       '암호화되니 주민등록번호까지 그대로 넣는다',
@@ -743,8 +760,8 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     explain: '기본적으로 직원은 대화를 볼 수 없고 데이터는 암호화됩니다. 하지만 피드백으로 보낸 대화, 이용 규칙 검토가 필요한 대화, 학습을 허용한 대화는 일부 직원이 볼 수 있습니다. 주민등록번호·건강 기록 같은 아주 민감한 정보는 신중하게 넣으세요.',
   },
   {
-    id: 'ch209-export',
-    chapter: 209,
+    id: 'ch211-export',
+    chapter: 211,
     prompt: '계정을 지우기 전에 지금까지의 대화를 백업하려 합니다. 평소 휴대폰 앱만 쓴다면 어떻게 할까요?',
     choices: [
       '휴대폰 앱 설정에서 바로 내보내기를 누른다',
@@ -756,32 +773,32 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     explain: '내보내기는 휴대폰 앱에서는 안 되고 웹·컴퓨터 앱의 「설정」 → 「개인정보보호」에서 합니다. 메일로 온 링크는 24시간 뒤 만료되고, 다른 개인 계정으로 가져올 수는 없습니다.',
   },
   {
-    id: 'ch209-delete',
-    chapter: 209,
+    id: 'ch211-delete',
+    chapter: 211,
     prompt: '유료(Pro) 요금제를 쓰는 사람이 계정을 지우려 합니다. 무엇부터 해야 할까요?',
     choices: ['앱을 휴대폰에서 먼저 지우고 다시 깐다', '구독을 취소하고 결제 기간이 끝나길 기다린다', '비밀번호를 먼저 바꿔 둔다', '모든 대화를 시크릿 채팅으로 하나씩 옮겨 둔다'],
     answer: 1,
     explain: 'Pro·Max는 구독을 먼저 취소하고, 지금 결제한 기간이 끝난 뒤에 계정을 지웁니다. 계정 삭제는 되돌릴 수 없으니 필요한 대화는 미리 내보내세요.',
   },
   {
-    id: 'ch209-mistakes',
-    chapter: 209,
+    id: 'ch211-mistakes',
+    chapter: 211,
     prompt: 'AI가 "팀원들에게 이메일을 보냈어요"라고 했습니다. 가장 알맞은 행동은 무엇일까요?',
     choices: ['도구를 연결했는지, 보낸편지함을 확인한다', 'AI가 말했으니 보낸 것으로 믿고 넘어간다', '같은 부탁을 한 번 더 해서 두 번 보낸다', '좋아요 버튼을 눌러 고맙다고 알린다'],
     answer: 0,
     explain: '연결하지 않은 도구는 쓸 수 없는데도 했다고 말할 때가 있습니다. 직접 확인하거나, 처음부터 초안만 부탁하는 편이 안전합니다.',
   },
   {
-    id: 'ch209-safeguards',
-    chapter: 209,
+    id: 'ch211-safeguards',
+    chapter: 211,
     prompt: '계정이 잘못 정지된 것 같습니다. 이의를 제기하려면 어떻게 해야 할까요?',
     choices: ['새 이메일로 계정을 하나 더 만든다', '앱을 지웠다가 다시 깔아 본다', '공유된 대화 화면에서 「신고」 버튼을 눌러 알린다', '정지된 계정으로 로그인해 이의 제기 양식을 쓴다'],
     answer: 3,
     explain: '이의 제기 양식은 정지된 계정으로 claude.ai 에 로그인해야 보입니다.',
   },
   {
-    id: 'ch209-crisis',
-    chapter: 209,
+    id: 'ch211-crisis',
+    chapter: 211,
     prompt: '친구가 Claude와 힘든 이야기를 하다 상담 전화 배너를 봤습니다. 누르면 불이익이 있을까 걱정합니다. 뭐라고 말해 줄까요?',
     choices: [
       '쓸지는 네가 정하고, 써도 불이익은 없다',
@@ -792,18 +809,18 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     answer: 0,
     explain: '배너를 쓸지는 본인이 정하고 계정에 불이익이 없습니다. 대화는 상담 기관에 보내지 않고, 상담 기관은 claude.findahelpline.com 에서 언제든 찾을 수 있습니다. 지금 위험한 상황이라면 응급 서비스에 바로 연락하세요.',
   },
-  // chapter 210
+  // chapter 212
   {
-    id: 'ch210-difference',
-    chapter: 210,
+    id: 'ch212-difference',
+    chapter: 212,
     prompt: '말로 질문하고, 대답도 목소리로 듣고 싶습니다. 어떤 기능을 쓰면 될까요?',
     choices: ['받아쓰기(마이크)', '파일 올리기(+)', '음성 모드(음파 기호)', '시크릿 채팅'],
     answer: 2,
     explain: '음성 모드는 말로 묻고 말로 듣습니다. 받아쓰기는 내 말을 글로 바꿔 보내고, 답은 글로 옵니다.',
   },
   {
-    id: 'ch210-dictation',
-    chapter: 210,
+    id: 'ch212-dictation',
+    chapter: 212,
     prompt: '휴대폰 받아쓰기로 사람 이름이 들어간 질문을 말해서 보냈습니다. 이어서 무엇을 하면 좋을까요?',
     choices: [
       '한국어는 안 되니 영어로 다시 말해 본다',
@@ -815,24 +832,24 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     explain: '사람 이름이나 지명은 잘못 받아 적힐 수 있습니다. 보낸 뒤 채팅 창에 적힌 내 질문을 한 번 읽어 보세요. 받아쓰기는 한국어를 포함해 12개 언어를 지원하고, 보내기 전이라면 「X」로 취소할 수 있습니다.',
   },
   {
-    id: 'ch210-voice',
-    chapter: 210,
+    id: 'ch212-voice',
+    chapter: 212,
     prompt: '시끄러운 카페에서 음성 모드를 쓰는데 Claude가 내 말을 자꾸 잘못 듣습니다. 어떻게 하면 좋을까요?',
     choices: ['더 큰 소리로 빠르게 말한다', '받아쓰기 언어를 영어로 바꾼 뒤 다시 말한다', '새 계정으로 다시 로그인한다', '버튼을 누르고 말하는 푸시투톡으로 바꾼다'],
     answer: 3,
     explain: '푸시투톡은 버튼을 누르는 동안만 듣기 때문에, 시끄럽거나 옆에서 다른 사람이 말할 때 더 정확합니다.',
   },
   {
-    id: 'ch210-settings',
-    chapter: 210,
+    id: 'ch212-settings',
+    chapter: 212,
     prompt: '앱 화면을 한국어로 바꿨는데 음성 모드는 여전히 다른 언어로 말합니다. 왜 그럴까요?',
     choices: ['음성 모드는 영어만 지원해서', '음성 언어는 따로 정해야 해서', '무료 요금제라서 언어가 고정돼서', '휴대폰 앱에서는 언어를 못 바꿔서'],
     answer: 1,
     explain: '앱 표시 언어를 바꿔도 음성 언어는 바뀌지 않습니다. 「설정」 → 「일반」 → 「음성」의 「언어」에서 따로 고르세요.',
   },
   {
-    id: 'ch210-privacy',
-    chapter: 210,
+    id: 'ch212-privacy',
+    chapter: 212,
     prompt: '지하철에서 음성 모드로 병원 예약 이야기를 하려 합니다. 어떻게 하는 게 좋을까요?',
     choices: [
       '음성 대화는 기록이 안 남으니 편하게 말한다',
@@ -844,8 +861,8 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     explain: '음성 대화는 글 기록으로 바뀌어 채팅 기록에 남고, 내 말과 Claude의 대답은 옆 사람에게도 들립니다. 이어폰을 쓰거나 받아쓰기로 조용히 입력하고, 넣지 말아야 할 정보는 소리 내어 말하지 마세요.',
   },
   {
-    id: 'ch210-shortcuts',
-    chapter: 210,
+    id: 'ch212-shortcuts',
+    chapter: 212,
     prompt: '사용 한도를 다 썼다는 안내가 떴습니다. 아이폰 위젯이나 「Claude에 물어보기」로는 계속 물을 수 있을까요?',
     choices: [
       '앱을 직접 열지 않으면 한도와 상관없이 계속 묻는다',
@@ -857,8 +874,8 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     explain: '앱을 찾아 열지 않고 부르는 위젯·단축어·잠금 화면 기능도 모두 사용 한도에 들어갑니다. 「Claude에 물어보기」와 단축어는 앱을 열었을 때 보이는 기본 모델을 씁니다.',
   },
   {
-    id: 'ch210-apps',
-    chapter: 210,
+    id: 'ch212-apps',
+    chapter: 212,
     prompt: '휴대폰 앱에서 팀장님께 보낼 지각 안내 메일을 부탁했더니 메일 앱이 열렸습니다. 다음에 할 일은 무엇일까요?',
     choices: [
       '받는 사람과 내용을 읽고 내가 보내기를 누른다',
@@ -869,10 +886,10 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     answer: 0,
     explain: 'Claude는 내용을 채운 초안을 메일 앱으로 넘겨줄 뿐입니다. 읽고 고친 뒤 보내기는 내가 누릅니다. Claude는 연락처에도 직접 들어가지 않습니다.',
   },
-  // chapter 211
+  // chapter 213
   {
-    id: 'ch211-how',
-    chapter: 211,
+    id: 'ch213-how',
+    chapter: 213,
     prompt: '실습 과제로 파일을 올리고 설정을 바꿔 봐야 합니다. 어떻게 연습하면 좋을까요?',
     choices: [
       '시크릿 채팅에서 실제 회사 자료로 해 본다',
@@ -884,8 +901,8 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     explain: '기록·파일·설정을 다루는 과제는 일반 채팅에서 하되, 실제 자료 대신 지어낸 가짜 자료를 쓰세요. 새 화면에서는 시크릿 채팅에서 파일을 만들 수 없습니다. 좋아요/싫어요를 보내면 그 대화가 최대 5년 저장되니 연습 때는 누르지 않습니다.',
   },
   {
-    id: 'ch211-check',
-    chapter: 211,
+    id: 'ch213-check',
+    chapter: 213,
     prompt: '가짜 자료로 실습을 마치고 연습용 대화를 모두 지웠습니다. 연습 흔적을 깔끔히 정리하려면 무엇을 더 할까요?',
     choices: [
       '대화를 지웠으니 기억과 공유도 다 사라져 그냥 끝낸다',
@@ -896,10 +913,10 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     answer: 2,
     explain: '대화를 지워도 그 대화에서 생긴 메모리는 남으니 「설정」 → 「메모리」에서 따로 지우세요. 「공유된 채팅」에서 필요 없는 공유를 끄고, 「활성 세션」에서 모르는 기기가 없는지 봅니다. 실습 때 로그인한 휴대폰은 내 기기입니다.',
   },
-  // chapter 212
+  // chapter 214
   {
-    id: 'ch212-tools',
-    chapter: 212,
+    id: 'ch214-tools',
+    chapter: 214,
     prompt: '동네 행사 안내문 문구를 Claude와 같이 다듬고 싶습니다. 어떤 기능부터 쓰면 될까요?',
     choices: [
       '자료를 모아 보고서를 쓰는 리서치',
@@ -911,8 +928,8 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     explain: '메뉴보다 일의 모양을 먼저 보세요. 묻고 다듬고 같이 생각하는 일은 보통 대화가 맞습니다. 대부분은 보통 대화 하나로 충분합니다.',
   },
   {
-    id: 'ch212-layers',
-    chapter: 212,
+    id: 'ch214-layers',
+    chapter: 214,
     prompt: '보고서를 만들 때마다 같은 순서를 Claude에게 매번 설명하고 있습니다. 무엇을 만들어 보면 좋을까요?',
     choices: [
       '새 계정',
@@ -924,8 +941,8 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     explain: '같은 순서를 되풀이해 설명한다면 스킬로 만들 때입니다. 모든 대화에 같은 부탁을 하면 지침, 한 가지 일을 이어 가면 프로젝트가 맞습니다. 만든 스킬은 켜고 끄고 두 번 부탁해 비교해 보세요.',
   },
   {
-    id: 'ch212-data',
-    chapter: 212,
+    id: 'ch214-data',
+    chapter: 214,
     prompt: 'Claude에게 판매 기록 CSV 파일을 올려 분석을 맡겼습니다. 차트는 어떻게 받을 수 있을까요?',
     choices: [
       '차트는 만들 수 없어 글로 된 설명만 받는다',
@@ -937,8 +954,8 @@ export const CLAUDE_QUESTIONS: readonly Question[] = [
     explain: 'CSV·TSV 같은 표 파일을 올리면 Claude가 분석하고 차트를 그려 주며, PNG 같은 그림 파일로도 만들 수 있다고 도움말이 밝힙니다. 결과를 믿기 전에 지난 자료로 먼저 맞춰 보세요.',
   },
   {
-    id: 'ch212-academy',
-    chapter: 212,
+    id: 'ch214-academy',
+    chapter: 214,
     prompt: '영어가 서툰 사람이 Anthropic의 온라인 강좌(Claude Academy 「AI Fluency」)를 들어 보려 합니다. 어떻게 하면 좋을까요?',
     choices: [
       '브라우저 번역 기능으로 한국어로 바꿔 읽는다',

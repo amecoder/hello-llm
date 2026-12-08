@@ -27,7 +27,7 @@ Source: Summary by this guide (the official docs do not compare it directly with
 This approach is called an **agent** (an AI that carries out multiple steps on its own). The official docs also call Claude Code an "agentic coding tool."[^overview]
 
 The Claude desktop app includes Chat, **Cowork**, and Claude Code (the **Code** tab) together.[^linux] This stage covers the **Code** tab.
-Cowork is also a feature for handing off whole tasks to Claude. It is covered in the Stage 2 Claude guide, but you can follow this stage fine even if you have not read it ([Stage 2 Claude Chapter 8](../10-claude/08-cowork.md)).
+Cowork is also a feature for handing off whole tasks to Claude. It is covered in the Stage 2 Claude guide, but you can follow this stage fine even if you have not read it ([Stage 2 Claude Chapter 9](../10-claude/09-cowork.md)).
 
 <Quiz id="ch401-what" />
 

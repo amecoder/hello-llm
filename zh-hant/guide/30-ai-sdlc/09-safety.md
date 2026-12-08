@@ -67,7 +67,7 @@
 我們確認到的，是適用於 Claude 個人帳號的 Anthropic 消費者條款裡的這一條（Codex、Antigravity 請遵守各自公司的條款）。它說的是：在你遵守條款的前提下，Anthropic 對輸出內容（Outputs）擁有的權利**"如果有的話"**，會轉讓給使用者。[^outputs] 這並不是"AI 做出來的程式碼有沒有著作權"的答案。
 :::
 
-**我的資料會不會被用來訓練**，也請確認。官方文件寫道：在 Claude 的 Free、Pro、Max、Ultra 帳號上，如果訓練設定開著，用 Claude Code 做的工作也會被用來訓練新模型。[^training] 檢視設定的位置，在第2階段 Claude 指南的[第9章](../10-claude/09-privacy.md)裡。如果你在第2階段選的是 ChatGPT 指南，Claude 指南只讀這個第9章「個人資訊與安全」就可以了。
+**我的資料會不會被用來訓練**，也請確認。官方文件寫道：在 Claude 的 Free、Pro、Max、Ultra 帳號上，如果訓練設定開著，用 Claude Code 做的工作也會被用來訓練新模型。[^training] 檢視設定的位置，在第2階段 Claude 指南的[第11章](../10-claude/11-privacy.md)裡。如果你在第2階段選的是 ChatGPT 指南，Claude 指南只讀這個第9章「個人資訊與安全」就可以了。
 
 <Quiz id="ch709-license" />
 

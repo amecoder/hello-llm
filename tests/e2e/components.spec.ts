@@ -65,7 +65,7 @@ test('the favicon loads', async ({ page, request }) => {
 })
 
 test('footnotes start folded, a footnote number opens them, and quotes show on request', async ({ page }) => {
-  await page.goto('guide/10-claude/10-voice-mobile.html')
+  await page.goto('guide/10-claude/12-voice-mobile.html')
   const box = page.locator('details.footnotes-box')
   await expect(box).toHaveCount(1)
   await expect(box).not.toHaveAttribute('open', '')
@@ -79,7 +79,21 @@ test('footnotes start folded, a footnote number opens them, and quotes show on r
 })
 
 test('opening a page at a footnote address shows that note (English page)', async ({ page }) => {
-  await page.goto('en/guide/10-claude/10-voice-mobile.html#fn2')
+  await page.goto('en/guide/10-claude/12-voice-mobile.html#fn2')
   await expect(page.locator('details.footnotes-box')).toHaveAttribute('open', '')
   await expect(page.locator('#fn2')).toBeInViewport()
+})
+
+test('an old Claude chapter address forwards to the new chapter and keeps the section', async ({ page }) => {
+  // chapter 7 was split on 2026-12-08: the connectors section now lives in chapter 8
+  await page.goto('guide/10-claude/07-projects-tools.html#' + encodeURIComponent('커넥터-—-다른-앱과-연결하기'))
+  await expect(page).toHaveURL(/10-claude\/08-connectors-skills(\.html)?#/)
+  await expect(page.locator('h1')).toContainText('8장')
+  // a single-target move keeps whatever anchor came with it
+  await page.goto('en/guide/10-claude/12-expert.html')
+  await expect(page).toHaveURL(/en\/guide\/10-claude\/14-expert(\.html)?$/)
+  // without an anchor, a split chapter shows both new chapters
+  await page.goto('guide/10-claude/08-cowork.html')
+  await expect(page.locator('a[href="09-cowork.html"]')).toBeVisible()
+  await expect(page.locator('a[href="10-cowork-browser-safety.html"]')).toBeVisible()
 })

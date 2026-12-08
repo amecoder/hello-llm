@@ -24,7 +24,7 @@ The chat title in this screen was changed to an example (free plan). **The red n
 
 - ① "⋯": The button that appears when you hover your mouse over a chat.
 - ② Rename (이름 변경): Changes the chat title into your own words.
-- ③ Add to project (프로젝트에 추가): Puts the chat into a project. We will look at projects in [Chapter 7](07-projects-tools.md).
+- ③ Add to project (프로젝트에 추가): Puts the chat into a project. We will look at projects in [Chapter 7](07-projects.md).
 - ④ Archive (보관): Sets the chat aside from the list. This is a different menu from deleting.
 - ⑤ Delete (삭제): Erases the chat.
 
@@ -60,11 +60,11 @@ Find the chat from last week where I asked about Excel functions. Summarize the 
 
 When Claude searches your past chats, it shows up in the chat as a **tool call** (Claude pulling out a feature to use). Past chats used in the answer are attached as links (citations) back to the original chats.[^search] Click the link to open the original chat. You can check right away whether Claude brought the wrong chat.
 
-Keep the search range in mind too. A **project** is a workspace that groups the materials and chats you use for one piece of work ([Chapter 7](07-projects-tools.md)). If you have never made a project, all your chats right now are outside projects.[^search]
+Keep the search range in mind too. A **project** is a workspace that groups the materials and chats you use for one piece of work ([Chapter 7](07-projects.md)). If you have never made a project, all your chats right now are outside projects.[^search]
 
 - If you ask outside a project, it searches across **all chats outside projects**.
 - If you ask inside a project, it searches only within **chats inside that project**.
-- This search does not find older Cowork tasks (records of tasks you handed off whole, [Chapter 8](08-cowork.md)). Look for those tasks by name in Recents (최근 항목).[^new]
+- This search does not find older Cowork tasks (records of tasks you handed off whole, [Chapter 9](09-cowork.md)). Look for those tasks by name in Recents (최근 항목).[^new]
 
 To stop Claude from searching your past chats, go to Settings > Memory (설정 > 메모리, or Settings > Your Claude) and turn off Search and reference chats (채팅 검색 및 참조).[^search]
 

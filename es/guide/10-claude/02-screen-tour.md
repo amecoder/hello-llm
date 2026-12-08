@@ -7,7 +7,7 @@ Las pantallas corresponden a la versión web de octubre de 2026, y las imágenes
 
 ## La pantalla nueva y la pantalla antigua
 
-Claude está **cambiando de pantalla**. En la pantalla nueva, la conversación y **Cowork** (el modo en el que le encargas un trabajo entero, [capítulo 8](08-cowork.md)) suelen **unirse en una sola conversación.** No hace falta elegir un modo antes de empezar.[^new]
+Claude está **cambiando de pantalla**. En la pantalla nueva, la conversación y **Cowork** (el modo en el que le encargas un trabajo entero, [capítulo 9](09-cowork.md)) suelen **unirse en una sola conversación.** No hace falta elegir un modo antes de empezar.[^new]
 
 Esta guía explica la **pantalla nueva**. La cuenta con la que se hicieron las imágenes de esta guía tiene la pantalla nueva. Compara la imagen de la primera pantalla de abajo con la tuya.
 
@@ -54,10 +54,10 @@ Repasemos uno a uno los números de la imagen de la primera pantalla.[^screen]
 | ② | Menú lateral | «Fijados» (고정됨), «Recientes» (최근 항목) | Lista de conversaciones anteriores ([capítulo 3](03-chats.md)) |
 | ③ | Centro | Cuadro de texto «¿En qué puedo ayudarte hoy?» (오늘 어떤 도움을 드릴까요?) | Donde escribes tu pregunta |
 | ④ | Abajo a la izquierda del cuadro de texto | «+» | Añadir archivos, conectores, etc. |
-| ⑤ | Bajo el cuadro, a la izquierda | «Proyecto» (프로젝트) | Elegir un proyecto ([capítulo 7](07-projects-tools.md)) |
+| ⑤ | Bajo el cuadro, a la izquierda | «Proyecto» (프로젝트) | Elegir un proyecto ([capítulo 7](07-projects.md)) |
 | ⑥ | Bajo el cuadro, a la derecha | «Sonnet 5.5 Medio» (Sonnet 5.5 중간) | Menú de modelo y esfuerzo |
 | ⑦ | Junto a ⑥ | «Manual» (수동) | Modo de permisos |
-| ⑧ | A la derecha del cuadro de texto | Micrófono y símbolo de ondas | Dictado y modo de voz ([capítulo 10](10-voice-mobile.md)) |
+| ⑧ | A la derecha del cuadro de texto | Micrófono y símbolo de ondas | Dictado y modo de voz ([capítulo 12](12-voice-mobile.md)) |
 | ⑨ | Arriba a la derecha | Icono de fantasma | Modo incógnito ([capítulo 3](03-chats.md)) |
 | ⑩ | Abajo a la izquierda | «김하나 · Free» | Menú de la cuenta (ajustes, idioma, «Obtener ayuda») |
 
@@ -85,7 +85,7 @@ Si pulsas el **botón «+»** de abajo a la izquierda del cuadro de texto, o esc
 Es la pantalla del plan gratuito. **Los números rojos son los mismos que los de la lista de abajo.**[^screen]
 
 - ① «Subir o añadir archivo»: sube documentos o fotos de tu computadora. También puedes arrastrar el archivo al cuadro de texto ([capítulo 4](04-files-artifacts.md)).[^upload]
-- ② «Skills», ③ «Añadir conector», ④ «Sistema de diseño» y ⑤ «Añadir plugin»: son menús para añadir más funciones a Claude. Las skills, los conectores y los plugins se tratan en el [capítulo 7](07-projects-tools.md).
+- ② «Skills», ③ «Añadir conector», ④ «Sistema de diseño» y ⑤ «Añadir plugin»: son menús para añadir más funciones a Claude. Las skills, los conectores y los plugins se tratan en el [capítulo 8](08-connectors-skills.md).
 - ⑥ «Memoria»: si tiene la marca de verificación, está activada ([capítulo 5](05-memory.md)).
 
 Al principio, con conocer solo el ① ya basta.
@@ -99,7 +99,7 @@ El ⑦ «Manual» de debajo del cuadro de texto es el **modo de permisos**. Deci
 - ① «Manual»: "Claude te pide confirmación antes de usar una herramienta nueva o abrir un sitio nuevo." Es el valor predeterminado de las cuentas gratuitas.[^screen]
 - ② «Automático»: "Claude se ejecuta por su cuenta y, si ve algo que parece poco seguro, se detiene y te pide confirmación."[^screen]
 
-En Pro y Max, el valor predeterminado es «Automático» (Auto).[^new] Al principio es más tranquilizador dejarlo en «Manual», porque te pregunta antes de usar una herramienta nueva o abrir un sitio nuevo. Cuando le encargues algo con consecuencias importantes, como enviar mensajes, quédate al lado para vigilarlo. Hay una explicación detallada en el [capítulo 8](08-cowork.md#elegir-como-te-pregunta-—-modo-de-permisos).[^new]
+En Pro y Max, el valor predeterminado es «Automático» (Auto).[^new] Al principio es más tranquilizador dejarlo en «Manual», porque te pregunta antes de usar una herramienta nueva o abrir un sitio nuevo. Cuando le encargues algo con consecuencias importantes, como enviar mensajes, quédate al lado para vigilarlo. Hay una explicación detallada en el [capítulo 9](09-cowork.md#elegir-como-te-pregunta-—-modo-de-permisos).[^new]
 
 No hace falta que te aprendas los menús de memoria. Si no sabes qué puedes hacer, pregúntaselo a Claude.
 
@@ -273,7 +273,7 @@ Es la pantalla del plan gratuito. **Los números rojos son los mismos que los de
 |---|---|---|
 | «General» | Tema (claro u oscuro), tipo de letra, idioma de la voz | Este capítulo |
 | «Cuenta» | Tu nombre, «Instrucciones para Claude» (Claude 지침), dispositivos con sesión iniciada | [Capítulo 3](03-chats.md), [capítulo 5](05-memory.md) |
-| «Privacidad» | Conversaciones compartidas, exportar datos | [Capítulo 3](03-chats.md), [capítulo 9](09-privacy.md) |
+| «Privacidad» | Conversaciones compartidas, exportar datos | [Capítulo 3](03-chats.md), [capítulo 11](11-privacy.md) |
 | «Facturación» | Cambiar de plan, cancelar, recibos | [Capítulo 1](01-getting-started.md#lo-que-debes-saber-antes-de-pasarte-a-un-plan-de-pago) |
 | «Funciones» | Cambio automático de modelo | Este capítulo |
 | «Memoria» | Lo que Claude recuerda | [Capítulo 5](05-memory.md) |
@@ -286,7 +286,7 @@ En los planes de pago también hay una pantalla de «Uso» (사용량, Usage) do
 
 **Cambiar el idioma de la pantalla**: se elige en ② «Idioma» del menú de la cuenta.[^lang][^screen] La web y la aplicación de computadora se pueden usar en 11 idiomas, entre ellos el coreano.[^lang]
 Sea cual sea el idioma de la pantalla, Claude **responde en el idioma que tú usas.** Aunque la pantalla esté en inglés, si le preguntas en coreano, responde en coreano.[^lang]
-El idioma que se usa en el modo de voz se decide aparte. Se elige en Ajustes → «General» → «Voz», en ③ «Idioma» ([capítulo 10](10-voice-mobile.md)).[^screen]
+El idioma que se usa en el modo de voz se decide aparte. Se elige en Ajustes → «General» → «Voz», en ③ «Idioma» ([capítulo 12](12-voice-mobile.md)).[^screen]
 
 **Usar la pantalla oscura**: en Ajustes → «General» → «Modo de pantalla», en ② «Tema», pulsa uno de los iconos de sistema, claro u oscuro.[^screen] Si eliges sistema, sigue los ajustes de la computadora o del teléfono.[^appearance]
 Si te cuesta leer las letras, cambia «Fuente de la interfaz» o «Fuente de las respuestas» en el mismo sitio.[^screen] Al parecer, entre las fuentes también se puede elegir «Apta para dislexia». Puede variar según la pantalla.[^appearance]
@@ -321,7 +321,7 @@ Los nombres de los menús de ajustes pueden variar según la pantalla.
 
 | Término | En español | En una línea |
 |---|---|---|
-| Cowork | Cowork | Función para encargarle un trabajo de varios pasos entero ([capítulo 8](08-cowork.md)) |
+| Cowork | Cowork | Función para encargarle un trabajo de varios pasos entero ([capítulo 9](09-cowork.md)) |
 | Sidebar | barra lateral (menú lateral) | Menú vertical pegado al lado izquierdo de la pantalla |
 | Recents | recientes | Lista de conversaciones y tareas recientes |
 | Effort | esfuerzo | Ajuste que decide cuánto trabajo pone en cada respuesta |

@@ -22,7 +22,7 @@ El título de la conversación está cambiado a un ejemplo (plan gratuito). **Lo
 
 - ① «⋯»: el botón que aparece al pasar el ratón por encima de la conversación.
 - ② «Cambiar nombre»: cambia el título de la conversación por uno tuyo.
-- ③ «Añadir al proyecto»: mete la conversación en un proyecto. Los proyectos los verás en el [capítulo 7](07-projects-tools.md).
+- ③ «Añadir al proyecto»: mete la conversación en un proyecto. Los proyectos los verás en el [capítulo 7](07-projects.md).
 - ④ «Archivar»: aparta la conversación de la lista. Es un menú distinto de borrar.
 - ⑤ «Eliminar»: borra la conversación.
 
@@ -61,7 +61,7 @@ Cuando Claude rebusca en las conversaciones anteriores, durante la conversación
 Conviene saber también hasta dónde busca.[^search]
 
 - Si preguntas fuera de un proyecto, busca en **todas las conversaciones de fuera de los proyectos**.
-- Si preguntas dentro de un proyecto, busca **solo en las conversaciones de ese proyecto**. Los proyectos se tratan en el [capítulo 7](07-projects-tools.md).
+- Si preguntas dentro de un proyecto, busca **solo en las conversaciones de ese proyecto**. Los proyectos se tratan en el [capítulo 7](07-projects.md).
 - Esta búsqueda no encuentra las tareas antiguas de Cowork. Esas búsquelas por nombre en «Recientes».[^new]
 
 Si no quieres que Claude rebusque en las conversaciones anteriores, desactiva «Buscar y consultar chats» (채팅 검색 및 참조; Search and reference chats) en «Configuración > Memoria» (o «Configuración > Your Claude»).[^search]

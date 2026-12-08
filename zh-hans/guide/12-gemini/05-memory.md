@@ -137,7 +137,7 @@ Gemini 通过三种方式，给出适合我的回答。[^personal]
 
 **导入对话**在 ③ 里做。请用「添加（추가）」上传从 ChatGPT 或 Claude 导出的 ZIP 文件。[^import][^screen]
 
-- ChatGPT 在「设置 > 数据管理」的「导出数据」里获取，Claude 在「设置」→「隐私」的「导出数据」里获取。[^import][^menu-name] 详细路径请看 [ChatGPT 第8章](../11-chatgpt/08-privacy.md#导出数据)·[Claude 第9章](../10-claude/09-privacy.md#下载我的数据)。
+- ChatGPT 在「设置 > 数据管理」的「导出数据」里获取，Claude 在「设置」→「隐私」的「导出数据」里获取。[^import][^menu-name] 详细路径请看 [ChatGPT 第8章](../11-chatgpt/08-privacy.md#导出数据)·[Claude 第11章](../10-claude/11-privacy.md#下载我的数据)。
 - 一个文件最大 5GB，一天最多上传 5 个。[^import]
 - 再次上传同一个 ZIP 时，新对话会被添加，之前导入过的对话会被覆盖。[^import]
 

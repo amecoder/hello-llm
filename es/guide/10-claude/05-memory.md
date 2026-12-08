@@ -69,7 +69,7 @@ Cuando hayas escrito las instrucciones, abre un chat nuevo y envía una pregunta
 
 No hace falta rellenar las instrucciones el primer día. Al usarlas, te encontrarás **pidiendo una y otra vez las mismas correcciones**: "empieza por la conclusión", "tablas de 3 columnas como máximo". Esas frases son justo las que debes pasar a las instrucciones.[^academy-context] Una vez escritas, a partir de la siguiente conversación no tendrás que repetirlas.
 
-Las reglas que solo valen para una tarea concreta es mejor ponerlas en las **instrucciones del proyecto** que en las de toda la cuenta. Las instrucciones del proyecto solo se aplican a los chats de ese proyecto.[^personal] Los proyectos se tratan en el [capítulo 7](07-projects-tools.md).
+Las reglas que solo valen para una tarea concreta es mejor ponerlas en las **instrucciones del proyecto** que en las de toda la cuenta. Las instrucciones del proyecto solo se aplican a los chats de ese proyecto.[^personal] Los proyectos se tratan en el [capítulo 7](07-projects.md).
 
 <Quiz id="ch205-instructions" />
 
@@ -109,7 +109,7 @@ Si no quieres explicarlos cada vez, puedes activar «Incluir temas sensibles en 
 Los números de documentos de identidad, los antecedentes penales, los números de cuentas financieras y la situación migratoria **no se guardan aunque se lo pidas.**[^sensitive]
 Eso no significa que puedas escribir esos datos en el chat. Antes de ponerlos, recuerda el apartado [capítulo 9 de la etapa 1](../00-common/09-safety.md#lo-que-no-debes-escribir).
 
-> Dentro de un proyecto se va acumulando una memoria propia de ese proyecto. No usa la memoria de otros proyectos.[^memory] Lo veremos con más detalle en el [capítulo 7](07-projects-tools.md).
+> Dentro de un proyecto se va acumulando una memoria propia de ese proyecto. No usa la memoria de otros proyectos.[^memory] Lo veremos con más detalle en el [capítulo 7](07-projects.md).
 
 <Quiz id="ch205-memory" />
 
@@ -184,7 +184,7 @@ También puedes dejar la memoria activada y apagarla **solo en este chat**.[^off
 
 ![El menú que se abre al pulsar «+» en el cuadro de escritura. Con números rojos: ① «Subir o añadir archivos» (파일 업로드 또는 추가), ② «Skills», ③ «Añadir conectores» (커넥터 추가), ④ «Sistema de diseño» (디자인 시스템), ⑤ «Añadir plugins» (플러그인 추가), ⑥ «Memoria» (메모리) con una marca de verificación](../../../guide/10-claude/assets/shot-02-plus-menu-marked.png)
 
-Es una pantalla del plan gratuito. En este capítulo usamos ⑥ «Memoria». Los demás se tratan en el [capítulo 4](04-files-artifacts.md) y el [capítulo 7](07-projects-tools.md).
+Es una pantalla del plan gratuito. En este capítulo usamos ⑥ «Memoria». Los demás se tratan en el [capítulo 4](04-files-artifacts.md) y el [capítulo 8](08-connectors-skills.md).
 
 Solo se puede apagar **antes de enviar el primer mensaje**. Una vez que empieza la conversación, no se puede cambiar.[^off]
 

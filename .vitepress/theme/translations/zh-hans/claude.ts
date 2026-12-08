@@ -412,7 +412,17 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "项目指令和项目知识在该项目的所有对话里都会用到。项目名称和描述 Claude 读不到。即使在同一个项目里，对话内容也不会整个带到下一个对话。",
   },
-  "ch207-connectors": {
+  "ch207-new-version": {
+    prompt: "朋友在 Pro 套餐上开始用新版项目了。下面哪条建议合适？",
+    choices: [
+      "合上笔记本电脑线程就会停下，所以要一直开着直到做完",
+      "迁移旧项目会让对话记录消失，所以要先全部复制下来",
+      "多个线程同时运行，用量会减得更快，所以先从小事交给它",
+      "新版项目会和团队成员共享，所以不要放进个人资料",
+    ],
+    explain: "新版会同时运行多个线程，所以用量减少得更快。因此一开始最好从一件小事做起。合上笔记本电脑线程也会继续工作，迁移旧项目时不会丢失任何东西，新版项目也不能和别人共享。",
+  },
+  "ch208-connectors": {
     prompt: "你第一次要用把 Claude 和其他应用连起来的连接器。怎么连比较安全？",
     choices: [
       "连上后连原本打不开的公司文件也能看了，所以全部连上",
@@ -422,7 +432,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "连接之后，Claude 可以在我账号权限范围内读取甚至修改资料，所以只连接信任的服务，并且只连需要的。原本看不到的东西，连上也看不到；已连接应用里的资料不会用于训练；连接器在免费套餐里也能用。",
   },
-  "ch207-tool-access": {
+  "ch208-tool-access": {
     prompt: "连接了十几个应用后，对话很快就碰到长度上限。怎么办比较好？",
     choices: [
       "只有断开不用的应用，才有办法",
@@ -432,7 +442,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "每个应用连接都会占用对话空间。十个以上时，改成「按需」，只在需要时调用需要的。「始终可用」从一开始就会多占空间。这个设置只对那个对话有效。",
   },
-  "ch207-skills": {
+  "ch208-skills": {
     prompt: "你从网上下载了别人做的“自动写报告”技能（存放工作方式的文件）。安装之前该考虑什么？",
     choices: [
       "看看这个技能是不是出自可信的地方",
@@ -442,7 +452,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "技能最大的风险是通过隐藏指令操控 Claude 的提示词注入，以及资料泄露。请只安装来自可信地方的技能。技能只在做相关工作时才会调用，所以放几个进去占用的对话空间也比较少。",
   },
-  "ch207-plugins": {
+  "ch208-plugins": {
     prompt: "你装了销售插件，但它做出的报价单和我们团队的格式不一样。怎么办比较好？",
     choices: [
       "插件改不了，所以删掉再找别的",
@@ -452,7 +462,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "拿到的插件里是通用的工作方式，可能和我的工作不一样。请拿出我实际在用的例子，请它改。插件只有付费套餐才能用，并且只安装来自可信地方的。",
   },
-  "ch208-what": {
+  "ch209-what": {
     prompt: "你想对比「第三季度销售额」文件夹里的表格，得到一份一页纸的总结文档。该怎么拜托把整件事都交给它做的 Cowork？",
     choices: [
       "先只问销售数字，再一件一件问下一步",
@@ -462,7 +472,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "要交给它的事，不要写成提问，而是写出想要的结果。只要说出结果，步骤由 Claude 去完成。不需要终端，任务本身也不能分享给别人。",
   },
-  "ch208-start": {
+  "ch209-start": {
     prompt: "你只想让这一件事不带 Claude 的记忆，用 Cowork 来做。什么时候做什么？",
     choices: [
       "任务结束后把这个任务删掉，记忆也一起关了",
@@ -472,7 +482,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Cowork 会同时用到聊天和记忆。只想让一个任务不带记忆，就在第一条消息之前，到「+」里把「Memory」关掉。任务开始之后就改不了了。",
   },
-  "ch208-modes": {
+  "ch209-modes": {
     prompt: "你要把“用我的名义在第一次使用的网站上发消息”交给它做。哪种确认方式合适？",
     choices: [
       "在用新工具、新网站之前先询问的「手动」",
@@ -482,7 +492,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "第一次使用的工具和网站、以我的名义发出的消息、难以撤回的事，请保持「手动」，在旁边盯着。「自动」只会在看起来有风险时才停下来询问。",
   },
-  "ch208-devices": {
+  "ch209-devices": {
     prompt: "在 Pro 套餐的桌面应用里，你把整理我电脑上文件夹的事交给了 Cowork。要让任务碰到我的文件，该怎么做？",
     choices: [
       "选「仅在我的电脑上」",
@@ -492,7 +502,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "从 2026 年 10 月 6 日起，Pro 和 Max 的新 Cowork 任务在云端运行，「仅在我的电脑上」这个选项已经没有了。文件夹仍然在我的电脑上，只有桌面应用开着时才能碰到。关掉应用，任务仍会运行，但碰不到我的文件。",
   },
-  "ch208-scheduled": {
+  "ch209-scheduled": {
     prompt: "按设定的周期自动运行的定时任务，第一次交给它做，最合适的是什么事？",
     choices: [
       "每周以我自己的名义给客户发送通知邮件",
@@ -502,7 +512,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "定时任务运行时我没法在旁边盯着，所以先从总结这类风险低的事交给它。发消息、购买、难以撤回的事不要设成定时。",
   },
-  "ch208-browser": {
+  "ch210-browser": {
     prompt: "在打开“电脑使用”（Claude 看你的屏幕，亲自点击和输入）之前，做哪件事是合适的？",
     choices: [
       "打开银行应用，随时可以直接用它",
@@ -512,7 +522,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "电脑使用是通过截屏来看屏幕的，所以屏幕上显示的一切它都看得到。开始之前请关掉敏感文件和应用，不要给银行、医疗、政府类应用授权。",
   },
-  "ch208-safety": {
+  "ch210-safety": {
     prompt: "用 Cowork 整理邮件的 Claude，突然要求你提供你没有问过的账户信息。该怎么办？",
     choices: [
       "立刻停止任务，用反馈按钮告知",
@@ -522,7 +532,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "这可能是藏在读到的邮件或网页里的隐藏指令（提示词注入）。如果它说起无关的事，或索要你没问过的敏感信息，请立刻停下并告知。即使有安全装置，被攻击的可能性也不是零，责任在我自己。",
   },
-  "ch209-training": {
+  "ch211-training": {
     prompt: "你常和家人聊健康方面的事，希望以后我的对话不要用于 AI 训练。该怎么办？",
     choices: [
       "关掉「隐私」里允许用于训练的开关",
@@ -532,7 +542,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "「设置」→「隐私」里的「Help improve our AI models」（帮助改进 AI 模型）决定是否用于训练。初始值请自己打开查看。发送点赞/点踩后，那个对话最多会保存 5 年。",
   },
-  "ch209-retention": {
+  "ch211-retention": {
     prompt: "有一段对话你不想留下，也不希望以后用于训练。该做什么？",
     choices: [
       "给那个对话点踩，做个标记",
@@ -542,7 +552,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "删除的对话会在 30 天内从服务器上清除，以后也不会用于训练。发送过点赞/点踩的对话反而最多保留 5 年。从那个对话产生的记忆仍会保留，请另外删除。",
   },
-  "ch209-access": {
+  "ch211-access": {
     prompt: "你打算把病历和身份证号码粘贴到对话框里，请它整理。怎么做比较好？",
     choices: [
       "会加密，所以连身份证号码也原样放进去",
@@ -552,7 +562,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "默认情况下员工看不到对话，数据也会加密。但作为反馈发送的对话、需要审查使用规则的对话、允许训练的对话，部分员工可能看到。身份证号码、健康记录这类非常敏感的信息要慎重输入。",
   },
-  "ch209-export": {
+  "ch211-export": {
     prompt: "你想在删除账号之前，备份到现在为止的对话。如果平时只用手机应用，该怎么办？",
     choices: [
       "在手机应用设置里直接点导出",
@@ -562,7 +572,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "导出不能在手机应用里做，要在网页或电脑应用的「设置」→「隐私」里做。邮件里的链接 24 小时后过期，也不能导入到其他个人账号里。",
   },
-  "ch209-delete": {
+  "ch211-delete": {
     prompt: "使用付费（Pro）套餐的人想删除账号。应该先做什么？",
     choices: [
       "先在手机上删除应用，再重新安装",
@@ -572,7 +582,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Pro 和 Max 要先取消订阅，等目前已付费的周期结束之后再删除账号。账号删除后无法恢复，所以需要的对话请提前导出。",
   },
-  "ch209-mistakes": {
+  "ch211-mistakes": {
     prompt: "AI 说“我已经给团队成员发了邮件”。最合适的做法是什么？",
     choices: [
       "确认是否连接了工具，查看已发送邮件",
@@ -582,7 +592,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "没有连接的工具是用不了的，但它有时会说自己做了。最好亲自确认，或者一开始就只请它写草稿。",
   },
-  "ch209-safeguards": {
+  "ch211-safeguards": {
     prompt: "账号好像被错误地停用了。想提出异议，该怎么做？",
     choices: [
       "用新邮箱再注册一个账号",
@@ -592,7 +602,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "申诉表要用被停用的账号登录 claude.ai 才能看到。",
   },
-  "ch209-crisis": {
+  "ch211-crisis": {
     prompt: "朋友和 Claude 聊起痛苦的事，看到了心理援助热线横幅。他担心点了会有不良后果。你会怎么跟他说？",
     choices: [
       "用不用由你决定，用了也没有不良后果",
@@ -602,7 +612,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "要不要使用横幅由本人决定，对账号不会有不良影响。对话不会发送给援助机构，在 claude.findahelpline.com 随时可以找到援助机构。如果现在处于危险中，请立即联系紧急服务。",
   },
-  "ch210-difference": {
+  "ch212-difference": {
     prompt: "想用说话来提问，也想用声音听回答。该用哪个功能？",
     choices: [
       "听写（麦克风图标）",
@@ -612,7 +622,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "语音模式是用话语提问、用耳朵听回答。听写是把我说的话转成文字发送，回答还是以文字回来。",
   },
-  "ch210-dictation": {
+  "ch212-dictation": {
     prompt: "你用手机听写说了一个带人名的问题并发送了。接下来做什么比较好？",
     choices: [
       "韩语不行，所以改用英语重新再说一遍",
@@ -622,7 +632,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "人名和地名可能被听错写错。发送之后，请读一遍聊天窗口里写出的我的提问。听写支持包括韩语在内的 12 种语言，发送前可以用「X」取消。",
   },
-  "ch210-voice": {
+  "ch212-voice": {
     prompt: "在嘈杂的咖啡馆用语音模式，Claude 老是听错我的话。怎么办比较好？",
     choices: [
       "说得更大声一些，也说得更快一些",
@@ -632,7 +642,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "按键通话只在按住按钮的时候听，所以在嘈杂的地方或旁边有别人说话时更准确。",
   },
-  "ch210-settings": {
+  "ch212-settings": {
     prompt: "把应用界面换成了韩语，但语音模式仍然用其他语言说话。为什么？",
     choices: [
       "因为语音模式只支持英语",
@@ -642,7 +652,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "改了应用显示语言，语音语言也不会变。请在「设置」→「通用」→「语音」的「语言」里单独选择。",
   },
-  "ch210-privacy": {
+  "ch212-privacy": {
     prompt: "你想在地铁里用语音模式聊医院预约的事。怎么做比较好？",
     choices: [
       "语音对话不留记录，所以放心地说",
@@ -652,7 +662,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "语音对话会转成文字，留在聊天记录里，而且我说的话和 Claude 的回答旁边的人也能听到。请戴耳机，或者用听写安静地输入，不该输入的信息不要说出口。",
   },
-  "ch210-shortcuts": {
+  "ch212-shortcuts": {
     prompt: "出现了使用额度已用完的提示。用 iPhone 的小组件或「向 Claude 提问」，还能继续提问吗？",
     choices: [
       "只要不亲自打开应用，就不受额度限制，可以一直问",
@@ -662,7 +672,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "不用找到并打开应用就能调用的小组件、快捷指令、锁屏功能，也都计入使用额度。「向 Claude 提问」和快捷指令使用的是打开应用时看到的默认模型。",
   },
-  "ch210-apps": {
+  "ch212-apps": {
     prompt: "你在手机应用里请它写一封给组长的迟到通知邮件，邮件应用就打开了。接下来该做什么？",
     choices: [
       "阅读收件人和内容，由我来点发送",
@@ -672,7 +682,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Claude 只是把写好内容的草稿交给邮件应用。读完、修改后，发送要由我来点。Claude 也不会直接进入通讯录。",
   },
-  "ch211-how": {
+  "ch213-how": {
     prompt: "实操作业要上传文件、更改设置。怎么练习比较好？",
     choices: [
       "在隐身聊天里用真实的公司资料来做练习",
@@ -682,7 +692,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "涉及记录、文件、设置的作业，要在普通聊天里做，并且用编造的假资料，不用真实资料。在新界面里，隐身聊天中不能创建文件。发送点赞/点踩后，那个对话最多保存 5 年，所以练习时不要点。",
   },
-  "ch211-check": {
+  "ch213-check": {
     prompt: "用假资料做完实操，并把练习用的对话全部删掉了。要把练习的痕迹清理干净，还要做什么？",
     choices: [
       "对话删了，记忆和共享也都没了，所以到此结束",
@@ -692,7 +702,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "即使删除对话，那次对话产生的记忆仍然保留，所以请在「设置」→「记忆」里另外删除。在「已分享的聊天」里关掉不需要的共享，在「活跃会话」里看看有没有不认识的设备。实操时登录的手机是我自己的设备。",
   },
-  "ch212-tools": {
+  "ch214-tools": {
     prompt: "想和 Claude 一起润色社区活动通知的文案。先用哪个功能？",
     choices: [
       "汇集资料写报告的调研",
@@ -702,7 +712,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "先看事情的样子，而不是菜单。提问、润色、一起思考的事，适合用普通对话。大多数情况下，一个普通对话就够了。",
   },
-  "ch212-layers": {
+  "ch214-layers": {
     prompt: "每次做报告，都要对 Claude 重复讲一遍同样的步骤。可以做什么来解决？",
     choices: [
       "新账号",
@@ -712,7 +722,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "如果要反复解释同样的步骤，就到了把它做成技能的时候。所有对话里都要提同样的要求，适合用指令；持续做一件事，适合用项目。做好的技能请开、关各请它做一次，比较一下。",
   },
-  "ch212-data": {
+  "ch214-data": {
     prompt: "你把销售记录 CSV 文件上传给 Claude，请它分析。图表怎么拿到？",
     choices: [
       "做不了图表，只能得到文字说明",
@@ -722,7 +732,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "帮助文档说明，上传 CSV、TSV 这类表格文件，Claude 会分析并画出图表，也可以做成 PNG 之类的图片文件。相信结果之前，请先用以前的资料对一对。",
   },
-  "ch212-academy": {
+  "ch214-academy": {
     prompt: "英语不好的人想听 Anthropic 的在线课程（Claude Academy 的「AI Fluency」）。怎么做比较好？",
     choices: [
       "用浏览器的翻译功能翻成中文来读",

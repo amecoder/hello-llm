@@ -164,7 +164,7 @@ https://www.example.com/news/12345
 报告越长、越像那么回事，就越容易跳过核对。请从结论里用到的数字开始，打开来源对照一下。
 
 ::: details 如果连接了邮件、日历这类其他应用（点击展开）
-Claude 可以连接邮件、日历这类其他应用。这样连接的应用叫做**连接器**（[第7章](07-projects-tools.md)）。如果你还没连接过，这个框可以跳过。
+Claude 可以连接邮件、日历这类其他应用。这样连接的应用叫做**连接器**（[第8章](08-connectors-skills.md)）。如果你还没连接过，这个框可以跳过。
 
 - **连接的应用也会用到。** 如果你打开了连接器，研究过程中就会不每次询问，直接使用那些工具。[^research]
 - **在手机上开始的话，只会搜索网页。** 它跳过连接器时，也不会另外告诉你。如果还需要所连接应用里的资料，请在网页或桌面端开始。[^research]
@@ -225,7 +225,7 @@ Claude 可以连接邮件、日历这类其他应用。这样连接的应用叫�
 
 <ChapterDone :chapter="206" />
 
-下一章：[第7章. 项目、连接器与技能](07-projects-tools.md)
+下一章：[第7章 项目——把资料和指令放在一处](07-projects.md)
 
 [^search]: Anthropic 帮助文档，「Enable and use web search」. "You can have Claude search the internet to provide you with up-to-date information and insights when using the following models:" / "A checkmark will appear next to “Web search” when it’s enabled." / "Note: If you have the new Claude experience, there's no web search toggle. Claude searches the web when it helps." / "If you want to ensure that Claude uses web search, include "Search the web" or "Use web search" in your prompt to Claude." / "Claude selects images from web search results, powered by Bing, and displays them alongside its text response." / "Every response includes citations, so you can easily verify sources yourself." / "Claude may use your location (inferred from your IP address) when responding to a request for localized results." https://support.claude.com/en/articles/10684626 (确认日期 2026-10-26)
 [^fetch]: Anthropic 帮助文档，「Enable and use web search」. "When “Web search” is toggled on, Claude can also retrieve content directly from web pages when provided with specific URLs." / "This can consume a significant portion of your usage limit, especially for lengthy content." / "As a free user, you have usage limits that reset every five hours." https://support.claude.com/en/articles/10684626 (确认日期 2026-10-26)

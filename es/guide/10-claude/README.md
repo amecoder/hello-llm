@@ -15,11 +15,13 @@ Por ejemplo: dónde está cada botón, cómo organizar tus conversaciones y cóm
 | 4 | [Archivos y artefactos](04-files-artifacts.md) | Subir archivos, crear archivos de documentos y tablas, artefactos |
 | 5 | [Memoria y personalización](05-memory.md) | Instrucciones, qué recuerda la memoria y cómo borrarlo |
 | 6 | [Búsqueda e investigación](06-search.md) | Búsqueda web y comprobación de fuentes, investigación que entrega informes largos |
-| 7 | [Proyectos, conectores y habilidades](07-projects-tools.md) | Proyectos que reúnen materiales, conectar otras aplicaciones, habilidades |
-| 8 | [Cowork: encargarle el trabajo completo](08-cowork.md) | Cómo encargar tareas de varios pasos, tareas programadas, uso seguro |
-| 9 | [Privacidad y seguridad](09-privacy.md) | Evitar que se use para entrenar, exportar datos, eliminar la cuenta |
-| 10 | [Voz y teléfono](10-voice-mobile.md) | Dictado y modo de voz, cómo abrirlo rápido en el teléfono |
-| 11 | [Tareas de práctica](11-practice.md) | Tareas para probar tú mismo las funciones de los capítulos 1~10 y lista de comprobación |
-| 12 | [Usar Claude como un experto](12-expert.md) | Elegir la función adecuada para cada trabajo, acumular conocimiento con instrucciones y habilidades, análisis de tablas y gráficos, Claude Academy |
+| 7 | [Proyectos](07-projects.md) | Proyectos que reúnen materiales e instrucciones, la nueva versión de proyectos |
+| 8 | [Conectores, skills y plugins](08-connectors-skills.md) | Conectar otras aplicaciones, permisos de herramientas, skills, plugins |
+| 9 | [Cowork: encargarle el trabajo completo](09-cowork.md) | Cómo encargar tareas de varios pasos, modos de permisos, tareas programadas |
+| 10 | [Navegador, computadora y seguridad](10-cowork-browser-safety.md) | Navegador integrado, Claude in Chrome, uso de la computadora, normas de seguridad |
+| 11 | [Privacidad y seguridad](11-privacy.md) | Evitar que se use para entrenar, exportar datos, eliminar la cuenta |
+| 12 | [Voz y teléfono](12-voice-mobile.md) | Dictado y modo de voz, cómo abrirlo rápido en el teléfono |
+| 13 | [Tareas de práctica](13-practice.md) | Tareas para probar tú mismo las funciones de los capítulos 1~12 y lista de comprobación |
+| 14 | [Usar Claude como un experto](14-expert.md) | Elegir la función adecuada para cada trabajo, acumular conocimiento con instrucciones y habilidades, análisis de tablas y gráficos, Claude Academy |
 
 Si todavía no has leído la etapa 1, empieza por la [etapa 1 · Guía común](../00-common/). En la etapa 2 no volvemos a explicar los principios de la etapa 1: te enlazamos a ellos.

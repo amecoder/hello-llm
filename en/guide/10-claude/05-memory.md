@@ -44,7 +44,7 @@ The name and email in this screenshot have been replaced with examples (Free pla
 - ③ "Log out of all devices (모든 기기에서 로그아웃)"
 - ④ "Delete account (계정 삭제)"
 
-Above box ②, a note explains that Claude keeps these instructions in mind across your chats and Cowork (a feature for handing off whole multi-step tasks, [Chapter 8](08-cowork.md)).[^screen] Inside the empty box, faint placeholder text says "Example: Keep explanations brief and to the point (예시: 설명을 간단명료하게 유지)".[^screen]
+Above box ②, a note explains that Claude keeps these instructions in mind across your chats and Cowork (a feature for handing off whole multi-step tasks, [Chapter 9](09-cowork.md)).[^screen] Inside the empty box, faint placeholder text says "Example: Keep explanations brief and to the point (예시: 설명을 간단명료하게 유지)".[^screen]
 
 ::: details If you see "Your Claude" instead of "Account (계정)" in Settings (click to expand)
 In the official help docs, this box appears under "Settings" → "Your Claude" → "Instructions".[^personal] If your account has the new Settings layout, it may look like that. Follow the name shown on your screen.
@@ -70,7 +70,7 @@ Once you have written your instructions, open a new chat and send a short questi
 
 You do not need to fill out your instructions completely on the first day. As you use Claude, you will notice yourself **asking it to fix the same things over and over**. Things like "Give me the conclusion first" or "Keep tables to three columns at most." Those exact requests are what you should copy into your instructions.[^academy-context] Once you write them down, you will not have to repeat them in your next chat.
 
-For rules you only need for a specific task, it is better to put them in **project instructions** rather than your account-wide instructions. Project instructions only apply to chats inside that project.[^personal] We cover projects in [Chapter 7](07-projects-tools.md).
+For rules you only need for a specific task, it is better to put them in **project instructions** rather than your account-wide instructions. Project instructions only apply to chats inside that project.[^personal] We cover projects in [Chapter 7](07-projects.md).
 
 <Quiz id="ch205-instructions" />
 
@@ -113,7 +113,7 @@ If you do not want to explain these every time, you can turn on "Include sensiti
 Claude **will not save** government ID numbers, criminal records, financial account numbers, or immigration status **even if you ask it to**.[^sensitive]
 However, that does not mean it is safe to type such information into a chat. Before you type, take a moment to recall [Stage 1, Chapter 9](../00-common/09-safety.md#what-not-to-put-in).
 
-> Inside a project, Claude builds a separate memory just for that project. It does not use memories from other projects.[^memory] We will look at this in detail in [Chapter 7](07-projects-tools.md).
+> Inside a project, Claude builds a separate memory just for that project. It does not use memories from other projects.[^memory] We will look at this in detail in [Chapter 7](07-projects.md).
 
 <Quiz id="ch205-memory" />
 
@@ -188,7 +188,7 @@ You can also leave Memory turned on overall and turn it off **just for your curr
 
 ![The menu that opens when you click "+" in the input box. Red numbers mark ① "Upload or add files (파일 업로드 또는 추가)", ② "Skills", ③ "Add connector (커넥터 추가)", ④ "Design system (디자인 시스템)", ⑤ "Add plugin (플러그인 추가)", and ⑥ "Memory (메모리)" with a checkmark.](../../../guide/10-claude/assets/shot-02-plus-menu-marked.png)
 
-This screenshot is from the Free plan. The item we use in this chapter is ⑥ "Memory". The rest are covered in [Chapter 4](04-files-artifacts.md) and [Chapter 7](07-projects-tools.md).
+This screenshot is from the Free plan. The item we use in this chapter is ⑥ "Memory". The rest are covered in [Chapter 4](04-files-artifacts.md) and [Chapter 8](08-connectors-skills.md).
 
 You can only turn it off **before you send your first message**. Once the conversation starts, you cannot change it.[^off]
 

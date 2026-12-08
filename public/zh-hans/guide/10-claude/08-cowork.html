@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>本章已移动</title>
+  <style>body{font-family:system-ui,sans-serif;max-width:40rem;margin:4rem auto;padding:0 1rem;line-height:1.6}</style>
+</head>
+<body>
+  <h1>本章已移动</h1>
+  <p>Claude 指南的章节顺序调整了，本章已移到新地址。</p>
+  <p>本章的内容现在分到了两章里。</p>
+  <ul>
+    <li><a href="09-cowork.html">第9章 Cowork——把整件事交给它</a></li>
+    <li><a href="10-cowork-browser-safety.html">第10章 把浏览器和电脑交给它，以及安全守则</a></li>
+  </ul>
+  <script>
+    const MAP = {"什么是-cowork——交给它的是事-不是对话": "09-cowork", "适合对话的事-和适合交给它的事": "09-cowork", "开始使用-cowork": "09-cowork", "交代任务的要领": "09-cowork", "需要知道的事": "09-cowork", "检查拿到的结果": "09-cowork", "选择确认方式——权限模式": "09-cowork", "在哪里运行-各设备有什么不同": "09-cowork", "从2026年10月6日起——在云端": "09-cowork", "各设备的差别": "09-cowork", "到固定时间自动做——预约任务": "09-cowork", "创建方法": "09-cowork", "预约什么好": "09-cowork", "把浏览器和电脑交给它时": "10-cowork-browser-safety", "内置浏览器": "10-cowork-browser-safety", "claude-in-chrome": "10-cowork-browser-safety", "使用电脑": "10-cowork-browser-safety", "安全守则——交给它之前再看一遍": "10-cowork-browser-safety", "决定损失大小的两件事": "10-cowork-browser-safety", "小心隐藏的指示": "10-cowork-browser-safety", "交给它之前的检查清单": "10-cowork-browser-safety", "用拜托的话来防止出错": "10-cowork-browser-safety", "任务进行中要盯着什么": "10-cowork-browser-safety", "责任在我": "10-cowork-browser-safety", "通过视频了解更多": "09-cowork", "动手试试": "09-cowork", "总结": "09-cowork", "术语整理": "09-cowork"};
+    const key = decodeURIComponent(location.hash.slice(1));
+    if (MAP[key]) location.replace(MAP[key].includes('#') ? MAP[key].replace('#', '.html#') : MAP[key] + '.html' + location.hash)
+  </script>
+</body>
+</html>

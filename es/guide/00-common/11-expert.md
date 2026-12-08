@@ -1,7 +1,7 @@
 # Capítulo 11. Usarla como un experto — decidir, probar y acumular
 
 > **En una línea**: para usarla bien no basta con conocer más botones. Hace falta la capacidad de **decidir qué encargar, probarlo antes de encargarlo y guardar lo que se repite**.
-> Este capítulo reúne formas de trabajar que valen en cualquier servicio de IA. La ubicación de los menús y las funciones de cada servicio se tratan en la etapa 2, en el [capítulo 11 de ChatGPT](../11-chatgpt/11-expert.md) y el [capítulo 12 de Claude](../10-claude/12-expert.md).
+> Este capítulo reúne formas de trabajar que valen en cualquier servicio de IA. La ubicación de los menús y las funciones de cada servicio se tratan en la etapa 2, en el [capítulo 11 de ChatGPT](../11-chatgpt/11-expert.md) y el [capítulo 14 de Claude](../10-claude/14-expert.md).
 
 El tema de este capítulo es cuándo y cómo sacar lo que aprendiste en los capítulos 1 a 10. De las funciones que verás en la etapa 2 (proyectos, skills, etc.) aquí solo aparece el nombre; el uso detallado está en el capítulo de cada servicio. Puedes leerlo antes de la etapa 2 o volver a él cuando termines la etapa 2.
 
@@ -80,9 +80,9 @@ Cada servicio llama distinto a sus funciones, pero la función que encaja con ca
 | Preguntar, pulir, pensar juntos | Conversación normal | Conversación normal |
 | Un dato sencillo, algo que pasó hoy | [Búsqueda web](../11-chatgpt/06-search.md#busqueda-web-—-hacer-que-chatgpt-mire-en-internet) | [Búsqueda web](../10-claude/06-search.md#cuando-usar-cada-cosa) |
 | Reunir mucho material y sacar un informe | [Investigación en profundidad](../11-chatgpt/06-search.md#investigacion-profunda-—-encargar-un-informe) | [Investigación](../10-claude/06-search.md#cuando-usar-cada-cosa) (de pago) |
-| Seguir con una misma tarea de forma continuada | [Proyectos](../11-chatgpt/07-projects-plugins.md#proyectos-conversaciones-archivos-e-instrucciones-en-una-carpeta) | [Proyectos](../10-claude/07-projects-tools.md#proyectos-materiales-e-instrucciones-en-un-solo-sitio) |
-| Recibir un archivo terminado tras varios pasos | [Work](../11-chatgpt/07-projects-plugins.md#la-diferencia-entre-chat-y-work) (de pago) | [Cowork](../10-claude/08-cowork.md#que-es-cowork-—-no-le-hablas-le-encargas-un-trabajo) (de pago) |
-| Repetir en momentos fijos | [Tareas programadas](../11-chatgpt/11-expert.md#que-se-haga-solo-a-la-hora-fijada-tareas-programadas) | [Tareas programadas](../10-claude/08-cowork.md#por-si-solo-en-momentos-fijos-—-tareas-programadas) (de pago) |
+| Seguir con una misma tarea de forma continuada | [Proyectos](../11-chatgpt/07-projects-plugins.md#proyectos-conversaciones-archivos-e-instrucciones-en-una-carpeta) | [Proyectos](../10-claude/07-projects.md#proyectos-materiales-e-instrucciones-en-un-solo-sitio) |
+| Recibir un archivo terminado tras varios pasos | [Work](../11-chatgpt/07-projects-plugins.md#la-diferencia-entre-chat-y-work) (de pago) | [Cowork](../10-claude/09-cowork.md#que-es-cowork-—-no-le-hablas-le-encargas-un-trabajo) (de pago) |
+| Repetir en momentos fijos | [Tareas programadas](../11-chatgpt/11-expert.md#que-se-haga-solo-a-la-hora-fijada-tareas-programadas) | [Tareas programadas](../10-claude/09-cowork.md#por-si-solo-en-momentos-fijos-—-tareas-programadas) (de pago) |
 
 Los nombres de funciones y los planes de la tabla son los que se comprobaron en el capítulo de cada servicio. Pueden cambiar, así que mira ese capítulo antes de usarlos.
 
@@ -145,7 +145,7 @@ No pasa nada si los números no te resultan familiares. Pide fórmulas de Excel 
 
 Aunque pase la prueba de contraste, la responsabilidad sigue siendo tuya. Comprueba que el resultado tiene sentido. Y no ocultes que recibiste ayuda de la IA.[^academy-data] Los cálculos importantes vuelve a comprobarlos con una calculadora o con Excel.
 
-Cómo subir el archivo y cómo recibir los gráficos varía según el servicio. Mira «Encargar tablas y números» en el [capítulo 11 de ChatGPT](../11-chatgpt/11-expert.md#encargar-tablas-y-cifras-analisis-de-datos) y en el [capítulo 12 de Claude](../10-claude/12-expert.md#encargarle-tablas-y-numeros).
+Cómo subir el archivo y cómo recibir los gráficos varía según el servicio. Mira «Encargar tablas y números» en el [capítulo 11 de ChatGPT](../11-chatgpt/11-expert.md#encargar-tablas-y-cifras-analisis-de-datos) y en el [capítulo 14 de Claude](../10-claude/14-expert.md#encargarle-tablas-y-numeros).
 
 <Quiz id="ch11-data" />
 

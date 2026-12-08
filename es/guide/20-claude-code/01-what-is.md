@@ -24,7 +24,7 @@ Fuente: resumen de esta guía (la documentación oficial no lo compara directame
 
 A esta forma de trabajar se le llama **agente** (Agent, una IA que avanza por sí sola a través de varios pasos). La documentación oficial también llama a Claude Code «herramienta de programación agéntica» (agentic coding tool).[^overview]
 
-**Cowork**, de la guía de Claude de la etapa 2, también era una función para encargar un trabajo entero ([capítulo 8 de la etapa 2, Claude](../10-claude/08-cowork.md)). La aplicación de escritorio incluye juntos el chat (Chat), Cowork y Claude Code (la pestaña **Code**).[^linux] Esta etapa trata de la pestaña **Code.**
+**Cowork**, de la guía de Claude de la etapa 2, también era una función para encargar un trabajo entero ([capítulo 9 de la etapa 2, Claude](../10-claude/09-cowork.md)). La aplicación de escritorio incluye juntos el chat (Chat), Cowork y Claude Code (la pestaña **Code**).[^linux] Esta etapa trata de la pestaña **Code.**
 
 <Quiz id="ch401-what" />
 

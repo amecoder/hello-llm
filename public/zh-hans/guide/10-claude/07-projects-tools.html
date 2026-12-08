@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>本章已移动</title>
+  <style>body{font-family:system-ui,sans-serif;max-width:40rem;margin:4rem auto;padding:0 1rem;line-height:1.6}</style>
+</head>
+<body>
+  <h1>本章已移动</h1>
+  <p>Claude 指南的章节顺序调整了，本章已移到新地址。</p>
+  <p>本章的内容现在分到了两章里。</p>
+  <ul>
+    <li><a href="07-projects.html">第7章 项目——把资料和指令放在一处</a></li>
+    <li><a href="08-connectors-skills.html">第8章 连接器·技能·插件——接上其他应用和你的做事方式</a></li>
+  </ul>
+  <script>
+    const MAP = {"项目-—-把资料和指令放在一处": "07-projects", "创建和填充的方法": "07-projects", "即使在同一个项目里-对话内容也不会原样共享": "07-projects", "资料变多时-—-rag": "07-projects", "整理时": "07-projects", "把要反复使用的模板放进指令": "07-projects", "新版项目-—-把工作分开交给它": "07-projects", "连接器-—-与其他应用连接": "08-connectors-skills", "连接的方法": "08-connectors-skills", "连接之前要知道的事": "08-connectors-skills", "代表例子-—-google·microsoft-365": "08-connectors-skills", "在对话里弹出界面的连接器": "08-connectors-skills", "工具权限-—-让它用什么、用多少": "08-connectors-skills", "不用的工具就关掉": "08-connectors-skills", "连接器很多时-—-「工具访问」": "08-connectors-skills", "使用调研时": "08-connectors-skills", "技能-—-把做事的方式放进去": "08-connectors-skills", "默认技能和我的技能": "08-connectors-skills", "做我的技能-—-用说的来拜托": "08-connectors-skills", "和指令·项目·连接器有什么不同": "08-connectors-skills", "要小心的地方": "08-connectors-skills", "插件-—-按工作打包的套装": "08-connectors-skills", "放进去和使用的方法": "08-connectors-skills", "看视频了解更多": "07-projects", "亲手试一试": "07-projects", "小结": "07-projects", "术语整理": "07-projects"};
+    const key = decodeURIComponent(location.hash.slice(1));
+    if (MAP[key]) location.replace(MAP[key].includes('#') ? MAP[key].replace('#', '.html#') : MAP[key] + '.html' + location.hash)
+  </script>
+</body>
+</html>

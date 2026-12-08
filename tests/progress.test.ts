@@ -32,6 +32,34 @@ test('round trip through storage keeps the record', () => {
   assert.deepEqual(parseProgress(serializeProgress(p), CH), p)
 })
 
+// Claude chapters 7 and 8 were each split in two on 2026-12-08, pushing 209–212 to 211–214
+const CLAUDE = [201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214]
+
+test('an old record without a version moves the Claude chapter numbers to the split layout', () => {
+  const raw = JSON.stringify({ nickname: '', read: [207, 208, 209, 210, 211, 212], passed: [] })
+  assert.deepEqual(parseProgress(raw, CLAUDE).read, [207, 208, 209, 210, 211, 212, 213, 214])
+  // old chapter 9 (privacy) becomes 11, not the new chapter 9 (Cowork)
+  assert.deepEqual(parseProgress(JSON.stringify({ read: [209] }), CLAUDE).read, [211])
+  assert.deepEqual(parseProgress(JSON.stringify({ read: [208] }), CLAUDE).read, [209, 210])
+  assert.deepEqual(parseProgress(JSON.stringify({ read: [212] }), CLAUDE).read, [214])
+})
+
+test('a version 2 record is read as it is', () => {
+  const raw = JSON.stringify({ v: 2, nickname: '', read: [209, 214], passed: [] })
+  assert.deepEqual(parseProgress(raw, CLAUDE).read, [209, 214])
+})
+
+test('migration leaves chapters of other stages alone', () => {
+  const raw = JSON.stringify({ read: [7, 101, 206, 207, 301] })
+  assert.deepEqual(parseProgress(raw, [...CH, 101, ...CLAUDE, 301]).read, [7, 101, 206, 207, 208, 301])
+})
+
+test('records are saved as version 2 so they are not moved twice', () => {
+  const saved = JSON.parse(serializeProgress({ nickname: '', read: [209], passed: [] }))
+  assert.equal(saved.v, 2)
+  assert.deepEqual(parseProgress(serializeProgress({ nickname: '', read: [209], passed: [] }), CLAUDE).read, [209])
+})
+
 test('marking a chapter read toggles it without changing the old record', () => {
   const before = { nickname: '', read: [4] }
   const after = toggleRead(before, 2)
@@ -111,7 +139,7 @@ test('saved progress is written to and cleared from localStorage', async () => {
   const store = await import(`../.vitepress/theme/progress-store.ts?open`)
   store.loadProgress()
   store.saveProgress(setNickname(store.progress.value, '하늘'))
-  assert.equal(data.get('hello-llm:progress'), '{"nickname":"하늘","read":[],"passed":[]}')
+  assert.equal(data.get('hello-llm:progress'), '{"v":2,"nickname":"하늘","read":[],"passed":[]}')
   store.clearProgress()
   assert.equal(data.has('hello-llm:progress'), false)
   assert.deepEqual(store.progress.value, EMPTY_PROGRESS)
