@@ -133,7 +133,21 @@ Claude 也會自己決定儲存。如果有一定要留下的內容，直接說�
 
 這個介面下方有已儲存的記憶列表。[^screen] 點開主題來讀，用鉛筆圖示修改，或者用「刪除（삭제）」刪掉就行。[^manage][^your-claude]
 
-<!-- 需要截圖：有已儲存記憶的帳號裡的主題列表和編輯·「刪除」按鈕 -->
+::: details 如果設定裡看到的不是「記憶」而是「我的 Claude」（點選展開）
+在新的設定介面裡，記憶設定在「設定（설정）」→「我的 Claude（내 Claude）」中的「記憶（메모리）」一欄。開關名稱也略有不同，叫「從聊天和工作階段中產生記憶（채팅 및 세션에서 메모리 생성）」。[^screen-new-settings]
+想看已儲存的記憶，請點同一欄裡「Claude 的記憶（Claude의 메모리）」旁邊的「開啟（열기）」。列表會單獨開啟。[^screen-new-settings][^your-claude]
+
+![新設定介面裡的「Claude 的記憶（Claude의 메모리）」列表。紅色編號標出：① 側邊選單的「我的 Claude（내 Claude）」，②「聊天和 Cowork（채팅 및 Cowork）」·「Claude Code」分頁，③ 某一列的鉛筆·垃圾桶按鈕，④ 下方「告訴 Claude 需要修改的內容（Claude에게 변경할 내용을 알려 주세요）」輸入欄。列表分為「我（나）」·「主題（주제）」·「領域（영역）」·「人物（사람）」](../../../guide/10-claude/assets/shot-19-memory-list-marked.png)
+
+*這是 Ultra 方案的網頁介面（2026-12-08）。記憶項目只在畫面上換成了範例。*[^screen-new-settings] **紅色編號和下面列表的編號是同一個地方。**
+
+- ① 側邊選單的「我的 Claude（내 Claude）」 — 記憶設定集中的地方
+- ②「聊天和 Cowork（채팅 및 Cowork）」·「Claude Code」分頁 — 分開查看聊天·Cowork 的記憶和 Claude Code 儲存的檔案
+- ③ 鉛筆·垃圾桶 — 修改和刪除。把滑鼠移到某一列上就會出現
+- ④「告訴 Claude 需要修改的內容（Claude에게 변경할 내용을 알려 주세요）」 — 用話語請它修改的輸入欄
+
+記憶分成「我（나）」·「主題（주제）」·「領域（영역）」·「人物（사람）」四組顯示。[^screen-new-settings]
+:::
 
 列表最下面還有一個輸入欄，寫著「告訴 Claude 需要修改的內容（Claude에게 변경할 내용을 알려 주세요）」。[^screen]
 不用特地跑到設定介面。在聊天裡用話說一遍來修改，從下一次對話起也會生效。[^manage]
@@ -309,6 +323,7 @@ Claude 一旦去查詢過往對話，當前聊天裡就會出現**使用了工�
 [^academy-context]: Claude Academy《Introduction to Claude Cowork》課程《Standing context: Global instructions and projects》。"Your global instructions don't need to be complete on day one." / "those are global-instruction candidates." https://academy.claude.com/courses/introduction-to-claude-cowork/giving-cowork-context （確認日期 2026-10-26）
 [^academy-memory]: Claude Academy《AI capabilities and limitations》課程《Working Memory》。"Then open a brand-new conversation and ask a question that assumes it remembers what you taught it. Watch it start from zero." https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory （確認日期 2026-10-26）
 [^your-claude]: 在幫助文件裡，這個選單出現在新設定介面的名稱「設定（설정）」→「Your Claude」之下（例：記憶列表在「Your memory」旁邊的「管理」裡）。收到新設定介面的帳號，可能會看到這樣的樣子。請以螢幕上看到的名稱為準。
+[^screen-new-settings]: 在 Claude 網頁介面（Ultra 方案，韓語，新設定介面）直接確認（2026-12-08）。「設定（설정）」→「我的 Claude（내 Claude）」→「記憶（메모리）」一欄：「채팅 검색 및 참조」·「채팅 및 세션에서 메모리 생성」·「민감한 주제를 메모리에 포함」開關，「Claude의 메모리」 "메모리에 저장된 내용을 확인, 추가, 편집 또는 삭제합니다." 和「열기」按鈕。列表介面：「채팅 및 Cowork」·「Claude Code」分頁（"Claude Code가 저장한 파일이 여기에 표시됩니다."），「나」·「주제」·「영역」·「사람」分組，欄「이름」·「요약」·「마지막 업데이트」·「작업」，每列的編輯·刪除按鈕，下方「Claude에게 변경할 내용을 알려 주세요」輸入欄
 [^past-where]: 幫助文件說明，這個開關在「設定」→「Your Claude」裡；在舊介面裡，則在「設定」→「記憶」裡。
 [^wellbeing-name]: 在幫助文件裡，它也以新設定介面的名稱「Wellbeing」出現。可能因介面而異。
 [^quiet-name]: 幫助文件的韓語譯名是「조용한 시간」（安靜時間）。

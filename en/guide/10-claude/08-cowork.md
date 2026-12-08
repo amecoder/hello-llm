@@ -60,8 +60,6 @@ The screen we checked for this guide (free plan) also had no "Chat" or "Cowork" 
 
 ::: details If you are using the older interface (click to expand)
 Once your account gets the new interface, you cannot switch back to the old one.[^one]
-
-<!-- Screenshot needed: "Chat"/"Cowork" selector below the message box, and a screen showing a Cowork task plan -->
 :::
 
 ### How to Hand Off Tasks Well

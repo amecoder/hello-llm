@@ -129,7 +129,21 @@ Es una pantalla del plan gratuito. **Los números rojos son los mismos que los d
 
 En la parte de abajo de esta pantalla está la lista de memorias guardadas.[^screen] Pulsa un tema para leerlo, edítalo con el icono del lápiz o bórralo con «Eliminar» (삭제).[^manage][^your-claude]
 
-<!-- Falta captura de pantalla: lista de temas y botones de edición y «Eliminar» (삭제) en una cuenta con memorias guardadas -->
+::: details Si en la configuración ves «Mi Claude» (내 Claude) en lugar de «Memoria» (메모리) (haz clic para desplegar)
+En la nueva pantalla de configuración, los ajustes de memoria están en la sección «Memoria» (메모리) de «Configuración» (설정) → «Mi Claude» (내 Claude). El nombre del interruptor también cambia un poco: «Generar memoria a partir de chats y sesiones» (채팅 및 세션에서 메모리 생성).[^screen-new-settings]
+Para ver las memorias guardadas, pulsa «Abrir» (열기) junto a «Memoria de Claude» (Claude의 메모리) en la misma sección. La lista se abre aparte.[^screen-new-settings][^your-claude]
+
+![Lista «Memoria de Claude» (Claude의 메모리) en la nueva pantalla de configuración. Con números rojos: ① «Mi Claude» (내 Claude) en el menú lateral, ② las pestañas «Chats y Cowork» (채팅 및 Cowork) y «Claude Code», ③ los botones de lápiz y papelera de una fila y ④ la casilla «Dile a Claude qué quieres cambiar» (Claude에게 변경할 내용을 알려 주세요) abajo. La lista se divide en «Yo» (나), «Temas» (주제), «Ámbitos» (영역) y «Personas» (사람)](../../../guide/10-claude/assets/shot-19-memory-list-marked.png)
+
+*Pantalla web del plan Ultra (2026-12-08). Las memorias se sustituyeron por ejemplos solo en pantalla.*[^screen-new-settings] **Los números rojos corresponden a los de la lista de abajo.**
+
+- ① «Mi Claude» (내 Claude) en el menú lateral — donde se reúnen los ajustes de memoria
+- ② Pestañas «Chats y Cowork» (채팅 및 Cowork) y «Claude Code» — muestran por separado lo recordado en chats y Cowork y los archivos que guardó Claude Code
+- ③ Lápiz y papelera — editar y borrar. Aparecen al pasar el ratón por encima de una fila
+- ④ «Dile a Claude qué quieres cambiar» (Claude에게 변경할 내용을 알려 주세요) — para pedir cambios con tus palabras
+
+Las memorias aparecen en cuatro grupos: «Yo» (나), «Temas» (주제), «Ámbitos» (영역) y «Personas» (사람).[^screen-new-settings]
+:::
 
 Al final de la lista también hay una casilla que dice «Dile a Claude qué quieres cambiar» (Claude에게 변경할 내용을 알려 주세요).[^screen]
 No hace falta ir a la pantalla de configuración. Si lo corriges hablando en el chat, se aplica desde la siguiente conversación.[^manage]
@@ -303,6 +317,7 @@ Siguiente capítulo: [Capítulo 6. Búsqueda e investigación](06-search.md)
 [^academy-context]: Claude Academy, curso «Introduction to Claude Cowork», lección «Standing context: Global instructions and projects». "Your global instructions don't need to be complete on day one." / "those are global-instruction candidates." https://academy.claude.com/courses/introduction-to-claude-cowork/giving-cowork-context (consultado el 2026-10-26)
 [^academy-memory]: Claude Academy, curso «AI capabilities and limitations», lección «Working Memory». "Then open a brand-new conversation and ask a question that assumes it remembers what you taught it. Watch it start from zero." https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory (consultado el 2026-10-26)
 [^your-claude]: En la ayuda, este menú aparece bajo el nombre de la nueva pantalla de configuración, «Configuración» → «Your Claude» (por ejemplo, la lista de memorias está en «Administrar» (관리), junto a «Your memory»). Puede que lo veas así si tu cuenta ya tiene la nueva pantalla de configuración. Sigue los nombres que veas en tu pantalla.
+[^screen-new-settings]: Comprobado directamente en la pantalla web de Claude (plan Ultra, en coreano, nueva pantalla de configuración) el 2026-12-08. Sección «Memoria» (메모리) de «Configuración» (설정) → «Mi Claude» (내 Claude): interruptores 「채팅 검색 및 참조」, 「채팅 및 세션에서 메모리 생성」 y 「민감한 주제를 메모리에 포함」, y 「Claude의 메모리」 "메모리에 저장된 내용을 확인, 추가, 편집 또는 삭제합니다." con el botón 「열기」. Pantalla de la lista: pestañas 「채팅 및 Cowork」 y 「Claude Code」 ("Claude Code가 저장한 파일이 여기에 표시됩니다."), grupos 「나」·「주제」·「영역」·「사람」, columnas 「이름」·「요약」·「마지막 업데이트」·「작업」, botones de editar y borrar en cada fila y la casilla 「Claude에게 변경할 내용을 알려 주세요」 abajo
 [^past-where]: La ayuda indica que este interruptor está en «Configuración» → «Your Claude», y en la pantalla antigua en «Configuración» → «Memoria».
 [^wellbeing-name]: En la ayuda también aparece con el nombre de la nueva pantalla de configuración, «Wellbeing». Puede variar según la pantalla.
 [^quiet-name]: La traducción de la ayuda es «조용한 시간» (horas tranquilas).

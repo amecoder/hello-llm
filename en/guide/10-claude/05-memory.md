@@ -133,7 +133,21 @@ This screenshot is from a Free plan account. **The red numbers match the numbere
 
 Near the bottom of this screen, you will find a list of saved memories.[^screen] Click any topic to read it, then click the pencil icon to edit it or "Delete (삭제)" to remove it.[^manage][^your-claude]
 
-<!-- 스크린샷 필요: 저장된 메모리가 있는 계정에서 주제 목록과 편집·「삭제」 버튼 -->
+::: details If Settings shows "Your Claude (내 Claude)" instead of "Memory (메모리)" (click to expand)
+In the new Settings layout, memory settings are in the "Memory (메모리)" section under "Settings (설정)" → "Your Claude (내 Claude)". The switch name is slightly different too: "Generate memory from chats and sessions (채팅 및 세션에서 메모리 생성)".[^screen-new-settings]
+To see saved memories, click "Open (열기)" next to "Claude's memory (Claude의 메모리)" in the same section. The list opens on its own.[^screen-new-settings][^your-claude]
+
+![The "Claude's memory (Claude의 메모리)" list in the new Settings layout. Red numbers mark ① "Your Claude (내 Claude)" in the side menu, ② the "Chats and Cowork (채팅 및 Cowork)" and "Claude Code" tabs, ③ the pencil and trash can buttons on one row, and ④ the "Tell Claude what you'd like to change (Claude에게 변경할 내용을 알려 주세요)" box at the bottom. The list is grouped into "Me (나)", "Topics (주제)", "Areas (영역)", and "People (사람)"](../../../guide/10-claude/assets/shot-19-memory-list-marked.png)
+
+*This is the Ultra plan web screen (2026-12-08). The memory entries were replaced with examples on screen only.*[^screen-new-settings] **The red numbers match the numbers in the list below.**
+
+- ① "Your Claude (내 Claude)" in the side menu — where memory settings are gathered
+- ② "Chats and Cowork (채팅 및 Cowork)" and "Claude Code" tabs — memories from chats and Cowork, and files saved by Claude Code, shown separately
+- ③ Pencil and trash can — edit and delete. They appear when you hover over a row
+- ④ "Tell Claude what you'd like to change (Claude에게 변경할 내용을 알려 주세요)" — ask for changes in your own words
+
+Memories are shown in four groups: "Me (나)", "Topics (주제)", "Areas (영역)", and "People (사람)".[^screen-new-settings]
+:::
 
 At the very bottom of the list, there is also an input box that says "Tell Claude what you'd like to change (Claude에게 변경할 내용을 알려 주세요)".[^screen]
 You do not even have to go to the Settings screen. If you tell Claude what to change right in a chat, the update will apply starting from your next conversation.[^manage]
@@ -309,6 +323,7 @@ Next chapter: [Chapter 6. Search and Research](06-search.md)
 [^academy-context]: Claude Academy course "Introduction to Claude Cowork", lesson "Standing context: Global instructions and projects". "Your global instructions don't need to be complete on day one." / "those are global-instruction candidates." https://academy.claude.com/courses/introduction-to-claude-cowork/giving-cowork-context (checked on 2026-10-26)
 [^academy-memory]: Claude Academy course "AI capabilities and limitations", lesson "Working Memory". "Then open a brand-new conversation and ask a question that assumes it remembers what you taught it. Watch it start from zero." https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory (checked on 2026-10-26)
 [^your-claude]: In the official help docs, this menu appears under the new Settings layout name, "Settings" → "Your Claude" (for example, the memory list is under "Manage (관리)" next to "Your memory"). If your account has received the new Settings layout, it may look like that. Follow the name shown on your screen.
+[^screen-new-settings]: Verified directly on the Claude web screen (Ultra plan, Korean UI, new Settings layout) on 2026-12-08. The "Memory (메모리)" section under "Settings (설정)" → "Your Claude (내 Claude)": switches 「채팅 검색 및 참조」, 「채팅 및 세션에서 메모리 생성」, 「민감한 주제를 메모리에 포함」, and 「Claude의 메모리」 "메모리에 저장된 내용을 확인, 추가, 편집 또는 삭제합니다." with an 「열기」 button. List screen: 「채팅 및 Cowork」 and 「Claude Code」 tabs ("Claude Code가 저장한 파일이 여기에 표시됩니다."), groups 「나」·「주제」·「영역」·「사람」, columns 「이름」·「요약」·「마지막 업데이트」·「작업」, edit and delete buttons on each row, and a 「Claude에게 변경할 내용을 알려 주세요」 input box at the bottom
 [^past-where]: The official help docs note that this switch is under "Settings" → "Your Claude", or under "Settings" → "Memory" in the older Settings layout.
 [^wellbeing-name]: In the official help docs, this also appears under the new Settings layout name, "Wellbeing". It may vary depending on your screen.
 [^quiet-name]: The Korean help documentation translates this as "조용한 시간".
