@@ -16,6 +16,7 @@ A **project** is a workspace for a single type of work. Each project has its own
 For example, upload a report template file to a "Company Weekly Report" project. Every chat you open inside it will start already knowing that template.
 
 You can create projects on the free plan too. Free accounts can create up to 5 projects.[^projects-how][^projects-limit]
+On the Pro, Max, and Ultra plans, projects are switching to a new version (beta).[^projects] If the "Projects" screen shows "Shall we start a project? (프로젝트를 시작해 볼까요?)," you have the new version. See ["New Version of Projects"](#new-version-of-projects-—-splitting-up-the-work) at the end of this section.[^screen-new-project]
 
 ### How to Create and Fill a Project
 
@@ -72,7 +73,6 @@ Once it switches to RAG, the amount you can add to a project expands by up to 10
 - **Star** a project to find it quickly in the side menu.[^projects-how]
 - You can **archive** finished projects. You cannot delete an archived project right away. "Unarchive (보관 해제)" it first, then delete it.[^projects-how]
 - Sharing projects with other people is only available on Team and Enterprise (company) plans.[^projects]
-- **New version of Projects (beta)**: A new style where one project works like a single conversation is rolling out to some users first. Even when you move over, your instructions, files, and chat history carry over as they are.[^projects] Because this feature is only open to some users right now, this chapter explains how projects work today.
 :::
 
 ### Putting a Reusable Template into Project Instructions
@@ -100,6 +100,28 @@ For example, if this week's note is "Sent quotes to two places. Swapping website
 :::
 
 Now, in any new chat inside this project, all you need to paste is this week's notes.
+
+### New Version of Projects — Splitting Up the Work
+
+On the Pro, Max, and Ultra plans, the **new version of Projects** (beta) is opening up gradually. The free plan still has the projects described above.[^projects]
+
+In the new version, **one project is one conversation**. Say what you need as it comes to mind, and Claude splits the work into several strands. Each strand is called a **thread**, and the threads run at the same time in the cloud (computers on the other side of the internet).[^projects]
+The threads keep working even if you close your laptop. Claude tells you what is finished and what is waiting for your answer.[^projects] That makes it a good fit for big jobs that take more than a day.
+
+![The new "Projects (프로젝트)" screen after clicking "New Project (새 프로젝트)." The "Shall we start a project? (프로젝트를 시작해 볼까요?)" message shows in the background, and the window in the center has ① "Name (이름)," ② "What would you like to work on? (Optional) (어떤 작업을 하고 싶으신가요? (선택 사항))," ③ "Context (Optional) (컨텍스트 (선택 사항))," and a "Create project (프로젝트 생성)" button](../../../guide/10-claude/assets/shot-new-project-marked.png)
+
+*This is the Ultra plan web screen (2026-12-08). We only opened the window and did not create a project.*[^screen-new-project]
+
+- ① "Name (이름)" — The project name
+- ② "What would you like to work on? (어떤 작업을 하고 싶으신가요?)" — Where you write the work to hand off. You can leave it empty
+- ③ "Context (컨텍스트)" — Where you add files or folders. Files you add and files Claude makes are collected here[^projects]
+
+Here is what changes from the old version.
+
+- **Instructions and files work the same way.** Every thread starts already knowing the project instructions.[^projects]
+- **Old projects are moved over gradually.** Instructions, files, chat history, and scheduled tasks all come along, and nothing is lost. If you used a project in the last 30 days, you get an email before it is moved.[^projects]
+- **You cannot share it with other people.**[^projects]
+- **Your usage goes down faster.** That is because several threads run at once. Start with one small job first.[^projects]
 
 <Quiz id="ch207-projects" />
 
@@ -372,7 +394,7 @@ The first video introduces the new style opened to some users first, in which on
 Next chapter: [Chapter 8. Cowork — Handing Off Whole Tasks](08-cowork.md)
 
 [^screen]: Verified directly on the Claude web screen (free plan, Korean UI). Side menu "Projects (프로젝트)" and "Customize (사용자 지정)" / "New Project (새 프로젝트)" and "Example project (예제 프로젝트)" badge on the "Projects" screen / "Skills," "Add connectors (커넥터 추가)," and "Add plugins (플러그인 추가)" in the "+" menu / "Skills," "Connectors (커넥터)," and "Plugins (플러그인)" tabs, "My items (내 항목)" and "Explore (탐색)," "+ Add (+ 추가)," and "Try (체험)" on the "Customize" screen (checked on 2026-10-26)
-[^projects]: Anthropic Help Center, "What are projects?". "Projects allow you to create self-contained workspaces with their own chat histories and knowledge bases." / "For users on Team and Enterprise plans, projects can be shared with other members of your organization" / "Nothing is lost or deleted in the move." https://support.claude.com/en/articles/9517075 (checked on 2026-10-26)
+[^projects]: Anthropic Help Center, "What are projects?". "Projects allow you to create self-contained workspaces with their own chat histories and knowledge bases." / "For users on Team and Enterprise plans, projects can be shared with other members of your organization" / "Nothing is lost or deleted in the move." / "The new version of projects is rolling out in beta on Pro, Max, and Ultra plans in chat, Cowork, and Claude Code." / "a project is one conversation: you say what you need as it comes to you, and Claude breaks the work into parallel threads that run in the cloud." / "if you close your laptop, the threads keep going." / "Every thread starts with the project's instructions" / "Context collects the files you add and the files Claude produces." / "we’ll email you before we move your projects." / "Projects on the new version (beta) can't be shared with other members." / "running several threads at once uses it faster." https://support.claude.com/en/articles/9517075 (checked on 2026-10-26; new-version details checked on 2026-12-08)
 [^projects-how]: Anthropic Help Center, "How can I create and manage projects?". "Free users can create a maximum of five projects." / "Click "+ New Project" in the upper right corner." / "Give your project a name and description (note that Claude will not have access to these details)." / "Anything you upload to this space will be used across all of your chats within that project." / "Claude will use these instructions for all the chats within the project." / "Note: Context is not shared across chats within a project unless the information is added into the project knowledge base." / "While working in a project, Claude uses the project's memory alongside your memory from chats outside of projects, but not memory from other projects." / "There is no way to delete archived projects at this time (you must unarchive it first)." https://support.claude.com/en/articles/9519177 (checked on 2026-10-26)
 [^personal]: Anthropic Help Center, "Understanding Claude's personalization features". "These instructions only apply to chats within that project." https://support.claude.com/en/articles/10185728 (checked on 2026-10-26)
 [^rag]: Anthropic Help Center, "Retrieval augmented generation (RAG) for projects". "RAG for projects is available on paid plans (Pro, Max, Team, and Enterprise)." / "When your project knowledge approaches the context window limit, Claude will automatically enable RAG mode to expand your project's capacity by up to 10x while maintaining quality responses." / "When asking questions, you can reference specific documents by name to help Claude focus its search." https://support.claude.com/en/articles/11473015 (checked on 2026-10-26)
@@ -401,4 +423,5 @@ Next chapter: [Chapter 8. Cowork — Handing Off Whole Tasks](08-cowork.md)
 [^create-name]: In the updated Settings layout, this is called "Create and edit files (파일 생성 및 편집)."
 [^discover-name]: In the help center, this appears as the "Discover (발견)" tab.
 [^skill-upload-name]: In the help center, this appears as "+ Create skill (+ 스킬 만들기)" → "Upload skill (스킬 업로드)."
+[^screen-new-project]: Verified directly on the Claude web screen (Ultra plan, Korean UI). Both `claude.ai/projects` and `claude.ai/cowork/projects` show the "Shall we start a project? (프로젝트를 시작해 볼까요?)" screen with the message "Hand Claude a bigger task. Claude splits up the work, runs several threads at once, and keeps working in the background. (Claude에게 더 큰 작업을 맡겨 보세요. Claude가 작업을 나누고, 여러 스레드를 동시에 실행하며, 백그라운드에서 계속 작업합니다.)" / "Name (이름)," "What would you like to work on? (Optional) (어떤 작업을 하고 싶으신가요? (선택 사항))," and "Context (Optional) (컨텍스트 (선택 사항))" in the "New Project (새 프로젝트)" window. The help center says that turning off "Project coordinator" when creating a new project creates an old-version project, but this screen did not have that switch (checked on 2026-12-08)
 [^screen-connectors]: Verified directly in the message box "+" → "Add connectors (커넥터 추가)" submenu. Items are "Browse connectors (커넥터 둘러보기)" and "Add custom connector (커스텀 커넥터 추가)" (grayed out) (checked on 2026-10-28, web, Free plan)

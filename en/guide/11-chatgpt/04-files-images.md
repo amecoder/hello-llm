@@ -110,32 +110,48 @@ Limit numbers change often, so treat the values above as current as of the check
 
 ## Library — Where Your Uploaded Files Are Kept
 
-Files you upload and files ChatGPT creates are **automatically saved** in Library on the side menu. Library is available on the web.[^library]
-If you want to reuse a file you uploaded earlier, click the + button → Add from library. You do not need to upload the file again.
+Files you upload and files ChatGPT creates are **automatically saved** in one place. What that place is called depends on your plan.[^library]
 
-<!-- 스크린샷 필요: 옆 메뉴 「라이브러리」를 연 화면 (웹, 예시 파일만 보이게) -->
+- **Free · Go**: Library (라이브러리) on the side menu
+- **Plus · Pro**: Space (스페이스) on the side menu. It is the new name that replaces Library
+- **Company plans**: Space if you see it, otherwise Library
+
+They do the same job. In this section, we call both of them "Library."
+
+If you want to reuse a file you uploaded earlier, click the + button → Add from library (라이브러리에서 가져오기). This menu name stays the same on accounts that switched to Space.[^screen-space] You do not need to upload the file again.[^library-add]
+
+![The "Space (스페이스)" screen. Red numbers mark ① "Space (스페이스)" in the icon column on the left, ② "All (전체)," "My items (내 항목)," and "Shared with me (공유받은 항목)," ③ the "Recommended (추천)," "Pages (페이지)," "Slides (슬라이드)," "Sheets (시트)," "Images (이미지)," and "Sites" tabs, and ④ the "Recent (최근)" file list](../../../guide/11-chatgpt/assets/shot-space-marked.png)
+
+*This is the Plus plan web screen (2026-12-08). File names have been replaced with examples on screen only, and file content previews have been removed.*[^screen-space]
+
+- ① "Space (스페이스)" — Opens this screen
+- ② "All," "My items," "Shared with me" — Files you uploaded are in "My items," and things others shared with you are in "Shared with me"
+- ③ Type tabs — Show files by type, such as pages, slides, sheets, and images
+- ④ "Recent (최근)" — Files you used recently
+
+Deleted files go to "Trash (휴지통)" at the very bottom on the left.[^screen-space]
 
 Here are a few things to know.
 
 - **Deleting a chat does not delete its files from Library.** To remove a file, delete it separately inside Library.[^delete][^library-restore]
+- **Deleting a file from Library also removes it from any project that uses it.**[^library] Check first whether a project uses the file as reference material.
 - Files uploaded in **Temporary Chat** ([Chapter 3](03-chats.md)) are not saved to Library.[^library]
 - **Download links inside a chat expire quickly.** Download files created by ChatGPT right away. If an English message like "Download failed" appears, the link may have expired. In that case, ask ChatGPT to make the file again.[^errors]
-
-> **If you see "Space" (스페이스) on your side menu,** treat it as the same place as Library in this section. Library is being renamed to Space.[^space]
 
 ::: details Library storage by plan (click to expand)
 How much you can store in Library depends on your plan.[^library]
 
 | Plan | Library storage |
 |---|---|
-| Free | 500 MB |
+| Free | 512 MB |
 | Go | 4 GB |
 | Plus · Business | 20 GB |
 | Pro | 100 GB |
 :::
 
-::: details Want to know more about Space? (click to expand)
-Space replaces Library, while Projects stay as they are. In Space, besides files, you can also create **pages** (editable documents) to work on together with other people. As of October 24, 2026, the screen in this guide still showed Library.[^space]
+::: details What else you can do in Space (click to expand)
+Space replaces Library, while Projects stay as they are.[^space] In Space, besides files, you can also create **pages** (editable documents) to work on together with other people. Use the "Create (생성)" button at the top right to make one.[^space][^screen-space]
+When you share a page, choose view, comment, or edit for each person under "Share (공유)."[^space] Anyone who can view a page can read the personal details you write in it, so do not put private information there.[^space]
 :::
 
 <Quiz id="ch104-library" />
@@ -247,13 +263,15 @@ This is an official intro video made by the company. The screens and feature nam
 Next chapter: [Chapter 5. Memory and Personalization](05-memory.md)
 
 [^files]: OpenAI Help Center, "Uploading files and audio to ChatGPT". "Select + in the prompt area, then Add photos & files." / "You can't upload a .gdoc file directly." / "maximum size of 512 MB per file" / "capped at 2 million tokens per file" / "size limit of approximately 50 MB" / "Images have a limit of 20 MB per image." / "Free users are limited to 3 file uploads per day." / "capped at 25 GB per user" / "Audio uploads are not available on the Free plan at this time." / "ChatGPT can analyze both text and images in PDFs". https://help.openai.com/en/articles/8555545 (checked on 2026-10-23)
-[^library]: OpenAI Help Center, "Using Library to manage files in ChatGPT". "Library is available on web" / "Select Add from library." / "Free users have up to 500 MB of Library storage." / "scheduled for permanent deletion from OpenAI systems within 30 days" / "files uploaded while using Temporary Chat are not saved to your account or Library". https://help.openai.com/en/articles/20001052 (checked on 2026-10-23)
+[^library]: OpenAI Help Center, "Using Library to manage files in ChatGPT". "On eligible ChatGPT Plus and Pro accounts, Space replaces Library." / "Select Add from library." / Plan table "| Free | Up to 512 MB |" / "Deleting a file from Library also removes it from projects that use it." / "OpenAI schedules deleted files for permanent deletion from its systems within 30 days." / "ChatGPT doesn't save your uploads to Library or Space." https://help.openai.com/en/articles/20001052 (checked on 2026-10-23; Space, storage, and project details checked on 2026-12-08)
 [^image-faq]: OpenAI Help Center, "ChatGPT Image Inputs FAQ". "The model does not perform as well handling images with text of non-Latin alphabets, such as Japanese or Korean." / "The model is not suitable for interpreting specialized medical images like CT scans" / "consider using a photo edit markup tool on your image before uploading." / "ChatGPT can accept video files as attachments through supported upload methods, including on Free plans." / "It may not analyze the entire video or accurately interpret its audio." https://help.openai.com/en/articles/8400551 (checked on 2026-10-24)
 [^errors]: OpenAI Help Center, "Troubleshooting ChatGPT Error Messages". "Ensure that the file is recently generated, files generated by ChatGPT expire quickly". https://help.openai.com/en/articles/7996703 (checked on 2026-10-24)
-[^space]: OpenAI Help Center, "ChatGPT Space: sharing, data, and controls". "It replaces Library, while your Projects stay as they are." / "Pages are editable documents that you can organize inside other pages and work on with other people." https://help.openai.com/en/articles/20001544 (checked on 2026-10-24)
+[^space]: OpenAI Help Center, "ChatGPT Space: sharing, data, and controls". "It replaces Library, while your Projects stay as they are." / "Pages are editable documents that you can organize inside other pages and work on with other people." / Sharing permissions "view, comment on, or edit" / Personal context written on a page: "people who can view the page can read it." https://help.openai.com/en/articles/20001544 (checked on 2026-10-24; sharing details checked on 2026-12-08)
 [^faq]: Pictures made by ChatGPT include **C2PA** (an international standard tag that records how an image was made). You cannot see it on the picture, as it is saved inside the image file itself. Source: OpenAI Help Center, "What is ChatGPT: FAQ". "ChatGPT images include C2PA provenance metadata." https://help.openai.com/en/articles/12677804 (checked on 2026-10-24)
 [^video]: You can also attach videos. This works on the Free plan too. However, availability depends on your device and how you upload. Also, ChatGPT might not understand the entire video or its audio. The source is "ChatGPT Image Inputs FAQ" below.
-[^library-restore]: You can sometimes restore deleted files from Recently Deleted (최근 삭제된 항목). They are scheduled to be permanently deleted within 30 days. The source is "Using Library to manage files in ChatGPT" below.
+[^library-restore]: If "Trash (휴지통)" is available, you can restore deleted files for up to 30 days after deleting them. They are scheduled to be permanently deleted within 30 days. The original help text is "If **Trash** is available, you can restore a file for up to 30 days after you delete it." and the source is "Using Library to manage files in ChatGPT" (checked on 2026-12-08).
+[^library-add]: The help center says that if the menu shows "Recent files" first, choose "Add from library" inside it. Original text: "If you see **Recent files** instead, select **Recent files > Add from library**." https://help.openai.com/en/articles/20001052 (checked on 2026-12-08)
+[^screen-space]: Verified directly on the ChatGPT web screen (Plus plan, Korean UI). `chatgpt.com/library` redirects to `chatgpt.com/space` / On the left: "Create (생성)," "All (전체)," "My items (내 항목)," "Shared with me (공유받은 항목)," "Spaces (스페이스)" (make a new space), "Recent (최근)," and "Trash (휴지통)" / In the main area: a "Create (생성)" button and the "Recommended (추천)," "Pages (페이지)," "Slides (슬라이드)," "Sheets (시트)," "Images (이미지)," and "Sites" tabs / "Add from library (라이브러리에서 가져오기)" in the message box + menu keeps its name (checked on 2026-12-08)
 [^delete]: OpenAI Help Center, "Deleting and archiving chats in ChatGPT". "Deleting a chat does not delete files saved separately in Library." https://help.openai.com/en/articles/8809935 (checked on 2026-10-23)
 [^academy-content]: OpenAI Academy course content (login and registration required). AI Foundations: "Use this template as a model. Rewrite my draft so it follows the same structure and tone." Applied AI Foundations: "Verify" "Check whether a draft is supported by the source" (checked on 2026-10-26)
 [^screen-sketch]: Verified directly by opening Sketch Editor (스케치 편집기) via + menu → Sketch and checking the confirmation dialog when closing ("Continue editing" (계속 편집하기) / "Discard changes" (변경 사항 삭제)) (checked on 2026-10-28, Plus account web app)

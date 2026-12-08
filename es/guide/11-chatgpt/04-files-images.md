@@ -101,28 +101,49 @@ Las cifras de los límites cambian con frecuencia, así que toma los valores de 
 
 ## Biblioteca: donde se reúnen los archivos que subes
 
-Los archivos que subes y los que crea ChatGPT se **guardan automáticamente** en la «Biblioteca» del menú lateral. La biblioteca se usa en la web.[^library]
-Si quieres volver a usar un archivo que subiste la vez anterior, pulsa el botón + → «Importar desde la biblioteca». No hace falta subir el archivo de nuevo.
+Los archivos que subes y los que crea ChatGPT se **guardan automáticamente** en un mismo sitio. El nombre de ese sitio depende del plan.[^library]
 
-<!-- Falta captura de pantalla: pantalla con la «Biblioteca» del menú lateral abierta (web, mostrando solo archivos de ejemplo) -->
+- **Gratuito (Free) y Go**: «Biblioteca» (라이브러리) en el menú lateral
+- **Plus y Pro**: «Space» (스페이스) en el menú lateral. Es el nombre nuevo que sustituye a la biblioteca
+- **Planes de empresa**: si ves «Space», es Space; si no, la biblioteca
 
+Los dos hacen lo mismo. En esta sección los llamamos a los dos «biblioteca».
+
+Si quieres volver a usar un archivo que subiste la vez anterior, pulsa el botón + → «Importar desde la biblioteca» (라이브러리에서 가져오기). En las cuentas que ya tienen «Space», este menú se llama igual.[^screen-space] No hace falta subir el archivo de nuevo.[^library-add]
+
+![Pantalla «Space» (스페이스). Con números rojos: ① «Space» (스페이스) en la columna de iconos de la izquierda, ② «Todo» (전체), «Mis elementos» (내 항목) y «Compartido conmigo» (공유받은 항목), ③ las pestañas «Recomendado» (추천), «Páginas» (페이지), «Presentaciones» (슬라이드), «Hojas» (시트), «Imágenes» (이미지) y «Sites», ④ la lista de archivos «Recientes» (최근)](../../../guide/11-chatgpt/assets/shot-space-marked.png)
+
+*Es una pantalla web del plan Plus (2026-12-08). Los nombres de archivo se cambiaron por ejemplos solo en la pantalla y se borró la vista previa del contenido de los archivos.*[^screen-space]
+
+- ① «Space»: el sitio desde donde se abre esta pantalla
+- ② «Todo», «Mis elementos» y «Compartido conmigo»: lo que subes tú está en «Mis elementos»; lo que te comparten otros, en «Compartido conmigo»
+- ③ Pestañas por tipo: para ver por separado páginas, presentaciones, hojas, imágenes, etc.
+- ④ «Recientes»: los archivos que usaste hace poco
+
+Los archivos que borras se juntan en la «Papelera» (휴지통), abajo del todo a la izquierda.[^screen-space]
+
+Cosas que debes saber.
+
+- **Aunque borres la conversación, los archivos de la biblioteca se conservan.** Si quieres eliminar un archivo, bórralo aparte desde la biblioteca.[^delete][^library-restore]
+- **Si borras un archivo de la biblioteca, también desaparece de los proyectos que lo usaban.**[^library] Antes, comprueba si es un archivo que usas como material de un proyecto.
+- Los archivos subidos en un **chat temporal** ([capítulo 3](03-chats.md)) no se guardan en la biblioteca.[^library]
+- **Los enlaces de descarga dentro de la conversación caducan enseguida.** Descarga enseguida los archivos que crea ChatGPT y, si falla con un mensaje como «Download failed», pídele que los cree de nuevo.[^errors]
+
+::: details Espacio de la biblioteca por plan (haz clic para desplegar)
 El espacio que cabe en la biblioteca depende del plan.[^library]
 
 | Plan | Espacio de la biblioteca |
 |---|---|
-| Free | 500MB |
+| Free | 512MB |
 | Go | 4GB |
 | Plus · Business | 20GB |
 | Pro | 100GB |
+:::
 
-Cosas que debes saber.
-
-- **Aunque borres la conversación, los archivos de la biblioteca se conservan.** Si quieres eliminar un archivo, bórralo aparte desde la biblioteca.[^delete]
-- A veces puedes recuperar un archivo borrado desde «Elementos eliminados recientemente» (최근 삭제된 항목). Además, queda programado para eliminarse de forma permanente en un plazo de 30 días.[^library]
-- Los archivos subidos en un **chat temporal** ([capítulo 3](03-chats.md)) no se guardan en la biblioteca.[^library]
-- **Los enlaces de descarga dentro de la conversación caducan enseguida.** Descarga enseguida los archivos que crea ChatGPT y, si falla con un mensaje como «Download failed», pídele que los cree de nuevo.[^errors]
-
-> **La biblioteca está pasando a llamarse «Space».** Space sustituye a la biblioteca y los proyectos se quedan como están.[^space] En Space, además de archivos, puedes crear **páginas** (page, documentos) que varias personas editan juntas. El 2026-10-24, en la pantalla de esta guía todavía aparecía «Biblioteca». Si en tu menú lateral ves «Space», considera que es el mismo lugar que la biblioteca de esta sección.
+::: details Qué más puedes hacer en Space (haz clic para desplegar)
+Space sustituye a la biblioteca y los proyectos se quedan como están.[^space] En Space, además de archivos, puedes crear **páginas** (page, documentos) que varias personas editan juntas. Se crean con el botón «Crear» (생성), arriba a la derecha.[^space][^screen-space]
+Para compartir una página, en «Compartir» (공유) eliges para cada persona una de estas opciones: ver, comentar o editar.[^space] Lo que escribas sobre ti en una página lo puede leer cualquiera que pueda ver esa página, así que no pongas datos personales.[^space]
+:::
 
 <Quiz id="ch104-library" />
 
@@ -235,11 +256,14 @@ Es un vídeo de presentación hecho por la propia empresa. Los nombres de las pa
 Siguiente capítulo: [Capítulo 5. Memoria y personalización](05-memory.md)
 
 [^files]: Ayuda de OpenAI, «Uploading files and audio to ChatGPT». "Select + in the prompt area, then Add photos & files." / "You can't upload a .gdoc file directly." / "maximum size of 512 MB per file" / "capped at 2 million tokens per file" / "size limit of approximately 50 MB" / "Images have a limit of 20 MB per image." / "Free users are limited to 3 file uploads per day." / "capped at 25 GB per user" / "Audio uploads are not available on the Free plan at this time." / "ChatGPT can analyze both text and images in PDFs". https://help.openai.com/en/articles/8555545 (consultado el 2026-10-23)
-[^library]: Ayuda de OpenAI, «Using Library to manage files in ChatGPT». "Library is available on web" / "Select Add from library." / "Free users have up to 500 MB of Library storage." / "scheduled for permanent deletion from OpenAI systems within 30 days" / "files uploaded while using Temporary Chat are not saved to your account or Library". https://help.openai.com/en/articles/20001052 (consultado el 2026-10-23)
+[^library]: Ayuda de OpenAI, «Using Library to manage files in ChatGPT». "On eligible ChatGPT Plus and Pro accounts, Space replaces Library." / "Select Add from library." / tabla de planes "| Free | Up to 512 MB |" / "Deleting a file from Library also removes it from projects that use it." / "OpenAI schedules deleted files for permanent deletion from its systems within 30 days." / "ChatGPT doesn't save your uploads to Library or Space." https://help.openai.com/en/articles/20001052 (consultado el 2026-10-23; lo de Space, la capacidad y los proyectos, el 2026-12-08)
 [^image-faq]: Ayuda de OpenAI, «ChatGPT Image Inputs FAQ». "The model does not perform as well handling images with text of non-Latin alphabets, such as Japanese or Korean." / "The model is not suitable for interpreting specialized medical images like CT scans" / "consider using a photo edit markup tool on your image before uploading." / "ChatGPT can accept video files as attachments through supported upload methods, including on Free plans." / "It may not analyze the entire video or accurately interpret its audio." https://help.openai.com/en/articles/8400551 (consultado el 2026-10-24)
 [^errors]: Ayuda de OpenAI, «Troubleshooting ChatGPT Error Messages». "Ensure that the file is recently generated, files generated by ChatGPT expire quickly". https://help.openai.com/en/articles/7996703 (consultado el 2026-10-24)
-[^space]: Ayuda de OpenAI, «ChatGPT Space: sharing, data, and controls». "It replaces Library, while your Projects stay as they are." / "Pages are editable documents that you can organize inside other pages and work on with other people." https://help.openai.com/en/articles/20001544 (consultado el 2026-10-24)
+[^space]: Ayuda de OpenAI, «ChatGPT Space: sharing, data, and controls». "It replaces Library, while your Projects stay as they are." / "Pages are editable documents that you can organize inside other pages and work on with other people." / permisos para compartir "view, comment on, or edit" / sobre el contexto personal escrito en una página, "people who can view the page can read it." https://help.openai.com/en/articles/20001544 (consultado el 2026-10-24; lo de compartir, el 2026-12-08)
 [^faq]: Ayuda de OpenAI, «What is ChatGPT: FAQ». "ChatGPT images include C2PA provenance metadata." https://help.openai.com/en/articles/12677804 (consultado el 2026-10-24)
+[^library-restore]: Si hay «Papelera» (휴지통) (Trash), puedes recuperar un archivo hasta 30 días después de borrarlo. Además, queda programado para eliminarse de forma permanente en un plazo de 30 días. El texto original de la ayuda es "If **Trash** is available, you can restore a file for up to 30 days after you delete it." y la fuente es «Using Library to manage files in ChatGPT» (consultado el 2026-12-08).
+[^library-add]: La ayuda dice que, si en el menú aparece primero «Recent files», elijas «Add from library» dentro de él. Texto original: "If you see **Recent files** instead, select **Recent files > Add from library**." https://help.openai.com/en/articles/20001052 (consultado el 2026-12-08)
+[^screen-space]: Comprobado directamente en la pantalla web de ChatGPT (plan Plus, en coreano). `chatgpt.com/library` redirige a `chatgpt.com/space` / a la izquierda, «Crear» (생성), «Todo» (전체), «Mis elementos» (내 항목), «Compartido conmigo» (공유받은 항목), «Space» (스페이스) (crear un espacio nuevo), «Recientes» (최근) y «Papelera» (휴지통) / en el cuerpo, el botón «Crear» (생성) y las pestañas «Recomendado» (추천), «Páginas» (페이지), «Presentaciones» (슬라이드), «Hojas» (시트), «Imágenes» (이미지) y «Sites» / en el menú + del cuadro de entrada, «Importar desde la biblioteca» (라이브러리에서 가져오기) conserva el nombre (consultado el 2026-12-08)
 [^delete]: Ayuda de OpenAI, «Deleting and archiving chats in ChatGPT». "Deleting a chat does not delete files saved separately in Library." https://help.openai.com/en/articles/8809935 (consultado el 2026-10-23)
 [^academy-content]: OpenAI Academy, texto del curso (requiere iniciar sesión y registrarse). AI Foundations: "Use this template as a model. Rewrite my draft so it follows the same structure and tone." Applied AI Foundations: "Verify" "Check whether a draft is supported by the source" (consultado el 2026-10-26)
 [^screen-sketch]: Comprobado directamente: el «Editor de bocetos» (스케치 편집기) abierto desde el menú + → «Boceto» y la ventana de confirmación al cerrar («Seguir editando» (계속 편집하기) y «Descartar cambios» (변경 사항 삭제)) (consultado el 2026-10-28, pantalla web de una cuenta Plus)

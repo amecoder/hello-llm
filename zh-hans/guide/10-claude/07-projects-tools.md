@@ -16,6 +16,7 @@
 比如，在「公司周报」项目里放进汇报模板文件。以后在里面开的对话，每次一开始就知道那个模板。
 
 项目在免费套餐里也可以创建。免费用户最多 5 个。[^projects-how][^projects-limit]
+在 Pro·Max·Ultra 套餐里，项目正在换成新版（测试版）。[^projects] 如果「项目」界面上出现「要开始一个项目吗？（프로젝트를 시작해 볼까요?）」，那就是新版。请看本节末尾的[「新版项目」](#新版项目-—-把工作分开交给它)。[^screen-new-project]
 
 ### 创建和填充的方法
 
@@ -72,7 +73,6 @@
 - 加上**星标**，就能在侧边菜单里很快找到。[^projects-how]
 - 结束的项目可以**归档**。归档的项目不能直接删除。要先「取消归档（보관 해제）」再删。[^projects-how]
 - 和别人共享项目的功能，只有 Team·Enterprise（公司套餐）才有。[^projects]
-- **新版项目（测试版）**：把一个项目当作一场对话来用的新方式，正在从一部分用户开始推送。迁移过去后，指令·文件·对话记录都原样带过去。[^projects] 这还是只对一部分人开放的功能，所以这一章按现在的项目来讲。
 :::
 
 ### 把要反复使用的模板放进指令
@@ -100,6 +100,28 @@
 :::
 
 现在，在项目里的新对话中，只要粘贴这周的备忘就行了。
+
+### 新版项目 — 把工作分开交给它
+
+在 Pro·Max·Ultra 套餐里，**新版项目**（测试版）正在陆续开放。免费套餐暂时还是上面讲的项目。[^projects]
+
+在新版里，**一个项目就是一场对话。** 想到要做的事就直接说，Claude 会把工作分成好几路。这些分支叫**线程**（thread），它们在云端（网络另一头的电脑）同时运行。[^projects]
+就算合上笔记本电脑，线程也会继续工作。Claude 会告诉你哪些已经做完，哪些在等你的回答。[^projects] 所以很适合交给它要花一天以上的大工作。
+
+![在新版「项目」界面点了「新建项目」的样子。后面能看到「要开始一个项目吗？」的提示，中间的窗口里有 ①「名称」、②「你想做什么样的工作？（可选）」、③「上下文（可选）」三栏和「创建项目」按钮](../../../guide/10-claude/assets/shot-new-project-marked.png)
+
+*这是 Ultra 套餐的网页界面（2026-12-08）。没有真的创建项目，只打开窗口截了图。*[^screen-new-project]
+
+- ①「名称（이름）」 — 项目名称
+- ②「你想做什么样的工作？（어떤 작업을 하고 싶으신가요?）」 — 写下要交给它的工作。空着也可以
+- ③「上下文（컨텍스트）」 — 放文件或文件夹的地方。你放进去的文件和 Claude 做出来的文件都会集中在这里[^projects]
+
+和旧版不同的地方如下。
+
+- **指令和文件照样使用。** 所有线程一开始就知道项目指令。[^projects]
+- **旧项目会陆续迁移过去。** 指令、文件、对话记录、定时任务都会一起带过去，不会丢失任何东西。最近 30 天内用过的项目，迁移前会发邮件通知。[^projects]
+- **不能和别人共享。**[^projects]
+- **用量会减得更快。** 因为会同时运行好几个线程。一开始先从一件小事试起吧。[^projects]
 
 <Quiz id="ch207-projects" />
 
@@ -372,7 +394,7 @@ Claude 会问几个问题。比如这个技能做什么、好的结果是什么�
 下一章：[第8章. Cowork — 把整件事交给它](08-cowork.md)
 
 [^screen]: 在 Claude 网页界面（免费套餐，韩语）中亲自确认。侧边菜单「项目（프로젝트）」·「自定义（사용자 지정）」 /「项目」界面的「新建项目（새 프로젝트）」和「示例项目（예제 프로젝트）」标记 /「+」菜单里的「Skills」·「添加连接器（커넥터 추가）」·「添加插件（플러그인 추가）」 /「自定义」界面的「Skills」·「连接器（커넥터）」·「插件（플러그인）」标签页，「我的项目（내 항목）」·「探索（탐색）」，「+ 添加（추가）」，「试用（체험）」（确认日期 2026-10-26）
-[^projects]: Anthropic 帮助文档，《What are projects?》。"Projects allow you to create self-contained workspaces with their own chat histories and knowledge bases." / "For users on Team and Enterprise plans, projects can be shared with other members of your organization" / "Nothing is lost or deleted in the move." https://support.claude.com/en/articles/9517075 （确认日期 2026-10-26）
+[^projects]: Anthropic 帮助文档，《What are projects?》。"Projects allow you to create self-contained workspaces with their own chat histories and knowledge bases." / "For users on Team and Enterprise plans, projects can be shared with other members of your organization" / "Nothing is lost or deleted in the move." / "The new version of projects is rolling out in beta on Pro, Max, and Ultra plans in chat, Cowork, and Claude Code." / "a project is one conversation: you say what you need as it comes to you, and Claude breaks the work into parallel threads that run in the cloud." / "if you close your laptop, the threads keep going." / "Every thread starts with the project's instructions" / "Context collects the files you add and the files Claude produces." / "we’ll email you before we move your projects." / "Projects on the new version (beta) can't be shared with other members." / "running several threads at once uses it faster." https://support.claude.com/en/articles/9517075 （确认日期 2026-10-26，新版内容为 2026-12-08）
 [^projects-how]: Anthropic 帮助文档，《How can I create and manage projects?》。"Free users can create a maximum of five projects." / "Click "+ New Project" in the upper right corner." / "Give your project a name and description (note that Claude will not have access to these details)." / "Anything you upload to this space will be used across all of your chats within that project." / "Claude will use these instructions for all the chats within the project." / "Note: Context is not shared across chats within a project unless the information is added into the project knowledge base." / "While working in a project, Claude uses the project's memory alongside your memory from chats outside of projects, but not memory from other projects." / "There is no way to delete archived projects at this time (you must unarchive it first)." https://support.claude.com/en/articles/9519177 （确认日期 2026-10-26）
 [^personal]: Anthropic 帮助文档，《Understanding Claude's personalization features》。"These instructions only apply to chats within that project." https://support.claude.com/en/articles/10185728 （确认日期 2026-10-26）
 [^rag]: Anthropic 帮助文档，《Retrieval augmented generation (RAG) for projects》。"RAG for projects is available on paid plans (Pro, Max, Team, and Enterprise)." / "When your project knowledge approaches the context window limit, Claude will automatically enable RAG mode to expand your project's capacity by up to 10x while maintaining quality responses." / "When asking questions, you can reference specific documents by name to help Claude focus its search." https://support.claude.com/en/articles/11473015 （确认日期 2026-10-26）
@@ -401,4 +423,5 @@ Claude 会问几个问题。比如这个技能做什么、好的结果是什么�
 [^create-name]: 在新设置界面里，名称是「파일 생성 및 편집」（创建和编辑文件）。
 [^discover-name]: 在帮助文档里写作「발견」标签页（发现）。
 [^skill-upload-name]: 在帮助文档里写作「+ 创建技能」→「上传技能」。
+[^screen-new-project]: 在 Claude 网页界面（Ultra 套餐，韩语）中亲自确认。`claude.ai/projects` 和 `claude.ai/cowork/projects` 都出现「要开始一个项目吗？（프로젝트를 시작해 볼까요?）」界面和 "Claude에게 더 큰 작업을 맡겨 보세요. Claude가 작업을 나누고, 여러 스레드를 동시에 실행하며, 백그라운드에서 계속 작업합니다."（把更大的工作交给 Claude 吧。Claude 会拆分工作，同时运行多个线程，并在后台持续工作。）提示 /「新建项目」窗口里的「이름」（名称）·「어떤 작업을 하고 싶으신가요? (선택 사항)」（你想做什么样的工作？（可选））·「컨텍스트 (선택 사항)」（上下文（可选））。帮助文档写着创建新项目时关掉「Project coordinator」就会创建旧版，但这个界面上没有那个开关（确认日期 2026-12-08）
 [^screen-connectors]: 亲自确认输入框「+」→「添加连接器」的子菜单。条目为「커넥터 둘러보기」「커스텀 커넥터 추가」（灰色显示）（确认日期 2026-10-28，网页，免费（Free）套餐）
