@@ -15,7 +15,7 @@ This guide is based on Claude's **new screen**. The account used for the screens
 
 Names and chat titles in this screenshot have been replaced with examples (free plan). **The red numbers match the numbers in the table in the "Sidebar" section below.**
 
-On the new screen, regular chats and **Cowork** (a feature where you hand Claude a whole multi-step task, [Chapter 8](08-cowork.md)) are usually **combined into a single conversation.** So you do not need to pick a mode before you start. Just type in the message box.[^new]
+On the new screen, regular chats and **Cowork** (a feature where you hand Claude a whole multi-step task, [Chapter 9](09-cowork.md)) are usually **combined into a single conversation.** So you do not need to pick a mode before you start. Just type in the message box.[^new]
 
 There are three things to notice in the picture.
 
@@ -58,10 +58,10 @@ Here is what each number in the home screen picture above points to.[^screen]
 | ② | Sidebar | "Starred (고정됨)", "Recents (최근 항목)" | List of past chats ([Chapter 3](03-chats.md)) |
 | ③ | Center | Message box "How can I help you today? (오늘 어떤 도움을 드릴까요?)" | Where you type your questions |
 | ④ | Bottom left of message box | "+" | Add files, connectors, and more |
-| ⑤ | Below message box, left | "Project (프로젝트)" | Choose a project ([Chapter 7](07-projects-tools.md)) |
+| ⑤ | Below message box, left | "Project (프로젝트)" | Choose a project ([Chapter 7](07-projects.md)) |
 | ⑥ | Below message box, right | "Sonnet 5.5 Medium (Sonnet 5.5 중간)" | Model and effort menu |
 | ⑦ | Next to ⑥ | "Manual (수동)" | Permission mode (whether to ask first) |
-| ⑧ | Right of message box | Microphone and sound wave icons | Dictation, voice mode ([Chapter 10](10-voice-mobile.md)) |
+| ⑧ | Right of message box | Microphone and sound wave icons | Dictation, voice mode ([Chapter 12](12-voice-mobile.md)) |
 | ⑨ | Top right | Ghost icon | Incognito mode ([Chapter 3](03-chats.md)) |
 | ⑩ | Bottom left | "Hana Kim · Free (김하나 · Free)" | Account menu (Settings, Language, "Get help") |
 
@@ -89,7 +89,7 @@ Click the **"+" button** at the bottom left of the message box or type **"/"** i
 This is the free plan screen. **The red numbers match the numbers in the list below.**[^screen]
 
 - ① "Upload or add files (파일 업로드 또는 추가)": Upload documents or photos from your computer. You can also drag and drop files into the message box ([Chapter 4](04-files-artifacts.md)).[^upload]
-- ② "Skills", ③ "Add connectors (커넥터 추가)", ④ "Design system (디자인 시스템)", ⑤ "Add plugins (플러그인 추가)": Menus that attach extra features to Claude. Skills, connectors, and plugins are covered in [Chapter 7](07-projects-tools.md).
+- ② "Skills", ③ "Add connectors (커넥터 추가)", ④ "Design system (디자인 시스템)", ⑤ "Add plugins (플러그인 추가)": Menus that attach extra features to Claude. Skills, connectors, and plugins are covered in [Chapter 8](08-connectors-skills.md).
 - ⑥ "Memory (메모리)": If there is a checkmark, it is turned on ([Chapter 5](05-memory.md)).
 
 At first, knowing just ① is enough.
@@ -104,7 +104,7 @@ Claude does more than write answers. While working, it may use a new tool or ope
 - ① "Manual (수동)": "Claude asks for confirmation before using a new tool or opening a new site." This is the default for free accounts.[^screen]
 - ② "Auto (자동)": "Claude runs on its own and pauses to check with you if something looks unsafe."[^screen]
 
-On Pro and Max, the default is "Auto" (자동).[^new] At first, it is safer to leave it on "Manual". That is because Claude will ask you first before using a new tool or opening a new website. When you give it a task with big consequences, like sending messages, stay close and watch what it does. See [Chapter 8](08-cowork.md#choosing-how-it-asks-—-permission-modes) for details.[^new]
+On Pro and Max, the default is "Auto" (자동).[^new] At first, it is safer to leave it on "Manual". That is because Claude will ask you first before using a new tool or opening a new website. When you give it a task with big consequences, like sending messages, stay close and watch what it does. See [Chapter 9](09-cowork.md#choosing-how-it-asks-—-permission-modes) for details.[^new]
 
 You do not need to memorize every menu. If you are not sure what you can do, just ask Claude directly.
 
@@ -288,7 +288,7 @@ Among the ① left menus, you only need to know a few at first.[^screen]
 |---|---|---|
 | "General (일반)" | Theme (light/dark), fonts, voice language | This chapter |
 | "Account (계정)" | Your name, "Claude instructions (Claude 지침)", logged-in devices | [Chapter 3](03-chats.md), [Chapter 5](05-memory.md) |
-| "Privacy (개인정보보호)" | Shared chats, export data | [Chapter 3](03-chats.md), [Chapter 9](09-privacy.md) |
+| "Privacy (개인정보보호)" | Shared chats, export data | [Chapter 3](03-chats.md), [Chapter 11](11-privacy.md) |
 | "Billing (결제)" | Change or cancel plan, receipts | [Chapter 1](01-getting-started.md#what-to-know-before-switching-to-a-paid-plan) |
 | "Capabilities (기능)" | Automatic model switching | This chapter |
 | "Memory (메모리)" | What Claude remembers | [Chapter 5](05-memory.md) |
@@ -301,7 +301,7 @@ Paid plans also have a "Usage" (사용량) screen where you can check your remai
 
 **Changing the display language**: Choose it under ② "Language" in the account menu.[^lang][^screen] The web and desktop apps are available in 11 languages, including Korean.[^lang]
 Regardless of the display language, Claude **replies in the language you type in.** Even if your screen is in English, if you ask in Korean, it answers in Korean.[^lang]
-The language used in voice mode is set separately. Choose it in Settings → "General" → "Voice (음성)" under ③ "Language" ([Chapter 10](10-voice-mobile.md)).[^screen]
+The language used in voice mode is set separately. Choose it in Settings → "General" → "Voice (음성)" under ③ "Language" ([Chapter 12](12-voice-mobile.md)).[^screen]
 
 **Using dark mode**: In Settings → "General" → "Appearance (화면 모드)", click one of the System, Light, or Dark icons under ② "Theme (테마)".[^screen] If you pick System, it follows your computer's or phone's setting.[^appearance]
 If the text is hard to read, try changing "Interface font (인터페이스 글꼴)" or "Response font (응답 글꼴)" in the same section.[^screen] A "Dyslexic Friendly" (난독증 친화적) font is said to be available too. It may vary depending on your screen.[^appearance]
@@ -336,7 +336,7 @@ Settings menu names may vary depending on your screen.
 
 | Term | One-line meaning |
 |---|---|
-| Cowork | A feature where you hand off multi-step tasks as a whole ([Chapter 8](08-cowork.md)) |
+| Cowork | A feature where you hand off multi-step tasks as a whole ([Chapter 9](09-cowork.md)) |
 | Sidebar | The vertical menu attached to the left side of the screen |
 | Recents | The list of recent chats and tasks |
 | Effort | The setting that decides how much care Claude puts into a single reply |

@@ -6,12 +6,14 @@ export const CLAUDE_CHAPTER_TITLE_EN: Record<number, string> = {
   204: "Chapter 4. Files and Artifacts",
   205: "Chapter 5. Memory and Personalization",
   206: "Chapter 6. Search and Research",
-  207: "Chapter 7. Projects, Connectors, and Skills",
-  208: "Chapter 8. Cowork",
-  209: "Chapter 9. Privacy and Safety",
-  210: "Chapter 10. Voice and Phone",
-  211: "Chapter 11. Hands-on Exercises",
-  212: "Chapter 12. Working Like an Expert",
+  207: "Chapter 7. Projects",
+  208: "Chapter 8. Connectors, Skills, and Plugins",
+  209: "Chapter 9. Cowork",
+  210: "Chapter 10. Browser, Computer, and Safety",
+  211: "Chapter 11. Privacy and Safety",
+  212: "Chapter 12. Voice and Phone",
+  213: "Chapter 13. Hands-on Exercises",
+  214: "Chapter 14. Working Like an Expert",
 }
 
 export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: readonly string[]; explain: string }> = {
@@ -425,7 +427,17 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "Project instructions and Project knowledge are used across every chat in that Project. Claude cannot read the Project title or description. Even inside the same Project, full chat history does not automatically carry over from one chat to the next.",
   },
-  "ch207-connectors": {
+  "ch207-new-version": {
+    prompt: "A friend just started using the new version of Projects on the Pro plan. What is good advice?",
+    choices: [
+      "Keep the laptop open until the work is done, since closing it stops the threads",
+      "Copy your chat history first, since moving old projects deletes it",
+      "Start with a small task, since running several threads at once uses up usage faster",
+      "Keep personal files out, since new-version projects are shared with your team",
+    ],
+    explain: "The new version runs several threads at once, so it uses up your usage faster. That is why it helps to start with one small task. Threads keep working even if you close your laptop, nothing is lost when old projects are moved, and new-version projects cannot be shared with other people.",
+  },
+  "ch208-connectors": {
     prompt: "You are about to try Connectors, which link Claude to other apps, for the first time. What is the safe way to connect them?",
     choices: [
       "Connect everything since it lets you see company files you couldn't open before",
@@ -435,7 +447,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "When connected, Claude can read and sometimes change data within your account's permissions, so connect only trusted services you truly need. It cannot see files you didn't have access to, it doesn't train on connected app data, and Connectors work on Free too.",
   },
-  "ch207-tool-access": {
+  "ch208-tool-access": {
     prompt: "After connecting more than ten apps, your chats keep hitting the length limit quickly. What should you do?",
     choices: [
       "Disconnecting unused apps is the only way to fix this",
@@ -445,7 +457,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "Each connected app takes up room in your conversation. If you have ten or more, switch to \"On demand\" so Claude loads only the tools it needs. \"Always available\" uses more space right from the start, and this setting applies only to the current chat.",
   },
-  "ch207-skills": {
+  "ch208-skills": {
     prompt: "You downloaded an \"Automatic Report Writer\" Skill (a file that packages a way of working) made by someone on the internet. What should you think about before installing it?",
     choices: [
       "Check whether the Skill comes from a source you can trust",
@@ -455,7 +467,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "The biggest risks with Skills are prompt injection—hidden instructions that hijack Claude—and data leaks. Only install Skills from sources you trust. Because Skills load only when relevant to your task, installing several takes up very little chat space.",
   },
-  "ch207-plugins": {
+  "ch208-plugins": {
     prompt: "You installed a sales plugin, but the price quotes it creates don't match your team's template. What should you do?",
     choices: [
       "Delete it and look for another one since plugins cannot be adjusted",
@@ -465,7 +477,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "Downloaded plugins are built around general workflows, so they may not match yours out of the box. Show Claude a real example of what you use and ask it to adjust. Plugins require a paid plan, and you should only install ones from trusted sources.",
   },
-  "ch208-what": {
+  "ch209-what": {
     prompt: "You want Claude to compare the tables in your \"Q3 Sales\" folder and give you a one-page summary document. How should you ask Cowork, which handles multi-step jobs end to end?",
     choices: [
       "Ask for the sales numbers first, then ask for each next step one by one",
@@ -475,7 +487,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "When delegating a task, describe the outcome you want rather than asking step-by-step questions. Once you state the goal, Claude works through the steps. You don't need a terminal, and Cowork tasks themselves cannot be shared with others.",
   },
-  "ch208-start": {
+  "ch209-start": {
     prompt: "You want to hand off just this one task to Cowork without using Claude's Memory. When and how should you do that?",
     choices: [
       "Delete the task after it finishes so Memory turns off too",
@@ -485,7 +497,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "Cowork shares Memory with regular chats. To run a single task without Memory, turn off \"Memory\" in the \"+\" menu before sending your first message. You cannot change this after the task has started.",
   },
-  "ch208-modes": {
+  "ch209-modes": {
     prompt: "You are asking Claude to send messages under your name on a website you have never used before. Which approval mode makes the most sense?",
     choices: [
       "\"Manual,\" which asks before using a new tool or website",
@@ -495,7 +507,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "For unfamiliar tools or websites, messages sent under your name, or actions that are hard to undo, set the mode to \"Manual\" and watch closely. \"Auto\" only pauses to ask when something looks risky.",
   },
-  "ch208-devices": {
+  "ch209-devices": {
     prompt: "On the Pro plan, you used the desktop app to ask Cowork to organize a folder on your computer. What do you need to do so the task can reach your files?",
     choices: [
       "Select \"On my computer only\" in Settings",
@@ -505,7 +517,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "Starting October 6, 2026, new Cowork tasks on Pro and Max run in the cloud, and the \"On my computer only\" option was removed. Your folder stays on your computer, and Claude can reach it only while the desktop app is open. If you close the app, the task keeps running in the cloud but cannot reach your local files.",
   },
-  "ch208-scheduled": {
+  "ch209-scheduled": {
     prompt: "Which job is the best fit to try first as a scheduled task that runs automatically on a set schedule?",
     choices: [
       "Sending weekly update emails to clients under your name",
@@ -515,7 +527,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "Because you aren't watching when a scheduled task runs, start with low-risk jobs like summaries. Avoid scheduling tasks that send messages, make purchases, or do things that are hard to undo.",
   },
-  "ch208-browser": {
+  "ch210-browser": {
     prompt: "What should you do before turning on \"Computer use,\" where Claude looks at your screen and clicks and types for you?",
     choices: [
       "Leave your banking app open so Claude can use it right away",
@@ -525,7 +537,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "Computer use views your screen by taking screenshots, so anything open on screen is visible to Claude. Close sensitive files and apps before starting, and do not grant access to banking, medical, or government apps.",
   },
-  "ch208-safety": {
+  "ch210-safety": {
     prompt: "While organizing your emails with Cowork, Claude suddenly asks for your bank account details out of nowhere. What should you do?",
     choices: [
       "Stop the task right away and report it with the feedback button",
@@ -535,7 +547,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "This could be a hidden instruction inside an email or web page Claude read (prompt injection). If Claude starts acting strangely or asks for sensitive info you never brought up, stop the task right away and report it. Even with safeguards, the risk is never zero, and you are responsible for what happens.",
   },
-  "ch209-training": {
+  "ch211-training": {
     prompt: "Because you often talk about family health, you don't want your future chats used to train AI models. What should you do?",
     choices: [
       "Turn off the model training toggle under \"Privacy\"",
@@ -545,7 +557,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "\"Help improve our AI models\" under \"Settings\" → \"Privacy\" controls whether your chats are used for training. Open your settings to check what it is set to. Sending thumbs-up or thumbs-down feedback actually stores that chat for up to 5 years.",
   },
-  "ch209-retention": {
+  "ch211-retention": {
     prompt: "You have a chat you don't want to keep, and you don't want it used for future training either. What should you do?",
     choices: [
       "Click thumbs-down on that chat to flag it",
@@ -555,7 +567,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "Deleted chats are removed from the servers within 30 days and are not used for future training. Giving thumbs-up or thumbs-down feedback keeps the chat for up to 5 years instead. Memories created from that chat still remain, so delete those separately.",
   },
-  "ch209-access": {
+  "ch211-access": {
     prompt: "You want to paste medical records and your national ID number into a chat and ask Claude to organize them. What is the best approach?",
     choices: [
       "Paste the ID number too since everything is encrypted",
@@ -565,7 +577,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "By default, staff cannot read your chats and your data is encrypted. However, chats sent with feedback, flagged for policy review, or opted into training may be viewed by authorized staff. Be very careful with highly sensitive details like national ID numbers or medical records.",
   },
-  "ch209-export": {
+  "ch211-export": {
     prompt: "You want to back up your chats before deleting your account, and you normally use only the mobile app. What should you do?",
     choices: [
       "Tap export right inside the mobile app's Settings",
@@ -575,7 +587,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "Data export isn't available in the mobile app—use \"Settings\" → \"Privacy\" on the web or desktop app. The download link sent by email expires after 24 hours, and exported files cannot be imported into another personal account.",
   },
-  "ch209-delete": {
+  "ch211-delete": {
     prompt: "Someone on a paid (Pro) plan wants to delete their account. What should they do first?",
     choices: [
       "Delete the app from their phone and reinstall it first",
@@ -585,7 +597,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "On Pro or Max, cancel your subscription first and delete your account after the current billing period ends. Account deletion cannot be undone, so export any chats you need ahead of time.",
   },
-  "ch209-mistakes": {
+  "ch211-mistakes": {
     prompt: "The AI says, \"I sent the email to your teammates.\" What is the smartest thing to do?",
     choices: [
       "Check whether the email tool is connected and look in your Sent folder",
@@ -595,7 +607,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "Sometimes AI claims it completed an action even when no tool is connected. Always verify it yourself, or ask Claude to just write a draft from the start.",
   },
-  "ch209-safeguards": {
+  "ch211-safeguards": {
     prompt: "You think your account was suspended by mistake. How do you submit an appeal?",
     choices: [
       "Make a second account using a different email address",
@@ -605,7 +617,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "The appeal form appears when you log in to claude.ai using the suspended account.",
   },
-  "ch209-crisis": {
+  "ch211-crisis": {
     prompt: "A friend was talking through a tough time with Claude and saw a helpline banner pop up. They are worried clicking it might hurt their account. What should you tell them?",
     choices: [
       "Whether to use it is up to you, and there is no penalty for clicking it",
@@ -615,7 +627,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "Using the banner is completely optional and never affects your account. Your chat is not sent to the helpline, and you can also look up support services anytime at claude.findahelpline.com. If anyone is in immediate danger, contact emergency services right away.",
   },
-  "ch210-difference": {
+  "ch212-difference": {
     prompt: "You want to ask questions out loud and hear Claude's answers spoken back to you. Which feature should you use?",
     choices: [
       "Dictation (microphone icon)",
@@ -625,7 +637,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "Voice mode lets you speak your question and hear the answer out loud. Dictation turns your voice into text and gives you a written reply.",
   },
-  "ch210-dictation": {
+  "ch212-dictation": {
     prompt: "Using dictation on your phone, you spoke and sent a question that included someone's name. What is a good thing to do next?",
     choices: [
       "Say it again in English since Korean dictation does not work",
@@ -635,7 +647,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "Names of people or places can be misheard when transcribed. After sending, glance at your question in the chat window to check. Dictation supports 12 languages including Korean, and before sending you can tap \"X\" to cancel.",
   },
-  "ch210-voice": {
+  "ch212-voice": {
     prompt: "You are using voice mode in a noisy cafe and Claude keeps mishearing you. What can you do?",
     choices: [
       "Speak much louder and faster",
@@ -645,7 +657,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "Push to Talk listens only while you press and hold the button, making it much more accurate when it is noisy or other people are talking nearby.",
   },
-  "ch210-settings": {
+  "ch212-settings": {
     prompt: "You changed the app's screen language to Korean, but voice mode still speaks in another language. Why is that?",
     choices: [
       "Because voice mode supports English only",
@@ -655,7 +667,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "Changing the app display language does not change the spoken voice language. Pick your voice language separately under \"Settings\" → \"General\" → \"Voice\" → \"Language.\"",
   },
-  "ch210-privacy": {
+  "ch212-privacy": {
     prompt: "You want to use voice mode on the subway to talk about a hospital appointment. What is the best way to handle it?",
     choices: [
       "Speak freely since voice conversations leave no written record",
@@ -665,7 +677,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "Voice conversations are saved as text transcripts in your chat history, and people nearby can hear both you and Claude. Wear earphones or use dictation quietly, and never say sensitive information out loud.",
   },
-  "ch210-shortcuts": {
+  "ch212-shortcuts": {
     prompt: "You got a notice that you hit your usage limit. Can you keep asking questions through the iPhone widget or \"Ask Claude\"?",
     choices: [
       "Yes, you can keep asking regardless of limits if you don't open the app",
@@ -675,7 +687,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "Widgets, Shortcuts, and lock screen buttons that call Claude without opening the app all count toward the same usage limit. \"Ask Claude\" and Shortcuts use the default model shown when you open the app.",
   },
-  "ch210-apps": {
+  "ch212-apps": {
     prompt: "In the mobile app, you asked Claude to write an email telling your manager you will be late, and your mail app opened. What should you do next?",
     choices: [
       "Review the recipient and message, then tap Send yourself",
@@ -685,7 +697,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "Claude only hands off a pre-filled draft to your mail app. You still need to read it over, make edits, and tap Send yourself. Claude does not access your contacts directly either.",
   },
-  "ch211-how": {
+  "ch213-how": {
     prompt: "For a practice exercise, you need to upload files and try changing settings. How should you practice?",
     choices: [
       "Use an incognito chat with real company documents",
@@ -695,7 +707,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "For exercises involving history, files, and settings, use a regular chat with made-up sample data instead of real information. In the new layout, you cannot create files in incognito chats. Giving thumbs-up or thumbs-down stores that chat for up to 5 years, so skip those buttons while practicing.",
   },
-  "ch211-check": {
+  "ch213-check": {
     prompt: "You finished practicing with sample data and deleted all your practice chats. What else should you check to clean up your practice trail?",
     choices: [
       "Stop here since deleting the chats also erases memories and shared links",
@@ -705,7 +717,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "Deleting a chat leaves behind any memories created from it, so remove those separately in \"Settings\" → \"Memory.\" Turn off unneeded links under \"Shared chats,\" and check \"Active sessions\" for unfamiliar devices. The phone you logged in with during practice is your own device.",
   },
-  "ch212-tools": {
+  "ch214-tools": {
     prompt: "You want to polish the wording of a neighborhood event flyer together with Claude. Which feature should you start with?",
     choices: [
       "Research, which gathers sources into a long report",
@@ -715,7 +727,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "Look at the shape of your task before picking a menu item. When you want to ask, tweak, and think together, a regular chat is the right fit—and for most tasks, a regular chat is all you need.",
   },
-  "ch212-layers": {
+  "ch214-layers": {
     prompt: "Every time you write a report, you find yourself explaining the exact same steps to Claude. What should you try creating?",
     choices: [
       "A brand-new account",
@@ -725,7 +737,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "When you keep repeating the same step-by-step workflow, it is time to turn it into a Skill. Use Instructions for rules you want in every chat, and a Project for ongoing work on one topic. Once you make a Skill, try asking twice—once with it on and once with it off—to compare.",
   },
-  "ch212-data": {
+  "ch214-data": {
     prompt: "You uploaded a CSV file of sales records and asked Claude to analyze it. How can you get a chart from it?",
     choices: [
       "You can only get a written explanation since Claude cannot make charts",
@@ -735,7 +747,7 @@ export const CLAUDE_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
     ],
     explain: "According to the help docs, when you upload table files like CSV or TSV, Claude can analyze them, draw charts, and even save those charts as image files like PNG. Before trusting the numbers, test it against past data you already know.",
   },
-  "ch212-academy": {
+  "ch214-academy": {
     prompt: "Someone who isn't comfortable reading English wants to take Anthropic's online course (Claude Academy \"AI Fluency\"). What should they do?",
     choices: [
       "Use their browser's translate feature to read the course in Korean",

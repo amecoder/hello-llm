@@ -119,7 +119,7 @@ Si usabas ChatGPT o Claude y te pasas a Gemini, **puedes traer tus recuerdos y t
 
 **Traer las conversaciones** se hace en ③. Sube con «Añadir» el archivo ZIP que exportaste de ChatGPT o de Claude.[^import][^screen]
 
-- En ChatGPT, se obtiene en «Configuración > Gestión de datos» (데이터 관리), con «Exportar datos» (데이터 내보내기); en Claude, en «Configuración» → «Privacidad» (개인정보보호), con «Exportar datos». Para el camino detallado, mira el [capítulo 8 de ChatGPT](../11-chatgpt/08-privacy.md#exportar-datos) y el [capítulo 9 de Claude](../10-claude/09-privacy.md#descargar-tus-datos). La ayuda de Gemini traduce este menú como «Controles de datos» (데이터 제어), pero el nombre que esta guía comprobó en la pantalla de ChatGPT es «Gestión de datos».[^import]
+- En ChatGPT, se obtiene en «Configuración > Gestión de datos» (데이터 관리), con «Exportar datos» (데이터 내보내기); en Claude, en «Configuración» → «Privacidad» (개인정보보호), con «Exportar datos». Para el camino detallado, mira el [capítulo 8 de ChatGPT](../11-chatgpt/08-privacy.md#exportar-datos) y el [capítulo 11 de Claude](../10-claude/11-privacy.md#descargar-tus-datos). La ayuda de Gemini traduce este menú como «Controles de datos» (데이터 제어), pero el nombre que esta guía comprobó en la pantalla de ChatGPT es «Gestión de datos».[^import]
 - Cada archivo puede ocupar hasta 5 GB y se pueden subir hasta 5 al día.[^import]
 - Si vuelves a subir el mismo ZIP, se añaden las conversaciones nuevas y se sobrescriben las que ya habías importado antes.[^import]
 

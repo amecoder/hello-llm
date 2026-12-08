@@ -259,7 +259,7 @@ Las cuatro capacidades del curso AI Fluency se relacionan con esta guía así:
 - **Diligence (responsabilidad)**: indicas que usaste IA y asumes la responsabilidad de lo que entregas. Son los «Hábitos que debes mantener» del [capítulo 9, «3. Derechos de autor»](09-safety.md#_3-derechos-de-autor-—-lo-que-se-crea-y-lo-que-se-introduce).
 
 Las páginas en inglés puedes leerlas con la función de traducción de un navegador como Chrome (clic derecho en la página → «Traducir al español»).
-Los demás cursos de Claude Academy están reunidos en el [capítulo 12](../10-claude/12-expert.md) de la etapa de Claude.
+Los demás cursos de Claude Academy están reunidos en el [capítulo 14](../10-claude/14-expert.md) de la etapa de Claude.
 
 <Quiz id="ch10-academy" />
 

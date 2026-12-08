@@ -164,7 +164,7 @@ https://www.example.com/news/12345
 レポートが長くもっともらしいほど、確認を飛ばしやすくなります。結論に使われている数字から、出典を開いて照らし合わせましょう。
 
 ::: details メール・カレンダーのような他のアプリを連携してある場合（クリックして開く）
-Claudeには、メール・カレンダーのような他のアプリを連携できます。このように連携したアプリを**コネクタ**といいます（[7章](07-projects-tools.md)）。まだ連携したことがなければ、このボックスは読み飛ばして大丈夫です。
+Claudeには、メール・カレンダーのような他のアプリを連携できます。このように連携したアプリを**コネクタ**といいます（[8章](08-connectors-skills.md)）。まだ連携したことがなければ、このボックスは読み飛ばして大丈夫です。
 
 - **連携したアプリも使います。** コネクタをオンにしてあれば、リサーチ中は毎回確認せずにそのツールを使います。[^research]
 - **スマホで始めるとウェブだけを探します。** コネクタを飛ばしても、とくに知らせてくれません。連携したアプリの資料まで必要なら、Webまたはデスクトップで始めましょう。[^research]
@@ -225,7 +225,7 @@ Claudeには、メール・カレンダーのような他のアプリを連携�
 
 <ChapterDone :chapter="206" />
 
-次の章: [7章 プロジェクト・コネクタ・スキル](07-projects-tools.md)
+次の章: [第7章 プロジェクト — 資料と指示をひとつに](07-projects.md)
 
 [^search]: Anthropic ヘルプ、「Enable and use web search」. "You can have Claude search the internet to provide you with up-to-date information and insights when using the following models:" / "A checkmark will appear next to “Web search” when it’s enabled." / "Note: If you have the new Claude experience, there's no web search toggle. Claude searches the web when it helps." / "If you want to ensure that Claude uses web search, include "Search the web" or "Use web search" in your prompt to Claude." / "Claude selects images from web search results, powered by Bing, and displays them alongside its text response." / "Every response includes citations, so you can easily verify sources yourself." / "Claude may use your location (inferred from your IP address) when responding to a request for localized results." https://support.claude.com/en/articles/10684626 （確認日 2026-10-26）
 [^fetch]: Anthropic ヘルプ、「Enable and use web search」. "When “Web search” is toggled on, Claude can also retrieve content directly from web pages when provided with specific URLs." / "This can consume a significant portion of your usage limit, especially for lengthy content." / "As a free user, you have usage limits that reset every five hours." https://support.claude.com/en/articles/10684626 （確認日 2026-10-26）

@@ -27,7 +27,7 @@
 這種方式叫作**代理**（Agent，自己推進多個步驟的 AI）。官方文件也把 Claude Code 稱為「代理式程式設計工具」（agentic coding tool）。[^overview]
 
 Claude 桌面應用程式裡同時包含聊天（Chat）、**Cowork** 和 Claude Code（**Code** 標籤）。[^linux] 這個階段講其中的 **Code** 標籤。
-Cowork 也是把整件事交給 Claude 的功能。第2階段 Claude 指南裡講過它，沒讀過也不影響你跟上這個階段（[第2階段 Claude 第8章](../10-claude/08-cowork.md)）。
+Cowork 也是把整件事交給 Claude 的功能。第2階段 Claude 指南裡講過它，沒讀過也不影響你跟上這個階段（[第2階段 Claude 第9章](../10-claude/09-cowork.md)）。
 
 <Quiz id="ch401-what" />
 

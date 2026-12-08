@@ -27,7 +27,7 @@
 이런 방식을 **에이전트**(Agent, 스스로 여러 단계를 진행하는 AI)라고 부릅니다. 공식 문서도 Claude Code를 "에이전트형 코딩 도구"(agentic coding tool)라고 부릅니다.[^overview]
 
 Claude 데스크톱 앱 안에는 채팅(Chat), **Cowork**, Claude Code(**Code** 탭)가 함께 들어 있습니다.[^linux] 이 단계는 그중 **Code** 탭을 다룹니다.
-Cowork도 Claude에게 일을 통째로 맡기는 기능입니다. 2단계 Claude 가이드에서 다루며, 읽지 않았어도 이 단계를 따라오는 데 문제없습니다([2단계 Claude 8장](../10-claude/08-cowork.md)).
+Cowork도 Claude에게 일을 통째로 맡기는 기능입니다. 2단계 Claude 가이드에서 다루며, 읽지 않았어도 이 단계를 따라오는 데 문제없습니다([2단계 Claude 9장](../10-claude/09-cowork.md)).
 
 <Quiz id="ch401-what" />
 

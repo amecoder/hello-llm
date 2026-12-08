@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>本章已移動</title>
+  <style>body{font-family:system-ui,sans-serif;max-width:40rem;margin:4rem auto;padding:0 1rem;line-height:1.6}</style>
+</head>
+<body>
+  <h1>本章已移動</h1>
+  <p>Claude 指南的章節順序調整了，本章已移到新地址。</p>
+  <p>本章的內容現在分到了兩章裡。</p>
+  <ul>
+    <li><a href="07-projects.html">第7章 專案——把資料和指令放在一處</a></li>
+    <li><a href="08-connectors-skills.html">第8章 聯結器·技能·外掛——接上其他應用程式和你的做事方式</a></li>
+  </ul>
+  <script>
+    const MAP = {"專案-—-把資料和指令放在一處": "07-projects", "建立和填充的方法": "07-projects", "即使在同一個專案裡-對話內容也不會原樣共享": "07-projects", "資料變多時-—-rag": "07-projects", "整理時": "07-projects", "把要反覆使用的模板放進指令": "07-projects", "新版專案-—-把工作分開交給它": "07-projects", "聯結器-—-與其他應用程式連線": "08-connectors-skills", "連線的方法": "08-connectors-skills", "連線之前要知道的事": "08-connectors-skills", "代表例子-—-google·microsoft-365": "08-connectors-skills", "在對話裡彈出介面的聯結器": "08-connectors-skills", "工具許可權-—-讓它用什麼、用多少": "08-connectors-skills", "不用的工具就關掉": "08-connectors-skills", "聯結器很多時-—-「工具訪問」": "08-connectors-skills", "使用調研時": "08-connectors-skills", "技能-—-把做事的方式放進去": "08-connectors-skills", "預設技能和我的技能": "08-connectors-skills", "做我的技能-—-用說的來拜託": "08-connectors-skills", "和指令·專案·聯結器有什麼不同": "08-connectors-skills", "要小心的地方": "08-connectors-skills", "外掛-—-按工作打包的套裝": "08-connectors-skills", "放進去和使用的方法": "08-connectors-skills", "看影片瞭解更多": "07-projects", "親手試一試": "07-projects", "小結": "07-projects", "術語整理": "07-projects"};
+    const key = decodeURIComponent(location.hash.slice(1));
+    if (MAP[key]) location.replace(MAP[key].includes('#') ? MAP[key].replace('#', '.html#') : MAP[key] + '.html' + location.hash)
+  </script>
+</body>
+</html>

@@ -412,7 +412,17 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Las instrucciones y el conocimiento del proyecto se usan en todas las conversaciones de ese proyecto. Claude no lee el nombre ni la descripción del proyecto. Y aunque estén en el mismo proyecto, el contenido de una conversación no pasa entero a la siguiente.",
   },
-  "ch207-connectors": {
+  "ch207-new-version": {
+    prompt: "Un amigo empezó a usar la nueva versión de proyectos con el plan Pro. ¿Qué consejo es el adecuado?",
+    choices: [
+      "Dejar el portátil abierto hasta el final, porque al cerrarlo se paran los hilos",
+      "Copiar antes el historial, porque al migrar los proyectos antiguos se borra",
+      "Empezar por una tarea pequeña, porque varios hilos a la vez gastan el uso más rápido",
+      "No meter archivos personales, porque los proyectos nuevos se comparten con el equipo",
+    ],
+    explain: "La nueva versión ejecuta varios hilos a la vez, así que gasta el uso más rápido. Por eso conviene empezar con una sola tarea pequeña. Los hilos siguen trabajando aunque cierres el portátil, al migrar los proyectos antiguos no se pierde nada y los proyectos de la nueva versión no se pueden compartir con otras personas.",
+  },
+  "ch208-connectors": {
     prompt: "Vas a probar por primera vez los conectores, que unen Claude con otras aplicaciones. ¿Qué forma de conectar es la más segura?",
     choices: [
       "Conectarlo todo, porque así verá hasta archivos de la empresa que antes no podía abrir",
@@ -422,7 +432,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Al conectar, Claude puede leer e incluso cambiar datos dentro de los permisos de tu cuenta, así que conecta solo servicios de confianza y solo los necesarios. Lo que antes no podías ver sigue sin verse, no se entrena con los datos de las aplicaciones conectadas, y los conectores también están en el plan gratuito.",
   },
-  "ch207-tool-access": {
+  "ch208-tool-access": {
     prompt: "Conectaste más de diez aplicaciones y la conversación llega enseguida al límite de longitud. ¿Qué te conviene hacer?",
     choices: [
       "Desconectar las aplicaciones que no usas es la única solución",
@@ -432,7 +442,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Cada aplicación conectada ocupa espacio en la conversación. Si tienes diez o más, cámbialo a «Cuando haga falta» para que cargue solo las necesarias. «Siempre disponible» ocupa más espacio desde el principio. Este ajuste solo vale para esa conversación.",
   },
-  "ch207-skills": {
+  "ch208-skills": {
     prompt: "Te descargaste de internet una skill de “redacción automática de informes” (un archivo que guarda una forma de trabajar). ¿Qué debes pensar antes de instalarla?",
     choices: [
       "Si es una skill creada en un sitio en el que puedes confiar",
@@ -442,7 +452,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "El mayor riesgo de las skills es la inyección de prompts, que manipula a Claude con instrucciones ocultas, y la fuga de datos. Instala solo skills de sitios de confianza. Como la skill solo se carga cuando se hace un trabajo relacionado, ocupa menos espacio de conversación aunque pongas varias.",
   },
-  "ch207-plugins": {
+  "ch208-plugins": {
     prompt: "Instalaste un plugin de ventas, pero los presupuestos que genera no se parecen al modelo de tu equipo. ¿Qué haces?",
     choices: [
       "Como el plugin no se puede modificar, lo borras y buscas otro",
@@ -452,7 +462,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Un plugin descargado contiene una forma general de trabajar y puede no coincidir con la tuya. Enséñale ejemplos reales de lo que usas y pídele que lo ajuste. Los plugins son solo para planes de pago, e instala solo los de sitios de confianza.",
   },
-  "ch208-what": {
+  "ch209-what": {
     prompt: "Quieres comparar las tablas de la carpeta «Ventas del 3.er trimestre» y recibir un resumen de una página. ¿Cómo se lo encargas a Cowork, que se encarga del trabajo entero?",
     choices: [
       "Preguntar primero solo las cifras de ventas y luego pedir lo siguiente paso a paso",
@@ -462,7 +472,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Para un encargo, en vez de una pregunta, escribe el resultado que quieres. Si dices el resultado, Claude recorre los pasos. No hace falta terminal, y la tarea en sí no se puede compartir con otras personas.",
   },
-  "ch208-start": {
+  "ch209-start": {
     prompt: "Quieres encargar a Cowork solo esta tarea sin la memoria de Claude. ¿Cuándo y qué debes hacer?",
     choices: [
       "Cuando acabe la tarea, borrarla, y la memoria se apaga también con ella",
@@ -472,7 +482,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Cowork usa la memoria junto con el chat. Si quieres una tarea sin memoria, desactiva «Memory» en «+» antes del primer mensaje. Una vez empezada la tarea, ya no se puede cambiar.",
   },
-  "ch208-modes": {
+  "ch209-modes": {
     prompt: "Vas a encargarle que envíe mensajes en tu nombre desde un sitio que usas por primera vez. ¿Qué modo de confirmación es el adecuado?",
     choices: [
       "«Manual»: pregunta antes de usar una herramienta o un sitio nuevos",
@@ -482,7 +492,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Cuando sea una herramienta o un sitio que usas por primera vez, un mensaje que sale en tu nombre o algo difícil de deshacer, déjalo en «Manual» y vigila de cerca. «Automático» solo se detiene y pregunta cuando ve riesgo.",
   },
-  "ch208-devices": {
+  "ch209-devices": {
     prompt: "Con el plan Pro, en la aplicación de escritorio, le encargaste a Cowork ordenar una carpeta de tu computadora. ¿Qué debes hacer para que la tarea llegue a tus archivos?",
     choices: [
       "Elegir «Solo en mi computadora» en la configuración",
@@ -492,7 +502,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Desde el 6 de octubre de 2026, las tareas nuevas de Cowork en Pro y Max se ejecutan en la nube y la opción «Solo en mi computadora» ya no existe. La carpeta sigue en tu computadora y solo se alcanza con la aplicación de escritorio abierta. Si la cierras, la tarea sigue, pero no llega a tus archivos.",
   },
-  "ch208-scheduled": {
+  "ch209-scheduled": {
     prompt: "¿Qué trabajo es el más adecuado para encargar por primera vez como tarea programada, que se ejecuta sola con la periodicidad que fijas?",
     choices: [
       "Enviar cada semana un correo informativo a un cliente en mi nombre sin revisarlo",
@@ -502,7 +512,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Una tarea programada se ejecuta sin que puedas vigilarla, así que empieza por trabajos de poco riesgo, como un resumen. No programes enviar mensajes, hacer compras ni nada difícil de deshacer.",
   },
-  "ch208-browser": {
+  "ch210-browser": {
     prompt: "Antes de activar el «uso de la computadora», con el que Claude mira tu pantalla y hace clic y escribe por sí mismo, ¿qué es lo adecuado?",
     choices: [
       "Dejar abierta la aplicación del banco para que la use enseguida",
@@ -512,7 +522,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "El uso de la computadora mira la pantalla mediante capturas, así que ve todo lo que está a la vista. Antes de empezar, cierra los archivos y las aplicaciones sensibles, y no des permiso a aplicaciones de bancos, de salud o de la administración.",
   },
-  "ch208-safety": {
+  "ch210-safety": {
     prompt: "Claude, que estaba ordenando tus correos con Cowork, de pronto te pide datos de tu cuenta bancaria sin que hayas preguntado. ¿Qué haces?",
     choices: [
       "Detener la tarea de inmediato y avisar con el botón de comentarios",
@@ -522,7 +532,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Puede ser una instrucción oculta (inyección de prompts) dentro de un correo o una página que ha leído. Si habla de cosas raras o te pide datos sensibles sin que hayas preguntado, detén la tarea y avisa. Aunque haya medidas de seguridad, la posibilidad de un ataque no es cero, y la responsabilidad es tuya.",
   },
-  "ch209-training": {
+  "ch211-training": {
     prompt: "Hablas a menudo con Claude de la salud de tu familia y, a partir de ahora, no quieres que tus conversaciones se usen para entrenar la IA. ¿Qué haces?",
     choices: [
       "Desactivar el interruptor del entrenamiento, en «Privacidad»",
@@ -532,7 +542,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "«Help improve our AI models» (en la ayuda en coreano, con otro nombre), en «Configuración» → «Privacidad», decide si se usa para entrenar. Abre y comprueba tú el valor inicial. Si envías «me gusta» o «no me gusta», esa conversación se guarda hasta 5 años.",
   },
-  "ch209-retention": {
+  "ch211-retention": {
     prompt: "Hay una conversación que no quieres conservar y quieres que tampoco se use para entrenar en el futuro. ¿Qué haces?",
     choices: [
       "Marcarla con «no me gusta»",
@@ -542,7 +552,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Una conversación eliminada se borra del servidor en un máximo de 30 días y no se usa para entrenar en el futuro. Las conversaciones en las que enviaste «me gusta» o «no me gusta» se conservan, al contrario, hasta 5 años. La memoria creada en esa conversación se queda, así que bórrala aparte.",
   },
-  "ch209-access": {
+  "ch211-access": {
     prompt: "Vas a pegar en la conversación un historial médico y tu número de documento de identidad para que te los ordenen. ¿Qué conviene hacer?",
     choices: [
       "Pegarlo todo, incluido el número de identidad, porque se cifra",
@@ -552,7 +562,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Por defecto, el personal no puede ver las conversaciones y los datos están cifrados. Pero algunos empleados pueden ver las conversaciones enviadas con comentarios, las que requieren revisar las normas de uso y las que permitiste usar para entrenar. Con datos muy sensibles, como el número de identidad o el historial de salud, ten cuidado al incluirlos.",
   },
-  "ch209-export": {
+  "ch211-export": {
     prompt: "Antes de eliminar tu cuenta quieres hacer una copia de seguridad de tus conversaciones. Si normalmente solo usas la aplicación del teléfono, ¿qué haces?",
     choices: [
       "Pulsar «Exportar» directamente en la configuración de la aplicación del teléfono",
@@ -562,7 +572,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Exportar no se puede desde la aplicación del teléfono, sino desde la web o la aplicación de computadora, en «Configuración» → «Privacidad». El enlace que llega por correo caduca a las 24 horas, y no se puede importar a otra cuenta personal.",
   },
-  "ch209-delete": {
+  "ch211-delete": {
     prompt: "Alguien con el plan de pago (Pro) quiere eliminar su cuenta. ¿Qué debe hacer primero?",
     choices: [
       "Borrar primero la aplicación del teléfono y volver a instalarla desde cero",
@@ -572,7 +582,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Con Pro y Max, primero se cancela la suscripción y la cuenta se elimina cuando termina el periodo ya pagado. Eliminar la cuenta no se puede deshacer, así que exporta antes las conversaciones que necesites.",
   },
-  "ch209-mistakes": {
+  "ch211-mistakes": {
     prompt: "La IA dijo: “ya envié el correo a los compañeros del equipo”. ¿Qué es lo más adecuado?",
     choices: [
       "Comprobar si has conectado la herramienta y mirar la carpeta de enviados",
@@ -582,7 +592,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "A veces dice que ha hecho algo con una herramienta que no está conectada y que, por tanto, no puede usar. Es más seguro comprobarlo tú o pedirle solo un borrador desde el principio.",
   },
-  "ch209-safeguards": {
+  "ch211-safeguards": {
     prompt: "Crees que tu cuenta se ha suspendido por error. ¿Cómo la reclamas?",
     choices: [
       "Creando otra cuenta con un correo nuevo",
@@ -592,7 +602,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "El formulario de reclamación solo se ve si inicias sesión en claude.ai con la cuenta suspendida.",
   },
-  "ch209-crisis": {
+  "ch211-crisis": {
     prompt: "Una persona cercana hablaba con Claude de algo difícil y vio un aviso con un teléfono de ayuda. Teme que pulsarlo le traiga consecuencias. ¿Qué le dices?",
     choices: [
       "Que lo decida esa persona, y que no tiene consecuencias aunque lo use",
@@ -602,7 +612,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Usar el aviso o no lo decide esa persona, y no tiene consecuencias para la cuenta. La conversación no se envía a ningún servicio de ayuda, y se pueden encontrar líneas de ayuda en claude.findahelpline.com cuando se quiera. Si la situación es de peligro ahora mismo, hay que llamar directamente a emergencias.",
   },
-  "ch210-difference": {
+  "ch212-difference": {
     prompt: "Quieres preguntar con la voz y también escuchar la respuesta en voz alta. ¿Qué función usas?",
     choices: [
       "Dictado (el micrófono del cuadro de entrada)",
@@ -612,7 +622,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "El modo de voz te deja preguntar hablando y escuchar la respuesta. El dictado convierte lo que dices en texto para enviarlo, y la respuesta llega escrita.",
   },
-  "ch210-dictation": {
+  "ch212-dictation": {
     prompt: "Por dictado del teléfono dijiste y enviaste una pregunta que incluía el nombre de una persona. ¿Qué te conviene hacer después?",
     choices: [
       "Repetirla en inglés, porque con el coreano no funciona",
@@ -622,7 +632,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Los nombres de personas y de lugares pueden transcribirse mal. Después de enviar, lee tu pregunta tal como queda en el chat. El dictado admite 12 idiomas, entre ellos el coreano, y antes de enviar puedes cancelarlo con la «X».",
   },
-  "ch210-voice": {
+  "ch212-voice": {
     prompt: "Usas el modo de voz en una cafetería ruidosa y Claude entiende mal lo que dices una y otra vez. ¿Qué te conviene hacer?",
     choices: [
       "Hablar más alto y más rápido",
@@ -632,7 +642,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "«Pulsar para hablar» solo escucha mientras mantienes pulsado el botón, así que es más exacto cuando hay ruido o alguien habla al lado.",
   },
-  "ch210-settings": {
+  "ch212-settings": {
     prompt: "Cambiaste la pantalla de la aplicación al coreano, pero el modo de voz sigue hablando en otro idioma. ¿Por qué?",
     choices: [
       "Porque el modo de voz solo admite inglés",
@@ -642,7 +652,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Aunque cambies el idioma de la pantalla de la aplicación, el idioma de la voz no cambia. Elígelo aparte en «Configuración» → «General» → «Voz» → «Idioma».",
   },
-  "ch210-privacy": {
+  "ch212-privacy": {
     prompt: "Vas a hablar de una cita en el hospital con el modo de voz en el metro. ¿Qué te conviene hacer?",
     choices: [
       "Hablar tranquilamente, porque la conversación de voz no deja registro",
@@ -652,7 +662,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "La conversación de voz se convierte en un registro escrito que queda en el historial, y lo que tú dices y lo que responde Claude lo puede oír quien está a tu lado. Usa auriculares o escribe en silencio por dictado, y no digas en voz alta información que no deberías meter.",
   },
-  "ch210-shortcuts": {
+  "ch212-shortcuts": {
     prompt: "Te sale el aviso de que has agotado el límite de uso. ¿Puedes seguir preguntando con el widget del iPhone o con «Preguntar a Claude»?",
     choices: [
       "Sí, si no abres la aplicación, puedes seguir sin que importe el límite",
@@ -662,7 +672,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Los widgets, los atajos y las funciones de la pantalla de bloqueo, que llaman a Claude sin abrir la aplicación, también cuentan para el límite de uso. «Preguntar a Claude» y los atajos usan el modelo predeterminado que ves al abrir la aplicación.",
   },
-  "ch210-apps": {
+  "ch212-apps": {
     prompt: "En la aplicación del teléfono le pediste un correo para avisar a tu jefe de que llegas tarde, y se abrió la aplicación de correo. ¿Qué haces ahora?",
     choices: [
       "Leer el destinatario y el contenido, y pulsar tú «Enviar»",
@@ -672,7 +682,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Claude solo pasa a la aplicación de correo un borrador ya rellenado. Eres tú quien lo lee, lo corrige y pulsa «Enviar». Claude tampoco entra directamente en tus contactos.",
   },
-  "ch211-how": {
+  "ch213-how": {
     prompt: "En las tareas de práctica tienes que subir archivos y cambiar ajustes. ¿Cómo conviene practicar?",
     choices: [
       "En un chat incógnito, con material real de la empresa",
@@ -682,7 +692,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Las tareas que tocan el historial, los archivos o los ajustes se hacen en un chat normal, pero con material inventado en vez de real. En la pantalla nueva no se pueden crear archivos en un chat incógnito. Si envías «me gusta» o «no me gusta», esa conversación se guarda hasta 5 años, así que no los pulses al practicar.",
   },
-  "ch211-check": {
+  "ch213-check": {
     prompt: "Terminaste la práctica con material falso y borraste todas las conversaciones de práctica. ¿Qué más debes hacer para dejar limpio?",
     choices: [
       "Nada más: al borrar las conversaciones, desaparecen también los recuerdos y lo compartido",
@@ -692,7 +702,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Aunque borres la conversación, la memoria creada en ella se queda, así que bórrala aparte en «Configuración» → «Memoria». Desactiva lo que no necesites en «Chats compartidos» y comprueba en «Sesiones activas» que no hay dispositivos desconocidos. El teléfono con el que iniciaste sesión en la práctica es tuyo.",
   },
-  "ch212-tools": {
+  "ch214-tools": {
     prompt: "Quieres pulir con Claude el texto de un cartel para un evento del barrio. ¿Qué función te conviene usar primero?",
     choices: [
       "Research, que reúne material y escribe un informe",
@@ -702,7 +712,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Fíjate primero en la forma del trabajo, no en el menú. Si es preguntar, pulir y pensar juntos, lo adecuado es la conversación normal. En la mayoría de los casos basta con una conversación normal.",
   },
-  "ch212-layers": {
+  "ch214-layers": {
     prompt: "Cada vez que haces un informe le explicas a Claude los mismos pasos en el mismo orden. ¿Qué te conviene crear?",
     choices: [
       "Una cuenta nueva",
@@ -712,7 +722,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Si explicas una y otra vez los mismos pasos, ya toca hacer una skill. Si pides lo mismo en todas las conversaciones, lo adecuado son las instrucciones; si sigues con un mismo trabajo, un proyecto. Prueba la skill que crees activándola y desactivándola, y comparando dos veces lo que pides.",
   },
-  "ch212-data": {
+  "ch214-data": {
     prompt: "Subiste a Claude un archivo CSV con registros de ventas para que lo analizara. ¿Cómo puedes recibir un gráfico?",
     choices: [
       "No puede crear gráficos, así que solo recibes una explicación escrita",
@@ -722,7 +732,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "La ayuda indica que, si subes un archivo de tabla como CSV o TSV, Claude lo analiza y dibuja gráficos, y también puede crearlos como archivos de imagen, por ejemplo PNG. Antes de fiarte del resultado, compruébalo con datos antiguos.",
   },
-  "ch212-academy": {
+  "ch214-academy": {
     prompt: "Una persona que no domina el inglés quiere hacer el curso en línea de Anthropic (Claude Academy, «AI Fluency»). ¿Qué le conviene?",
     choices: [
       "Leerlo traducido al español con la función de traducción del navegador",

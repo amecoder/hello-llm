@@ -164,7 +164,7 @@ Try including conditions like budget, area, and timeframe.[^academy-research] Ha
 The longer and more convincing a report looks, the easier it is to skip checking. Start with the numbers used in the conclusion and open the sources to verify them.
 
 ::: details If you have connected other apps such as email or calendar (click to expand)
-You can connect other apps such as email or calendar to Claude. Apps connected this way are called **connectors** ([Chapter 7](07-projects-tools.md)). If you have never connected one, you can skip this box.
+You can connect other apps such as email or calendar to Claude. Apps connected this way are called **connectors** ([Chapter 8](08-connectors-skills.md)). If you have never connected one, you can skip this box.
 
 - **It also uses connected apps.** If you have turned on connectors, it uses those tools automatically during Research without asking each time.[^research]
 - **Starting on mobile searches only the web.** It skips connectors without telling you separately. If you need materials from your connected apps too, start on the web or desktop.[^research]
@@ -225,7 +225,7 @@ The extended thinking toggle appears in the model menu depending on your plan an
 
 <ChapterDone :chapter="206" />
 
-Next chapter: [Chapter 7. Projects, Connectors, and Skills](07-projects-tools.md)
+Next chapter: [Chapter 7. Projects — Materials and Instructions in One Place](07-projects.md)
 
 [^search]: Anthropic Help Center, "Enable and use web search". "You can have Claude search the internet to provide you with up-to-date information and insights when using the following models:" / "A checkmark will appear next to “Web search” when it’s enabled." / "Note: If you have the new Claude experience, there's no web search toggle. Claude searches the web when it helps." / "If you want to ensure that Claude uses web search, include "Search the web" or "Use web search" in your prompt to Claude." / "Claude selects images from web search results, powered by Bing, and displays them alongside its text response." / "Every response includes citations, so you can easily verify sources yourself." / "Claude may use your location (inferred from your IP address) when responding to a request for localized results." https://support.claude.com/en/articles/10684626 (checked on 2026-10-26)
 [^fetch]: Anthropic Help Center, "Enable and use web search". "When “Web search” is toggled on, Claude can also retrieve content directly from web pages when provided with specific URLs." / "This can consume a significant portion of your usage limit, especially for lengthy content." / "As a free user, you have usage limits that reset every five hours." https://support.claude.com/en/articles/10684626 (checked on 2026-10-26)

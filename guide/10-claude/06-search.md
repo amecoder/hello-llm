@@ -164,7 +164,7 @@ https://www.example.com/news/12345
 보고서가 길고 그럴듯할수록 확인을 건너뛰기 쉽습니다. 결론에 쓰인 숫자부터 출처를 열어 맞춰 보세요.
 
 ::: details 메일·캘린더 같은 다른 앱을 연결해 두었다면 (눌러서 펼치기)
-Claude에는 메일·캘린더 같은 다른 앱을 연결할 수 있습니다. 이렇게 연결한 앱을 **커넥터**라고 합니다([7장](07-projects-tools.md)). 아직 연결한 적이 없다면 이 상자는 건너뛰어도 됩니다.
+Claude에는 메일·캘린더 같은 다른 앱을 연결할 수 있습니다. 이렇게 연결한 앱을 **커넥터**라고 합니다([8장](08-connectors-skills.md)). 아직 연결한 적이 없다면 이 상자는 건너뛰어도 됩니다.
 
 - **연결한 앱도 씁니다.** 커넥터를 켜 두었다면 리서치 중에는 매번 묻지 않고 그 도구를 씁니다.[^research]
 - **휴대폰에서 시작하면 웹만 찾습니다.** 커넥터를 건너뛰어도 따로 알려 주지 않습니다. 연결한 앱의 자료까지 필요하면 웹이나 데스크톱에서 시작하세요.[^research]
@@ -225,7 +225,7 @@ Claude에는 메일·캘린더 같은 다른 앱을 연결할 수 있습니다. 
 
 <ChapterDone :chapter="206" />
 
-다음 장: [7장. 프로젝트·커넥터·스킬](07-projects-tools.md)
+다음 장: [7장. 프로젝트 — 자료와 지침을 한곳에](07-projects.md)
 
 [^search]: Anthropic 도움말, 「Enable and use web search」. "You can have Claude search the internet to provide you with up-to-date information and insights when using the following models:" / "A checkmark will appear next to “Web search” when it’s enabled." / "Note: If you have the new Claude experience, there's no web search toggle. Claude searches the web when it helps." / "If you want to ensure that Claude uses web search, include "Search the web" or "Use web search" in your prompt to Claude." / "Claude selects images from web search results, powered by Bing, and displays them alongside its text response." / "Every response includes citations, so you can easily verify sources yourself." / "Claude may use your location (inferred from your IP address) when responding to a request for localized results." https://support.claude.com/en/articles/10684626 (확인일 2026-10-26)
 [^fetch]: Anthropic 도움말, 「Enable and use web search」. "When “Web search” is toggled on, Claude can also retrieve content directly from web pages when provided with specific URLs." / "This can consume a significant portion of your usage limit, especially for lengthy content." / "As a free user, you have usage limits that reset every five hours." https://support.claude.com/en/articles/10684626 (확인일 2026-10-26)

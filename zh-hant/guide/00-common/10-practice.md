@@ -266,7 +266,7 @@ AI Fluency 課程的四種能力，英語名稱都以 D 開頭，所以叫 4D。
 - **Diligence（負責）**：說明用過 AI，並對交出去的成果負責。就是[第9章「3. 著作權」](09-safety.md#_3-著作權——做出來的和放進去的)裡的「要守的習慣」。
 
 英語頁面可以用 Chrome 這樣的瀏覽器的翻譯功能來讀（在頁面上點滑鼠右鍵 → 「翻譯成中文」）。
-Claude Academy 的其他課程，彙總在 Claude 階段的[第12章](../10-claude/12-expert.md)裡。
+Claude Academy 的其他課程，彙總在 Claude 階段的[第14章](../10-claude/14-expert.md)裡。
 
 ::: details 登入和結業徽章（點選展開）
 2026-10-26 時，不登入也能開啟兩門課程的課程正文。[^academy-courses]

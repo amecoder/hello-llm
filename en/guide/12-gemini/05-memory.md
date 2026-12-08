@@ -137,7 +137,7 @@ Here is how to **import memories**.[^import][^screen]
 
 To **import chats**, use ③. Click Add (추가) to upload the ZIP file you exported from ChatGPT or Claude.[^import][^screen]
 
-- In ChatGPT, get this from Export data (데이터 내보내기) under Settings > Data controls (설정 > 데이터 관리). In Claude, get it from Export data (데이터 내보내기) under Settings (설정) → Privacy (개인정보보호).[^import][^menu-name] For step-by-step instructions, see [ChatGPT Chapter 8](../11-chatgpt/08-privacy.md#exporting-your-data) and [Claude Chapter 9](../10-claude/09-privacy.md#downloading-your-data).
+- In ChatGPT, get this from Export data (데이터 내보내기) under Settings > Data controls (설정 > 데이터 관리). In Claude, get it from Export data (데이터 내보내기) under Settings (설정) → Privacy (개인정보보호).[^import][^menu-name] For step-by-step instructions, see [ChatGPT Chapter 8](../11-chatgpt/08-privacy.md#exporting-your-data) and [Claude Chapter 11](../10-claude/11-privacy.md#downloading-your-data).
 - Each file can be up to 5 GB, and you can upload up to 5 files per day.[^import]
 - If you upload the same ZIP file again, new chats are added and previously imported chats are overwritten.[^import]
 

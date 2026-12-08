@@ -137,7 +137,7 @@ ChatGPT나 Claude를 쓰다가 Gemini로 옮긴다면, **기억과 대화를 가
 
 **대화 가져오기**는 ③에서 합니다. ChatGPT나 Claude에서 내보낸 ZIP 파일을 「추가」로 올리세요.[^import][^screen]
 
-- ChatGPT는 「설정 > 데이터 관리」의 「데이터 내보내기」에서, Claude는 「설정」 → 「개인정보보호」의 「데이터 내보내기」에서 받습니다.[^import][^menu-name] 자세한 길은 [ChatGPT 8장](../11-chatgpt/08-privacy.md#데이터-내보내기)·[Claude 9장](../10-claude/09-privacy.md#내-데이터-내려받기)을 보세요.
+- ChatGPT는 「설정 > 데이터 관리」의 「데이터 내보내기」에서, Claude는 「설정」 → 「개인정보보호」의 「데이터 내보내기」에서 받습니다.[^import][^menu-name] 자세한 길은 [ChatGPT 8장](../11-chatgpt/08-privacy.md#데이터-내보내기)·[Claude 11장](../10-claude/11-privacy.md#내-데이터-내려받기)을 보세요.
 - 파일 하나는 5GB까지, 하루 5개까지 올릴 수 있습니다.[^import]
 - 같은 ZIP을 다시 올리면 새 대화는 더해지고, 전에 가져온 대화는 덮어씁니다.[^import]
 

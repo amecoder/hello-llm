@@ -76,7 +76,7 @@ features:
     link: /guide/11-chatgpt/
     linkText: 2단계 시작
   - title: 2단계 · Claude 사용 가이드
-    details: 시작하기, 화면, 대화 관리, 파일과 아티팩트, 메모리, 검색과 리서치, 프로젝트·커넥터, Cowork, 개인정보 설정, 전문가처럼 쓰기까지 — 공식 도움말 확인 기준 12장
+    details: 시작하기, 화면, 대화 관리, 파일과 아티팩트, 메모리, 검색과 리서치, 프로젝트·커넥터, Cowork, 개인정보 설정, 전문가처럼 쓰기까지 — 공식 도움말 확인 기준 14장
     link: /guide/10-claude/
     linkText: Claude 가이드 시작
   - title: 2단계 · Gemini 사용 가이드

@@ -73,11 +73,11 @@ At the end of each chapter, the "Try It Yourself" section includes an **Ongoing 
 | 5 | Upload minutes and make a table of decisions and action items | [Chapter 4](/en/guide/11-chatgpt/04-files-images.md#try-it-yourself) | [Chapter 4](/en/guide/10-claude/04-files-artifacts.md#try-it-yourself) |
 | 6 | Turn your notice tone into a one-line instruction | [Chapter 5](/en/guide/11-chatgpt/05-memory.md#try-it-yourself) | [Chapter 5](/en/guide/10-claude/05-memory.md#try-it-yourself) |
 | 7 | Search for a meeting venue and check sources | [Chapter 6](/en/guide/11-chatgpt/06-search.md#try-it-yourself) | [Chapter 6](/en/guide/10-claude/06-search.md#try-it-yourself) |
-| 8 | Check the member list and gather files into a "Book Club" project | [Chapter 7](/en/guide/11-chatgpt/07-projects-plugins.md#try-it-yourself) | [Chapter 7](/en/guide/10-claude/07-projects-tools.md#try-it-yourself) |
-| 9 | Hand over the whole folder to create a notice package (paid) | — | [Chapter 8](/en/guide/10-claude/08-cowork.md#try-it-yourself) |
-| 10 | Check training settings before uploading real files | [Chapter 8](/en/guide/11-chatgpt/08-privacy.md#try-it-yourself) | [Chapter 9](/en/guide/10-claude/09-privacy.md#try-it-yourself) |
-| 11 | Practice your opening greeting out loud with voice mode | [Chapter 9](/en/guide/11-chatgpt/09-voice.md#try-it-yourself) | [Chapter 10](/en/guide/10-claude/10-voice-mobile.md#try-it-yourself) |
-| 12 | Clean up the dues ledger, make a chart, and wrap up | [Chapter 11](/en/guide/11-chatgpt/11-expert.md#try-it-yourself) | [Chapter 12](/en/guide/10-claude/12-expert.md#try-it-yourself) |
+| 8 | Check the member list and gather files into a "Book Club" project | [Chapter 7](/en/guide/11-chatgpt/07-projects-plugins.md#try-it-yourself) | [Chapter 7](/en/guide/10-claude/07-projects.md#try-it-yourself) |
+| 9 | Hand over the whole folder to create a notice package (paid) | — | [Chapter 9](/en/guide/10-claude/09-cowork.md#try-it-yourself) |
+| 10 | Check training settings before uploading real files | [Chapter 8](/en/guide/11-chatgpt/08-privacy.md#try-it-yourself) | [Chapter 11](/en/guide/10-claude/11-privacy.md#try-it-yourself) |
+| 11 | Practice your opening greeting out loud with voice mode | [Chapter 9](/en/guide/11-chatgpt/09-voice.md#try-it-yourself) | [Chapter 12](/en/guide/10-claude/12-voice-mobile.md#try-it-yourself) |
+| 12 | Clean up the dues ledger, make a chart, and wrap up | [Chapter 11](/en/guide/11-chatgpt/11-expert.md#try-it-yourself) | [Chapter 14](/en/guide/10-claude/14-expert.md#try-it-yourself) |
 
 You do not have to go in order. Even if you skip a chapter, you can still do the task in the next chapter.
 

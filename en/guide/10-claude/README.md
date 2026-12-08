@@ -15,11 +15,13 @@ This includes where the buttons are, how to organize your chats, and how your in
 | 4 | Optional | [Files and Artifacts](04-files-artifacts.md) | Uploading files, creating documents and spreadsheets, Artifacts |
 | 5 | Optional | [Memory and Custom Settings](05-memory.md) | Instructions, what Memory remembers and how to erase it |
 | 6 | Optional | [Search and Research](06-search.md) | Web search and checking sources, Research for getting long reports |
-| 7 | Optional | [Projects, Connectors, and Skills](07-projects-tools.md) | Projects for grouping materials, connecting other apps, Skills |
-| 8 | Optional | [Cowork — Handing Off Whole Tasks](08-cowork.md) | Handing off multi-step tasks, scheduled tasks, using it safely |
-| 9 | Required | [Privacy and Safety](09-privacy.md) | Keeping your data out of training, exporting data, deleting your account |
-| 10 | Optional | [Voice and Mobile](10-voice-mobile.md) | Dictation and voice mode, opening Claude quickly on your phone |
-| 11 | Required | [Hands-On Practice](11-practice.md) | Practice tasks and checklists to try the features from Chapters 1–10 |
-| 12 | Advanced | [Using Claude Like an Expert](12-expert.md) | Picking the right feature for the job, building up Instructions and Skills, analyzing spreadsheets and charts, Claude Academy |
+| 7 | Optional | [Projects](07-projects.md) | Projects that hold materials and instructions, the new version of Projects |
+| 8 | Optional | [Connectors, Skills, and Plugins](08-connectors-skills.md) | Connecting other apps, tool permissions, Skills, plugins |
+| 9 | Optional | [Cowork — Handing Off Whole Tasks](09-cowork.md) | Handing off multi-step tasks, permission modes, scheduled tasks |
+| 10 | Optional | [Browser, Computer, and Safety](10-cowork-browser-safety.md) | Built-in browser, Claude in Chrome, computer use, safety rules |
+| 11 | Required | [Privacy and Safety](11-privacy.md) | Keeping your data out of training, exporting data, deleting your account |
+| 12 | Optional | [Voice and Mobile](12-voice-mobile.md) | Dictation and voice mode, opening Claude quickly on your phone |
+| 13 | Required | [Hands-On Practice](13-practice.md) | Practice tasks and checklists to try the features from Chapters 1–12 |
+| 14 | Advanced | [Using Claude Like an Expert](14-expert.md) | Picking the right feature for the job, building up Instructions and Skills, analyzing spreadsheets and charts, Claude Academy |
 
 If you haven't read Stage 1 yet, start with [Stage 1 · Common Guide](../00-common/). Stage 2 links back to the principles explained in Stage 1 instead of explaining them again.

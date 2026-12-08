@@ -76,7 +76,7 @@ features:
     link: /es/guide/11-chatgpt/
     linkText: "Empezar la etapa 2"
   - title: "Etapa 2 · Guía de uso de Claude"
-    details: "Primeros pasos, la pantalla, gestión de conversaciones, archivos y artefactos, memoria, búsqueda e investigación, proyectos y conectores, Cowork, ajustes de privacidad y cómo usarlo como un experto: 12 capítulos comprobados con la ayuda oficial"
+    details: "Primeros pasos, la pantalla, gestión de conversaciones, archivos y artefactos, memoria, búsqueda e investigación, proyectos y conectores, Cowork, ajustes de privacidad y cómo usarlo como un experto: 14 capítulos comprobados con la ayuda oficial"
     link: /es/guide/10-claude/
     linkText: "Empezar la guía de Claude"
   - title: "Etapa 2 · Guía de uso de Gemini"

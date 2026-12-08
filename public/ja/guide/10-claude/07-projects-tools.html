@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>この章は移動しました</title>
+  <style>body{font-family:system-ui,sans-serif;max-width:40rem;margin:4rem auto;padding:0 1rem;line-height:1.6}</style>
+</head>
+<body>
+  <h1>この章は移動しました</h1>
+  <p>Claudeガイドの章の順番が変わり、この章は新しいアドレスに移りました。</p>
+  <p>この章の内容は、いまは2つの章に分かれています。</p>
+  <ul>
+    <li><a href="07-projects.html">第7章 プロジェクト — 資料と指示をひとつに</a></li>
+    <li><a href="08-connectors-skills.html">第8章 コネクタ・スキル・プラグイン — 他のアプリと仕事のやり方をつなぐ</a></li>
+  </ul>
+  <script>
+    const MAP = {"プロジェクト-—-資料と指示をひとつに": "07-projects", "作り方と中身の入れ方": "07-projects", "同じプロジェクトでも会話の内容はそのまま共有されない": "07-projects", "資料が増えたら-—-rag": "07-projects", "整理するときのコツ": "07-projects", "繰り返し使うテンプレートを指示に入れる": "07-projects", "新バージョンのプロジェクト-—-仕事を分けて任せる": "07-projects", "コネクタ-—-他のアプリとつなぐ": "08-connectors-skills", "つなぎ方": "08-connectors-skills", "つなぐ前に知っておくこと": "08-connectors-skills", "代表例-—-google・microsoft-365": "08-connectors-skills", "会話の中に画面が表示されるコネクタ": "08-connectors-skills", "ツールの権限-—-何をどこまで使わせるか": "08-connectors-skills", "使わないツールはオフにする": "08-connectors-skills", "コネクタが多いとき-—-「ツールアクセス」": "08-connectors-skills", "リサーチを使うとき": "08-connectors-skills", "スキル-—-仕事のやり方を覚えさせる": "08-connectors-skills", "基本スキルとマイスキル": "08-connectors-skills", "マイスキルを作る-—-言葉でお願いする": "08-connectors-skills", "指示・プロジェクト・コネクタと何が違うのか": "08-connectors-skills", "注意する点": "08-connectors-skills", "プラグイン-—-業務別のパッケージ": "08-connectors-skills", "入れ方と使い方": "08-connectors-skills", "動画でもっと見る": "07-projects", "やってみよう": "07-projects", "まとめ": "07-projects", "用語まとめ": "07-projects"};
+    const key = decodeURIComponent(location.hash.slice(1));
+    if (MAP[key]) location.replace(MAP[key].includes('#') ? MAP[key].replace('#', '.html#') : MAP[key] + '.html' + location.hash)
+  </script>
+</body>
+</html>

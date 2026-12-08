@@ -67,7 +67,7 @@ As for **rights to AI-generated code**, this guide did not find an official lega
 What we did verify is this clause in the Anthropic Consumer Terms of Service, which applies to personal Claude accounts (Codex and Antigravity follow their own companies' terms). Provided you follow the terms, Anthropic assigns to you all of its rights—**"if any"**—in the Outputs.[^outputs] This does not answer whether AI-generated code gets copyright protection in the first place.
 :::
 
-Also check **whether your data is used for training**. The official docs state that on Claude Free, Pro, Max, and Ultra accounts, when the training setting is turned on, your work in Claude Code is also used to train new models.[^training] Where to check this setting is in [Chapter 9](../10-claude/09-privacy.md) of the Stage 2 Claude guide. If you chose the ChatGPT guide in Stage 2, you only need to read this one chapter of the Claude guide, Chapter 9 "Privacy and Safety."
+Also check **whether your data is used for training**. The official docs state that on Claude Free, Pro, Max, and Ultra accounts, when the training setting is turned on, your work in Claude Code is also used to train new models.[^training] Where to check this setting is in [Chapter 11](../10-claude/11-privacy.md) of the Stage 2 Claude guide. If you chose the ChatGPT guide in Stage 2, you only need to read this one chapter of the Claude guide, Chapter 9 "Privacy and Safety."
 
 <Quiz id="ch709-license" />
 

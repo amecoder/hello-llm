@@ -412,7 +412,17 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "專案指令和專案知識在該專案的所有對話裡都會用到。專案名稱和描述 Claude 讀不到。即使在同一個專案裡，對話內容也不會整個帶到下一個對話。",
   },
-  "ch207-connectors": {
+  "ch207-new-version": {
+    prompt: "朋友在 Pro 套餐上開始用新版專案了。下面哪條建議合適？",
+    choices: [
+      "合上筆記型電腦執行緒就會停下，所以要一直開著直到做完",
+      "遷移舊專案會讓對話記錄消失，所以要先全部複製下來",
+      "多個執行緒同時執行，用量會減得更快，所以先從小事交給它",
+      "新版專案會和團隊成員共享，所以不要放進個人資料",
+    ],
+    explain: "新版會同時執行多個執行緒，所以用量減少得更快。因此一開始最好從一件小事做起。合上筆記型電腦執行緒也會繼續工作，遷移舊專案時不會丟失任何東西，新版專案也不能和別人共享。",
+  },
+  "ch208-connectors": {
     prompt: "你第一次要用把 Claude 和其他應用程式連起來的聯結器。怎麼連比較安全？",
     choices: [
       "連上後連原本打不開的公司檔案也能看了，所以全部連上",
@@ -422,7 +432,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "連線之後，Claude 可以在我帳號許可權範圍內讀取甚至修改資料，所以只連線信任的服務，並且只連需要的。原本看不到的東西，連上也看不到；已連線應用程式裡的資料不會用於訓練；聯結器在免費套餐裡也能用。",
   },
-  "ch207-tool-access": {
+  "ch208-tool-access": {
     prompt: "連線了十幾個應用程式後，對話很快就碰到長度上限。怎麼辦比較好？",
     choices: [
       "只有斷開不用的應用程式，才有辦法",
@@ -432,7 +442,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "每個應用程式連線都會佔用對話空間。十個以上時，改成「按需」，只在需要時呼叫需要的。「始終可用」從一開始就會多佔空間。這個設定只對那個對話有效。",
   },
-  "ch207-skills": {
+  "ch208-skills": {
     prompt: "你從網上下載了別人做的「自動寫報告」技能（存放工作方式的檔案）。安裝之前該考慮什麼？",
     choices: [
       "看看這個技能是不是出自可信的地方",
@@ -442,7 +452,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "技能最大的風險是透過隱藏指令操控 Claude 的提示詞注入，以及資料洩露。請只安裝來自可信地方的技能。技能只在做相關工作時才會呼叫，所以放幾個進去佔用的對話空間也比較少。",
   },
-  "ch207-plugins": {
+  "ch208-plugins": {
     prompt: "你裝了銷售外掛，但它做出的報價單和我們團隊的格式不一樣。怎麼辦比較好？",
     choices: [
       "外掛改不了，所以刪掉再找別的",
@@ -452,7 +462,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "拿到的外掛裡是通用的工作方式，可能和我的工作不一樣。請拿出我實際在用的例子，請它改。外掛只有付費套餐才能用，並且只安裝來自可信地方的。",
   },
-  "ch208-what": {
+  "ch209-what": {
     prompt: "你想對比「第三季度銷售額」資料夾裡的表格，得到一份一頁紙的總結文件。該怎麼拜託把整件事都交給它做的 Cowork？",
     choices: [
       "先只問銷售數字，再一件一件問下一步",
@@ -462,7 +472,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "要交給它的事，不要寫成提問，而是寫出想要的結果。只要說出結果，步驟由 Claude 去完成。不需要終端機，任務本身也不能分享給別人。",
   },
-  "ch208-start": {
+  "ch209-start": {
     prompt: "你只想讓這一件事不帶 Claude 的記憶，用 Cowork 來做。什麼時候做什麼？",
     choices: [
       "任務結束後把這個任務刪掉，記憶也一起關了",
@@ -472,7 +482,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Cowork 會同時用到聊天和記憶。只想讓一個任務不帶記憶，就在第一條訊息之前，到「+」裡把「Memory」關掉。任務開始之後就改不了了。",
   },
-  "ch208-modes": {
+  "ch209-modes": {
     prompt: "你要把「用我的名義在第一次使用的網站上發訊息」交給它做。哪種確認方式合適？",
     choices: [
       "在用新工具、新網站之前先詢問的「手動」",
@@ -482,7 +492,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "第一次使用的工具和網站、以我的名義發出的訊息、難以撤回的事，請保持「手動」，在旁邊盯著。「自動」只會在看起來有風險時才停下來詢問。",
   },
-  "ch208-devices": {
+  "ch209-devices": {
     prompt: "在 Pro 套餐的桌面應用程式裡，你把整理我電腦上資料夾的事交給了 Cowork。要讓任務碰到我的檔案，該怎麼做？",
     choices: [
       "選「僅在我的電腦上」",
@@ -492,7 +502,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "從 2026 年 10 月 6 日起，Pro 和 Max 的新 Cowork 任務在雲端執行，「僅在我的電腦上」這個選項已經沒有了。資料夾仍然在我的電腦上，只有桌面應用程式開著時才能碰到。關掉應用程式，任務仍會執行，但碰不到我的檔案。",
   },
-  "ch208-scheduled": {
+  "ch209-scheduled": {
     prompt: "按設定的週期自動執行的定時任務，第一次交給它做，最合適的是什麼事？",
     choices: [
       "每週以我自己的名義給客戶傳送通知郵件",
@@ -502,7 +512,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "定時任務執行時我沒法在旁邊盯著，所以先從總結這類風險低的事交給它。發訊息、購買、難以撤回的事不要設成定時。",
   },
-  "ch208-browser": {
+  "ch210-browser": {
     prompt: "在開啟「電腦使用」（Claude 看你的螢幕，親自點選和輸入）之前，做哪件事是合適的？",
     choices: [
       "開啟銀行應用程式，隨時可以直接用它",
@@ -512,7 +522,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "電腦使用是透過截圖來看螢幕的，所以螢幕上顯示的一切它都看得到。開始之前請關掉敏感檔案和應用程式，不要給銀行、醫療、政府類應用程式授權。",
   },
-  "ch208-safety": {
+  "ch210-safety": {
     prompt: "用 Cowork 整理郵件的 Claude，突然要求你提供你沒有問過的帳號資訊。該怎麼辦？",
     choices: [
       "立刻停止任務，用反饋按鈕告知",
@@ -522,7 +532,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "這可能是藏在讀到的郵件或網頁裡的隱藏指令（提示詞注入）。如果它說起無關的事，或索要你沒問過的敏感資訊，請立刻停下並告知。即使有安全裝置，被攻擊的可能性也不是零，責任在我自己。",
   },
-  "ch209-training": {
+  "ch211-training": {
     prompt: "你常和家人聊健康方面的事，希望以後我的對話不要用於 AI 訓練。該怎麼辦？",
     choices: [
       "關掉「隱私」裡允許用於訓練的開關",
@@ -532,7 +542,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "「設定」→「隱私」裡的「Help improve our AI models」（幫助改進 AI 模型）決定是否用於訓練。初始值請自己開啟檢視。傳送點贊/點踩後，那個對話最多會儲存 5 年。",
   },
-  "ch209-retention": {
+  "ch211-retention": {
     prompt: "有一段對話你不想留下，也不希望以後用於訓練。該做什麼？",
     choices: [
       "給那個對話點踩，做個標記",
@@ -542,7 +552,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "刪除的對話會在 30 天內從伺服器上清除，以後也不會用於訓練。傳送過點贊/點踩的對話反而最多保留 5 年。從那個對話產生的記憶仍會保留，請另外刪除。",
   },
-  "ch209-access": {
+  "ch211-access": {
     prompt: "你打算把病歷和身份證號碼貼上到對話方塊裡，請它整理。怎麼做比較好？",
     choices: [
       "會加密，所以連身份證號碼也原樣放進去",
@@ -552,7 +562,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "預設情況下員工看不到對話，資料也會加密。但作為反饋傳送的對話、需要審查使用規則的對話、允許訓練的對話，部分員工可能看到。身份證號碼、健康記錄這類非常敏感的資訊要慎重輸入。",
   },
-  "ch209-export": {
+  "ch211-export": {
     prompt: "你想在刪除帳號之前，備份到現在為止的對話。如果平時只用手機應用程式，該怎麼辦？",
     choices: [
       "在手機應用程式設定裡直接點匯出",
@@ -562,7 +572,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "匯出不能在手機應用程式裡做，要在網頁或電腦應用程式的「設定」→「隱私」裡做。郵件裡的連結 24 小時後過期，也不能匯入到其他個人帳號裡。",
   },
-  "ch209-delete": {
+  "ch211-delete": {
     prompt: "使用付費（Pro）套餐的人想刪除帳號。應該先做什麼？",
     choices: [
       "先在手機上刪除應用程式，再重新安裝",
@@ -572,7 +582,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Pro 和 Max 要先取消訂閱，等目前已付費的週期結束之後再刪除帳號。帳號刪除後無法恢復，所以需要的對話請提前匯出。",
   },
-  "ch209-mistakes": {
+  "ch211-mistakes": {
     prompt: "AI 說「我已經給團隊成員發了郵件」。最合適的做法是什麼？",
     choices: [
       "確認是否連線了工具，檢視已傳送郵件",
@@ -582,7 +592,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "沒有連線的工具是用不了的，但它有時會說自己做了。最好親自確認，或者一開始就只請它寫草稿。",
   },
-  "ch209-safeguards": {
+  "ch211-safeguards": {
     prompt: "帳號好像被錯誤地停用了。想提出異議，該怎麼做？",
     choices: [
       "用新郵箱再註冊一個帳號",
@@ -592,7 +602,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "申訴表要用被停用的帳號登入 claude.ai 才能看到。",
   },
-  "ch209-crisis": {
+  "ch211-crisis": {
     prompt: "朋友和 Claude 聊起痛苦的事，看到了心理援助熱線橫幅。他擔心點了會有不良後果。你會怎麼跟他說？",
     choices: [
       "用不用由你決定，用了也沒有不良後果",
@@ -602,7 +612,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "要不要使用橫幅由本人決定，對帳號不會有不良影響。對話不會發送給援助機構，在 claude.findahelpline.com 隨時可以找到援助機構。如果現在處於危險中，請立即聯絡緊急服務。",
   },
-  "ch210-difference": {
+  "ch212-difference": {
     prompt: "想用說話來提問，也想用聲音聽回答。該用哪個功能？",
     choices: [
       "聽寫（麥克風圖示）",
@@ -612,7 +622,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "語音模式是用話語提問、用耳朵聽回答。聽寫是把我說的話轉成文字傳送，回答還是以文字回來。",
   },
-  "ch210-dictation": {
+  "ch212-dictation": {
     prompt: "你用手機聽寫說了一個帶人名的問題併發送了。接下來做什麼比較好？",
     choices: [
       "韓語不行，所以改用英語重新再說一遍",
@@ -622,7 +632,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "人名和地名可能被聽錯寫錯。傳送之後，請讀一遍聊天視窗裡寫出的我的提問。聽寫支援包括韓語在內的 12 種語言，傳送前可以用「X」取消。",
   },
-  "ch210-voice": {
+  "ch212-voice": {
     prompt: "在嘈雜的咖啡館用語音模式，Claude 老是聽錯我的話。怎麼辦比較好？",
     choices: [
       "說得更大聲一些，也說得更快一些",
@@ -632,7 +642,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "按鍵通話只在按住按鈕的時候聽，所以在嘈雜的地方或旁邊有別人說話時更準確。",
   },
-  "ch210-settings": {
+  "ch212-settings": {
     prompt: "把應用程式畫面換成了韓語，但語音模式仍然用其他語言說話。為什麼？",
     choices: [
       "因為語音模式只支援英語",
@@ -642,7 +652,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "改了應用程式顯示語言，語音語言也不會變。請在「設定」→「通用」→「語音」的「語言」裡單獨選擇。",
   },
-  "ch210-privacy": {
+  "ch212-privacy": {
     prompt: "你想在地鐵裡用語音模式聊醫院預約的事。怎麼做比較好？",
     choices: [
       "語音對話不留記錄，所以放心地說",
@@ -652,7 +662,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "語音對話會轉成文字，留在聊天記錄裡，而且我說的話和 Claude 的回答旁邊的人也能聽到。請戴耳機，或者用聽寫安靜地輸入，不該輸入的資訊不要說出口。",
   },
-  "ch210-shortcuts": {
+  "ch212-shortcuts": {
     prompt: "出現了使用額度已用完的提示。用 iPhone 的小元件或「向 Claude 提問」，還能繼續提問嗎？",
     choices: [
       "只要不親自開啟應用程式，就不受額度限制，可以一直問",
@@ -662,7 +672,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "不用找到並開啟應用程式就能呼叫的小元件、快捷指令、鎖屏功能，也都計入使用額度。「向 Claude 提問」和快捷指令使用的是開啟應用程式時看到的預設模型。",
   },
-  "ch210-apps": {
+  "ch212-apps": {
     prompt: "你在手機應用程式裡請它寫一封給組長的遲到通知郵件，郵件應用程式就打開了。接下來該做什麼？",
     choices: [
       "閱讀收件人和內容，由我來點發送",
@@ -672,7 +682,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "Claude 只是把寫好內容的草稿交給郵件應用程式。讀完、修改後，傳送要由我來點。Claude 也不會直接進入通訊錄。",
   },
-  "ch211-how": {
+  "ch213-how": {
     prompt: "實操作業要上傳檔案、更改設定。怎麼練習比較好？",
     choices: [
       "在隱身聊天裡用真實的公司資料來做練習",
@@ -682,7 +692,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "涉及記錄、檔案、設定的作業，要在普通聊天裡做，並且用編造的假資料，不用真實資料。在新介面裡，隱身聊天中不能建立檔案。傳送點贊/點踩後，那個對話最多儲存 5 年，所以練習時不要點。",
   },
-  "ch211-check": {
+  "ch213-check": {
     prompt: "用假資料做完實操，並把練習用的對話全部刪掉了。要把練習的痕跡清理乾淨，還要做什麼？",
     choices: [
       "對話刪了，記憶和共享也都沒了，所以到此結束",
@@ -692,7 +702,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "即使刪除對話，那次對話產生的記憶仍然保留，所以請在「設定」→「記憶」裡另外刪除。在「已分享的聊天」裡關掉不需要的共享，在「活躍工作階段」裡看看有沒有不認識的裝置。實操時登入的手機是我自己的裝置。",
   },
-  "ch212-tools": {
+  "ch214-tools": {
     prompt: "想和 Claude 一起潤色社群活動通知的文案。先用哪個功能？",
     choices: [
       "彙集資料寫報告的調研",
@@ -702,7 +712,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "先看事情的樣子，而不是選單。提問、潤色、一起思考的事，適合用普通對話。大多數情況下，一個普通對話就夠了。",
   },
-  "ch212-layers": {
+  "ch214-layers": {
     prompt: "每次做報告，都要對 Claude 重複講一遍同樣的步驟。可以做什麼來解決？",
     choices: [
       "新帳號",
@@ -712,7 +722,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "如果要反覆解釋同樣的步驟，就到了把它做成技能的時候。所有對話裡都要提同樣的要求，適合用指令；持續做一件事，適合用專案。做好的技能請開、關各請它做一次，比較一下。",
   },
-  "ch212-data": {
+  "ch214-data": {
     prompt: "你把銷售記錄 CSV 檔案上傳給 Claude，請它分析。圖表怎麼拿到？",
     choices: [
       "做不了圖表，只能得到文字說明",
@@ -722,7 +732,7 @@ export const CLAUDE: Record<string, QuestionText> = {
     ],
     explain: "幫助文件說明，上傳 CSV、TSV 這類表格檔案，Claude 會分析並畫出圖表，也可以做成 PNG 之類的圖片檔案。相信結果之前，請先用以前的資料對一對。",
   },
-  "ch212-academy": {
+  "ch214-academy": {
     prompt: "英語不好的人想聽 Anthropic 的線上課程（Claude Academy 的「AI Fluency」）。怎麼做比較好？",
     choices: [
       "用瀏覽器的翻譯功能翻成中文來讀",

@@ -73,11 +73,11 @@ Al final de cada capítulo, en «Practica tú mismo», hay un apartado de **proy
 | 5 | Subir el acta y sacar una tabla de decisiones y tareas | [Cap. 4](../11-chatgpt/04-files-images.md#pruebalo-tu) | [Cap. 4](../10-claude/04-files-artifacts.md#pruebalo-tu-mismo) |
 | 6 | Dejar el tono de los avisos en una línea de instrucciones | [Cap. 5](../11-chatgpt/05-memory.md#practica-tu-mismo) | [Cap. 5](../10-claude/05-memory.md#prueba-tu) |
 | 7 | Buscar el lugar de la reunión y comprobar las fuentes | [Cap. 6](../11-chatgpt/06-search.md#pruebalo-tu) | [Cap. 6](../10-claude/06-search.md#pruebalo-tu-mismo) |
-| 8 | Revisar la lista y reunir los archivos en el proyecto «Club de lectura» | [Cap. 7](../11-chatgpt/07-projects-plugins.md#pruebalo-tu-mismo) | [Cap. 7](../10-claude/07-projects-tools.md#prueba-tu) |
-| 9 | Encargar toda la carpeta y obtener el paquete de avisos (de pago) | — | [Cap. 8](../10-claude/08-cowork.md#pruebalo-tu) |
-| 10 | Comprobar el ajuste de aprendizaje antes de subir material real | [Cap. 8](../11-chatgpt/08-privacy.md#pruebalo-tu) | [Cap. 9](../10-claude/09-privacy.md#practica-tu-mismo) |
-| 11 | Practicar con la voz el saludo de apertura de la reunión | [Cap. 9](../11-chatgpt/09-voice.md#pruebalo-tu) | [Cap. 10](../10-claude/10-voice-mobile.md#pruebalo-tu) |
-| 12 | Ordenar el libro de cuotas, hacer el gráfico y cerrar | [Cap. 11](../11-chatgpt/11-expert.md#pruebalo-tu) | [Cap. 12](../10-claude/12-expert.md#pruebalo-tu) |
+| 8 | Revisar la lista y reunir los archivos en el proyecto «Club de lectura» | [Cap. 7](../11-chatgpt/07-projects-plugins.md#pruebalo-tu-mismo) | [Cap. 7](../10-claude/07-projects.md#prueba-tu) |
+| 9 | Encargar toda la carpeta y obtener el paquete de avisos (de pago) | — | [Cap. 9](../10-claude/09-cowork.md#pruebalo-tu) |
+| 10 | Comprobar el ajuste de aprendizaje antes de subir material real | [Cap. 8](../11-chatgpt/08-privacy.md#pruebalo-tu) | [Cap. 11](../10-claude/11-privacy.md#practica-tu-mismo) |
+| 11 | Practicar con la voz el saludo de apertura de la reunión | [Cap. 9](../11-chatgpt/09-voice.md#pruebalo-tu) | [Cap. 12](../10-claude/12-voice-mobile.md#pruebalo-tu) |
+| 12 | Ordenar el libro de cuotas, hacer el gráfico y cerrar | [Cap. 11](../11-chatgpt/11-expert.md#pruebalo-tu) | [Cap. 14](../10-claude/14-expert.md#pruebalo-tu) |
 
 No hace falta seguir el orden. Aunque te hayas saltado un capítulo, puedes hacer la tarea del siguiente.
 

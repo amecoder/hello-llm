@@ -164,7 +164,7 @@ https://www.example.com/news/12345
 報告越長、越像那麼回事，就越容易跳過核對。請從結論裡用到的數字開始，開啟來源對照一下。
 
 ::: details 如果連線了郵件、日曆這類其他應用程式（點選展開）
-Claude 可以連線郵件、日曆這類其他應用程式。這樣連線的應用程式叫做**聯結器**（[第7章](07-projects-tools.md)）。如果你還沒連線過，這個框可以跳過。
+Claude 可以連線郵件、日曆這類其他應用程式。這樣連線的應用程式叫做**聯結器**（[第8章](08-connectors-skills.md)）。如果你還沒連線過，這個框可以跳過。
 
 - **連線的應用程式也會用到。** 如果你打開了聯結器，研究過程中就會不每次詢問，直接使用那些工具。[^research]
 - **在手機上開始的話，只會搜尋網頁。** 它跳過聯結器時，也不會另外告訴你。如果還需要所連線應用程式裡的資料，請在網頁或桌面端開始。[^research]
@@ -225,7 +225,7 @@ Claude 可以連線郵件、日曆這類其他應用程式。這樣連線的應�
 
 <ChapterDone :chapter="206" />
 
-下一章：[第7章. 專案、聯結器與技能](07-projects-tools.md)
+下一章：[第7章 專案——把資料和指令放在一處](07-projects.md)
 
 [^search]: Anthropic 幫助文件，「Enable and use web search」. "You can have Claude search the internet to provide you with up-to-date information and insights when using the following models:" / "A checkmark will appear next to “Web search” when it’s enabled." / "Note: If you have the new Claude experience, there's no web search toggle. Claude searches the web when it helps." / "If you want to ensure that Claude uses web search, include "Search the web" or "Use web search" in your prompt to Claude." / "Claude selects images from web search results, powered by Bing, and displays them alongside its text response." / "Every response includes citations, so you can easily verify sources yourself." / "Claude may use your location (inferred from your IP address) when responding to a request for localized results." https://support.claude.com/en/articles/10684626 (確認日期 2026-10-26)
 [^fetch]: Anthropic 幫助文件，「Enable and use web search」. "When “Web search” is toggled on, Claude can also retrieve content directly from web pages when provided with specific URLs." / "This can consume a significant portion of your usage limit, especially for lengthy content." / "As a free user, you have usage limits that reset every five hours." https://support.claude.com/en/articles/10684626 (確認日期 2026-10-26)

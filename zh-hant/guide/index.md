@@ -76,7 +76,7 @@ features:
     link: /zh-hant/guide/11-chatgpt/
     linkText: 開始第2階段
   - title: 第2階段 · Claude 使用指南
-    details: 從開始使用、畫面、對話管理、檔案與工件、記憶、搜尋與調研、專案與聯結器、Cowork、個人資訊設定到像專家一樣使用——以官方幫助確認為準，共 12 章
+    details: 從開始使用、畫面、對話管理、檔案與工件、記憶、搜尋與調研、專案與聯結器、Cowork、個人資訊設定到像專家一樣使用——以官方幫助確認為準，共 14 章
     link: /zh-hant/guide/10-claude/
     linkText: 開始 Claude 指南
   - title: 第2階段 · Gemini 使用指南

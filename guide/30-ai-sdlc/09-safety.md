@@ -67,7 +67,7 @@
 확인한 것은 Claude 개인 계정에 적용되는 Anthropic 소비자 약관의 이 조항입니다(Codex·Antigravity는 각 회사 약관을 따릅니다). 약관을 지키는 조건으로, 출력물(Outputs)에 대해 Anthropic이 가진 권리를 **"있다면"** 사용자에게 넘긴다는 것입니다.[^outputs] 이것이 "AI가 만든 코드에 저작권이 생기는가"에 대한 답은 아닙니다.
 :::
 
-**내 데이터가 학습에 쓰이는지**도 확인하세요. 공식 문서는 Claude의 Free·Pro·Max·Ultra 계정에서 학습 설정이 켜져 있으면, Claude Code로 한 작업도 새 모델 학습에 쓴다고 적습니다.[^training] 설정을 보는 곳은 2단계 Claude 가이드의 [9장](../10-claude/09-privacy.md)에 있습니다. 2단계에서 ChatGPT 가이드를 골랐다면 Claude 가이드는 이 9장 「개인정보와 안전」 하나만 읽어도 됩니다.
+**내 데이터가 학습에 쓰이는지**도 확인하세요. 공식 문서는 Claude의 Free·Pro·Max·Ultra 계정에서 학습 설정이 켜져 있으면, Claude Code로 한 작업도 새 모델 학습에 쓴다고 적습니다.[^training] 설정을 보는 곳은 2단계 Claude 가이드의 [11장](../10-claude/11-privacy.md)에 있습니다. 2단계에서 ChatGPT 가이드를 골랐다면 Claude 가이드는 이 9장 「개인정보와 안전」 하나만 읽어도 됩니다.
 
 <Quiz id="ch709-license" />
 
