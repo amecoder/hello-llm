@@ -60,8 +60,6 @@ En la pantalla que comprobamos para esta guía (plan gratuito) tampoco aparecía
 
 ::: details Si usas la pantalla antigua (pulsa para desplegar)
 Si ves la opción «Chat»/«Cowork» en el cuadro de entrada, todavía tienes la pantalla antigua. En el paso 2, elige «Cowork» en el cuadro de entrada. Para volver a la conversación normal, elige «Chat».[^cowork] Cuando llega la pantalla nueva, ya no se puede volver a la antigua.[^one]
-
-<!-- Captura de pantalla necesaria: la opción «Chat»/«Cowork» bajo el cuadro de entrada y la pantalla en la que una tarea de Cowork muestra su plan -->
 :::
 
 ### Cómo encargar

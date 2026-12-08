@@ -18,8 +18,6 @@ There is nothing you need to turn on separately. The new interface has no web se
 
 ::: details If you are using the older interface (click to expand)
 In the older interface, click "+" at the bottom left of the input box and choose "Web search (웹 검색)". When it is on, a checkmark appears next to it. Click it again to turn it off.[^search]
-
-<!-- 스크린샷 필요: 옛 화면 입력창 「+」 메뉴에서 「웹 검색」에 체크 표시가 된 모습 -->
 :::
 
 If you want to make sure it searches, try writing "Search the web" in your prompt.[^search]
@@ -112,8 +110,6 @@ Type `/deep-research` in the input box, or click "+" below the input box → cho
 
 ::: details If you are using the older interface (click to expand)
 In the older interface, click "+" at the bottom left of the input box → "Research". When a blue indicator appears below the input box, it is turned on.[^research] Research requires **web search to be turned on** to work.[^research]
-
-<!-- 스크린샷 필요: 「+」 → 「Research」를 켠 뒤 입력창 아래에 생긴 파란 표시 -->
 :::
 
 Even on the Korean screen, "Research" may appear in English as is.

@@ -41,8 +41,6 @@ You do not need to do anything. It will switch automatically when your turn come
 
 Source: Anthropic Help Center[^new]
 
-<!-- 스크린샷 필요: 옛 화면 입력창의 「Chat」「Cowork」 선택 (웹, 옛 화면이 남은 Pro·Max 계정) -->
-
 This guide explains things based on the new screen, and marks differences from the old screen in expandable boxes or footnotes like this.
 
 :::

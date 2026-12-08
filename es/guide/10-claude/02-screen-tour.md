@@ -37,8 +37,6 @@ No tienes que hacer nada. Cuando te toque, cambiará sola. Una vez que cambia a 
 
 Fuente: ayuda de Anthropic[^new]
 
-<!-- Falta captura de pantalla: la selección «Chat» y «Cowork» del cuadro de texto en la pantalla antigua (web, cuenta Pro o Max que aún tenga la pantalla antigua) -->
-
 Esta guía explica la pantalla nueva y indica en recuadros desplegables o en notas al pie lo que es distinto en la antigua.
 
 :::

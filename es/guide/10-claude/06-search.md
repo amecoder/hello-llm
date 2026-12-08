@@ -16,8 +16,6 @@ No hay nada que activar. En la pantalla nueva no hay interruptor de búsqueda we
 
 ::: details Si usas la pantalla antigua (pulsa para desplegar)
 En la pantalla antigua, pulsa «+» abajo a la izquierda del cuadro de escritura y elige «Búsqueda web» (웹 검색). Cuando se activa, aparece una marca de verificación al lado. Si vuelves a pulsar, se desactiva.[^search]
-
-<!-- Falta captura de pantalla: menú «+» del cuadro de escritura de la pantalla antigua con «Búsqueda web» marcado -->
 :::
 
 Si quieres que busque sí o sí, escribe en el prompt «busca en la web».[^search]
@@ -107,8 +105,6 @@ Escribe `/deep-research` en el cuadro de escritura o elige «+» → «Research�
 
 ::: details Si usas la pantalla antigua (pulsa para desplegar)
 En la pantalla antigua, pulsa «+» → «Research» abajo a la izquierda del cuadro de escritura. Si aparece una marca azul debajo del cuadro de escritura, está activado.[^research] La investigación solo funciona **con la búsqueda web activada**.[^research]
-
-<!-- Falta captura de pantalla: marca azul que aparece bajo el cuadro de escritura después de activar «+» → «Research» -->
 :::
 
 Incluso en la pantalla en coreano, «Research» puede aparecer en inglés.

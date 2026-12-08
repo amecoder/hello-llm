@@ -133,7 +133,21 @@ Claude가 나에 대해 무엇을 기억하는지 직접 볼 수 있습니다.
 
 이 화면 아래쪽에 저장된 메모리 목록이 있습니다.[^screen] 주제를 눌러 읽고, 연필 모양으로 고치거나 「삭제」로 지우면 됩니다.[^manage][^your-claude]
 
-<!-- 스크린샷 필요: 저장된 메모리가 있는 계정에서 주제 목록과 편집·「삭제」 버튼 -->
+::: details 설정에 「메모리」 대신 「내 Claude」가 보이면 (눌러서 펼치기)
+새 설정 화면에서는 메모리 설정이 「설정」 → 「내 Claude」 안의 「메모리」 절에 있습니다. 스위치 이름도 「채팅 및 세션에서 메모리 생성」으로 조금 다릅니다.[^screen-new-settings]
+저장된 메모리를 보려면 같은 절의 「Claude의 메모리」 옆 「열기」를 누르세요. 목록이 따로 열립니다.[^screen-new-settings][^your-claude]
+
+![새 설정 화면의 「Claude의 메모리」 목록. ① 옆 메뉴 「내 Claude」, ② 「채팅 및 Cowork」·「Claude Code」 탭, ③ 「가게 홍보」 줄의 연필·휴지통 버튼, ④ 아래 「Claude에게 변경할 내용을 알려 주세요」 입력칸에 빨간 번호가 붙어 있다. 목록은 「나」·「주제」·「영역」·「사람」으로 나뉜다](assets/shot-19-memory-list-marked.png)
+
+*Ultra 요금제 웹 화면입니다(2026-12-08). 메모리 항목은 화면에서만 예시로 바꿨습니다.*[^screen-new-settings] **빨간 번호는 아래 목록의 번호와 같은 곳입니다.**
+
+- ① 옆 메뉴 「내 Claude」 — 메모리 설정이 모인 곳
+- ② 「채팅 및 Cowork」·「Claude Code」 탭 — 채팅·Cowork의 기억과 Claude Code가 저장한 파일을 나눠 본다
+- ③ 연필·휴지통 — 고치기와 지우기. 줄 위에 마우스를 올리면 나온다
+- ④ 「Claude에게 변경할 내용을 알려 주세요」 — 말로 고쳐 달라고 하는 칸
+
+기억은 「나」·「주제」·「영역」·「사람」 네 묶음으로 나뉘어 보입니다.[^screen-new-settings]
+:::
 
 목록 맨 아래에는 「Claude에게 변경할 내용을 알려 주세요」라는 입력칸도 있습니다.[^screen]
 설정 화면까지 가지 않아도 됩니다. 채팅에서 말로 고쳐도 다음 대화부터 반영됩니다.[^manage]
@@ -309,6 +323,7 @@ Free·Pro·Max 요금제에서 **베타**(정식 출시 전 시험 기능)로 �
 [^academy-context]: Claude Academy 「Introduction to Claude Cowork」 강의 「Standing context: Global instructions and projects」. "Your global instructions don't need to be complete on day one." / "those are global-instruction candidates." https://academy.claude.com/courses/introduction-to-claude-cowork/giving-cowork-context (확인일 2026-10-26)
 [^academy-memory]: Claude Academy 「AI capabilities and limitations」 강의 「Working Memory」. "Then open a brand-new conversation and ask a question that assumes it remembers what you taught it. Watch it start from zero." https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory (확인일 2026-10-26)
 [^your-claude]: 도움말에는 이 메뉴가 새 설정 화면 이름인 「설정」 → 「Your Claude」 아래에 나옵니다(예: 메모리 목록은 「Your memory」 옆 「관리」). 새 설정 화면을 받은 계정은 그렇게 보일 수 있습니다. 화면에 보이는 이름을 따르세요.
+[^screen-new-settings]: Claude 웹 화면(Ultra 요금제, 한국어, 새 설정 화면)에서 직접 확인(2026-12-08). 「설정」 → 「내 Claude」 → 「메모리」 절: 「채팅 검색 및 참조」·「채팅 및 세션에서 메모리 생성」·「민감한 주제를 메모리에 포함」 스위치, 「Claude의 메모리」 "메모리에 저장된 내용을 확인, 추가, 편집 또는 삭제합니다." 와 「열기」 버튼. 목록 화면: 「채팅 및 Cowork」·「Claude Code」 탭("Claude Code가 저장한 파일이 여기에 표시됩니다."), 「나」·「주제」·「영역」·「사람」 묶음, 열 「이름」·「요약」·「마지막 업데이트」·「작업」, 줄마다 수정·삭제 버튼, 아래 「Claude에게 변경할 내용을 알려 주세요」 입력칸
 [^past-where]: 도움말은 이 스위치가 「설정」 → 「Your Claude」에 있고, 옛 화면에서는 「설정」 → 「메모리」에 있다고 안내합니다.
 [^wellbeing-name]: 도움말에는 새 설정 화면 이름인 「Wellbeing」으로도 나옵니다. 화면에 따라 다를 수 있습니다.
 [^quiet-name]: 도움말 번역은 「조용한 시간」입니다.

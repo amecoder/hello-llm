@@ -133,7 +133,21 @@ Claudeが自分について何を覚えているか、直接見られます。
 
 この画面の下のほうに、保存されたメモリの一覧があります。[^screen] トピックを押して読み、鉛筆のマークで直したり、「削除（삭제）」で消したりすれば大丈夫です。[^manage][^your-claude]
 
-<!-- スクリーンショット必要: 保存されたメモリがあるアカウントでのトピック一覧と編集・「削除」ボタン -->
+::: details 設定に「メモリ」ではなく「マイClaude（내 Claude）」が見えるときは（クリックして開く）
+新しい設定画面では、メモリの設定は「設定（설정）」→「マイClaude（내 Claude）」の中の「メモリ（메모리）」の欄にあります。スイッチの名前も「チャットとセッションからメモリを生成（채팅 및 세션에서 메모리 생성）」と少し違います。[^screen-new-settings]
+保存されたメモリを見るには、同じ欄の「Claudeのメモリ（Claude의 메모리）」の横にある「開く（열기）」を押してください。一覧が別に開きます。[^screen-new-settings][^your-claude]
+
+![新しい設定画面の「Claudeのメモリ（Claude의 메모리）」一覧。①横のメニューの「マイClaude（내 Claude）」、②「チャットとCowork（채팅 및 Cowork）」・「Claude Code」タブ、③ある行の鉛筆・ゴミ箱ボタン、④下の「Claudeに変更内容を伝えてください（Claude에게 변경할 내용을 알려 주세요）」入力欄に赤い番号が付いている。一覧は「わたし（나）」・「トピック（주제）」・「領域（영역）」・「人（사람）」に分かれている](../../../guide/10-claude/assets/shot-19-memory-list-marked.png)
+
+*Ultraプランのウェブ画面です（2026-12-08）。メモリの項目は画面上だけ例に置き換えました。*[^screen-new-settings] **赤い番号は下のリストの番号と同じ場所です。**
+
+- ① 横のメニューの「マイClaude（내 Claude）」 — メモリの設定が集まっている場所
+- ② 「チャットとCowork（채팅 및 Cowork）」・「Claude Code」タブ — チャット・Coworkの記憶と、Claude Codeが保存したファイルを分けて見る
+- ③ 鉛筆・ゴミ箱 — 直す・消す。行の上にマウスを乗せると出てくる
+- ④ 「Claudeに変更内容を伝えてください（Claude에게 변경할 내용을 알려 주세요）」 — 言葉で直してもらう欄
+
+記憶は「わたし（나）」・「トピック（주제）」・「領域（영역）」・「人（사람）」の4つのまとまりに分かれて表示されます。[^screen-new-settings]
+:::
 
 一覧のいちばん下には、「Claudeに変更内容を伝えてください（Claude에게 변경할 내용을 알려 주세요）」という入力欄もあります。[^screen]
 設定画面まで行かなくても構いません。チャットで言葉で直しても、次の会話から反映されます。[^manage]
@@ -309,6 +323,7 @@ Webやデスクトップで一度決めると、スマホアプリにも適用�
 [^academy-context]: Claude Academy 「Introduction to Claude Cowork」講座「Standing context: Global instructions and projects」。"Your global instructions don't need to be complete on day one." / "those are global-instruction candidates." https://academy.claude.com/courses/introduction-to-claude-cowork/giving-cowork-context (確認日 2026-10-26)
 [^academy-memory]: Claude Academy 「AI capabilities and limitations」講座「Working Memory」。"Then open a brand-new conversation and ask a question that assumes it remembers what you taught it. Watch it start from zero." https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory (確認日 2026-10-26)
 [^your-claude]: ヘルプでは、このメニューが新しい設定画面での名前である「設定（설정）」→「Your Claude」の下に出てきます（例: メモリの一覧は「Your memory」の横の「管理（관리）」）。新しい設定画面が届いたアカウントでは、そう見えることがあります。画面に見える名前に従ってください。
+[^screen-new-settings]: Claude Web画面（Ultraプラン、韓国語、新しい設定画面）で直接確認（2026-12-08）。「設定（설정）」→「マイClaude（내 Claude）」→「メモリ（메모리）」の欄: 「채팅 검색 및 참조」・「채팅 및 세션에서 메모리 생성」・「민감한 주제를 메모리에 포함」スイッチ、「Claude의 메모리」 "메모리에 저장된 내용을 확인, 추가, 편집 또는 삭제합니다." と「열기」ボタン。一覧画面: 「채팅 및 Cowork」・「Claude Code」タブ（"Claude Code가 저장한 파일이 여기에 표시됩니다."）、「나」・「주제」・「영역」・「사람」のまとまり、列「이름」・「요약」・「마지막 업데이트」・「작업」、行ごとの編集・削除ボタン、下の「Claude에게 변경할 내용을 알려 주세요」入力欄
 [^past-where]: ヘルプでは、このスイッチは「設定（설정）」→「Your Claude」にあり、古い画面では「設定（설정）」→「メモリ（메모리）」にあると案内しています。
 [^wellbeing-name]: ヘルプでは、新しい設定画面での名前である「Wellbeing」としても出てきます。画面によって異なる場合があります。
 [^quiet-name]: ヘルプの韓国語訳は「조용한 시간」です。
