@@ -44,3 +44,6 @@ indexnow-urls.json
 # Playwright end-to-end run output
 test-results/
 playwright-report/
+
+# easy-rewrite work files (originals, drafts, reader checks)
+.easy-rewrite/
