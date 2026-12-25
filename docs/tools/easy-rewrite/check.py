@@ -53,6 +53,7 @@ def check(old: str, new: str) -> list[str]:
         "태그": r"<[A-Z][A-Za-z]+\b[^>]*/?>",
         "그림": r"!\[[^\]]*\]\([^)]*\)",
         "접는 칸": r"^:{3,}.*$",
+        "점검표": r"^- ☐ .*$",
     }.items():
         errors += sequence(name, re.findall(pattern, p, re.M), re.findall(pattern, q, re.M))
     errors += missing("각주 표시", re.findall(r"\[\^[^\]]+\]", p), re.findall(r"\[\^[^\]]+\]", q))
