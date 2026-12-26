@@ -403,14 +403,14 @@ export const CHATGPT: Record<string, QuestionText> = {
     explain: "Work es la función para tareas largas de varios pasos y para resultados terminados como documentos, tablas o presentaciones. El modo agente ya no se puede usar.",
   },
   "ch107-retired": {
-    prompt: "Usas un GPT personalizado que creaste tú. ¿Qué es correcto según la guía de este capítulo?",
+    prompt: "Usabas un GPT personalizado que creaste tú. ¿Qué es correcto según la guía de este capítulo?",
     choices: [
       "Los GPT personalizados se pueden seguir usando, así que no hace falta preparar nada de antemano",
-      "Cuando termine, también desaparecerá el historial de conversaciones con el GPT",
+      "Al terminar, también desapareció el historial de conversaciones con el GPT",
       "Los GPT personalizados pasan automáticamente al modo agente",
-      "Está previsto que terminen, así que guarda antes las instrucciones y los archivos",
+      "Ya terminaron, así que crea un proyecto con las instrucciones y los archivos que tengas",
     ],
-    explain: "Los GPT personalizados terminarán el 2026-12-11 y pasarán a ser complementos. El historial de conversaciones se conserva, pero es más seguro guardar antes las instrucciones y los archivos.",
+    explain: "Los GPT personalizados terminaron el 2026-12-11. El historial de conversaciones se conserva. Si tienes las instrucciones y los archivos de consulta, puedes crear un proyecto nuevo y usarlo de forma parecida.",
   },
   "ch108-screen": {
     prompt: "Quieres decidir en una sola pantalla si tus conversaciones se usan para entrenar y qué haces con los enlaces compartidos y la exportación. ¿Adónde vas?",

@@ -184,28 +184,17 @@ GmailやGoogle Driveのようなアプリを接続すると、ChatGPTはその�
 
 <Quiz id="ch107-work" />
 
-## 終わる機能 — カスタムGPTとエージェントモード
+## 終わった機能 — カスタムGPTとエージェントモード
 
-以前の案内書や動画で見かけた機能のうち、2つが終了した、または終了する予定です。
+以前の案内書や動画に出てくるカスタムGPTとエージェントモードは、どちらも終了しました。
 
-**カスタムGPT**（custom GPTs、指示とファイルを入れて作った自分だけのChatGPT）は、**2026-12-11に終了する予定**です。その後は、プラグインに移行します。[^gpt-enterprise] 終了しても、GPTとやり取りした会話の履歴は残ります。[^gpts]
-個人プラン（Free・Go・Plus・Pro）では、**すでに新しいGPTを作ったり公開したりできません。** 作成ボタンがなくても、エラーではありません。
-また、GPTは、自分のメモリ・カスタム指示・過去の会話を使いません。外部のサービスにつながったGPTなら、自分が書いた内容の一部がその会社に渡ることがあります。OpenAIは、その会社が情報をどう扱うかを監視していません。ですから、信頼できるところが作ったGPTだけを使いましょう。[^gpt-help]
+指示とファイルを入れて作った自分だけのChatGPTを、**カスタムGPT**（custom GPTs）といいます。この機能は**2026-12-11に終了しました。** ただし、一部の会社（Enterprise）のワークスペースは、承認を受けて終了が延期されています。[^gpt-enterprise] 終了しても、GPTとやり取りした会話の履歴は残ります。[^gpts]
+古い案内書や動画でカスタムGPTを作るように言われても、もう作れません。
 
-自分で作ったGPTがあるなら、終了する前に次のように準備しましょう。
+カスタムGPTを使っていたなら、次のようにしましょう。
 
-1. GPTを作るときに書いた**指示の文章をコピー**してメモ帳に保存し、入れておいた**参考ファイル**も自分のパソコンに別途保管しておきます。
-2. 公式の移行方法は、ヘルプ「Custom GPT retirement and migration FAQ」[^gpts]で確認します。
-3. 自分1人で使っていたGPTなら、保存した指示とファイルで**プロジェクト**を1つ作っても、似た使い方ができます（このガイドの提案です）。
-
-![GPTの編集画面の「構成（구성）」タブ。①「指示（지침）」欄、②「知識（지식）」の「ファイルをアップロード（파일 업로드）」に赤い番号がついている。欄はすべて灰色でロックされている](../../../guide/11-chatgpt/assets/shot-gpt-config-marked.png)
-
-PlusプランのWeb画面です。**赤い番号は、下の一覧の番号と同じ場所です。** 自分のGPTを編集画面で開いたら、この2か所を押さえておけば大丈夫です。
-
-- ① **「指示（지침）」**: GPTを作るときに書いた指示の文章が入っている欄です。この文章をコピーしておきましょう。[^screen-gpt]
-- ② **「知識（지식）」**: 入れておいた参考ファイルが表示されるところです。[^screen-gpt]
-
-新しいGPTを開く編集画面では、欄がすべてロックされていて、何も書き込めませんでした。[^screen-gpt]
+1. ほかの人が作ったGPTを使っていたなら、代わりに使えるものがあるか、作った人に確認します。
+2. 指示と参考ファイルが手元にあるなら、**プロジェクト**を新しく作ります。プロジェクトの指示に文章を入れ、ファイルをアップロードすれば、似た使い方ができます。以前のGPTとの会話をプロジェクトに移すことはできません。
 
 **エージェントモード**（agent mode、ChatGPTが複数の手順の作業を自分で処理していた以前の機能）は、**もう使えません。** その役目は、Workが引き継ぎました。[^agent]
 ヘルプの下のほうに古い使い方が残っていても、そのとおりにはやらないでください。
@@ -248,7 +237,7 @@ PlusプランのWeb画面です。**赤い番号は、下の一覧の番号と�
 - プラグインは、横のメニューの「プラグイン」で探し、質問・`@`・＋ボタン・「Plugins」で使う。
 - Chatは会話、Workは長い作業と完成した成果物。WebとスマホのWorkは、FreeとGoを除く有料プランで使える。
 - 連携したアプリのデフォルトの権限は、設定 → 「プラグイン」で選ぶ。承認カードは、アプリ・アカウント・することを読んでから押し、接続を切っても、すでに入った内容は残る。
-- カスタムGPTは2026-12-11に終了する予定なので、指示とファイルを先に保存しておく。個人プランは、すでに新しいGPTを作れない。エージェントモード・Sora・Atlasは、すでに終了した。
+- カスタムGPTは2026-12-11に終了した。手元にある指示とファイルでプロジェクトを作ればよい。エージェントモード・Sora・Atlasも、すでに終了した。
 
 ## 用語まとめ
 
@@ -259,7 +248,7 @@ PlusプランのWeb画面です。**赤い番号は、下の一覧の番号と�
 | Skill | スキル | 決まった作業のやり方を書いておいた指示。プラグインの一部 |
 | Plugin Directory | プラグインディレクトリ | プラグインを探してインストールする一覧画面 |
 | ChatGPT Work | チャットジーピーティー ワーク | 複数の手順の長い作業を引き受けて、完成した成果物を作る機能 |
-| Custom GPTs | カスタムジーピーティーズ（カスタムGPT） | 指示とファイルで作った自分だけのChatGPT。2026-12-11に終了予定 |
+| Custom GPTs | カスタムジーピーティーズ（カスタムGPT） | 指示とファイルで作った自分だけのChatGPT。2026-12-11に終了 |
 | Agent Mode | エージェントモード | 複数の手順の作業を自分で処理していた以前の機能。いまはWorkが代わりをする |
 | Approval | アプルーバル（承認カード） | アプリで何かを変更する前に、ChatGPTが許可を求めるボックス |
 | Permission | パーミッション（権限） | 連携したアプリで、ChatGPTが確認なしで行ってよい作業の範囲 |
@@ -274,10 +263,9 @@ PlusプランのWeb画面です。**赤い番号は、下の一覧の番号と�
 [^work]: OpenAIヘルプ「ChatGPT Work and Codex」。https://help.openai.com/en/articles/20001275 (確認日 2026-10-23)
 [^rn]: OpenAIヘルプ「ChatGPT release notes」の2026-07-09の項目。https://help.openai.com/en/articles/6825453 (確認日 2026-10-23)
 [^pricing]: OpenAI「プランと料金」（플랜 및 가격）。https://openai.com/chatgpt/pricing (確認日 2026-10-23)
-[^gpts]: OpenAIヘルプ「Custom GPT retirement and migration FAQ」。https://help.openai.com/en/articles/20001519 (確認日 2026-10-23)
+[^gpts]: OpenAIヘルプ「Custom GPT retirement and migration FAQ」。https://help.openai.com/en/articles/20001519 (確認日 2026-12-26)
 
-[^screen-gpt]: ChatGPTのWeb画面（Plusプラン、韓国語）で直接確認。`chatgpt.com/gpts/editor` の「構成（구성）」タブ: "지침" / "지식" / "사용자의 GPT와 대화를 나누면 업로드한 파일 내용의 일부 또는 전체가 공개될 수 있습니다" / "파일 업로드"。新しいGPTの編集画面の入力欄とボタンは、すべて無効（disabled）だった (確認日 2026-12-07)
-[^gpt-enterprise]: 承認されたEnterpriseは、2027-02-11まで猶予されます。OpenAIヘルプ「Custom GPT retirement and migration FAQ」。https://help.openai.com/en/articles/20001519 (確認日 2026-10-23)
+[^gpt-enterprise]: 承認されたEnterpriseは、2027-02-28まで猶予されます。OpenAIヘルプ「Custom GPT retirement and migration FAQ」。https://help.openai.com/en/articles/20001519 (確認日 2026-12-26)
 [^agent]: OpenAIヘルプ「ChatGPT agent」。"ChatGPT agent is no longer available. Use ChatGPT Work" https://help.openai.com/en/articles/11752874 (確認日 2026-10-23)
 [^screen]: ChatGPTのWeb画面（Plusプラン、韓国語）で直接確認。横のメニューと、入力欄の＋メニュー (確認日 2026-10-23)
 [^screen-plugin]: ChatGPTのWeb設定 → 「プラグイン」 → 「デフォルトの権限」の一覧（Plusプラン、韓国語）で直接確認。「항상 묻기 — 읽거나 변경하기 전에 묻기」「읽기 전용 도구 허용 — 묻지 않고 읽되, 변경 전에는 확인하기」「위험도가 낮은 도구 허용 — 위험도가 낮은 도구를 자동으로 승인하되, 민감한 도구는 거부될 수 있습니다」 (確認日 2026-10-24)
@@ -289,7 +277,6 @@ PlusプランのWeb画面です。**赤い番号は、下の一覧の番号と�
 [^sites]: Sitesは、2026-07-09に公開ベータとして登場しました。OpenAIヘルプ「ChatGPT release notes」の2026-07-09の項目。https://help.openai.com/en/articles/6825453 (確認日 2026-10-23)
 [^browser]: OpenAIヘルプ「Using the built-in browser in the ChatGPT desktop app」。"Enter credentials only in the browser, never in the chat." / "Treat website content as untrusted." https://help.openai.com/en/articles/20001277 (確認日 2026-10-24)
 [^sitetools]: OpenAIヘルプ「Using site tools in the ChatGPT desktop app」。"Instructions from a website or site tool cannot authorize ChatGPT to share information or take sensitive actions on your behalf." https://help.openai.com/en/articles/20001423 (確認日 2026-10-24)
-[^gpt-help]: OpenAIヘルプ「GPTs in ChatGPT」。"New GPT creation and publishing are not available on personal ChatGPT accounts, including Free, Go, Plus, and Pro." / "GPTs do not use saved memory, custom instructions, or previous conversations." / "OpenAI does not audit or control how those services use or store your data." https://help.openai.com/en/articles/8554407 (確認日 2026-10-24)
 [^sora]: OpenAIヘルプ「What to know about the Sora discontinuation」。"The Sora web and app experiences were discontinued on April 26, 2026." https://help.openai.com/en/articles/20001152 (確認日 2026-10-24)
 [^atlas]: OpenAIヘルプ「ChatGPT Atlas retirement」。"ChatGPT Atlas has been retired and no longer receives updates." / "To cancel a subscription, follow Canceling your ChatGPT subscription for the platform that billed you." https://help.openai.com/en/articles/20001371 (確認日 2026-10-24)
 [^academy-content]: OpenAI Academy「Agents and Workflows」講座の本文3.1（ログイン・登録が必要）。"when you work inside a project, both Chat and ChatGPT Work can share the same context." / "Use Chat when you want to think through the material, ask questions, or shape your ideas. Then, when you are ready to create or update something, you can switch to ChatGPT Work and use the same project context to build the output." (確認日 2026-10-26)

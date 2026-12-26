@@ -350,7 +350,7 @@ export const GEMINI: Record<string, QuestionText> = {
       "Los Gems desaparecen y se recrean automáticamente como skills",
       "El Gem y sus archivos se borran sin dejar rastro",
     ],
-    explain: "El 17 de noviembre los Gems pasan a ser de solo lectura y el 17 de diciembre desaparecen. Al desaparecer se convierten automáticamente en skills, pero algunos archivos pueden quedar fuera, así que descarga antes los archivos de «Conocimiento».",
+    explain: "Según el calendario anunciado, el 17 de noviembre los Gems pasan a ser de solo lectura y el 17 de diciembre desaparecen y se convierten automáticamente en skills. Algunos archivos pueden quedar fuera, así que compruébalo en «Personalizar» → «Skills».",
   },
   "ch307-apps": {
     prompt: "Conectaste Google Workspace y quieres un resumen de un documento de Drive. ¿Qué pregunta funciona mejor?",

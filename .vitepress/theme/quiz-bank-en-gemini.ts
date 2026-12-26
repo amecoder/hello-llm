@@ -363,7 +363,7 @@ export const GEMINI_QUESTION_TEXT_EN: Record<string, { prompt: string; choices: 
       "Gems go away and are automatically turned into skills",
       "The Gem and all files inside it are wiped without a trace",
     ],
-    explain: "Gems become read-only on November 17 and go away on December 17. When they go away, they are automatically converted into skills, but some files may not carry over—so download your \"Knowledge\" files ahead of time.",
+    explain: "According to the announced schedule, Gems become read-only on November 17, then go away on December 17 and are automatically converted into skills. Some files may not carry over, so check under Customize → Skills.",
   },
   "ch307-apps": {
     prompt: "After connecting Google Workspace, you want Gemini to summarize a document in Drive. Which prompt works best?",

@@ -186,26 +186,15 @@ Free·Go 套餐也能看到目录（插件列表界面）和推荐。但是不�
 
 ## 已经结束的功能——定制 GPT 和智能体模式
 
-以前的指南或视频里常见的功能中，有两个已经结束或即将结束。
+以前的指南或视频里出现的定制 GPT 和智能体模式，现在都已经结束了。
 
-**定制 GPT**（custom GPTs，放入指令和文件做成的我自己的 ChatGPT）**预计在 2026-12-11 结束**。之后会转移到插件。[^gpt-enterprise] 即使结束，和 GPT 的对话记录也会保留。[^gpts]
-个人套餐（Free·Go·Plus·Pro）**现在已经不能新建或发布 GPT 了。** 即使没有创建按钮，也不是出错。
-另外，GPT 不使用我的记忆、自定义指令和过去的对话。如果是连接了外部服务的 GPT，我写的内容有一部分可能会传给那家公司。OpenAI 不会监督那家公司怎样处理信息。所以只使用可信的来源制作的 GPT。[^gpt-help]
+放入指令和文件做成的我自己的 ChatGPT，叫做**定制 GPT**（custom GPTs）。这个功能**已在 2026-12-11 结束。** 不过，部分公司（Enterprise）的工作区获得批准，可以晚一些结束。[^gpt-enterprise] 功能结束后，和 GPT 的对话记录仍会保留。[^gpts]
+即使旧的指南或视频让你创建定制 GPT，现在也已经不能创建了。
 
-如果你有自己做的 GPT，请在结束之前这样准备。
+如果你以前在用定制 GPT，请这样做。
 
-1. 把创建 GPT 时写的**指令文字复制**保存到记事本里，放进去的**参考文件**也另外保存在自己的电脑上。
-2. 官方的迁移方法，请在帮助文档「Custom GPT retirement and migration FAQ」[^gpts]里确认。
-3. 如果是我一个人用的 GPT，用保存下来的指令和文件建一个**项目**，也能差不多地使用（这是本指南的建议）。
-
-![GPT 编辑界面的「配置」标签页。① 「指令」栏，② 「知识」里的「上传文件」标有红色编号。所有栏都是灰色的，已被锁定](../../../guide/11-chatgpt/assets/shot-gpt-config-marked.png)
-
-这是 Plus 套餐的网页界面。**红色编号和下面列表的编号指的是同一个地方。** 在编辑界面里打开自己的 GPT 时，照顾好这两处就行。
-
-- ① **「指令（지침）」**：放着创建 GPT 时写的指令文字的栏。请把这段文字复制下来。[^screen-gpt]
-- ② **「知识（지식）」**：能看到放进去的参考文件的地方。[^screen-gpt]
-
-在新建 GPT 的编辑界面里，所有栏都被锁定了，什么都写不进去。[^screen-gpt]
+1. 如果用的是别人做的 GPT，请问问制作者有没有可以替代的东西。
+2. 如果手上有指令和参考文件，请新建一个**项目**。把指令文字放进项目指令，再上传文件，就能差不多地使用。以前和 GPT 的对话不能移到项目里。
 
 **智能体模式**（agent mode，ChatGPT 自己处理多步骤工作的旧功能）**现在已经不能使用了。** 它的位置由 Work 取代。[^agent]
 即使帮助文档下面还留着旧的使用方法，也不要照着做。
@@ -248,7 +237,7 @@ Free·Go 套餐也能看到目录（插件列表界面）和推荐。但是不�
 - 插件在侧边菜单「插件」里找，通过提问、`@`、+ 按钮、「Plugins」来使用。
 - Chat 是对话，Work 是长任务和完整的成果。网页和手机上的 Work，除 Free·Go 以外的付费套餐可以使用。
 - 已连接应用的默认权限在设置 →「插件」里选择。审批卡片要读明白应用、账号和要做的事再点；断开连接后，已经进入的内容仍然保留。
-- 定制 GPT 预计在 2026-12-11 结束，所以要事先保存指令和文件。个人套餐现在已经不能新建 GPT。智能体模式、Sora、Atlas 已经结束。
+- 定制 GPT 已在 2026-12-11 结束。用手上的指令和文件建一个项目就行。智能体模式、Sora、Atlas 也已经结束。
 
 ## 术语整理
 
@@ -259,7 +248,7 @@ Free·Go 套餐也能看到目录（插件列表界面）和推荐。但是不�
 | Skill | 技能 | 写明固定工作方式的指令，是插件的一部分 |
 | Plugin Directory | 插件目录 | 查找和安装插件的列表界面 |
 | ChatGPT Work | ChatGPT Work | 接手多步骤的长任务并做出完整成果的功能 |
-| Custom GPTs | 定制 GPT | 用指令和文件做成的我自己的 ChatGPT，预计 2026-12-11 结束 |
+| Custom GPTs | 定制 GPT | 用指令和文件做成的我自己的 ChatGPT，2026-12-11 已结束 |
 | Agent Mode | 智能体模式 | 自己处理多步骤工作的旧功能，现在由 Work 取代 |
 | Approval | 审批卡片 | 通过应用更改某些东西之前，ChatGPT 征求许可的框 |
 | Permission | 权限 | 在已连接的应用里，ChatGPT 不用询问就可以做的事的范围 |
@@ -274,10 +263,9 @@ Free·Go 套餐也能看到目录（插件列表界面）和推荐。但是不�
 [^work]: OpenAI 帮助文档，「ChatGPT Work and Codex」. https://help.openai.com/en/articles/20001275 (确认日期 2026-10-23)
 [^rn]: OpenAI 帮助文档，「ChatGPT release notes」 2026-07-09 条目。 https://help.openai.com/en/articles/6825453 (确认日期 2026-10-23)
 [^pricing]: OpenAI，「套餐与价格（플랜 및 가격）」。 https://openai.com/chatgpt/pricing (确认日期 2026-10-23)
-[^gpts]: OpenAI 帮助文档，「Custom GPT retirement and migration FAQ」. https://help.openai.com/en/articles/20001519 (确认日期 2026-10-23)
+[^gpts]: OpenAI 帮助文档，「Custom GPT retirement and migration FAQ」. https://help.openai.com/en/articles/20001519 (确认日期 2026-12-26)
 
-[^screen-gpt]: 在 ChatGPT 网页界面（Plus 套餐，韩语）中直接确认。`chatgpt.com/gpts/editor` 的「配置（구성）」标签页："지침" / "지식" / "사용자의 GPT와 대화를 나누면 업로드한 파일 내용의 일부 또는 전체가 공개될 수 있습니다" / "파일 업로드"。新建 GPT 编辑界面里的输入栏和按钮全部是禁用（disabled）状态 (确认日期 2026-12-07)
-[^gpt-enterprise]: 获得批准的 Enterprise 可以宽限到 2027-02-11。OpenAI 帮助文档，「Custom GPT retirement and migration FAQ」. https://help.openai.com/en/articles/20001519 (确认日期 2026-10-23)
+[^gpt-enterprise]: 获得批准的 Enterprise 可以宽限到 2027-02-28。OpenAI 帮助文档，「Custom GPT retirement and migration FAQ」. https://help.openai.com/en/articles/20001519 (确认日期 2026-12-26)
 [^agent]: OpenAI 帮助文档，「ChatGPT agent」. "ChatGPT agent is no longer available. Use ChatGPT Work" https://help.openai.com/en/articles/11752874 (确认日期 2026-10-23)
 [^screen]: 在 ChatGPT 网页界面（Plus 套餐，韩语）中直接确认。侧边菜单和输入框的 + 菜单（确认日期 2026-10-23）
 [^screen-plugin]: 在 ChatGPT 网页设置 →「插件（플러그인）」→「默认权限（기본 권한）」列表（Plus 套餐，韩语）中直接确认。 「항상 묻기 — 읽거나 변경하기 전에 묻기」「읽기 전용 도구 허용 — 묻지 않고 읽되, 변경 전에는 확인하기」「위험도가 낮은 도구 허용 — 위험도가 낮은 도구를 자동으로 승인하되, 민감한 도구는 거부될 수 있습니다」 (确认日期 2026-10-24)
@@ -289,7 +277,6 @@ Free·Go 套餐也能看到目录（插件列表界面）和推荐。但是不�
 [^sites]: Sites 在 2026-07-09 作为公开测试版推出。OpenAI 帮助文档，「ChatGPT release notes」 2026-07-09 条目。 https://help.openai.com/en/articles/6825453 (确认日期 2026-10-23)
 [^browser]: OpenAI 帮助文档，「Using the built-in browser in the ChatGPT desktop app」. "Enter credentials only in the browser, never in the chat." / "Treat website content as untrusted." https://help.openai.com/en/articles/20001277 (确认日期 2026-10-24)
 [^sitetools]: OpenAI 帮助文档，「Using site tools in the ChatGPT desktop app」. "Instructions from a website or site tool cannot authorize ChatGPT to share information or take sensitive actions on your behalf." https://help.openai.com/en/articles/20001423 (确认日期 2026-10-24)
-[^gpt-help]: OpenAI 帮助文档，「GPTs in ChatGPT」. "New GPT creation and publishing are not available on personal ChatGPT accounts, including Free, Go, Plus, and Pro." / "GPTs do not use saved memory, custom instructions, or previous conversations." / "OpenAI does not audit or control how those services use or store your data." https://help.openai.com/en/articles/8554407 (确认日期 2026-10-24)
 [^sora]: OpenAI 帮助文档，「What to know about the Sora discontinuation」. "The Sora web and app experiences were discontinued on April 26, 2026." https://help.openai.com/en/articles/20001152 (确认日期 2026-10-24)
 [^atlas]: OpenAI 帮助文档，「ChatGPT Atlas retirement」. "ChatGPT Atlas has been retired and no longer receives updates." / "To cancel a subscription, follow Canceling your ChatGPT subscription for the platform that billed you." https://help.openai.com/en/articles/20001371 (确认日期 2026-10-24)
 [^academy-content]: OpenAI Academy「Agents and Workflows」课程正文 3.1（需要登录·注册）。 "when you work inside a project, both Chat and ChatGPT Work can share the same context." / "Use Chat when you want to think through the material, ask questions, or shape your ideas. Then, when you are ready to create or update something, you can switch to ChatGPT Work and use the same project context to build the output." (确认日期 2026-10-26)
