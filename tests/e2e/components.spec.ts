@@ -69,13 +69,25 @@ test('footnotes start folded, a footnote number opens them, and quotes show on r
   const box = page.locator('details.footnotes-box')
   await expect(box).toHaveCount(1)
   await expect(box).not.toHaveAttribute('open', '')
-  await page.locator('.footnote-ref a').first().click()
+  await page.locator('.footnote-ref a:visible').first().click()
   await expect(box).toHaveAttribute('open', '')
   await expect(page.locator('#fn1')).toBeVisible()
   const quote = box.locator('.fn-quote').first()
   await expect(quote).toBeHidden()
   await box.locator('.fn-quote-toggle').click()
   await expect(quote).toBeVisible()
+})
+
+test('going back from a footnote, or to a heading, opens the folded box it sits in', async ({ page }) => {
+  await page.goto('guide/10-claude/12-voice-mobile.html')
+  const hidden = page.locator('details.details:not([open]) .footnote-ref a').first()
+  const id = await hidden.getAttribute('id')
+  await expect(hidden).toBeHidden()
+  await page.locator('.footnote-ref a:visible').first().click()
+  await page.locator(`a.footnote-backref[href="#${id}"]`).click()
+  await expect(page.locator(`[id="${id}"]`)).toBeVisible()
+  await page.goto('guide/00-common/01-what-is-llm.html#' + encodeURIComponent('빈칸-문제를-수없이-풉니다'))
+  await expect(page.locator('[id="빈칸-문제를-수없이-풉니다"]')).toBeInViewport()
 })
 
 test('opening a page at a footnote address shows that note (English page)', async ({ page }) => {
