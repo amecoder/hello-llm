@@ -20,7 +20,7 @@ Claude가 계획을 세우고 일을 작은 단계로 나눈 뒤, 필요하면 �
 
 명령어를 입력하는 검은 화면(터미널)은 필요 없습니다. 글로 부탁하면 됩니다.[^cowork][^cowork-code]
 
-- **유료 요금제(Pro·Max·Team·Enterprise)에서만** 쓸 수 있습니다.[^cowork] 이 장의 다른 기능도 대부분 유료 전용입니다. 요금제별 차이는 절마다 적어 두었습니다.[^scheduled][^chrome]
+- **유료 요금제(Pro·Max·Ultra·Team·Enterprise)에서만** 쓸 수 있습니다.[^cowork] 이 장의 다른 기능도 대부분 유료 전용입니다. 요금제별 차이는 절마다 적어 두었습니다.[^scheduled][^chrome]
 - 작업은 Anthropic 서버의 분리된 공간에서 진행됩니다. 그래서 **노트북을 닫아도 계속됩니다.**[^cowork]
 - 작업과 파일은 계정에 저장되므로, 다른 기기에서도 같은 작업을 열어 이어 볼 수 있습니다.[^devices]
 - 작업 자체는 다른 사람과 공유할 수 없지만, 작업 중에 만든 아티팩트는 공유할 수 있습니다([4장](04-files-artifacts.md)).[^cowork]
@@ -56,10 +56,10 @@ Claude와 일하는 방식은 세 가지입니다. 이 장에서는 그중 두 �
 3. 할 일을 설명합니다.
 4. Claude가 내놓은 계획을 보고 괜찮으면 진행시킵니다.[^cowork]
 
-이 가이드에서 확인한 화면(무료 요금제)에도 「Chat」·「Cowork」 선택은 없었습니다.[^screen]
+이 가이드에서 확인한 무료 요금제 화면에도 「Chat」·「Cowork」 선택은 없었습니다.[^screen] 하지만 무료 요금제에서는 이 선택이 보이지 않아도 Cowork를 쓸 수 없습니다.[^cowork]
 
-::: details 옛 화면을 쓰고 있다면 (눌러서 펼치기)
-한 번 새 화면으로 바뀌면 옛 화면으로 되돌릴 수 없습니다.[^one]
+::: details 옛 화면으로 돌아갈 수 있나요? (눌러서 펼치기)
+돌아갈 수 없습니다. 한 번 새 화면으로 바뀌면 옛 화면으로 되돌릴 수 없습니다.[^one]
 :::
 
 ### 맡기는 요령
@@ -113,7 +113,7 @@ Claude가 일을 시작하기 전에 몇 가지를 되물을 수도 있습니다
 ### 알아 둘 것
 
 - **진행 중에도 끼어들 수 있습니다.** 방향이 잘못됐다면 중간에 바로잡아 주세요.[^cowork]
-- **파일을 영구히 지우기 전에는 반드시 묻습니다.** 「허용」을 눌러야 지웁니다.[^cowork]
+- **연결한 폴더의 파일은 영구히 지우기 전에 묻습니다.** 「허용」을 눌러야 지웁니다. 하지만 작업이 따로 만들어 둔 파일은 묻지 않고 지울 수 있습니다.[^cowork] 중요한 파일은 맡기기 전에 백업해 두세요.
 - **사용 한도에 빨리 도달할 수 있습니다.** 코드를 실행하고 파일을 만들고 앱을 쓰는 여러 단계의 작업은 짧은 질문보다 사용량이 많습니다. 관련된 일은 한 작업으로 묶으세요. 얼마나 더 쓸 수 있는지는 설정 → 「사용량」에서 확인합니다.[^cowork]
 - **메모리**: **클라우드**(내 컴퓨터가 아니라 Anthropic 서버)에서 실행되는 Cowork 작업은 채팅과 메모리를 함께 씁니다. 내 컴퓨터에서 실행되는 작업은 메모리를 쓰지 않습니다.[^memory] 내 작업이 어디서 실행되는지는 아래 「어디서 돌고, 기기마다 무엇이 다른가」에서 확인하세요. 이번 작업만 메모리 없이 하려면 첫 메시지를 보내기 **전에** 「+」에서 「메모리」(Memory)를 끄세요. 시작한 뒤에는 바꿀 수 없습니다.[^cowork]
 - **늘 지킬 지침**은 [5장](05-memory.md)의 지침에 적습니다. 새 화면에서는 이 지침이 Cowork에도 적용됩니다.[^cowork][^cowork-instr-old]
@@ -146,7 +146,9 @@ Claude가 일을 시작하기 전에 몇 가지를 되물을 수도 있습니다
 
 ## 확인 방식 고르기 — 권한 모드
 
-Claude가 언제 허락을 물을지 정하는 설정을 **권한 모드**라고 합니다. 입력창 아래 오른쪽 버튼(처음에는 「수동」)을 누르면 고를 수 있고, 언제든 바꿀 수 있습니다.[^screen][^cowork]
+Claude가 언제 허락을 물을지 정하는 설정을 **권한 모드**라고 합니다. 입력창 아래 오른쪽에 지금 모드가 적힌 버튼이 있습니다. 이 버튼을 누르면 언제든 바꿀 수 있습니다.[^screen][^cowork]
+
+Cowork를 쓰는 Pro·Max·Ultra·Team에서는 「자동」이 기본 설정으로 차례로 적용되고 있습니다.[^mode-default] 맡기기 전에 버튼에 적힌 이름부터 확인하고, 처음에는 「수동」으로 바꿔 보세요. 무엇을 하려는지 하나씩 볼 수 있습니다.
 
 ![입력창 아래 「수동」 버튼을 누르면 열리는 「권한 모드」 메뉴. ① 「수동」(체크 표시), ② 「자동」에 빨간 번호가 붙어 있다](assets/shot-04-permission-marked.png)
 
@@ -155,11 +157,11 @@ Claude가 언제 허락을 물을지 정하는 설정을 **권한 모드**라고
 - ① **「수동」**: 새 도구를 쓰거나 새 사이트를 열기 전에 먼저 묻습니다.[^screen]
 - ② **「자동」**: 스스로 진행하다가 안전하지 않아 보이는 것이 있으면 멈추고 묻습니다.[^screen]
 
-이 화면(무료 요금제)은 처음에 「수동」으로 설정되어 있었습니다.[^screen] 도움말에 따르면 Pro·Max·Team은 「자동」이, Enterprise는 「수동」이 기본 설정입니다.[^cowork] 화면이 다르면 내 화면을 기준으로 하세요.
+그림의 무료 요금제 화면은 처음에 「수동」으로 설정되어 있었습니다.[^screen] Enterprise도 「수동」이 기본 설정입니다.[^mode-default] 전에 「수동」을 골랐다면 그 브라우저나 앱에서는 새 대화도 「수동」으로 시작합니다.[^mode-default]
 
 - **「자동」**은 어떤 동작을 할 때마다 자료를 빼돌리려는 시도인지, 숨은 지시에 속은 것은 아닌지 검사합니다. 위험하다고 판단하면 막습니다.[^cowork]
 - 요금제와 화면에 따라 선택지가 더 있을 수 있습니다. 예를 들어 묻지도 검사하지도 않는 「모든 승인 건너뛰기」도 있다고 합니다. 작업에 쓰이는 모든 동작·커넥터·파일·앱을 완전히 믿을 때만 쓰세요.[^cowork]
-- 어느 모드든 **파일을 영구히 지우기 전에는 꼭 묻습니다.**[^safe]
+- 내가 연결한 폴더의 파일을 영구히 지우기 전에는 **기본적으로 묻습니다.** 작업이 따로 만들어 둔 파일은 묻지 않고 지울 수 있습니다.[^safe] 화면을 직접 조작하는 **컴퓨터 사용**([10장](10-cowork-browser-safety.md))에는 이 확인이 적용되지 않습니다.[^safe]
 
 **언제 「수동」으로 바꿀까요?** 스스로 이렇게 물어보세요.[^safe][^cowork]
 
@@ -175,7 +177,7 @@ Claude가 언제 허락을 물을지 정하는 설정을 **권한 모드**라고
 
 ### 2026년 10월 6일부터 — 클라우드에서
 
-Pro·Max의 **새** Cowork 작업은 모두 클라우드(내 컴퓨터가 아니라 Anthropic 서버)에서 실행됩니다.[^devices]
+Pro·Max·Ultra의 **새** Cowork 작업은 모두 클라우드(내 컴퓨터가 아니라 Anthropic 서버)에서 실행됩니다.[^devices]
 
 그래도 내 폴더는 내 컴퓨터에 그대로 있습니다. Claude는 내가 **연결한 폴더**에만 접근할 수 있습니다. 연결은 Claude가 그 폴더를 열어 봐도 된다고 허락하는 것입니다. 그마저도 데스크톱 앱이 켜져 있을 때만 가능합니다.[^devices]
 
@@ -198,10 +200,10 @@ Pro·Max의 **새** Cowork 작업은 모두 클라우드(내 컴퓨터가 아니
 | 예약 작업·프로젝트 | 가능 | 가능 |
 | 내 컴퓨터 파일·브라우저·컴퓨터 사용 | 데스크톱 앱을 거쳐서 가능 | 가능 |
 
-내 컴퓨터의 파일에 접근하려면 그 컴퓨터의 데스크톱 앱이 켜져 있어야 합니다. 또 데스크톱에서 시작한 작업이거나 예약 작업이어야 합니다. 앱을 닫아도 작업은 계속되지만 내 파일에는 접근하지 못합니다.[^devices]
+웹이나 휴대폰에서 맡기더라도, 내 컴퓨터의 파일에 접근하려면 그 컴퓨터의 데스크톱 앱이 켜져 있어야 합니다. 폴더도 미리 연결해 두어야 합니다. 앱을 닫아도 작업은 계속되지만 내 파일에는 접근하지 못합니다.[^devices]
 작업이 끝나거나 내 답이 필요할 때는 휴대폰으로 알림이 옵니다.[^devices]
 
-- 데스크톱 앱(맥·윈도우·리눅스 베타)은 모든 유료 요금제에서 쓸 수 있습니다. 웹·휴대폰은 Pro·Max·Team(Team은 베타)에서 쓰고, Enterprise는 관리자가 켜면 쓸 수 있습니다.[^cowork]
+- 데스크톱 앱(맥·윈도우·리눅스 베타)은 모든 유료 요금제에서 쓸 수 있습니다. 웹·휴대폰은 Pro·Max·Ultra·Team(Team은 베타)에서 쓰고, Enterprise는 관리자가 켜면 쓸 수 있습니다.[^cowork]
 - 웹에서는 claude.ai의 「Home」 탭에서 찾습니다. 휴대폰·데스크톱 앱에서는 최신 버전으로 업데이트해야 보입니다.[^devices]
 - 회사와 집에서 따로 쓰고 싶으면 계정을 따로 만드세요. 한 계정을 함께 쓰는 로그인은 지원하지 않습니다.[^devices]
 
@@ -211,7 +213,7 @@ Pro·Max의 **새** Cowork 작업은 모두 클라우드(내 컴퓨터가 아니
 
 한 번 설명해 두면 정해 둔 주기마다 알아서 실행되는 일을 **예약 작업**(scheduled task)이라고 합니다. 모든 유료 요금제에서 쓸 수 있습니다.[^scheduled]
 지난 24시간의 메일 요약, 매주 보고서 작성, 관심 분야 뉴스 조사 같은 일에 활용할 수 있습니다.[^scheduled]
-예약 작업은 원격으로 실행되므로 컴퓨터가 잠들어 있거나 데스크톱 앱이 꺼져 있어도 정해진 때에 진행됩니다.[^scheduled] 다만 10월 6일 전에 내 컴퓨터에서 실행되던 예약 작업이나 내 파일·앱이 필요한 예약 작업은 예외일 수 있습니다(아래 참고).[^scheduled]
+예약 작업은 원격으로 실행되므로 컴퓨터가 잠들어 있거나 데스크톱 앱이 꺼져 있어도 정해진 때에 진행됩니다.[^scheduled] Pro·Max·Ultra에서는 전에 내 컴퓨터에서 만든 예약 작업도 클라우드로 자동으로 옮겨집니다.[^scheduled] 예약 작업은 커넥터와 Claude 계정에 저장된 파일을 씁니다.[^scheduled]
 
 ### 만드는 법
 
@@ -241,7 +243,7 @@ Pro·Max의 **새** Cowork 작업은 모두 클라우드(내 컴퓨터가 아니
 - ② **작업 카드의 「⋯」**: 「지금 실행」, 「일시중지」, 「삭제」가 여기 있습니다.[^screen-ultra]
 - ③ **「새 작업」**: 예약 작업을 새로 만듭니다.[^screen-ultra]
 
-> 내 파일이 필요한 예약 작업을 만들었다면, 첫 실행 결과를 제대로 받았는지 꼭 확인하세요.[^scheduled-where]
+> 내 컴퓨터에만 있는 파일이 필요한 예약 작업이라면, 첫 실행에서 그 파일을 제대로 썼는지 꼭 확인하세요.[^scheduled-where]
 
 ### 무엇을 예약할까
 
@@ -278,25 +280,26 @@ Pro·Max의 **새** Cowork 작업은 모두 클라우드(내 컴퓨터가 아니
 유료 요금제라면 해 보세요. 무료 요금제라면 읽기만 하고 [10장](10-cowork-browser-safety.md)으로 넘어가도 됩니다.
 
 1. Claude 전용 연습 폴더를 하나 만들고, 아무 파일이나 열 개쯤 넣어 보세요. 중요한 파일이나 민감한 정보가 든 파일은 넣지 마세요.
-2. 정리를 맡기기 전에 먼저 폴더를 읽게 해 보세요. 아래처럼 부탁한 뒤, 받은 보고를 내가 넣은 파일과 비교합니다. 내가 놓친 것을 Claude가 찾았나요? Claude가 놓치거나 틀린 것은 무엇인가요?[^academy-setup]
+2. 데스크톱 앱에서 새 대화를 열고 "이 작업에 내 연습 폴더를 쓰려면 어떻게 연결해?"라고 물어보세요. 안내대로 연습 폴더만 연결합니다.
+3. 정리를 맡기기 전에 먼저 폴더를 읽게 해 보세요. 아래처럼 부탁한 뒤, 받은 보고를 내가 넣은 파일과 비교합니다. 내가 놓친 것을 Claude가 찾았나요? Claude가 놓치거나 틀린 것은 무엇인가요?[^academy-setup]
 
    ```
    이 폴더에 있는 것을 모두 살펴보고 짧게 보고해 줘. 어떤 파일이 있는지, 파일끼리 어떻게 이어지는지, 눈에 띄는 점이 있는지 알려 줘.
    ```
-3. 권한 모드를 「수동」으로 두고 "이 폴더의 파일을 종류별로 하위 폴더에 나눠 줘"라고 맡겨 보세요.
-4. 허락을 요청할 때마다 무엇을 하려는지 읽고, 지우려는 파일이 있는지도 확인하세요. 그다음 허용할지 결정하세요.
-5. 끝나면 결과를 확인하세요. 그다음 위의 「구청 공지사항」 예시처럼 웹에서 찾아 요약만 하는 일을 예약 작업으로 만들어 보세요.
-6. 「Scheduled」 화면에서 방금 만든 작업을 일시 중지해 보세요.
+4. 권한 모드를 「수동」으로 두고 "이 폴더의 파일을 종류별로 하위 폴더에 나눠 줘"라고 맡겨 보세요.
+5. 허락을 요청할 때마다 무엇을 하려는지 읽고, 지우려는 파일이 있는지도 확인하세요. 그다음 허용할지 결정하세요.
+6. 끝나면 결과를 확인하세요. 그다음 위의 「구청 공지사항」 예시처럼 웹에서 찾아 요약만 하는 일을 예약 작업으로 만들어 보세요.
+7. 「예약됨」(옛 화면에서는 「Scheduled」) 화면에서 방금 만든 작업을 일시 중지해 보세요.
 
-**이어지는 과제** ([독서 모임 준비하기](../00-common/practice-kit.md)): 유료 요금제라면 데스크톱 앱에서 1번 같은 연습 폴더에 예시 파일 여섯 개를 넣고, 2번처럼 먼저 폴더를 읽게 해 보세요. 그다음 "11월 안내문, 회비 요약표, 할 일 목록을 파일로 만들어 줘. 보내거나 지우지는 마"라고 맡기세요. 받은 파일은 [이어지는 과제](../00-common/practice-kit.md#마지막에-남는-것)의 점검표로 확인합니다.
+**이어지는 과제** ([독서 모임 준비하기](../00-common/practice-kit.md)): 유료 요금제라면 데스크톱 앱에서 1번 같은 연습 폴더에 예시 파일 여섯 개를 넣고, 2~3번처럼 폴더를 연결해 먼저 읽게 해 보세요. 그다음 "11월 안내문, 회비 요약표, 할 일 목록을 파일로 만들어 줘. 보내거나 지우지는 마"라고 맡기세요. 받은 파일은 [이어지는 과제](../00-common/practice-kit.md#마지막에-남는-것)의 점검표로 확인합니다.
 
 ## 정리
 
 - Cowork는 원하는 결과를 말해 두면 여러 단계를 스스로 진행해 완성품을 돌려주는 기능입니다. 유료 요금제에서만 쓸 수 있습니다.
-- 새 화면에서는 모든 대화에서 Cowork에 일을 맡길 수 있습니다. 옛 화면이라면 입력창에서 「Cowork」를 고르세요.
+- 유료 요금제의 새 화면에서는 모든 대화에서 Cowork에 일을 맡길 수 있습니다. 옛 화면이라면 입력창에서 「Cowork」를 고르세요.
 - 화면에서 권한 모드를 「수동」·「자동」 중에 고를 수 있습니다(요금제·화면에 따라 선택지가 더 있을 수 있습니다). 도구를 처음 쓰거나, 돈이 오가거나, 내 이름으로 메시지를 보내거나, 중요한 파일을 다룰 때는 「수동」으로 진행하세요. 되돌리기 어려운 일도 마찬가지입니다.
-- 2026년 10월 6일부터 Pro·Max의 새 Cowork 작업은 클라우드에서 실행됩니다. 내 파일·브라우저·컴퓨터를 사용하려면 데스크톱 앱이 켜져 있어야 합니다.
-- 새 예약 작업은 대부분 컴퓨터가 잠들어 있어도 실행됩니다(내 파일이 필요한 작업은 예외일 수 있습니다). 요약처럼 위험이 낮은 일부터 맡기고, 메시지 보내기나 구매는 예약하지 마세요.
+- 2026년 10월 6일부터 Pro·Max·Ultra의 새 Cowork 작업은 클라우드에서 실행됩니다. 내 파일·브라우저·컴퓨터를 사용하려면 데스크톱 앱이 켜져 있어야 합니다.
+- 예약 작업은 컴퓨터가 잠들어 있어도 실행됩니다. 요약처럼 위험이 낮은 일부터 맡기고, 메시지 보내기나 구매는 예약하지 마세요.
 
 ## 용어 정리
 
@@ -311,13 +314,13 @@ Pro·Max의 **새** Cowork 작업은 모두 클라우드(내 컴퓨터가 아니
 
 다음 장: [10장. 브라우저·컴퓨터 맡기기와 안전](10-cowork-browser-safety.md)
 
-[^cowork]: Anthropic 도움말, 「Get started with Claude Cowork」. "Paid Claude subscription: Cowork is available to paid Claude plans (Pro, Max, Team, Enterprise) only." / "Web and Claude Mobile: Pro, Max, and Team plans (in beta on Team), and Enterprise plans when an owner enables it." / "Claude Cowork uses the same agentic architecture that powers Claude Code, with no terminal required." / "With Cowork, you can describe an outcome, step away, and come back to finished work" / "Work continues if you close your laptop, and you can open the same session from any surface." / "No session sharing: Sessions can't be shared with others, but you can share individual artifacts you create during a session." / "In the message box, select "Cowork."" / "If your message box no longer shows "Chat" and "Cowork" options, you have the new experience, and some steps in this article may look different." / "When using Cowork, Claude requires your explicit permission before permanently deleting any files." / "Multi-step tasks, like ones that run code, create files, or use your connected apps and browser, use more of your usage than a quick question." / "This is set when the task starts and can't be changed later." / "You can give Claude standing instructions that apply to every Cowork session." / "Note: In the new Claude experience, Global instructions are part of Instructions for Claude in Settings > Your Claude (or Settings > Account in the older Settings layout), and they apply to every conversation." / "Your Cowork task will be removed from your task history immediately, and deleted from our backend storage systems within 30 days, in accordance with our data retention periods." / "Cowork has three modes that control when Claude asks your permission before taking an action, like using your connectors." / "Instead, Claude reviews each action for safety (such as checking for data exfiltration or prompt injection) and automatically blocks anything it determines to be unsafe." / "Only use this when you completely trust every action, connector, file, app, etc. involved in the task." / "Note: If you have the new Claude experience, the permission setting in the message box offers Auto (default on Pro, Max, and Team plans) and Manual (default on Enterprise plans)." / "For work with real consequences—money, messages sent as you, important files—stay close and review what Claude does or consider switching back to "Manually approve."" https://support.claude.com/en/articles/13345190 (확인일 2026-10-26)
+[^cowork]: Anthropic 도움말, 「Get started with Claude Cowork」. "Paid Claude subscription: Cowork is available to paid Claude plans (Pro, Max, Ultra, Team, Enterprise) only." / "Web and Claude Mobile: Pro, Max, Ultra, and Team plans (in beta on Team), and Enterprise plans when an owner enables it." / "Claude Cowork uses the same agentic architecture that powers Claude Code, with no terminal required." / "With Cowork, you can describe an outcome, step away, and come back to finished work" / "Work continues if you close your laptop, and you can open the same session from any surface." / "No session sharing: Sessions can't be shared with others, but you can share individual artifacts you create during a session." / "In the message box, select "Cowork."" / "If your message box no longer shows "Chat" and "Cowork" options, you have the new experience, and some steps in this article may look different." / "By default, Claude asks for your permission before permanently deleting files in folders you've connected from your computer." / "Claude doesn't ask before deleting the files a task keeps for itself, in the cloud or on your computer." / "Multi-step tasks, like ones that run code, create files, or use your connected apps and browser, use more of your usage than a quick question." / "This is set when the task starts and can't be changed later." / "You can give Claude standing instructions that apply to every Cowork session." / "Note: In the new Claude experience, Global instructions are part of Instructions for Claude in Settings > Your Claude (or Settings > Account in the older Settings layout), and they apply to every conversation." / "Your Cowork task will be removed from your task history immediately, and deleted from our backend storage systems within 30 days, in accordance with our data retention periods." / "Cowork has three modes that control when Claude asks your permission before taking an action, like using your connectors." / "Instead, Claude reviews each action for safety (such as checking for data exfiltration or prompt injection) and automatically blocks anything it determines to be unsafe." / "Only use this when you completely trust every action, connector, file, app, etc. involved in the task." / "Note: If you have the new Claude experience, the permission setting in the message box offers Auto (default on Pro, Max, and Team plans) and Manual (default on Enterprise plans)." / "For work with real consequences—money, messages sent as you, important files—stay close and review what Claude does or consider switching back to "Manually approve."" https://support.claude.com/en/articles/13345190 (확인일 2026-10-26, 요금제와 삭제 확인은 2026-12-26)
 [^one]: Anthropic 도움말, 「Claude Cowork and chat are one Claude」. "If you're on a Pro or Max plan and your message box still shows "Chat" and "Cowork" options, you don't have it yet." / "Open Claude and describe what you need, the way you'd brief a colleague." / "Once your account has the new experience, you can't switch back to separate "Chat" and "Cowork" options." https://support.claude.com/en/articles/16761823 (확인일 2026-10-26)
-[^safe]: Anthropic 도움말, 「Use Claude Cowork safely」. "When something goes wrong, the impact depends almost entirely on two things: what Claude can read and see, and what Claude is allowed to do." / "Write tools inherently carry more risk as they can result in undesired actions." / "A prompt injection attack occurs when malicious instructions are embedded in external content that Claude reads as part of a legitimate task." / "Consider creating a dedicated working folder for Claude rather than granting broad access, and keep backups of important files." / "If something feels off, stop the task immediately." / "Don't schedule tasks that access sensitive files, send messages on your behalf, make purchases, or take other actions that are difficult to undo." / "You're working with a new tool, plugin, or site for the first time." / "Claude always asks before permanently deleting files, in any mode." / "While we've enacted these safety measures to reduce risks, the chances of an attack are still non-zero." / "Block sensitive apps (healthcare portals, banking, dating apps) so Claude doesn't encounter information you'd rather keep private." / "we strongly advise against using either to manage or take actions involving sensitive information." / "You remain responsible for all actions taken by Claude performed on your behalf." / "If Claude suddenly starts discussing unrelated topics, attempts to access unexpected resources, or requests sensitive information unprompted, stop the task and report it" https://support.claude.com/en/articles/13364135 (확인일 2026-10-26)
-[^devices]: Anthropic 도움말, 「Use Claude Cowork on web, desktop, and mobile」. "On October 6, 2026, new Cowork tasks on Pro and Max plans run in the cloud." / "For new tasks that run only on your computer, use Claude Code in the desktop app." / "When you delete a session, the copies Claude fetched are deleted too, per our data retention practices." / "Your sessions and files live with your Claude account and go where you go, on any device." / "Web: Go to claude.ai and find the “Home” tab." / "*Local file access, local connectors, browser use, and computer use from web and mobile work through the Claude Desktop app." / "A cloud session can read and write files in folders you've connected on your computer only while the desktop app is open on that computer and the session was started on desktop or is a scheduled task." / "If the app is closed, the session keeps running but can't reach your local files." / "When Claude finishes a task or needs your input, you'll get a notification on your phone." / "If you use Claude at work and at home and want them separate, use a separate account for each. Shared logins aren't supported." https://support.claude.com/en/articles/15520349 (확인일 2026-10-26)
-[^scheduled]: Anthropic 도움말, 「Schedule recurring tasks in Claude Cowork」. "Scheduled tasks are available on all paid plans (Pro, Max, Team, and Enterprise), in Claude Cowork and in the new Claude experience." / "Daily briefings: Summarize Slack messages, emails, or calendar events from the past 24 hours." / "Scheduled tasks run remotely, so they run on their cadence even when your computer is asleep or the Claude Desktop app is closed." / "On Pro and Max plans, scheduled tasks you created before October 6 that run on your computer keep running there." / "Note: If a scheduled task requires local files or apps, it will only run locally." / "Describe the task and how often it should run, for example, "Every Monday at 9 AM, summarize last week's messages in my team's Slack channels."" / "Click “New task” in the upper right, then choose "Create with Claude."" / "How frequently the task will run (hourly, daily, weekly, on weekdays, or manually)" / "Run a task on demand" https://support.claude.com/en/articles/13854387 (확인일 2026-10-26)
+[^safe]: Anthropic 도움말, 「Use Claude Cowork safely」. "When something goes wrong, the impact depends almost entirely on two things: what Claude can read and see, and what Claude is allowed to do." / "Write tools inherently carry more risk as they can result in undesired actions." / "A prompt injection attack occurs when malicious instructions are embedded in external content that Claude reads as part of a legitimate task." / "Consider creating a dedicated working folder for Claude rather than granting broad access, and keep backups of important files." / "If something feels off, stop the task immediately." / "Don't schedule tasks that access sensitive files, send messages on your behalf, make purchases, or take other actions that are difficult to undo." / "You're working with a new tool, plugin, or site for the first time." / "By default, Claude asks for your permission before permanently deleting files in folders you've connected from your computer." / "that protection doesn't cover computer use." / "While we've enacted these safety measures to reduce risks, the chances of an attack are still non-zero." / "Block sensitive apps (healthcare portals, banking, dating apps) so Claude doesn't encounter information you'd rather keep private." / "we strongly advise against using either to manage or take actions involving sensitive information." / "You remain responsible for all actions taken by Claude performed on your behalf." / "If Claude suddenly starts discussing unrelated topics, attempts to access unexpected resources, or requests sensitive information unprompted, stop the task and report it" https://support.claude.com/en/articles/13364135 (확인일 2026-10-26, 삭제 확인은 2026-12-26)
+[^devices]: Anthropic 도움말, 「Use Claude Cowork on web, desktop, and mobile」. "On October 6, 2026, new Cowork tasks on Pro, Max, and Ultra plans run in the cloud." / "For new tasks that run only on your computer, use Claude Code in the desktop app." / "When you delete a session, the copies Claude fetched are deleted too, per our data retention practices." / "Your sessions and files live with your Claude account and go where you go, on any device." / "Web: Go to claude.ai and find the “Home” tab." / "*Local file access, local connectors, browser use, and computer use from web and mobile work through the Claude Desktop app." / "A cloud session can read and write files in folders you've connected on your computer only while the desktop app is open on that computer." / "If the app is closed, the session keeps running but can't reach your local files." / "When Claude finishes a task or needs your input, you'll get a notification on your phone." / "If you use Claude at work and at home and want them separate, use a separate account for each. Shared logins aren't supported." https://support.claude.com/en/articles/15520349 (확인일 2026-10-26, 내 파일 접근 조건은 2026-12-26)
+[^scheduled]: Anthropic 도움말, 「Schedule recurring tasks in Claude Cowork」. "Scheduled tasks are available on all paid plans (Pro, Max, Ultra, Team, and Enterprise), in Claude Cowork and in the new Claude experience." / "Daily briefings: Summarize Slack messages, emails, or calendar events from the past 24 hours." / "Scheduled tasks run remotely, so they run on their cadence even when your computer is asleep or the Claude Desktop app is closed." / "Scheduled tasks use the built-in schedule options and work with your connectors and the files saved to your Claude account." / "scheduled tasks you created on your computer move to the cloud automatically." / "Describe the task and how often it should run, for example, "Every Monday at 9 AM, summarize last week's messages in my team's Slack channels."" / "Click “New task” in the upper right, then choose "Create with Claude."" / "How frequently the task will run (hourly, daily, weekly, on weekdays, or manually)" / "Run a task on demand" https://support.claude.com/en/articles/13854387 (확인일 2026-10-26, 실행 위치는 2026-12-26)
 [^dispatch]: Anthropic 도움말, 「Assign tasks from anywhere in Claude Cowork」. "Dispatch is in limited beta on some Pro and Max plans, and it isn't available to new users." https://support.claude.com/en/articles/13947068 (확인일 2026-10-26)
-[^chrome]: Anthropic 도움말, 「Get started with Claude in Chrome」. "Claude in Chrome is a browser extension that allows Claude to read, click, and navigate websites alongside you." / "Claude in Chrome is available on paid plans (Pro, Max, Team, and Enterprise), in the Chrome side panel, Claude Cowork, and Claude Code." / "Note: Claude in Chrome is not supported on other Chromium-based web browsers or mobile devices." / "Click "Add to Chrome" to install the extension." / "Summarize or compare what's open across your tabs." / "The side panel starts in "Automatically approve" mode" https://support.claude.com/en/articles/12012173 (확인일 2026-10-26)
+[^chrome]: Anthropic 도움말, 「Get started with Claude in Chrome」. "Claude in Chrome is a browser extension that allows Claude to read, click, and navigate websites alongside you." / "Claude in Chrome is available on paid plans (Pro, Max, Ultra, Team, and Enterprise), in the Chrome side panel, Claude Cowork, and Claude Code." / "Note: Claude in Chrome is not supported on other Chromium-based web browsers or mobile devices." / "Click "Add to Chrome" to install the extension." / "Summarize or compare what's open across your tabs." / "The side panel starts in "Automatically approve" mode" https://support.claude.com/en/articles/12012173 (확인일 2026-10-26, 요금제는 2026-12-26)
 [^screen]: Claude 웹 화면(무료 요금제, 한국어)에서 직접 확인. "수동: Claude는 새 도구를 사용하거나 새 사이트를 열기 전에 확인을 요청합니다." / "자동: Claude가 자체적으로 실행되며 안전하지 않아 보이는 것이 있으면 일시 중지하고 확인합니다." (확인일 2026-10-26)
 [^screen-ultra]: Claude 웹 화면(Ultra 요금제, 한국어, 새 화면)에서 직접 확인(2026-12-07). 옆 메뉴 「예약됨」 → 「예약된 작업」 화면, 작업 카드의 「⋯」 메뉴: "지금 실행" / "일시중지" / "편집" / "새 탭에서 열기" / "링크 복사" / "삭제", 오른쪽 위 「새 작업」.
 [^memory]: Anthropic 도움말, 「Use Claude’s chat search and memory to build on previous context」. "Memory is shared between Chat and Claude Cowork when Cowork runs in the cloud; Cowork sessions that run locally on your computer don't use memory." https://support.claude.com/en/articles/11817273 (확인일 2026-10-26)
@@ -326,6 +329,7 @@ Pro·Max의 **새** Cowork 작업은 모두 클라우드(내 컴퓨터가 아니
 [^academy-loop]: Claude Academy 「Introduction to Claude Cowork」 강의 「Hand Claude Cowork your first task」. "That sentence directs Claude on the type of output you're looking for, and provides key insights from your expertise that Claude might not see." / "If you're used to prompting a chatbot, this will feel like more upfront work — it is." / "Most are easy: Claude presents a couple of options and you click the one that fits. If none of the options fit, you can answer in your own words." / "Review it the way you'd read a draft from someone you trust but don't yet fully know" / "Start by asking Claude to identify the docs it pulled from, then check them yourself." / "A specific date, name, or quote that you can't trace to an input is a flag, not a feature." / "If the draft is mostly right, tell Claude what to change rather than starting over. Claude remembers the conversation and edits faster than it regenerates." https://academy.claude.com/courses/introduction-to-claude-cowork/the-task-loop (확인일 2026-10-26)
 [^academy-schedule]: Claude Academy 「Introduction to Claude Cowork」 강의 「What Claude Cowork can do for you」. "do the task once in Cowork, confirm the output looks right" https://academy.claude.com/courses/introduction-to-claude-cowork/scheduled-tasks (확인일 2026-10-26)
 [^academy-setup]: Claude Academy 「Introduction to Claude Cowork」 강의 「Setting up Claude Cowork」. "Read the brief and check it against your own knowledge." / "What did Claude catch that you might have missed? What did it miss or get wrong?" https://academy.claude.com/courses/introduction-to-claude-cowork/getting-set-up (확인일 2026-10-26)
+[^mode-default]: Anthropic 도움말, 「Get started with Claude Cowork」. "the permission setting in the message box offers Auto (rolling out as the default on Pro, Max, Ultra, and Team plans) and Manual (default on Enterprise plans, except in the Cowork side panel in Chrome). If you last chose Manual in a browser or app, new conversations there keep starting in Manual." https://support.claude.com/en/articles/13345190 (확인일 2026-12-26)
 [^cowork-code]: Cowork는 개발자용 도구인 Claude Code(이 가이드 3단계에서 다룹니다)의 방식을 코딩 밖 일반 업무로 가져온 것입니다. 근거는 「Get started with Claude Cowork」 도움말의 "Claude Cowork uses the same agentic architecture that powers Claude Code"입니다.
 [^cowork-instr-old]: 옛 화면에서는 설정 → 「Cowork」 → 전역 지침 「편집」에 적습니다.
-[^scheduled-where]: 내 컴퓨터의 파일이나 앱이 필요한 예약 작업이 어디서 도는지는 문서마다 다르게 적혀 있습니다.
+[^scheduled-where]: 예약 작업 도움말은 커넥터와 계정에 저장된 파일을 쓴다고 하고, 기기별 도움말은 데스크톱 앱이 켜져 있을 때 연결한 폴더를 쓸 수 있다고 합니다. 예약 작업이 내 컴퓨터의 폴더까지 쓰는지는 이 가이드에서 확인하지 못했습니다(확인일 2026-12-26).

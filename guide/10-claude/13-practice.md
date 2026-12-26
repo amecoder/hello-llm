@@ -262,7 +262,7 @@
 
 - ☐ Claude가 처음에 내놓은 계획을 읽고 나서 진행시켰다
 - ☐ 허락 창을 하나씩 읽었고, 맡기지 않은 파일이나 폴더에 손대려 하지 않았다. 이상하면 바로 작업을 멈추세요[^safe]
-- ☐ 결과 표와 실제 폴더를 비교해 봤고, 빠진 파일이 없다. Cowork는 파일을 영구히 지우기 전에 반드시 허락을 묻습니다[^cowork]
+- ☐ 결과 표와 실제 폴더를 비교해 봤고, 빠진 파일이 없다. Cowork는 연결한 폴더의 파일을 영구히 지우기 전에 허락을 묻습니다[^cowork]
 
 **다시 볼 곳**: [9장 Cowork — 일을 통째로 맡기기](09-cowork.md)
 
@@ -315,7 +315,7 @@
 [^voice]: Anthropic 도움말, 「Use voice mode」. "Textual transcripts of your audio conversations are saved in your chat history just like text conversations." https://support.claude.com/en/articles/11101966 (확인일 2026-10-26)
 [^research]: Anthropic 도움말, 「Use research on Claude」. "Research is available for users with paid Claude plans (Pro, Max, Team, or Enterprise) using Claude on the web, Claude Desktop, or Claude Mobile." / "Important: You must have web search turned on for research to function." / "However, research sessions can use up your limits faster due to Claude retrieving multiple sources and providing comprehensive responses." https://support.claude.com/en/articles/11088861 (확인일 2026-10-26)
 [^safe]: Anthropic 도움말, 「Use Claude Cowork safely」. "Consider creating a dedicated working folder for Claude rather than granting broad access, and keep backups of important files." / "If something feels off, stop the task immediately." https://support.claude.com/en/articles/13364135 (확인일 2026-10-26)
-[^cowork]: Anthropic 도움말, 「Get started with Claude Cowork」. "Paid Claude subscription: Cowork is available to paid Claude plans (Pro, Max, Team, Enterprise) only." / "When using Cowork, Claude requires your explicit permission before permanently deleting any files." https://support.claude.com/en/articles/13345190 (확인일 2026-10-26)
+[^cowork]: Anthropic 도움말, 「Get started with Claude Cowork」. "Paid Claude subscription: Cowork is available to paid Claude plans (Pro, Max, Ultra, Team, Enterprise) only." / "By default, Claude asks for your permission before permanently deleting files in folders you've connected from your computer." https://support.claude.com/en/articles/13345190 (확인일 2026-10-26, 요금제와 삭제 확인은 2026-12-26)
 [^toggle]: Anthropic 개인정보 센터, 「How do I change my model improvement privacy settings?」. "Under Help Improve our AI models, click the button to toggle it off/on" https://privacy.claude.com/en/articles/12109829 (확인일 2026-10-26)
 [^share]: Anthropic 도움말, 「Share a chat with specific people」. "You can also review everything you've shared from Settings > Privacy under Shared chats." https://support.claude.com/en/articles/16762496 (확인일 2026-10-26)
 [^sessions]: Anthropic 도움말, 「Managing your active sessions」. "Scroll to the Active sessions section (called Where you're logged in in the updated Settings layout)." https://support.claude.com/en/articles/13124001 (확인일 2026-10-26)
