@@ -43,7 +43,7 @@ Claude를 쓰다 보면 같은 부탁을 되풀이하게 됩니다. 이런 부�
 1. **모든 대화에서 같은 부탁을 한다** → [지침](05-memory.md#지침-—-모든-대화에-적용할-규칙)에 적습니다.
 2. **한 가지 일을 계속 이어 간다** → 그 일을 [프로젝트](07-projects.md#프로젝트-—-자료와-지침을-한곳에)로 묶습니다.
 3. **같은 순서를 매번 설명한다** → 그 순서를 [스킬](08-connectors-skills.md#스킬-—-일하는-방식을-넣어-두기)로 만듭니다.
-4. **잘 다듬은 스킬을 묶어서 다른 사람과 나누고 싶다** → 여러 스킬을 [플러그인](08-connectors-skills.md#플러그인-—-업무별-꾸러미)으로 묶습니다. 플러그인은 유료 요금제 기능입니다.[^plugins]
+4. **잘 다듬은 스킬을 묶어서 다른 사람과 나누고 싶다** → 여러 스킬을 [플러그인](08-connectors-skills.md#플러그인-—-업무별-꾸러미)으로 묶습니다. 플러그인은 모든 요금제에서 쓸 수 있습니다.[^plugins]
 
 이렇게 하나씩 쌓으면 매번 새로 설명할 일이 조금씩 줄어듭니다.
 
@@ -122,7 +122,7 @@ Claude를 쓰다 보면 같은 부탁을 되풀이하게 됩니다. 이런 부�
 
 - 어느 AI에나 통하는 판단·시험·확인 방법은 1단계 11장에 있습니다. 이 장에서는 그 방법을 Claude 기능에 맞춰 살펴봤습니다.
 - 메뉴보다 하려는 일이 무엇인지 먼저 생각하세요. 대부분은 보통 대화 하나로 충분합니다.
-- 반복해서 쓰는 내용은 지침 → 프로젝트 → 스킬 → 플러그인(유료) 순서로, 필요할 때 하나씩 쌓아 두세요.
+- 반복해서 쓰는 내용은 지침 → 프로젝트 → 스킬 → 플러그인 순서로, 필요할 때 하나씩 쌓아 두세요.
 - 만든 스킬은 「사용자 지정」 → 「Skills」에서 켜고 끌 수 있습니다. 같은 부탁을 스킬을 켜고 한 번, 끄고 한 번 보내 결과를 비교하세요.
 - 표 파일을 올리면 분석과 차트(PNG 그림 포함)를 받을 수 있습니다. 결과를 믿기 전에 지난 자료로 시험해 보세요.
 - 더 배우고 싶다면 Claude Academy 강좌를 살펴보세요. 강의 본문은 영어이며, 로그인 없이 읽을 수 있습니다.
@@ -147,6 +147,6 @@ Claude를 쓰다 보면 같은 부탁을 되풀이하게 됩니다. 이런 부�
 [^academy-courses]: Claude Academy 강좌 첫 페이지. AI Fluency: Framework and foundations "14 lessons · 1 quiz", "Our goal is to make AI Fluency accessible and useful to everyone, no matter what stage of AI expertise you find yourself at." 같은 강좌 강의 「Introduction to AI Fluency」 "you're welcome to work with any language model you prefer." / "No paid subscriptions required to complete course activities", 퀴즈 "A score of 80% or higher passes." https://academy.claude.com/courses/ai-fluency-framework-foundations · AI capabilities and limitations "13 lessons · 1 quiz", "None. This course assumes no technical background and no prior experience with AI tools.", "Anyone who uses, or is about to start using, generative AI in their work or studies and wants to understand why it behaves the way it does.", "The two are designed to be taken in either order" https://academy.claude.com/courses/ai-capabilities-and-limitations · Claude 101 "13 lessons · 1 quiz", "A Claude account on any plan (Free, Pro, Max, Team, or Enterprise)", "A few features covered here require a paid plan to try hands-on: Cowork and Research (Pro, Max, Team, and Enterprise plans)", "Anyone getting started with Claude at work." https://academy.claude.com/courses/claude-101 · Introduction to Claude Cowork "14 lessons · 1 quiz", "Knowledge workers whose day is spent moving information between files, apps, and tools", "A paid Claude plan (Pro, Max, Team, or Enterprise); the Claude desktop app for the lessons that work on folders on your computer", "no coding or command-line experience needed" https://academy.claude.com/courses/introduction-to-claude-cowork · Introduction to agent skills "6 lessons", "Explain what skills are, where they live, and how Claude Code matches them to requests" https://academy.claude.com/courses/introduction-to-agent-skills · 강의 본문은 로그인하지 않은 브라우저에서 열림을 확인 (확인일 2026-10-26)
 [^academy-time]: 강좌 첫 페이지에 걸리는 시간은 적혀 있지 않습니다(확인일 2026-10-26).
 [^when]: Anthropic 도움말, 「When should I use web search, extended thinking, and research?」. "Web search is best for straightforward, factual queries that can be answered with one or two tool calls" / "Extended thinking shines when tackling complex reasoning tasks that don't require recent info from the web" / "Research is optimal for comprehensive information gathering requiring five or more tool calls over 1-3 minutes" https://support.claude.com/en/articles/11095361 (확인일 2026-10-26)
-[^plugins]: Anthropic 도움말, 「Use plugins in Claude」. "Plugins are available to all paid plans (Pro, Max, Team, Enterprise)." / "Each plugin bundles skills, connectors, and sub-agents into a single package" https://support.claude.com/en/articles/13837440 (확인일 2026-10-26)
+[^plugins]: Anthropic 도움말, 「Use plugins in Claude」. "Plugins are available on all plans." / "Each plugin bundles skills, connectors, and sub-agents into a single package" https://support.claude.com/en/articles/13837440 (확인일 2026-10-26, 요금제는 2026-12-26)
 [^skills-use]: Anthropic 도움말, 「Use skills in Claude」. "Toggle any skill on or off using the switch next to it. Disabled skills won't be available to Claude." https://support.claude.com/en/articles/12512180 (확인일 2026-10-26)
 [^create]: Anthropic 도움말, 「Create and edit files with Claude」. "You can also upload CSV, TSV, and other files for data analysis and visualization." / "Claude can create data visualizations in image files like PNG." https://support.claude.com/en/articles/12111783 (확인일 2026-10-26)

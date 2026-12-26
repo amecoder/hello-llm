@@ -92,10 +92,11 @@ Claude에는 무료부터 회사용까지 여러 **요금제**가 있습니다. 
 |---|---|---|
 | Free(무료) | 처음 써 보는 사람 | $0 |
 | Pro | 매일 쓰는 사람 | $20 (연간 결제 시 월 $17꼴) |
-| Max | 아주 많이 쓰는 사람 | 5x $100 · 20x $200 |
+| Max | 아주 많이 쓰는 사람 | $100 |
+| Ultra | 긴 작업을 자주 맡기는 사람 | $200 |
 | Team · Enterprise | 회사 단위로 쓰는 곳 | 따로 |
 
-출처: Anthropic 요금 페이지·도움말[^pricing][^pro][^max]
+출처: Anthropic 요금 페이지·도움말[^pricing][^pro][^max][^ultra]
 
 표의 가격은 **미국 달러 기준이며 세금은 별도입니다.**[^pricing] 사는 나라의 통화로 가격이 표시될 수 있고, 세금도 나라마다 다릅니다.[^pro]
 휴대폰 앱에서 결제할 때는 웹과 가격이 다를 수 있습니다.[^max] 한국에서 보이는 원화 가격은 이 가이드에서 확인하지 못했습니다. 결제하기 전에 [요금 페이지](https://claude.com/pricing)에서 직접 확인하세요.
@@ -104,7 +105,7 @@ Claude에는 무료부터 회사용까지 여러 **요금제**가 있습니다. 
 
 가격과 함께 **"무엇이 달라지는지"**를 알아 두면 고르기 쉽습니다.
 
-| 달라지는 것 | 무료(Free) | 유료(Pro·Max) |
+| 달라지는 것 | 무료(Free) | 유료(Pro·Max·Ultra) |
 |---|---|---|
 | **사용량** | 기본 | Pro는 무료의 5배 이상[^pricing] |
 | **웹 검색·파일 만들기** | 된다[^pricing] | 된다 |
@@ -139,10 +140,11 @@ Claude에는 무료부터 회사용까지 여러 **요금제**가 있습니다. 
 
 이 목록에 없는 기능이 필요해지면 유료 요금제를 생각해 보세요. 그래야 쓰지도 않을 기능에 돈을 내지 않습니다.
 
-Max의 사용량은 Pro의 5배(5x) 또는 20배(20x)입니다. 더 긴 답을 받을 수 있고, 새 기능도 먼저 써 볼 수 있습니다.[^pricing]
+Max의 사용량은 Pro의 5배입니다. Ultra는 일주일 동안 Pro의 10배를 쓸 수 있습니다. 두 요금제 모두 새 기능을 먼저 써 볼 수 있습니다.[^max][^ultra]
+예전 글에 나오는 「Max 20x」는 Ultra의 옛 이름입니다.[^ultra]
 
-결제 주기도 다릅니다. Pro는 월간·연간 중에 고를 수 있지만, **Max는 월간 결제만** 됩니다.[^max]
-연간 결제 할인을 제외하면 Pro·Max에 상시 적용되는 할인은 없습니다. 가끔 기간을 정해 할인 행사를 합니다.[^pro]
+결제 주기도 다릅니다. Pro는 월간·연간 중에 고를 수 있지만, **Max와 Ultra는 월간 결제만** 됩니다.[^max][^ultra]
+연간 결제 할인을 제외하면 Pro·Max·Ultra에 상시 적용되는 할인은 없습니다. 가끔 기간을 정해 할인 행사를 합니다.[^max]
 
 <Quiz id="ch201-plans" />
 
@@ -155,7 +157,7 @@ Claude에는 **"하루 몇 번"처럼 정해진 메시지 수가 없습니다.**
 
 | 한도 | 뜻 | 누구에게 |
 |---|---|---|
-| **세션 한도** | 5시간마다 다시 채워지는 사용량 | 모든 요금제 |
+| **세션 한도** | 5시간마다 다시 채워지는 사용량 | Ultra를 뺀 요금제[^ultra-limit] |
 | **주간 한도** | 일주일마다 다시 채워지는 사용량 | 유료 요금제 |
 | **길이 한도** | 대화 하나에 담을 수 있는 양 | 모든 요금제 |
 
@@ -304,7 +306,7 @@ Claude에는 **"하루 몇 번"처럼 정해진 메시지 수가 없습니다.**
 - Claude는 웹(claude.ai)·컴퓨터 앱·휴대폰 앱에서 같은 계정으로 씁니다. 만 18세 이상이며, 한국을 포함한 지원 지역에 있어야 합니다.
 - 이메일이나 Google·Apple 계정으로 가입하고 로그인합니다. 비밀번호 대신 로그인 링크가 담긴 메일을 받습니다.
 - 처음 가입할 때는 휴대폰 문자 인증을 거칩니다. 한 번 인증한 번호는 바꿀 수 없습니다.
-- 개인용 요금제는 Free·Pro·Max입니다. 가격은 미국 달러 기준이고 세금은 별도이니, 요금 페이지에서 확인하세요.
+- 개인용 요금제는 Free·Pro·Max·Ultra입니다. 가격은 미국 달러 기준이고 세금은 별도이니, 요금 페이지에서 확인하세요.
 - 한도는 5시간 세션 한도, 유료 요금제의 주간 한도, 대화 하나의 길이 한도 세 가지입니다. 정해진 메시지 수는 없습니다.
 - 구독은 자동으로 갱신됩니다. 취소하려면 가입한 곳에서 결제일 24시간 전까지 신청하세요. 앱을 지워도 구독은 계속됩니다.
 - 「용량 제약」 문구는 혼잡하다는 뜻입니다. 실제 장애 여부는 status.claude.com 에서 확인하세요. 고객 지원이 필요하면 계정 메뉴의 「도움 받기」에서 Fin과 대화를 시작하세요.
@@ -341,7 +343,9 @@ Claude에는 **"하루 몇 번"처럼 정해진 메시지 수가 없습니다.**
 [^phone]: Anthropic 도움말, 「Verify your phone number」. "you’ll be asked to enter your phone number from a supported location to receive a verification code via text message." / "We’ll send a six-digit verification code to your phone number via text message." / "you cannot use VoIP numbers, Google Voice, phone numbers created using apps, landlines" / "We require phone verification for all new users, and there isn’t a way to skip this step." / "if it has been more than five minutes, click "Try again" to reset the modal" / "We only allow a maximum of three Claude accounts to be verified with the same phone number." / "There isn’t a way to change your phone number associated with your Claude account once it has been verified." https://support.claude.com/en/articles/8287232 (확인일 2026-10-26)
 [^pricing]: Anthropic 요금 페이지. "Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly." / "Prices shown don’t include applicable tax." / "Search the web, create files, and run code" / "Pro gives you at least 5x more usage per 5-hour session than Free." / "Higher output limits for all tasks" / "How much you can do depends on the length and complexity of your conversations, the model you choose, and the features you use, so there's no fixed message count." / "Your activity across Claude on web, desktop, mobile, and Claude Code all draws from the same pool." / "Canceling doesn't delete your data. Your chats, projects, and files stay with your account" / "For Pro and Max, your account moves to the Free plan once the period ends." / "Payments are generally non-refundable, except where our Consumer Terms of Service say otherwise or where local law requires it." 비교표의 Research 행과 Opus 행은 Free 없음, Pro부터 있음. https://claude.com/pricing (확인일 2026-10-26)
 [^pro]: Anthropic 도움말, 「What is the Pro plan?」. "The Pro plan is available for $20 per month (US), with pricing in your local currency where supported." / "Annual subscriptions are billed once yearly at a discounted rate." / "We don’t offer standard discounted pricing for individual plans (Pro and Max)." / "Weekly limits reset at a fixed time each week that is assigned to your account." https://support.claude.com/en/articles/8325606 (확인일 2026-10-26)
-[^max]: Anthropic 도움말, 「What is the Max plan?」. "Max 5x: $100 per month" / "These prices are for web subscriptions only. Mobile pricing may vary depending on your app platform." / "The Max plan is currently available as a monthly subscription only." https://support.claude.com/en/articles/11049741 (확인일 2026-10-26)
+[^max]: Anthropic 도움말, 「What is the Max plan?」. "The Max plan is available for $100 per month." / "This price is for web subscriptions only. Mobile pricing may vary depending on your app platform." / "The Max plan includes five times the Pro plan's usage every five hours and every week." / "Be among the first to experience new models, features, and products." / "The Max plan is currently available as a monthly subscription only." / "We don't offer standard discounted pricing for individual plans (Pro, Max, and Ultra)" https://support.claude.com/en/articles/11049741 (확인일 2026-12-26)
+[^ultra]: Anthropic 도움말, 「What is the Ultra plan?」. "The Ultra plan is available for $200 per month." / "Get 10 times the Pro plan's usage every week." / "Be among the first to experience new models, features, and products." / "The Max 20x plan is now called the Ultra plan." / "The Ultra plan is currently available as a monthly subscription only." https://support.claude.com/en/articles/17728952 (확인일 2026-12-26)
+[^ultra-limit]: Ultra는 확인된 계정이면 5시간 한도가 없습니다. 확인은 자동으로 이루어지고, 그 전에는 임시 한도가 있습니다. 근거는 「What is the Ultra plan?」 도움말의 "Verified Ultra accounts don't have a five-hour limit. If your account isn't verified yet, a temporary limit applies."입니다. https://support.claude.com/en/articles/17728952 (확인일 2026-12-26)
 [^limits]: Anthropic 도움말, 「How do usage and length limits work?」. "Paid plans have two types of usage limits: a session limit that resets every five hours, and weekly limits that reset once every week." / "your usage of all different Claude product surfaces (claude.ai, Claude Code, Claude Desktop) counts towards the same usage limit." / "If you hit your session limit or weekly limit, you can wait for it to reset or upgrade your plan." / "Length limits relate to Claude's context window—the amount of information Claude can work with in a single chat." / "Claude summarizes earlier messages to continue the conversation seamlessly." / "Longer conversations that trigger automatic context management consume more of your usage limit." https://support.claude.com/en/articles/11647753 (확인일 2026-10-26)
 [^best]: Anthropic 도움말, 「Usage limit best practices」. "you can navigate to Settings > Usage to view progress bars showing how much of your five-hour session and weekly usage limits you’ve consumed." / "If you have multiple related tasks or questions, group them in a single message." / "Content in projects is cached and counts less against your limits when reused." https://support.claude.com/en/articles/9797557 (확인일 2026-10-26)
 [^errors]: Anthropic 도움말, 「Troubleshoot Claude error messages」. "“Approaching session limit” or "Approaching weekly limit."" / "you’ll see an error message letting you know when you can use Claude again" / "Try attaching fewer or smaller files or starting a new conversation." / "Ensure you’re not using a VPN when accessing Claude." / "The system is functioning normally but managing high demand across all users." / "Capacity issues will not appear on our status page" / "To check for confirmed incidents, visit status.claude.com" https://support.claude.com/en/articles/12466728 (확인일 2026-10-26)

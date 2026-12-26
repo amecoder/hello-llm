@@ -5,7 +5,7 @@
 > **한 줄 요약**: 같은 일에 쓰는 자료와 지침은 **프로젝트**에 묶어 두세요. 그 안에서 새 대화를 열면 Claude가 매번 그 자료와 지침을 참고해 답합니다.
 
 화면은 2026년 10월 웹 기준입니다. 채팅과 Cowork(Claude에게 일을 통째로 맡기는 기능, [9장](09-cowork.md))를 합친 새 화면이 차례로 배포되고 있어서, 메뉴 위치와 이름은 화면에 따라 다를 수 있습니다.
-이 장의 그림은 무료 요금제 웹 화면입니다. 메뉴 이름은 그림에 보이는 대로 쓰고, 도움말에서 다르게 부르는 이름은 각주에 모았습니다.
+이 장의 그림은 따로 적은 곳이 아니면 무료 요금제 웹 화면입니다. 메뉴 이름은 그림에 보이는 대로 쓰고, 도움말에서 다르게 부르는 이름은 각주에 모았습니다.
 
 이 장에서는 옆 메뉴의 「프로젝트」를 씁니다.[^screen] 아래 그림에서 ③으로 표시한 곳입니다.
 
@@ -107,7 +107,7 @@ RAG로 바뀌면 프로젝트에 넣을 수 있는 자료의 양이 최대 10배
 Pro·Max·Ultra 요금제에서는 **새 버전 프로젝트**(베타)가 차례로 열리고 있습니다. 무료 요금제는 아직 위에서 본 프로젝트 그대로입니다.[^projects]
 
 새 버전에서는 **프로젝트 하나가 대화 하나**입니다. 할 일을 떠오르는 대로 말하면 Claude가 일을 여러 갈래로 나누는데, 이 갈래를 **스레드**(thread)라고 합니다. 스레드들은 클라우드(인터넷으로 연결된 컴퓨터)에서 동시에 작업합니다.[^projects]
-노트북을 닫아도 작업은 계속되고, Claude는 무엇이 끝났고 무엇이 내 답을 기다리는지 알려 줍니다.[^projects] 그래서 하루 넘게 걸리는 큰 일을 맡길 때 알맞습니다.
+노트북을 닫아도 작업은 계속되고, Claude는 무엇이 끝났고 무엇이 내 답을 기다리는지 알려 줍니다.[^projects] 그래서 여러 갈래로 나눌 수 있는 큰 일을 맡길 때 알맞습니다.
 
 ![새 버전 「프로젝트」 화면에서 「새 프로젝트」를 누른 모습. 뒤로 「프로젝트를 시작해 볼까요?」 안내가 보이고, 가운데 창에 ① 「이름」, ② 「어떤 작업을 하고 싶으신가요? (선택 사항)」, ③ 「컨텍스트 (선택 사항)」 칸과 「프로젝트 생성」 버튼이 있다](assets/shot-new-project-marked.png)
 
@@ -121,6 +121,7 @@ Pro·Max·Ultra 요금제에서는 **새 버전 프로젝트**(베타)가 차례
 
 - **지침과 파일은 그대로 씁니다.** 모든 스레드가 프로젝트 지침을 알고 시작합니다.[^projects]
 - **옛 프로젝트는 차례로 옮겨집니다.** 지침, 파일, 대화 기록, 예약 작업이 빠짐없이 함께 옮겨집니다. 최근 30일 안에 쓴 프로젝트는 옮기기 전에 메일로 알려 줍니다.[^projects]
+- **옮긴 뒤에도 원본 프로젝트를 지우지 마세요.** 원본을 지우면 그 안의 대화가 영구히 삭제되고, 새 프로젝트에서도 함께 사라집니다.[^projects]
 - **다른 사람과 공유할 수 없습니다.**[^projects]
 - **남은 사용량이 더 빨리 줄어듭니다.** 여러 스레드가 한꺼번에 작업하기 때문입니다. 처음에는 작은 일 하나로 시작해 보세요.[^projects]
 
@@ -136,21 +137,24 @@ Pro·Max·Ultra 요금제에서는 **새 버전 프로젝트**(베타)가 차례
 
 <YouTube id="5qt_aGyAsKk" title="Projects are now a conversation with Claude" />
 
-이 영상은 일부 사용자에게 먼저 열린 새 방식으로, 프로젝트 하나를 "대화 하나"로 쓰는 모습을 소개합니다. 내 화면이 영상과 다르면 이 장의 설명을 따르세요.
+이 영상은 위의 [「새 버전 프로젝트」](#새-버전-프로젝트-—-일을-나눠-맡기기)를 소개합니다. 무료 요금제이거나 아직 옛 버전을 쓰고 있다면 화면이 영상과 다릅니다.
 
 ## 직접 해 보기
+
+아래 1~3번은 옛 버전 프로젝트에 맞춘 실습입니다. **새 버전**이라면 이렇게 해 보세요. 「주간 보고」 프로젝트를 만들고, 첫 메시지에 위의 틀과 이번 주에 한 일 다섯 줄을 함께 적어 보내세요. 표가 틀대로 나오는지 확인하면 됩니다.
 
 1. 「새 프로젝트」로 「주간 보고」 프로젝트를 만들고, 위의 틀을 프로젝트 지침에 넣어 보세요. 지침 칸이 없으면 틀을 글로 적어 프로젝트 지식에 올리세요.
 2. 프로젝트 안에서 새 대화를 열고, 이번 주에 한 일을 생각나는 대로 다섯 줄 적어 보내세요. 표가 지침대로 나오는지 확인해 보세요.
 3. 프로젝트 안에서 새 대화를 하나 더 열고, 첫 메시지를 보내기 전에 「+」 → 「메모리」(Memory)를 끄세요([5장](05-memory.md#한-채팅만-메모리-끄기)). 그다음 "아까 대화에서 뭐라고 했지?"라고 물어보세요. 메모리를 끈 대화는 앞 대화의 내용을 모른다는 것을 확인해 보세요.
 
-**이어지는 과제** ([독서 모임 준비하기](../00-common/practice-kit.md)): 파일을 올리기 전에 members.csv를 열어 이름·연락처 같은 개인정보가 없는지 확인하세요. 그다음 「독서 모임」 프로젝트를 만들어 「프로젝트 지식」에 예시 파일 넷(memo-next-month.txt, minutes-last-meeting.txt, members.csv, fees.csv)을 올리고, 5장의 지침 한 줄을 프로젝트 지침에 넣으세요. 프로젝트 안에서 새 대화를 열고 "11월 안내문 초안을 써 줘"라고만 보내 보세요. 메모와 회의록 내용이 들어가는지 확인하면 됩니다.
+**이어지는 과제** ([독서 모임 준비하기](../00-common/practice-kit.md)): 파일을 올리기 전에 members.csv를 열어 이름·연락처 같은 개인정보가 없는지 확인하세요. 그다음 「독서 모임」 프로젝트를 만들어 「프로젝트 지식」에 예시 파일 넷(memo-next-month.txt, minutes-last-meeting.txt, members.csv, fees.csv)을 올리고, 5장의 지침 한 줄을 프로젝트 지침에 넣으세요. 프로젝트 안에서 새 대화를 열고 "11월 안내문 초안을 써 줘"라고만 보내 보세요. 메모와 회의록 내용이 들어가는지 확인하면 됩니다. 새 버전이라면 예시 파일을 「컨텍스트」에 넣고, 5장의 지침 한 줄은 첫 메시지에 함께 적으세요.
 
 ## 정리
 
 - 프로젝트는 대화·지식·지침을 묶어 두는 작업 공간입니다. 무료는 5개까지 만들 수 있습니다(도움말 기준).
 - 프로젝트 이름과 설명은 Claude가 읽지 못합니다. 같은 프로젝트라도 대화 내용이 통째로 넘어가지는 않으니, 여러 대화에서 알아야 할 내용은 지식이나 지침에 넣으세요.
 - 유료 요금제에서는 자료가 많아지면 RAG로 저절로 바뀝니다. 파일 이름만 봐도 어떤 자료인지 알 수 있게 지으세요.
+- 새 버전 프로젝트(베타)는 프로젝트 하나가 대화 하나입니다. Claude가 일을 여러 스레드로 나눠 동시에 진행하므로, 사용량이 더 빨리 줄어듭니다.
 
 ## 용어 정리
 
@@ -159,13 +163,14 @@ Pro·Max·Ultra 요금제에서는 **새 버전 프로젝트**(베타)가 차례
 | Project | 프로젝트 | 대화 기록과 지식을 따로 두는 작업 공간 |
 | Project knowledge | 프로젝트 날리지 (프로젝트 지식) | 프로젝트의 모든 대화가 함께 쓰는 참고 자료 |
 | RAG | 래그 | 자료 전체가 아니라 필요한 부분만 찾아 읽는 방식 |
+| Thread | 스레드 | 새 버전 프로젝트에서 Claude가 나눠 맡는 일의 갈래 |
 
 <ChapterDone :chapter="207" />
 
 다음 장: [8장. 커넥터·스킬·플러그인 — 다른 앱과 일하는 방식을 붙이기](08-connectors-skills.md)
 
 [^screen]: Claude 웹 화면(무료 요금제, 한국어)에서 직접 확인. 옆 메뉴 「프로젝트」·「사용자 지정」 / 「프로젝트」 화면의 「새 프로젝트」와 「예제 프로젝트」 표시 / 「+」 메뉴의 「Skills」·「커넥터 추가」·「플러그인 추가」 / 「사용자 지정」 화면의 「Skills」·「커넥터」·「플러그인」 탭, 「내 항목」·「탐색」, 「+ 추가」, 「체험」 (확인일 2026-10-26)
-[^projects]: Anthropic 도움말, 「What are projects?」. "Projects allow you to create self-contained workspaces with their own chat histories and knowledge bases." / "For users on Team and Enterprise plans, projects can be shared with other members of your organization" / "Nothing is lost or deleted in the move." / "The new version of projects is rolling out in beta on Pro, Max, and Ultra plans in chat, Cowork, and Claude Code." / "a project is one conversation: you say what you need as it comes to you, and Claude breaks the work into parallel threads that run in the cloud." / "if you close your laptop, the threads keep going." / "Every thread starts with the project's instructions" / "Context collects the files you add and the files Claude produces." / "we’ll email you before we move your projects." / "Projects on the new version (beta) can't be shared with other members." / "running several threads at once uses it faster." https://support.claude.com/en/articles/9517075 (확인일 2026-10-26, 새 버전 내용은 2026-12-08)
+[^projects]: Anthropic 도움말, 「What are projects?」. "Projects allow you to create self-contained workspaces with their own chat histories and knowledge bases." / "For users on Team and Enterprise plans, projects can be shared with other members of your organization" / "Nothing is lost or deleted in the move." / "The new version of projects is rolling out in beta on Pro, Max, and Ultra plans in chat, Cowork, and Claude Code." / "a project is one conversation: you say what you need as it comes to you, and Claude breaks the work into parallel threads that run in the cloud." / "if you close your laptop, the threads keep going." / "Every thread starts with the project's instructions" / "Context collects the files you add and the files Claude produces." / "we’ll email you before we move your projects." / "If you delete the original, its chats are permanently deleted and disappear from the new project too." / "Projects on the new version (beta) can't be shared with other members." / "running several threads at once uses it faster." https://support.claude.com/en/articles/9517075 (확인일 2026-10-26, 새 버전 내용은 2026-12-08, 원본 삭제 주의는 2026-12-26)
 [^projects-how]: Anthropic 도움말, 「How can I create and manage projects?」. "Free users can create a maximum of five projects." / "Click "+ New Project" in the upper right corner." / "Give your project a name and description (note that Claude will not have access to these details)." / "Anything you upload to this space will be used across all of your chats within that project." / "Claude will use these instructions for all the chats within the project." / "Note: Context is not shared across chats within a project unless the information is added into the project knowledge base." / "While working in a project, Claude uses the project's memory alongside your memory from chats outside of projects, but not memory from other projects." / "There is no way to delete archived projects at this time (you must unarchive it first)." https://support.claude.com/en/articles/9519177 (확인일 2026-10-26)
 [^personal]: Anthropic 도움말, 「Understanding Claude's personalization features」. "These instructions only apply to chats within that project." https://support.claude.com/en/articles/10185728 (확인일 2026-10-26)
 [^rag]: Anthropic 도움말, 「Retrieval augmented generation (RAG) for projects」. "RAG for projects is available on paid plans (Pro, Max, Team, and Enterprise)." / "When your project knowledge approaches the context window limit, Claude will automatically enable RAG mode to expand your project's capacity by up to 10x while maintaining quality responses." / "When asking questions, you can reference specific documents by name to help Claude focus its search." https://support.claude.com/en/articles/11473015 (확인일 2026-10-26)

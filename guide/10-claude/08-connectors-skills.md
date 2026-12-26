@@ -52,7 +52,7 @@ Claude를 내가 쓰는 앱이나 서비스와 연결하는 기능을 **커넥�
 - **믿을 수 있는 서비스만, 필요한 것만 연결하세요.** 연결하면 Claude가 내 계정에 허용된 범위에서 자료를 읽고 바꿀 수도 있습니다.[^connectors] 연결하기 전에 생각해 보세요. 믿을 수 있는 서비스인가? 이 일에 꼭 필요한가?
 - **원래 못 보던 것은 연결해도 못 봅니다.** 그 서비스에서 내가 열 수 없는 파일은 커넥터로도 열 수 없습니다.[^connectors]
 - **연결을 끊거나 권한을 확인하려면** 「사용자 지정」 → 「커넥터」로 가세요.[^connectors]
-- **연결한 앱의 자료로 모델을 학습하지 않습니다.** 연결한 앱은 내 다른 대화를 보지 못합니다.[^suggest] 학습 설정 전체는 [11장](11-privacy.md)에서 다룹니다.
+- **연결한 앱의 자료로 모델을 학습하지 않습니다.** 연결한 앱은 내 다른 대화를 보지 못합니다.[^suggest] 다만 학습을 허용했다면, Gmail·Drive·캘린더에서 내가 직접 복사해 대화에 붙인 내용은 학습에 쓰일 수 있습니다. 그 자료의 내용이 담긴 Claude의 답도 마찬가지입니다.[^google] 학습 설정 전체는 [11장](11-privacy.md)에서 다룹니다.
 
 ### 대표 예 — Google·Microsoft 365
 
@@ -98,7 +98,8 @@ Claude를 내가 쓰는 앱이나 서비스와 연결하는 기능을 **커넥�
 ### 쓰지 않을 도구는 끄기
 
 대화 안의 「검색 및 도구」 메뉴에서 특정 도구만 끌 수 있습니다.[^interactive]
-예를 들어 메일을 읽고 정리하는 일만 시킬 거라면 "보내기" 도구는 꺼 두세요. 그러면 실수로 메일이 나갈 일이 없어집니다(이 가이드의 제안).
+이 메뉴가 보이지 않으면 「사용자 지정」 → 「커넥터」에서 커넥터를 고르고 권한(Permissions) 탭을 여세요. 도구마다 "항상 묻기"(Always ask)나 "차단"(Blocked)을 고를 수 있습니다. "항상 묻기"는 차례로 배포되고 있어 아직 없을 수도 있습니다.[^tool-permission]
+예를 들어 메일을 읽고 정리하는 일만 시킬 거라면 "보내기" 도구는 꺼 두세요. 그러면 Claude가 그 도구로 메일을 보낼 수 없습니다(이 가이드의 제안).
 
 커스텀 커넥터가 권한을 요청할 때 「항상 허용」이 보이면 신중하게 선택하세요. 지켜보지 않고 맡겨도 될 만큼 믿을 수 있는 도구일 때만 이 항목을 누르세요.[^custom]
 
@@ -128,14 +129,15 @@ Claude가 한 대화에서 한꺼번에 읽을 수 있는 글의 양에는 한�
 예를 들어 "회사 보고서는 이 순서와 이 글꼴로"라는 규칙을 스킬로 넣어 두면 보고서를 만들 때마다 그 방식을 따릅니다.
 아래 「내 스킬 만들기」를 보며 직접 만들어 볼 수 있습니다.
 
-스킬은 Free·Pro·Max·Team·Enterprise 모두 쓸 수 있습니다. 단, **파일 만들기 기능이 켜져 있어야** 합니다. 설정 → 「기능」에서 「코드 실행 및 파일 생성」을 켜세요.[^create-name][^skills][^skills-use]
+스킬은 Free·Pro·Max·Ultra·Team·Enterprise 모두 쓸 수 있습니다. 단, **파일 만들기 기능이 켜져 있어야** 합니다. 설정 → 「기능」에서 「코드 실행 및 파일 생성」을 켜세요.[^create-name][^skills][^skills-use]
 
 ### 기본 스킬과 내 스킬
 
 - Anthropic이 넣어 둔 **기본 스킬**(Excel·Word·PowerPoint·PDF 만들기)은 따로 요청하지 않아도 알아서 쓰입니다.[^skills-use] [4장](04-files-artifacts.md)에서 파일을 만들 때도 이 스킬이 쓰입니다.
 - 스킬은 옆 메뉴의 「사용자 지정」 → 「Skills」 탭에서 켜고 끕니다.[^screen] 꺼 둔 스킬은 Claude가 쓰지 않습니다.[^skills-use]
-- 간단한 스킬은 코딩 없이 글만으로 만들 수 있습니다.[^skills] 스킬은 지침 글과 자료 파일을 담은 폴더 하나입니다. 이 폴더를 **ZIP 파일**로 압축해 「스킬 업로드」로 올립니다.[^skills-use][^skill-upload-name] 이 장의 화면에서는 「사용자 지정」 오른쪽 위에 「+ 추가」 버튼이 있습니다.[^screen] 폴더를 직접 만들 필요는 없습니다. 아래처럼 Claude에게 만들어 달라고 하면 됩니다.
-- 스킬 목록에서 설치한 스킬은 내용을 고칠 수 없습니다.[^directory]
+- **만들기**: 간단한 스킬은 코딩 없이 글만으로 만들 수 있습니다.[^skills] 스킬은 지침 글과 자료 파일을 담은 폴더 하나인데, 직접 만들 필요는 없습니다. 아래 「내 스킬 만들기」처럼 Claude에게 만들어 달라고 하면 됩니다.
+- **올리기**: 스킬 폴더를 **ZIP 파일**로 압축해 「스킬 업로드」로 올립니다.[^skills-use][^skill-upload-name] 이 장의 화면에서는 「사용자 지정」 오른쪽 위에 「+ 추가」 버튼이 있습니다.[^screen]
+- **고치기**: 스킬 목록에서 설치한 스킬은 그 자리에서 고칠 수 없습니다. 복사본을 내려받아 고친 뒤, 내 스킬로 다시 올리세요.[^directory]
 
 Claude가 스킬을 쓰지 않는 것 같으면 스킬 이름을 말하며 써 달라고 부탁하세요.[^skills-use]
 
@@ -163,6 +165,8 @@ Claude가 이 스킬로 무엇을 하려는지, 어떤 결과를 원하는지, �
 
 만든 스킬을 저장하는 방법은 화면에 따라 다를 수 있습니다. 저장 방법이 보이지 않으면 Claude에게 스킬 폴더를 ZIP으로 묶어 달라고 하세요. 그 파일을 위의 「스킬 업로드」로 올리면 됩니다.[^skills-use] 고치고 싶은 곳이 생기면 Claude에게 말로 부탁하세요. 대화 옆에 열린 스킬 파일에서 고칠 부분을 선택하고 「Claude로 편집」(Edit with Claude)을 눌러도 됩니다.[^skills-make]
 
+**화면 녹화로 만들 수도 있습니다.** 내가 하는 일을 녹화하면 Claude가 그 내용을 바탕으로 스킬을 만듭니다. Pro·Max·Ultra·Team의 맥 앱 Cowork([9장](09-cowork.md)에서 배울, 일을 통째로 맡기는 기능)에서만 쓸 수 있고, 녹화는 10분 안팎까지 가능합니다.[^skills-make]
+
 ### 지침·프로젝트·커넥터와 무엇이 다른가
 
 | 기능 | 언제 쓰이나 |
@@ -180,7 +184,7 @@ Claude가 이 스킬로 무엇을 하려는지, 어떤 결과를 원하는지, �
 ### 조심할 점
 
 - **믿을 수 있는 곳의 스킬만 설치하세요.** 스킬의 가장 큰 위험은 숨은 지시로 Claude를 조종하는 **프롬프트 인젝션**과 자료를 밖으로 빼돌리는 **데이터 유출**입니다.[^skills-use] 프롬프트 인젝션은 [1단계 9장](../00-common/09-safety.md#_4-숨은-지시-—-프롬프트-인젝션)에서 배웠습니다.
-- **화면 녹화로 스킬을 만들 수도 있습니다.** 내가 하는 일을 녹화하면 Claude가 그 내용을 바탕으로 스킬을 만듭니다. Pro·Max·Team의 맥 앱 Cowork([9장](09-cowork.md)에서 배울, 일을 통째로 맡기는 기능)에서만 쓸 수 있고, 녹화는 10분 안팎까지 가능합니다.[^skills-make] 녹화 중에는 비밀번호나 민감한 화면을 띄우지 마세요.
+- **화면을 녹화해 스킬을 만들 때는 비밀번호나 민감한 화면을 띄우지 마세요.**[^skills-make]
 
 <Quiz id="ch208-skills" />
 
@@ -191,21 +195,9 @@ Claude가 이 스킬로 무엇을 하려는지, 어떤 결과를 원하는지, �
 
 이 장의 세 기능은 이렇게 비유할 수 있습니다(이 가이드의 비유). 커넥터는 다른 앱을 쓰는 **손**, 스킬은 일하는 **요령**, 플러그인은 둘을 묶은 **업무 세트**입니다.
 
-플러그인은 **유료 요금제**(Pro·Max·Team·Enterprise)에서만 쓸 수 있습니다.[^plugins]
+플러그인은 무료를 포함한 **모든 요금제**에서 쓸 수 있습니다.[^plugins] 다만 플러그인의 기능 가운데 Cowork에서만 작동하는 것은, Cowork가 있는 유료 요금제([9장](09-cowork.md))가 필요합니다.
 
 ### 넣고 쓰는 법
-
-1. 옆 메뉴 ④ 「사용자 지정」(Customize)을 엽니다.[^screen] 이곳에서 스킬·커넥터·플러그인을 한 목록으로 볼 수 있습니다.[^directory]
-2. ① 「플러그인」 탭 → ② 「탐색」에서 플러그인을 고르고 「추가」를 누릅니다.[^screen][^discover-name]
-3. 대화나 Cowork에서 `/` 를 입력하거나 「+」를 누르면 플러그인에 들어 있는 스킬이 보입니다. 쓸 스킬을 고르세요.[^plugins]
-
-설치한 플러그인에는 일반적인 일 처리 방식이 담겨 있어, 내가 쓰는 양식이나 순서와는 다를 수 있습니다.[^academy-plugins] 설치한 플러그인을 보는 화면 오른쪽 위에서 「커스터마이징」(Customize)을 누르면, 그 플러그인을 고칠 수 있는 Cowork 작업이 열립니다. 「시작하기」(Let's go)를 누르고 Claude와 함께 고치면 됩니다.[^plugins] 메뉴 이름은 화면에 따라 다를 수 있습니다. 내가 실제로 쓰는 예를 보여 주며 부탁하세요.
-
-```
-우리 팀이 지난달에 보낸 견적서 세 개를 올렸어. 이 플러그인의 견적서 스킬이 이 양식과 말투를 따르게 고쳐 줘.
-```
-
-내 일에 맞게 고칠수록 플러그인이 더 쓸모 있어집니다.[^academy-plugins]
 
 ![「사용자 지정」 화면. ① 「Skills」「커넥터」「플러그인」 탭, ② 「내 항목」「탐색」, ③ 오른쪽 위 「+ 추가」, ④ 옆 메뉴의 「사용자 지정」에 빨간 번호가 붙어 있다. 가운데에는 Anthropic이 만든 항목과 「추가」「체험」 버튼이 보인다](assets/shot-10-customize-marked.png)
 
@@ -217,7 +209,19 @@ Claude가 이 스킬로 무엇을 하려는지, 어떤 결과를 원하는지, �
 - ④ 옆 메뉴 「사용자 지정」 — 이 화면을 여는 곳
 
 「탐색」에는 Anthropic이 만든 스킬·플러그인이 있고, 「체험」 버튼도 보입니다.[^screen]
-무료 요금제 화면에도 「플러그인」 탭과 「+」 메뉴의 「플러그인 추가」가 보입니다.[^screen] 다만 도움말에서는 플러그인을 유료 요금제 기능으로 안내합니다.[^plugins]
+무료 요금제 화면에도 「플러그인」 탭과 「+」 메뉴의 「플러그인 추가」가 보입니다.[^screen]
+
+1. 옆 메뉴 ④ 「사용자 지정」(Customize)을 엽니다.[^screen] 이곳에서 스킬·커넥터·플러그인을 한 목록으로 볼 수 있습니다.[^directory]
+2. ① 「플러그인」 탭을 누르고, ② 「탐색」에서 플러그인을 고르고 「추가」를 누릅니다.[^screen][^discover-name]
+3. 대화나 Cowork에서 `/` 를 입력하거나 「+」를 누르면 플러그인에 들어 있는 스킬이 보입니다. 쓸 스킬을 고르세요.[^plugins]
+
+설치한 플러그인에는 일반적인 일 처리 방식이 담겨 있어, 내가 쓰는 양식이나 순서와는 다를 수 있습니다.[^academy-plugins] 설치한 플러그인을 보는 화면 오른쪽 위에서 「커스터마이징」(Customize)을 누르면, 그 플러그인을 고칠 수 있는 Cowork 작업이 열립니다. 「시작하기」(Let's go)를 누르고 Claude와 함께 고치면 됩니다.[^plugins] 메뉴 이름은 화면에 따라 다를 수 있습니다. 내가 실제로 쓰는 예를 보여 주며 부탁하세요.
+
+```
+우리 팀이 지난달에 보낸 견적서 세 개를 올렸어. 이 플러그인의 견적서 스킬이 이 양식과 말투를 따르게 고쳐 줘.
+```
+
+내 일에 맞게 고칠수록 플러그인이 더 쓸모 있어집니다.[^academy-plugins]
 
 - 추가한 플러그인은 계정에 저장되며, 웹 채팅과 데스크톱 앱의 Chat, Cowork에서 쓸 수 있습니다.[^plugins]
 - 하위 에이전트 같은 일부 기능은 채팅에서 작동하지 않고 회색으로 보입니다. 이 기능들은 [9장](09-cowork.md)의 Cowork에서 작동합니다.[^plugins]
@@ -237,15 +241,15 @@ Claude가 이 스킬로 무엇을 하려는지, 어떤 결과를 원하는지, �
 
 ## 직접 해 보기
 
-1. 「사용자 지정」 → 「커넥터」 탭 → 「탐색」을 열어 어떤 서비스가 있는지 둘러보세요. 하나를 연결했다면, 그 커넥터의 도구 중 쓰지 않을 것을 「검색 및 도구」에서 꺼 보세요.
+1. 「사용자 지정」 → 「커넥터」 탭 → 「탐색」을 열어 어떤 서비스가 있는지 둘러보세요. 하나를 연결했다면, 그 커넥터의 도구 중 쓰지 않을 것을 「검색 및 도구」나 커넥터의 권한 탭에서 꺼 보세요.
 2. 「사용자 지정」 → 「Skills」 탭 → 「내 항목」에서 기본 스킬이 켜져 있는지 확인해 보세요.
 
 ## 정리
 
 - 커넥터는 Claude를 다른 앱과 연결합니다. 믿을 수 있는 서비스만 연결하세요. 원래 못 보던 것은 연결해도 볼 수 없습니다.
-- 쓰지 않을 도구는 「검색 및 도구」에서 끄고, 커넥터가 많으면 「도구 액세스」를 「필요할 때」로 바꾸세요.
+- 쓰지 않을 도구는 「검색 및 도구」나 커넥터의 권한 탭에서 끄고, 커넥터가 많으면 「도구 액세스」를 「필요할 때」로 바꾸세요.
 - 스킬은 일하는 방식을 담아 둔 것입니다. 관련 있는 일을 할 때만 불러오며, 믿을 수 있는 곳의 스킬만 설치하세요.
-- 플러그인은 스킬·커넥터·하위 에이전트를 묶은 업무 세트입니다. 유료 요금제에서만 쓸 수 있습니다.
+- 플러그인은 스킬·커넥터·하위 에이전트를 묶은 업무 세트입니다. 모든 요금제에서 쓸 수 있지만, 하위 에이전트처럼 Cowork에서 작동하는 기능은 유료 요금제가 필요합니다.
 
 ## 용어 정리
 
@@ -266,21 +270,22 @@ Claude가 이 스킬로 무엇을 하려는지, 어떤 결과를 원하는지, �
 [^screen]: Claude 웹 화면(무료 요금제, 한국어)에서 직접 확인. 옆 메뉴 「프로젝트」·「사용자 지정」 / 「프로젝트」 화면의 「새 프로젝트」와 「예제 프로젝트」 표시 / 「+」 메뉴의 「Skills」·「커넥터 추가」·「플러그인 추가」 / 「사용자 지정」 화면의 「Skills」·「커넥터」·「플러그인」 탭, 「내 항목」·「탐색」, 「+ 추가」, 「체험」 (확인일 2026-10-26)
 [^connectors]: Anthropic 도움말, 「Use connectors to extend Claude's capabilities」. "Connectors let Claude access your apps and services, retrieve your data, and take actions within connected services." / "Web connectors are available for all users on Claude, Cowork, Claude Desktop, and Claude Mobile (iOS and Android)." / "If someone can't access a specific file, channel, or record in the source system, the connector can't reach it from Claude either." / "Only connect services you trust and need for your workflows." / "Installing connectors on mobile is currently in beta—Claude Desktop and web remain the primary path for custom connectors." / "Free users are limited to one custom connector." https://support.claude.com/en/articles/11176164 (확인일 2026-10-26)
 [^suggest]: Anthropic 도움말, 「How Claude suggests connected apps」. "Your data from that app isn’t used to train Claude’s models, and the connected app can’t see your other conversations." / "Claude doesn’t silently default to one over the other; you choose which app to use, and Claude proceeds from there." / "There are no sponsored rankings, no paid placements, and no advertising." / "Before Claude books, buys, or reserves something on your behalf, it checks with you first." https://support.claude.com/en/articles/14730684 (확인일 2026-10-26)
-[^google]: Anthropic 도움말, 「Use Google Workspace connectors」. "By default, Claude asks for your approval before each of these actions." / "Asking for a generic "doc" or "deck" without naming Google creates a local file instead." / "Attachment content is not directly accessible through Gmail (metadata only)." / "This data is retained with its associated chat, so you can delete any retrieved data by deleting the chat." https://support.claude.com/en/articles/10166901 (확인일 2026-10-26)
+[^google]: Anthropic 도움말, 「Use Google Workspace connectors」. "By default, Claude asks for your approval before each of these actions." / "Asking for a generic "doc" or "deck" without naming Google creates a local file instead." / "Attachment content is not directly accessible through Gmail (metadata only)." / "This data is retained with its associated chat, so you can delete any retrieved data by deleting the chat." / "you have chosen to allow us to use your chats and coding sessions for model training, then any content you copy/paste from your Gmail, Drive, Calendar, or Claude's responses which include specific information from these connectors may be used to improve our models." https://support.claude.com/en/articles/10166901 (확인일 2026-10-26, 학습 예외는 2026-12-26)
 [^m365]: Anthropic 도움말, 「Connect to Microsoft 365」. "The Microsoft 365 connector is available on all Claude plans: Free, Pro, Max, Team, and Enterprise." / "Personal Microsoft accounts (such as @outlook.com, @hotmail.com, or @live.com) can't be used." / "In every tenant, a Microsoft Entra Global Administrator also needs to grant a one-time consent." https://support.claude.com/en/articles/15183774 (확인일 2026-10-26)
 [^interactive]: Anthropic 도움말, 「Use interactive connectors in Claude」. "You can check off tasks, update statuses, and keep chatting with Claude—all in one place." / "Individual users: You can disable specific connector tools via the "Search and tools" menu in your conversation." https://support.claude.com/en/articles/13454812 (확인일 2026-10-26)
 [^custom]: Anthropic 도움말, 「Get started with custom connectors using remote MCP」. "only click "Allow always" when using a server and tool that you trust to run unsupervised." https://support.claude.com/en/articles/11175166 (확인일 2026-10-26)
 [^tools]: Anthropic 도움말, 「Manage Claude’s tool access」. "Each connector takes up space in a conversation." / "Best for: Fewer than 10 connectors you use constantly." / "Trade-off: Claude may take an extra step to find the right connector before using it." / "Your selection only applies to that conversation. You can change it at any time." https://support.claude.com/en/articles/13730515 (확인일 2026-10-26)
 [^research]: Anthropic 도움말, 「Use research on Claude」. "During research, Claude can use tools from your connectors automatically, without asking for approval each time." https://support.claude.com/en/articles/11088861 (확인일 2026-10-26)
-[^skills]: Anthropic 도움말, 「What are skills?」. "Skills are available for users on Free, Pro, Max, Team, and Enterprise plans. This feature requires code execution to be enabled." / "Anyone can create skills by writing instructions in Markdown—no coding required for simple skills" / "Custom instructions apply broadly to all your conversations. Skills are task-specific and only load when relevant" / "Projects provide static background knowledge that's always loaded when you start chats within them." / "MCP connections give Claude access to tools, while skills teach Claude how to use those tools effectively." / "Claude determines which skills are relevant and loads the information it needs to complete that task, helping to prevent context window overload." https://support.claude.com/en/articles/12512176 (확인일 2026-10-26)
+[^skills]: Anthropic 도움말, 「What are skills?」. "Skills are available for users on Free, Pro, Max, Ultra, Team, and Enterprise plans. This feature requires code execution to be enabled." / "Anyone can create skills by writing instructions in Markdown—no coding required for simple skills" / "Custom instructions apply broadly to all your conversations. Skills are task-specific and only load when relevant" / "Projects provide static background knowledge that's always loaded when you start chats within them." / "MCP connections give Claude access to tools, while skills teach Claude how to use those tools effectively." / "Claude determines which skills are relevant and loads the information it needs to complete that task, helping to prevent context window overload." https://support.claude.com/en/articles/12512176 (확인일 2026-10-26, 요금제는 2026-12-26)
 [^skills-use]: Anthropic 도움말, 「Use skills in Claude」. "Navigate to Settings > Capabilities and ensure that Code execution and file creation (called Create and edit files in the updated Settings layout) is enabled." / "You don't need to explicitly invoke them—Claude determines when each skill is needed based on your request." / "Toggle any skill on or off using the switch next to it. Disabled skills won't be available to Claude." / "Upload a ZIP file containing your skill folder." / "Try being more explicit in your request (e.g., "Use my brand guidelines skill to create a presentation")." / "The most significant risks are prompt injection, which allows Claude to be manipulated to execute unintended actions, and data exfiltration" https://support.claude.com/en/articles/12512180 (확인일 2026-10-26)
-[^skills-make]: Anthropic 도움말, 「How to create custom skills」. "Recording a skill is available on Pro, Max, and Team plans, in Cowork in Claude for Mac." / "A recording can run for about 10 minutes." / "This is critical—Claude uses this to determine when to invoke your skill (200 characters maximum)." / "Write clear descriptions: Claude uses descriptions to decide when to invoke your skill. Be specific about when it applies." / "Iterate on the description if Claude isn't using it when expected." / "When you're iterating on a skill with Claude in chat, you can edit the skill files directly where they open beside the conversation. Highlight the text you want changed, click "Edit with Claude," and type your request." https://support.claude.com/en/articles/12512198 (확인일 2026-10-26)
-[^directory]: Anthropic 도움말, 「Browse skills, connectors, and plugins in one directory」. "Our unified directory brings skills, connectors, and plugins together in one place" / "Skills you install from the directory are view-only." https://support.claude.com/en/articles/14328846 (확인일 2026-10-26)
-[^plugins]: Anthropic 도움말, 「Use plugins in Claude」. "Plugins are available to all paid plans (Pro, Max, Team, Enterprise)." / "Each plugin bundles skills, connectors, and sub-agents into a single package" / "Claude includes a growing library of plugins for common knowledge work—including sales, finance, legal, marketing, HR, engineering, design, operations, data analysis, and more." / "Select the plugin you want, then click "Add."" / "Type "/" or click the "+" button to see the available skills from your plugins, in chat and in Cowork." / "You can add and use plugins in chat on the web, the Chat tab in Claude Desktop, and Claude Cowork." / "Hooks and sub-agents run in Cowork and Claude Code, not in chat, so they appear grayed out in chat." / "Only install plugins from sources you trust." / "This opens a new Cowork task with a prompt asking Claude to customize the plugin you chose." / "Click “Let's go” to start working with Claude to adjust the plugin's Skills and connectors to match how you work." 한국어판 도움말은 「커스터마이징」 → 「시작하기」로 적는다. https://support.claude.com/en/articles/13837440 (확인일 2026-10-26)
+[^skills-make]: Anthropic 도움말, 「How to create custom skills」. "Recording a skill is available on Pro, Max, Ultra, and Team plans, in Cowork in Claude for Mac." / "A recording can run for about 10 minutes." / "This is critical—Claude uses this to determine when to invoke your skill (200 characters maximum)." / "Write clear descriptions: Claude uses descriptions to decide when to invoke your skill. Be specific about when it applies." / "Iterate on the description if Claude isn't using it when expected." / "When you're iterating on a skill with Claude in chat, you can edit the skill files directly where they open beside the conversation. Highlight the text you want changed, click "Edit with Claude," and type your request." https://support.claude.com/en/articles/12512198 (확인일 2026-10-26, 요금제는 2026-12-26)
+[^directory]: Anthropic 도움말, 「Browse skills, connectors, and plugins in one directory」. "Our unified directory brings skills, connectors, and plugins together in one place" / "Skills you install from the directory are view-only." / "If you want to change how a skill works, download a copy, modify it, and upload it as your own." https://support.claude.com/en/articles/14328846 (확인일 2026-12-26)
+[^plugins]: Anthropic 도움말, 「Use plugins in Claude」. "Plugins are available on all plans." / "Each plugin bundles skills, connectors, and sub-agents into a single package" / "Claude includes a growing library of plugins for common knowledge work—including sales, finance, legal, marketing, HR, engineering, design, operations, data analysis, and more." / "Select the plugin you want, then click "Add."" / "Type "/" or click the "+" button to see the available skills from your plugins, in chat and in Cowork." / "You can add and use plugins in chat on the web, the Chat tab in Claude Desktop, and Claude Cowork." / "Hooks and sub-agents run in Cowork and Claude Code, not in chat, so they appear grayed out in chat." / "Only install plugins from sources you trust." / "This opens a new Cowork task with a prompt asking Claude to customize the plugin you chose." / "Click “Let's go” to start working with Claude to adjust the plugin's Skills and connectors to match how you work." 한국어판 도움말은 「커스터마이징」 → 「시작하기」로 적는다. https://support.claude.com/en/articles/13837440 (확인일 2026-10-26, 요금제는 2026-12-26)
 [^academy-connect]: Claude Academy 「Claude 101」 강의 「Connecting your tools」. "Return to Claude and try a simple request, like "Can you access my [tool name]?"" https://academy.claude.com/courses/claude-101/connecting-your-tools (확인일 2026-10-26)
 [^academy-layers]: Claude Academy 「Introduction to Claude Cowork」 강의 「Get better results faster」. "If you find you're explaining the same workflows to Claude multiple times, those will be the right opportunities for your first skills." https://academy.claude.com/courses/introduction-to-claude-cowork/research-analysis-at-scale (확인일 2026-10-26)
 [^academy-skills]: Claude Academy 「Claude 101」 강의 「Working with skills」. "The easiest way to create a custom Skill is through conversation with Claude itself." / "Claude will interview you about your workflow, asking things like: What should this skill do? What makes good output for this type of work? Can you give examples of when you'd use this skill?" / "Templates, style guides, brand assets, or examples of work you're proud of all help Claude understand exactly what you're looking for." / "projects store knowledge, skills perform tasks" https://academy.claude.com/courses/claude-101/working-with-skills (확인일 2026-10-26)
 [^academy-plugins]: Claude Academy 「Introduction to Claude Cowork」 강의 「Plugins: Encode your team's expertise」. "A plugin from the marketplace is a strong default, not a final answer." / "The more you shape it to your team's actual work, the more leverage it produces." https://academy.claude.com/courses/introduction-to-claude-cowork/plugins-cowork-as-a-specialist (확인일 2026-10-26)
+[^tool-permission]: Anthropic 도움말, 「Get started with Claude Cowork」. "Select the Permissions tab to see Tool permissions." / "Claude is built to ask before each use of that tool, in chat and Cowork, in every mode." / ""Always ask" is rolling out gradually on Pro, Max, Ultra, Team, and Enterprise plans." 한국어 화면 이름은 확인하지 못해 뜻으로 옮겼습니다. https://support.claude.com/en/articles/13345190 (확인일 2026-12-26)
 [^connector-name]: 도움말에는 「커넥터」 → 「커넥터 관리」로 나오고, `/` 를 입력해도 된다고 합니다.
 [^create-name]: 새 설정 화면에서는 이름이 「파일 생성 및 편집」입니다.
 [^discover-name]: 도움말에는 「발견」 탭으로 나옵니다.
