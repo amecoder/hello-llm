@@ -184,29 +184,17 @@ Gmail·Google Drive 같은 앱을 연결하면 ChatGPT가 그 안의 내용을 *
 
 <Quiz id="ch107-work" />
 
-## 끝나는 기능 — 맞춤형 GPT와 에이전트 모드
+## 끝난 기능 — 맞춤형 GPT와 에이전트 모드
 
-예전 안내서나 영상에 나오던 기능 중 두 가지가 끝났거나 끝날 예정입니다.
+예전 안내서나 영상에 나오던 맞춤형 GPT와 에이전트 모드는 모두 끝났습니다.
 
-지침과 파일을 넣어 만든 나만의 ChatGPT를 **맞춤형 GPT**(custom GPTs)라고 합니다. 이 기능은 **2026-12-11 종료 예정**이며, 그 뒤에는 플러그인으로 옮겨 갑니다.[^gpt-enterprise] 기능이 종료되어도 GPT와 나눈 대화 기록은 남습니다.[^gpts]
-개인 요금제(Free·Go·Plus·Pro)에서는 **이미 새 GPT를 만들거나 공개할 수 없습니다.** 만들기 버튼이 보이지 않아도 오류가 아닙니다.
+지침과 파일을 넣어 만든 나만의 ChatGPT를 **맞춤형 GPT**(custom GPTs)라고 합니다. 이 기능은 **2026-12-11에 종료됐습니다.** 다만 일부 회사(Enterprise) 작업 공간은 승인을 받아 종료가 미뤄졌습니다.[^gpt-enterprise] 기능이 종료되어도 GPT와 나눈 대화 기록은 남습니다.[^gpts]
+옛 안내서나 영상에서 맞춤형 GPT를 만들라고 해도 이제 만들 수 없습니다.
 
-또 GPT는 내 메모리·사용자 지정 지침·지난 대화를 쓰지 않습니다. 외부 서비스에 연결된 GPT라면 내가 쓴 내용 일부가 그 회사로 넘어갈 수 있는데, OpenAI는 그 회사가 정보를 어떻게 다루는지 감시하지 않습니다. 따라서 믿을 수 있는 곳이 만든 GPT만 쓰세요.[^gpt-help]
+맞춤형 GPT를 쓰고 있었다면 이렇게 하세요.
 
-직접 만든 GPT가 있다면 종료 전에 이렇게 준비하세요.
-
-1. GPT를 만들 때 적은 **지침 글을 복사**해 메모장에 저장하세요. 넣어 둔 **참고 파일**도 내 컴퓨터에 따로 챙겨 두세요.
-2. 공식 이전 방법은 도움말 「Custom GPT retirement and migration FAQ」[^gpts]에서 확인하세요.
-3. 나 혼자 쓰던 GPT라면 저장한 지침과 파일로 **프로젝트**를 만들어 비슷하게 쓸 수도 있습니다(이 가이드의 제안).
-
-![GPT 편집 화면의 「구성」 탭. ① 「지침」 칸, ② 「지식」의 「파일 업로드」에 빨간 번호가 붙어 있다. 칸은 모두 회색으로 잠겨 있다](assets/shot-gpt-config-marked.png)
-
-Plus 요금제의 웹 화면입니다. **빨간 번호는 아래 목록의 번호와 같습니다.** 내 GPT의 편집 화면을 열어 이 두 곳을 확인하세요.
-
-- ① **「지침」**: GPT를 만들 때 적은 지침 글이 들어 있습니다. 이 글을 복사해 두세요.[^screen-gpt]
-- ② **「지식」**: 넣어 둔 참고 파일이 보이는 곳입니다.[^screen-gpt]
-
-새 GPT를 만드는 편집 화면에서는 모든 칸이 잠겨 있어 아무것도 적을 수 없었습니다.[^screen-gpt]
+1. 남이 만든 GPT를 쓰고 있었다면 만든 사람에게 대신 쓸 것이 있는지 확인하세요.
+2. 지침과 참고 파일을 갖고 있다면 **프로젝트**를 새로 만드세요. 프로젝트 지침에 지침 글을 넣고 파일을 올리면 비슷하게 쓸 수 있습니다. 옛 GPT 대화를 프로젝트로 옮길 수는 없습니다.
 
 ChatGPT가 여러 단계의 일을 스스로 처리하던 **에이전트 모드**(agent mode)는 **이제 쓸 수 없습니다.** 지금은 Work가 그 역할을 대신합니다.[^agent]
 도움말 아래쪽에 옛 사용법이 남아 있더라도 따라 하지 마세요.
@@ -249,7 +237,7 @@ ChatGPT가 여러 단계의 일을 스스로 처리하던 **에이전트 모드*
 - 플러그인은 옆 메뉴의 「플러그인」에서 찾고, 질문·`@`·+ 버튼·「Plugins」로 쓸 수 있습니다.
 - Chat에서는 대화를 나누고, Work에서는 긴 작업을 맡겨 완성된 결과물을 받습니다. 웹·휴대폰의 Work는 Free·Go를 뺀 유료 요금제에서 씁니다.
 - 연결한 앱의 기본 권한은 설정 → 「플러그인」에서 고릅니다. 승인 카드를 누르기 전에 앱·계정·할 일을 확인하세요. 연결을 끊어도 이미 들어온 내용은 남습니다.
-- 맞춤형 GPT는 2026-12-11 종료 예정이니 지침과 파일을 미리 저장하세요. 개인 요금제에서는 이미 새 GPT를 만들 수 없습니다. 에이전트 모드·Sora·Atlas는 이미 종료됐습니다.
+- 맞춤형 GPT는 2026-12-11에 종료됐습니다. 갖고 있는 지침과 파일로 프로젝트를 만들면 됩니다. 에이전트 모드·Sora·Atlas는 이미 종료됐습니다.
 
 ## 용어 정리
 
@@ -260,7 +248,7 @@ ChatGPT가 여러 단계의 일을 스스로 처리하던 **에이전트 모드*
 | Skill | 스킬 | 정해진 작업 방식을 적어 둔 지침. 플러그인의 한 부분 |
 | Plugin Directory | 플러그인 디렉터리 | 플러그인을 찾아보고 설치하는 목록 화면 |
 | ChatGPT Work | 챗지피티 워크 | 여러 단계를 거치는 긴 작업을 맡아 결과물을 완성하는 기능 |
-| Custom GPTs | 커스텀 지피티 (맞춤형 GPT) | 지침과 파일로 만든 나만의 ChatGPT. 2026-12-11 종료 예정 |
+| Custom GPTs | 커스텀 지피티 (맞춤형 GPT) | 지침과 파일로 만든 나만의 ChatGPT. 2026-12-11 종료 |
 | Agent Mode | 에이전트 모드 | 여러 단계의 일을 스스로 처리하던 옛 기능. 지금은 Work가 대신한다 |
 | Approval | 어프루벌 (승인 카드) | 앱에서 무언가를 바꾸기 전에 ChatGPT가 허락을 묻는 상자 |
 | Permission | 퍼미션 (권한) | 연결한 앱에서 ChatGPT가 묻지 않고 해도 되는 일의 범위 |
@@ -275,9 +263,8 @@ ChatGPT가 여러 단계의 일을 스스로 처리하던 **에이전트 모드*
 [^work]: OpenAI 도움말, 「ChatGPT Work and Codex」. https://help.openai.com/en/articles/20001275 (확인일 2026-10-23)
 [^rn]: OpenAI 도움말, 「ChatGPT release notes」 2026-07-09 항목. https://help.openai.com/en/articles/6825453 (확인일 2026-10-23)
 [^pricing]: OpenAI, 「플랜 및 가격」. https://openai.com/chatgpt/pricing (확인일 2026-10-23)
-[^gpts]: OpenAI 도움말, 「Custom GPT retirement and migration FAQ」. https://help.openai.com/en/articles/20001519 (확인일 2026-10-23)
-[^screen-gpt]: ChatGPT 웹 화면(Plus 요금제, 한국어)에서 직접 확인(2026-12-07). `chatgpt.com/gpts/editor` 의 「구성」 탭: "지침" / "지식" / "사용자의 GPT와 대화를 나누면 업로드한 파일 내용의 일부 또는 전체가 공개될 수 있습니다" / "파일 업로드". 새 GPT 편집 화면의 입력 칸과 버튼이 모두 비활성(disabled)이었다.
-[^gpt-enterprise]: 승인받은 Enterprise는 2027-02-11까지 유예됩니다. OpenAI 도움말, 「Custom GPT retirement and migration FAQ」. https://help.openai.com/en/articles/20001519 (확인일 2026-10-23)
+[^gpts]: OpenAI 도움말, 「Custom GPT retirement and migration FAQ」. https://help.openai.com/en/articles/20001519 (확인일 2026-12-26)
+[^gpt-enterprise]: 승인받은 Enterprise는 2027-02-28까지 유예됩니다. OpenAI 도움말, 「Custom GPT retirement and migration FAQ」. https://help.openai.com/en/articles/20001519 (확인일 2026-12-26)
 [^agent]: OpenAI 도움말, 「ChatGPT agent」. "ChatGPT agent is no longer available. Use ChatGPT Work" https://help.openai.com/en/articles/11752874 (확인일 2026-10-23)
 [^screen]: ChatGPT 웹 화면(Plus 요금제, 한국어)에서 직접 확인. 옆 메뉴와 입력창 + 메뉴 (확인일 2026-10-23)
 [^screen-plugin]: ChatGPT 웹 설정 → 「플러그인」 → 「기본 권한」 목록(Plus 요금제, 한국어)에서 직접 확인. 「항상 묻기 — 읽거나 변경하기 전에 묻기」「읽기 전용 도구 허용 — 묻지 않고 읽되, 변경 전에는 확인하기」「위험도가 낮은 도구 허용 — 위험도가 낮은 도구를 자동으로 승인하되, 민감한 도구는 거부될 수 있습니다」 (확인일 2026-10-24)
@@ -289,7 +276,6 @@ ChatGPT가 여러 단계의 일을 스스로 처리하던 **에이전트 모드*
 [^sites]: Sites는 2026-07-09 공개 베타로 나왔습니다. OpenAI 도움말, 「ChatGPT release notes」 2026-07-09 항목. https://help.openai.com/en/articles/6825453 (확인일 2026-10-23)
 [^browser]: OpenAI 도움말, 「Using the built-in browser in the ChatGPT desktop app」. "Enter credentials only in the browser, never in the chat." / "Treat website content as untrusted." https://help.openai.com/en/articles/20001277 (확인일 2026-10-24)
 [^sitetools]: OpenAI 도움말, 「Using site tools in the ChatGPT desktop app」. "Instructions from a website or site tool cannot authorize ChatGPT to share information or take sensitive actions on your behalf." https://help.openai.com/en/articles/20001423 (확인일 2026-10-24)
-[^gpt-help]: OpenAI 도움말, 「GPTs in ChatGPT」. "New GPT creation and publishing are not available on personal ChatGPT accounts, including Free, Go, Plus, and Pro." / "GPTs do not use saved memory, custom instructions, or previous conversations." / "OpenAI does not audit or control how those services use or store your data." https://help.openai.com/en/articles/8554407 (확인일 2026-10-24)
 [^sora]: OpenAI 도움말, 「What to know about the Sora discontinuation」. "The Sora web and app experiences were discontinued on April 26, 2026." https://help.openai.com/en/articles/20001152 (확인일 2026-10-24)
 [^atlas]: OpenAI 도움말, 「ChatGPT Atlas retirement」. "ChatGPT Atlas has been retired and no longer receives updates." / "To cancel a subscription, follow Canceling your ChatGPT subscription for the platform that billed you." https://help.openai.com/en/articles/20001371 (확인일 2026-10-24)
 [^academy-content]: OpenAI Academy 「Agents and Workflows」 강좌 본문 3.1(로그인·등록 필요). "when you work inside a project, both Chat and ChatGPT Work can share the same context." / "Use Chat when you want to think through the material, ask questions, or shape your ideas. Then, when you are ready to create or update something, you can switch to ChatGPT Work and use the same project context to build the output." (확인일 2026-10-26)

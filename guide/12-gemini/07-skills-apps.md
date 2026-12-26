@@ -2,7 +2,7 @@
 
 <Badge type="info" text="선택" /> 필요할 때 읽으세요. 건너뛰어도 뒤 장을 따라갈 수 있습니다.
 
-> **한 줄 요약**: 매번 길게 쓰는 부탁은 **스킬**로 저장해 두고 `/`로 불러 쓰세요. 지금 쓰는 **Gems**(지침을 넣어 만든 나만의 Gemini)는 **2026년 11월 17일부터 스킬로 바뀝니다.**
+> **한 줄 요약**: 매번 길게 쓰는 부탁은 **스킬**로 저장해 두고 `/`로 불러 쓰세요. 만 18세 이상 개인 계정에서는 **Gems**(지침을 넣어 만든 나만의 Gemini) 대신 **스킬을 씁니다.**
 > Gmail·Drive·캘린더 내용을 물어보려면 **연결된 앱**을 켜세요. 연결하기 전에 어떤 정보가 Gemini로 가는지 먼저 알아 두세요.
 
 화면은 2026년 10월 웹 기준이며, 그림은 유료 요금제(Google AI Pro)의 한국어 화면입니다.
@@ -107,8 +107,8 @@
 
 ## Gems는 스킬로 바뀝니다
 
-**Gems**(젬스)는 이름·지침·참고 파일을 넣어 만드는 **나만의 Gemini**였습니다. 옆 메뉴의 「더보기」 → 「Gems」에서 찾을 수 있습니다.[^gems][^screen]
-이 Gems가 **스킬로 바뀝니다.** 만 18세 이상이 쓰는 개인 Google 계정은 다음 일정에 따라 바뀝니다.[^transition]
+**Gems**(젬스)는 이름·지침·참고 파일을 넣어 만드는 **나만의 Gemini**였습니다. 예전에는 옆 메뉴의 「더보기」 → 「Gems」에서 찾을 수 있었습니다.[^gems][^screen]
+이 Gems가 **스킬로 바뀌는 일정은 이미 지났습니다.** 만 18세 이상이 쓰는 개인 Google 계정에 안내된 일정은 다음과 같았습니다.[^transition]
 
 | 날짜 | 일어나는 일 |
 |---|---|
@@ -117,7 +117,7 @@
 
 출처: Google 도움말[^transition]
 
-**Gems가 사라질 때 기존 Gems는 자동으로 스킬로 바뀝니다.**[^transition] 그래도 직접 옮겨 두면 마음이 놓입니다.
+**Google 도움말에 따르면 Gems가 사라질 때 기존 Gems는 자동으로 스킬로 바뀝니다.**[^transition] 「맞춤설정」 → 「스킬」에서 내 Gem이 옮겨졌는지 확인해 보세요. 도움말은 아직 앞으로의 일정처럼 적혀 있습니다. 이 가이드는 실제 화면에서 전환이 끝났는지 확인하지 못했습니다.
 
 ::: details 자세히 (눌러서 펼치기)
 - 만 18세 미만의 개인 계정은 나중에 바뀌며, 일정은 따로 알린다고 합니다. 회사 계정은 2027년 3월, 학교 계정은 2027년 6월에 바뀝니다.[^transition]
@@ -131,9 +131,11 @@
 - 파일 크기 합계가 **100MB**를 넘으면 큰 파일부터 빠집니다.
 - 스킬이 지원하지 않는 파일은 옮겨지지 않습니다. 예전 Office 파일 .doc·.xls·.ppt, 오디오·동영상, .zip 같은 압축 파일 등이 여기에 들어갑니다.
 
-그러니 아끼는 Gem이 있다면 **12월 17일 전에 「지식」에 넣은 파일을 내려받아 두세요.**[^transition]
+만 18세 이상 개인 계정은 「지식」에 넣은 파일을 내려받을 수 있는 날이 이미 지났습니다.[^transition] **옮겨진 스킬에 빠진 파일이 있는지 확인하세요.** 내 컴퓨터에 원본이 있으면 다시 넣으세요.
 
 ### 직접 옮기는 순서
+
+이 순서는 아직 Gems를 쓸 수 있는 만 18세 미만 개인 계정과 회사·학교 계정을 위한 것입니다. 이미 스킬로 바뀌었고 파일만 다시 넣으려면 3번만 따라 하세요.
 
 1. Gem을 열고 「지식」에 있는 파일을 하나씩 열어 내려받습니다.[^transition]
 2. 「맞춤설정」 → 「스킬」 → 「만들기」 → 「수동으로 만들기」에 Gem의 이름·설명·지침을 복사해 붙여 넣습니다.[^transition][^screen]
@@ -233,7 +235,7 @@ Google 검색의 공개 정보는 「활동 기록 보관」이 꺼져 있어도
 
 1. 「맞춤설정」 → 「스킬」에서 「다양한 관점 살펴보기」 같은 추천 스킬을 하나 추가하세요. 채팅에서 `/`를 쳐서 불러 써 보세요.
 2. 「수동으로 만들기」로 이 장의 회의록 정리 스킬을 만들고, 연습용 회의 메모를 붙여 넣어 결과를 확인하세요. 담당자를 일부러 빼고 "확인 필요"라고 나오는지도 살펴보세요.
-3. Gems를 쓰고 있었다면 「지식」 파일을 내려받아 두고, 가장 아끼는 Gem 하나를 스킬로 직접 옮겨 보세요.
+3. Gems를 쓰고 있었다면 「맞춤설정」 → 「스킬」에서 내 Gem이 옮겨졌는지 확인해 보세요. 빠진 파일이 없는지도 확인하세요.
 4. 「커넥터」 탭에서 내 계정에 연결된 앱을 확인하세요. 필요 없는 앱은 점 세 개 → 「연결 해제」를 눌러 연결을 끊으세요.
 
 **이어지는 과제** ([독서 모임 준비하기](../00-common/practice-kit.md)): 과제에 나온 회의록 예시로 2번 스킬을 시험해 보세요. 정리된 할 일과 담당자가 회의록 내용과 맞는지 직접 대조해 보세요.
@@ -243,7 +245,7 @@ Google 검색의 공개 정보는 「활동 기록 보관」이 꺼져 있어도
 - 스킬은 저장해 두고 `/`(곧 `@`)로 불러 쓰는 지침입니다. 만 18세 이상이어야 하고, 로그인한 뒤 「활동 기록 보관」을 켜야 합니다. 유료 요금제는 없어도 됩니다.
 - 「맞춤설정」 → 「스킬」 → 「만들기」에서 「Gemini로 만들기」·「수동으로 만들기」·「업로드하기」 중 하나를 고르세요. 스킬을 켜고 끄고 지우는 것은 이 화면에서만 할 수 있습니다.
 - 좋은 스킬은 지침이 짧고, 이름이 동사로 시작하며, 설명에 언제 쓰는지가 적혀 있습니다.
-- Gems는 2026년 11월 17일에 읽기 전용으로 바뀌고, 12월 17일에 사라지면서 스킬로 자동 전환됩니다. 아끼는 Gem의 파일은 미리 내려받아 두세요.
+- 만 18세 이상 개인 계정의 Gems는 도움말에 안내된 전환 일정이 이미 지났습니다. 2026년 11월 17일에 읽기 전용으로 바뀌고, 12월 17일에 사라지면서 스킬로 자동 전환되는 일정이었습니다. 「맞춤설정」 → 「스킬」에서 내 Gem이 옮겨졌는지, 빠진 파일이 없는지 확인하세요.
 - 연결된 앱은 「맞춤설정」 → 「커넥터」에서 관리합니다. 새 대화마다 어느 앱에서 찾을지 말하고, 출처를 열어 답이 맞는지 확인하세요.
 - 연결된 앱의 데이터 일부는 사람이 볼 수 있으니 기밀이 든 앱은 연결하지 마세요. 연결을 끊어도 대화 기록은 따로 지워야 합니다.
 
@@ -253,7 +255,7 @@ Google 검색의 공개 정보는 「활동 기록 보관」이 꺼져 있어도
 |---|---|---|
 | Skill | 스킬 | 저장해 두고 어느 채팅에서나 다시 쓰는 지침 |
 | SKILL.md | 스킬 엠디 | 스킬의 이름·설명·지침이 든 파일 |
-| Gem | 젬 | 지침·파일을 넣어 만든 나만의 Gemini. 스킬로 바뀌는 중 |
+| Gem | 젬 | 지침·파일을 넣어 만든 나만의 Gemini. 개인 계정에서는 스킬로 바뀜 |
 | Connected Apps | 커넥티드 앱스 (연결된 앱) | Gmail·Drive 같은 앱을 Gemini와 연결해 쓰는 기능 |
 | Connector | 커넥터 | 연결된 앱을 관리하는 탭 이름 |
 | Google Workspace | 구글 워크스페이스 | Gmail·Docs·Drive·캘린더 등 Google 업무 앱 묶음 |
@@ -267,7 +269,7 @@ Google 검색의 공개 정보는 「활동 기록 보관」이 꺼져 있어도
 [^at]: 도움말은 `/`가 곧 `@`로 바뀐다고 합니다. 화면에 보이는 쪽을 쓰세요. 출처는 아래 「Gems에서 스킬로의 전환」 도움말입니다.
 [^limit]: 다만 **동시에 켜 둘 수 있는 것은 100개까지**입니다. 출처는 아래 「Gems에서 스킬로의 전환」 도움말입니다.
 [^skills]: Google 도움말, 「Create & manage skills for Gemini Apps」(한국어판 「Gemini 앱에서 스킬 만들기 및 관리하기」). "Be 18 or over." / "Have Keep Activity on." / "Important: For now, skills are only available in the Gemini mobile app, the Gemini app on Mac, and the Gemini web app at gemini.google.com." / "Tip: Skills are available without a Google AI subscription and can be used in your chats." / "If you don’t find “Customize,” first click More ." / "On the Skills page, you can create a skill with help from Gemini, build one from a prefilled or blank template, or upload a skill file or a folder with a SKILL.md file and optional supported reference files." / "Tip: You can’t activate, deactivate, or delete a skill from a chat or task thread." / "Naming convention: The skill name inside SKILL.md must use all lowercase with words separated by a hyphen (such as my-new-skill)." / "If a skill is off and you ask Gemini to use it, Gemini will ask you if you want to turn it back on." / "Important: If you delete a skill, it can’t be undone." / "Click More   Download . This downloads your skill in a .zip file." 한국어 화면 이름 「비활성화」「Gemini로 수정」「다운로드」「삭제」. https://support.google.com/gemini/answer/17094296 (확인일 2026-10-31)
-[^transition]: Google 도움말, 「About the transition from Gems to skills」(한국어판 「Gems에서 스킬로의 전환에 관한 정보」). "Skills are reusable custom instructions that can help you automate tasks and save time in Gemini." / "Easy access: Use a skill by typing / (soon to be @) followed by the skill's name directly in any Gemini chat." / "Automatic use: Gemini automatically recognizes when a skill is relevant to your current prompt and applies it for you." / "Stackable: Combine multiple skills in a single chat to handle more complex tasks." / "You can create as many skills as you want, but only 100 can be active at a time." / "For now, the option to upload files to create skills is only available in the Gemini app on Mac and in the Gemini web app at gemini.google.com." / "Skills work with some but not all features. You can use them with Connected Apps like Workspace apps, but they do not yet work with features like Canvas and Deep Research." / "November 17, 2026: Gems transition to skills and become read only. You can still access your Gems, but can’t use or edit them, or create new ones." / "December 17, 2026: Gems are removed from Gemini Apps. You’ll no longer be able to access your Gems." / "If you’re under 18 and signed in to a personal Google account, your Gems will transition to skills at a later date. We’ll share more details soon." / "March 2027: Workspace business, enterprise, and non-profit accounts." / "June 2027: Workspace education accounts." / "As part of this change, Opal, our experiment for building mini apps, as well as Gems by Google Labs, will also go away at the same time in November." / "When we remove Gems, we’ll automatically recreate your Gems as skills." / "Skills have a 100 MB total size limit for files. If your Gem is larger than this when we transition it to a skill, we automatically remove the largest files first until it’s under the limit." / "Some file types are not supported in skills. When we transition your Gems to skills, these unsupported file types will not be included:" / "If the Gem has files under “Knowledge,” download your files." / "Copy and paste the name, description, and instructions from your Gem to your skill." / "On your computer, open the .zip file and move the SKILL.md file into the folder with your Gem files." / "Important: The name of the folder must match the name of the skill." / "Go back to the Skills page, and next to the same skill, click More options   Replace skill ." 한국어판 이름 「옵션 더보기」「스킬 바꾸기」. / "Unlike Gems, skills don’t have a dedicated page that lists your recent chats with that skill." / "In the coming weeks, skills will have the features you loved in Gems, including the ability to share them with others and add files from Google Drive and notebooks from Gemini Notebook." https://support.google.com/gemini/answer/18560919 (확인일 2026-10-31)
+[^transition]: Google 도움말, 「About the transition from Gems to skills」(한국어판 「Gems에서 스킬로의 전환에 관한 정보」). "Skills are reusable custom instructions that can help you automate tasks and save time in Gemini." / "Easy access: Use a skill by typing / (soon to be @) followed by the skill's name directly in any Gemini chat." / "Automatic use: Gemini automatically recognizes when a skill is relevant to your current prompt and applies it for you." / "Stackable: Combine multiple skills in a single chat to handle more complex tasks." / "You can create as many skills as you want, but only 100 can be active at a time." / "For now, the option to upload files to create skills is only available in the Gemini app on Mac and in the Gemini web app at gemini.google.com." / "Skills work with some but not all features. You can use them with Connected Apps like Workspace apps, but they do not yet work with features like Canvas and Deep Research." / "November 17, 2026: Gems transition to skills and become read only. You can still access your Gems, but can’t use or edit them, or create new ones." / "December 17, 2026: Gems are removed from Gemini Apps. You’ll no longer be able to access your Gems." / "If you’re under 18 and signed in to a personal Google account, your Gems will transition to skills at a later date. We’ll share more details soon." / "March 2027: Workspace business, enterprise, and non-profit accounts." / "June 2027: Workspace education accounts." / "As part of this change, Opal, our experiment for building mini apps, as well as Gems by Google Labs, will also go away at the same time in November." / "When we remove Gems, we’ll automatically recreate your Gems as skills." / "Skills have a 100 MB total size limit for files. If your Gem is larger than this when we transition it to a skill, we automatically remove the largest files first until it’s under the limit." / "Some file types are not supported in skills. When we transition your Gems to skills, these unsupported file types will not be included:" / "If the Gem has files under “Knowledge,” download your files." / "Copy and paste the name, description, and instructions from your Gem to your skill." / "On your computer, open the .zip file and move the SKILL.md file into the folder with your Gem files." / "Important: The name of the folder must match the name of the skill." / "Go back to the Skills page, and next to the same skill, click More options   Replace skill ." 한국어판 이름 「옵션 더보기」「스킬 바꾸기」. / "Unlike Gems, skills don’t have a dedicated page that lists your recent chats with that skill." / "In the coming weeks, skills will have the features you loved in Gems, including the ability to share them with others and add files from Google Drive and notebooks from Gemini Notebook." / "For personal Google accounts, you can download your files from Gems before December 17, 2026. After this, your Gems and their files will no longer be available in Gemini Apps." https://support.google.com/gemini/answer/18560919 (확인일 2026-10-31, 2026-12-26에 다시 확인)
 [^write]: Google 도움말, 「Write effective skills for Gemini Apps」(한국어판 「Gemini 앱을 위한 효과적인 스킬 작성하기」). "Keep your skills short and focused. Instead of long paragraphs of general explanation, focus on:" / "Check if a skill is relevant. Gemini only checks the skill’s name and description to determine if a skill is relevant for your task." / "Repeat prompts: You give Gemini the same instructions over and over, especially for complex tasks with long prompts." / "A one-off job: You only need to do it once and won't repeat it." / "Start with an action statement, or verb. Focus on what the skill does, not what it is." / "Keep the description focused. Make it as clear as possible and within the 1024 character limit." / "Instead of giving instructions that only apply to a specific task, give instructions that teach Gemini how to handle a type of task." / "Tell Gemini exactly what to do if a piece of information is missing. This prevents Gemini from making up or skipping important details." https://support.google.com/gemini/answer/17102773 (확인일 2026-10-31)
 [^gems]: Google 도움말, 「Use Gems in Gemini Apps」(한국어판 「Gemini 앱에서 Gems 사용하기」). "Enter a name and instructions for your Gem." https://support.google.com/gemini/answer/15146780 (확인일 2026-10-31)
 [^apps]: Google 도움말, 「Use & manage Connected Apps in Gemini」(한국어판 「Gemini에서 연결된 앱 사용 및 관리하기」). "With your permission, Gemini can also help you take actions, like editing and managing your content in other apps." / "When Keep Activity is off, Connected Apps won’t be available on gemini.google.com, iOS devices, or smart watches." / "To specify an app for Gemini to use, enter @ and select the app." / "At the top, click Connectors." / "On the app’s details page, you can find a connected app’s full description, supported and unsupported actions, and example prompts." / "The apps in Connected Apps settings vary by Gemini app, device, country, and more." / "Gemini won’t access your personal information or content in these services without your permission." / "Gemini can always use public information from Google Search, even if Keep Activity is off or you’re signed out." https://support.google.com/gemini/answer/13695044 (확인일 2026-10-31)
