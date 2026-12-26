@@ -13,12 +13,20 @@ const SERVICES = ['11-chatgpt', '10-claude', '12-gemini']
 const section = read('guide/index.md').split(/^## /m).find((s) => s.includes('{#first-path}')) ?? ''
 const sessions = section.split(/^### /m).slice(1)
 
-// what the path asks a first-time reader to read: folded boxes are optional, and so are the deeper sections of chapter 1
-function pathMinutes(file: string): number {
-  const md = read(`guide/${file}`)
-  const core = md.split(/^(?=## )/m).filter((s) => !s.includes('<Badge type="warning" text="심화" />')).join('')
-  return readingMinutes(file.endsWith('01-what-is-llm.md') ? core : md, 'ko')
+// what the path asks a first-time reader to read: folded "details" boxes are optional
+function withoutFolds(md: string): string {
+  const out: string[] = []
+  let fold = ''
+  for (const line of md.split('\n')) {
+    if (fold) { if (line.trim() === fold) fold = ''; continue }
+    const open = line.match(/^(:{3,}) details /)
+    if (open) fold = open[1]
+    else out.push(line)
+  }
+  assert.equal(fold, '', 'a details box is never closed')
+  return out.join('\n')
 }
+const pathMinutes = (file: string) => readingMinutes(withoutFolds(read(`guide/${file}`)), 'ko')
 
 test('the first-time path has five sessions, each with something to do and a finish line', () => {
   assert.equal(sessions.length, 5)
