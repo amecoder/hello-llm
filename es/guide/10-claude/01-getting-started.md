@@ -110,7 +110,7 @@ Lo que incluye el plan gratuito lo puedes ver tú mismo en «Configuración» (�
 Es la pantalla web del plan gratuito. **Los números rojos son los mismos de la lista de abajo.**
 
 - ① El plan actual: «Plan gratuito» (무료 플랜)
-- ② Lo que incluye el plan gratuito: chat en la web, iOS, Android y escritorio, generación de código y visualización de datos, escribir y corregir textos, función de búsqueda web, memoria entre conversaciones, creación de archivos y ejecución de código, extensiones de escritorio, conexión con Slack y Google Workspace, conectores (funciones que enlazan con otros servicios, [capítulo 7](07-projects.md)) y pensamiento extendido para tareas complejas[^screen]
+- ② Lo que incluye el plan gratuito: chat en la web, iOS, Android y escritorio, generación de código y visualización de datos, escribir y corregir textos, función de búsqueda web, memoria entre conversaciones, creación de archivos y ejecución de código, extensiones de escritorio, conexión con Slack y Google Workspace, conectores (funciones que enlazan con otros servicios, [capítulo 8](08-connectors-skills.md)) y pensamiento extendido para tareas complejas[^screen]
 - ③ «Mejorar el plan» (플랜 업그레이드): el botón para pasarte a un plan de pago (ver más abajo «Lo que debes saber antes de pasarte a un plan de pago»)
 
 Piensa en un plan de pago cuando necesites una función que no esté en la lista. Así no pagas por funciones que no vas a usar.
@@ -150,7 +150,7 @@ También hay trucos para ahorrar límite.[^best]
 
 - **Junta las preguntas relacionadas en un solo mensaje.** Preguntar de una vez gasta menos que dividirlo en tres veces.
 - **Relee antes de enviar.** Así tendrás que repetir menos veces la pregunta.
-- **Guarda en un proyecto los materiales que usas mucho** ([capítulo 8](08-connectors-skills.md)). Los materiales de un proyecto gastan menos límite cuando se reutilizan.
+- **Guarda en un proyecto los materiales que usas mucho** ([capítulo 7](07-projects.md)). Los materiales de un proyecto gastan menos límite cuando se reutilizan.
 
 Por ejemplo, en vez de mandar tres preguntas por separado, júntalas así.
 
