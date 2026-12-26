@@ -184,28 +184,17 @@ The desktop app (macOS and Windows) has a **built-in browser**. In Work or Codex
 
 <Quiz id="ch107-work" />
 
-## Retiring Features — Custom GPTs and Agent Mode
+## Features That Have Ended — Custom GPTs and Agent Mode
 
-Two features you might see in older guides or videos have either ended or are scheduled to end.
+Custom GPTs and Agent mode, which you might see in older guides or videos, have both ended.
 
-**Custom GPTs** (your own versions of ChatGPT made by adding instructions and files) are **scheduled to retire on 2026-12-11**. After that, they move over to plugins.[^gpt-enterprise] Even after retirement, your past chat history with GPTs will remain.[^gpts]
-On personal plans (Free, Go, Plus, and Pro), **you can no longer create or publish new GPTs.** It is not an error if the create button is missing.
-Also, GPTs do not use your memory, custom instructions, or past conversations. If a GPT connects to an outside service, part of what you type may be sent to that company. OpenAI does not monitor how that company handles your data. Only use GPTs made by sources you trust.[^gpt-help]
+**Custom GPTs** were your own versions of ChatGPT, made by adding instructions and files. This feature **ended on 2026-12-11.** Some company (Enterprise) workspaces were approved for a later date.[^gpt-enterprise] Your past chats with GPTs remain in your chat history.[^gpts]
+Even if an older guide or video tells you to make a custom GPT, you can no longer create one.
 
-If you have a GPT you made yourself, prepare like this before it retires:
+If you were using a custom GPT, here is what to do.
 
-1. **Copy the instruction text** you wrote when making the GPT and save it in a notes app, and save a separate copy of any **reference files** you uploaded onto your computer.
-2. Check the official migration steps in the help article "Custom GPT retirement and migration FAQ".[^gpts]
-3. If it was a GPT you only used by yourself, you can get a similar setup by creating a **Project** with your saved instructions and files (this guide's suggestion).
-
-![The "Configure (구성)" tab of the GPT editor. Red numbers mark ① the "Instructions (지침)" field and ② "Upload files (파일 업로드)" under "Knowledge (지식)". All fields are grayed out and locked](../../../guide/11-chatgpt/assets/shot-gpt-config-marked.png)
-
-This is the web screen on the Plus plan. **The red numbers match the numbered list below.** When you open your GPT in the editor, these are the two places to check.
-
-- ① **"Instructions (지침)"**: The field that holds the instruction text you wrote when making the GPT. Copy this text and keep it.[^screen-gpt]
-- ② **"Knowledge (지식)"**: Where the reference files you added are shown.[^screen-gpt]
-
-On the editor screen for a new GPT, all fields were locked, so nothing could be typed.[^screen-gpt]
+1. If someone else made the GPT you used, ask them whether there is a replacement.
+2. If you have the instructions and reference files, create a new **Project**. Put the instruction text in the project instructions and upload the files, and you can work in a similar way. You cannot move your old GPT chats into a project.
 
 **Agent mode** (an older feature where ChatGPT handled multi-step jobs on its own) is **no longer available.** Work takes its place.[^agent]
 Even if old instructions remain at the bottom of help pages, do not follow them.
@@ -248,7 +237,7 @@ This is an official intro video made by the company. Screens and feature names m
 - Find plugins under Plugins (플러그인) in the side menu, and use them by asking a question, typing `@`, clicking the + button, or clicking Plugins.
 - Chat is for conversation; Work is for long tasks and finished products. Work on web and mobile is available on paid plans excluding Free and Go.
 - Choose default permissions for connected apps in Settings → Plugins (플러그인). Read the app, account, and action on approval cards before clicking, and remember that content already brought in stays even after disconnecting.
-- Custom GPTs retire on 2026-12-11, so back up your instructions and files beforehand. Personal plans can no longer create new GPTs. Agent mode, Sora, and Atlas have already ended.
+- Custom GPTs ended on 2026-12-11. You can create a Project with the instructions and files you have. Agent mode, Sora, and Atlas have also ended.
 
 ## Glossary
 
@@ -259,7 +248,7 @@ This is an official intro video made by the company. Screens and feature names m
 | Skill | Written instructions for a set workflow; one part of a plugin |
 | Plugin Directory | The list screen where you browse and install plugins |
 | ChatGPT Work | A feature that takes on long, multi-step tasks and builds finished products |
-| Custom GPTs | Your own ChatGPT made with instructions and files; scheduled to retire on 2026-12-11 |
+| Custom GPTs | Your own ChatGPT made with instructions and files; ended on 2026-12-11 |
 | Agent Mode | An older feature that handled multi-step jobs on its own; now replaced by Work |
 | Approval | A box where ChatGPT asks for your permission before changing something with an app |
 | Permission | The range of actions ChatGPT is allowed to do in a connected app without asking |
@@ -274,10 +263,9 @@ Next chapter: [Chapter 8. Privacy and Data Controls](08-privacy.md)
 [^work]: OpenAI Help Center, "ChatGPT Work and Codex". https://help.openai.com/en/articles/20001275 (checked on 2026-10-23)
 [^rn]: OpenAI Help Center, "ChatGPT release notes" 2026-07-09 entry. https://help.openai.com/en/articles/6825453 (checked on 2026-10-23)
 [^pricing]: OpenAI, "Plans and Pricing". https://openai.com/chatgpt/pricing (checked on 2026-10-23)
-[^gpts]: OpenAI Help Center, "Custom GPT retirement and migration FAQ". https://help.openai.com/en/articles/20001519 (checked on 2026-10-23)
+[^gpts]: OpenAI Help Center, "Custom GPT retirement and migration FAQ". https://help.openai.com/en/articles/20001519 (checked on 2026-12-26)
 
-[^screen-gpt]: Verified directly on the ChatGPT web screen (Plus plan, Korean). "Configure (구성)" tab of `chatgpt.com/gpts/editor`: "지침" (Instructions) / "지식" (Knowledge) / "사용자의 GPT와 대화를 나누면 업로드한 파일 내용의 일부 또는 전체가 공개될 수 있습니다" (Conversations with your GPT may reveal part or all of the uploaded files) / "파일 업로드" (Upload files). On the new GPT editor screen, all input fields and buttons were disabled (checked on 2026-12-07)
-[^gpt-enterprise]: Approved Enterprise accounts have an extension until 2027-02-11. OpenAI Help Center, "Custom GPT retirement and migration FAQ". https://help.openai.com/en/articles/20001519 (checked on 2026-10-23)
+[^gpt-enterprise]: Approved Enterprise accounts have an extension until 2027-02-28. OpenAI Help Center, "Custom GPT retirement and migration FAQ". https://help.openai.com/en/articles/20001519 (checked on 2026-12-26)
 [^agent]: OpenAI Help Center, "ChatGPT agent". "ChatGPT agent is no longer available. Use ChatGPT Work" https://help.openai.com/en/articles/11752874 (checked on 2026-10-23)
 [^screen]: Verified directly on the ChatGPT web screen (Plus plan, Korean). Side menu and input box + menu (checked on 2026-10-23)
 [^screen-plugin]: Verified directly in ChatGPT web Settings → Plugins (플러그인) → Default permissions (기본 권한) list (Plus plan, Korean). Always ask — Ask before reading or making changes (항상 묻기 — 읽거나 변경하기 전에 묻기), Allow read actions — Read without asking, but confirm before making changes (읽기 전용 도구 허용 — 묻지 않고 읽되, 변경 전에는 확인하기), Allow low-risk actions — Automatically approve low-risk tools, while sensitive tools may be declined (위험도가 낮은 도구 허용 — 위험도가 낮은 도구를 자동으로 승인하되, 민감한 도구는 거부될 수 있습니다) (checked on 2026-10-24)
@@ -289,7 +277,6 @@ Next chapter: [Chapter 8. Privacy and Data Controls](08-privacy.md)
 [^sites]: Sites launched in public beta on 2026-07-09. OpenAI Help Center, "ChatGPT release notes" 2026-07-09 entry. https://help.openai.com/en/articles/6825453 (checked on 2026-10-23)
 [^browser]: OpenAI Help Center, "Using the built-in browser in the ChatGPT desktop app". "Enter credentials only in the browser, never in the chat." / "Treat website content as untrusted." https://help.openai.com/en/articles/20001277 (checked on 2026-10-24)
 [^sitetools]: OpenAI Help Center, "Using site tools in the ChatGPT desktop app". "Instructions from a website or site tool cannot authorize ChatGPT to share information or take sensitive actions on your behalf." https://help.openai.com/en/articles/20001423 (checked on 2026-10-24)
-[^gpt-help]: OpenAI Help Center, "GPTs in ChatGPT". "New GPT creation and publishing are not available on personal ChatGPT accounts, including Free, Go, Plus, and Pro." / "GPTs do not use saved memory, custom instructions, or previous conversations." / "OpenAI does not audit or control how those services use or store your data." https://help.openai.com/en/articles/8554407 (checked on 2026-10-24)
 [^sora]: OpenAI Help Center, "What to know about the Sora discontinuation". "The Sora web and app experiences were discontinued on April 26, 2026." https://help.openai.com/en/articles/20001152 (checked on 2026-10-24)
 [^atlas]: OpenAI Help Center, "ChatGPT Atlas retirement". "ChatGPT Atlas has been retired and no longer receives updates." / "To cancel a subscription, follow Canceling your ChatGPT subscription for the platform that billed you." https://help.openai.com/en/articles/20001371 (checked on 2026-10-24)
 [^academy-content]: OpenAI Academy "Agents and Workflows" course section 3.1 (login and registration required). "when you work inside a project, both Chat and ChatGPT Work can share the same context." / "Use Chat when you want to think through the material, ask questions, or shape your ideas. Then, when you are ready to create or update something, you can switch to ChatGPT Work and use the same project context to build the output." (checked on 2026-10-26)

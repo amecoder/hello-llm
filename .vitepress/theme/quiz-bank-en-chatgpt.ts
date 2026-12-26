@@ -415,14 +415,14 @@ export const CHATGPT_QUESTION_TEXT_EN: Record<string, { prompt: string; choices:
     explain: "Work is built for longer, multi-step jobs and finished outputs like documents, tables, and slide decks. Agent mode is no longer available.",
   },
   "ch107-retired": {
-    prompt: "You are using a custom GPT that you built yourself. What does this chapter advise?",
+    prompt: "You were using a custom GPT that you built yourself. What does this chapter advise?",
     choices: [
       "Custom GPTs will keep working forever, so no prep is needed",
-      "When they end, all past chat history with that Custom GPT disappears too",
+      "When they ended, all past chat history with that Custom GPT disappeared too",
       "Custom GPTs will automatically move over to Agent mode",
-      "They are scheduled to end, so save your instructions and files early",
+      "They have ended, so create a Project with the instructions and files you have",
     ],
-    explain: "Custom GPTs are scheduled to be retired on 2026-12-11 and are moving to plugins. Your chat history will stay, but it is safest to back up your instructions and reference files ahead of time.",
+    explain: "Custom GPTs ended on 2026-12-11. Your chat history stays. If you have the instructions and reference files, you can create a new Project and work in a similar way.",
   },
   "ch108-screen": {
     prompt: "Where do you go in ChatGPT to manage model training, shared links, and data export all on one screen?",

@@ -350,7 +350,7 @@ export const GEMINI: Record<string, QuestionText> = {
       "Gems 會消失，並自動重新做成技能",
       "Gem 和裡面的檔案全部被刪掉，不留任何痕跡",
     ],
-    explain: "11 月 17 日 Gems 變為只讀，12 月 17 日消失。消失時會自動轉成技能，但有些檔案可能會丟，請提前下載「知識」檔案。",
+    explain: "按公佈的安排，11 月 17 日 Gems 變為只讀，12 月 17 日消失並自動轉成技能。有些檔案可能會丟，請在「個性化」→「技能」裡確認。",
   },
   "ch307-apps": {
     prompt: "連線 Google Workspace 之後，想讓它總結 Drive 裡的文件。哪種問法效果更好？",

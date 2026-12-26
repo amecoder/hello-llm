@@ -146,28 +146,17 @@ El 2026-07-09 salió **ChatGPT Work** y la parte de arriba de la pantalla se div
 
 <Quiz id="ch107-work" />
 
-## Funciones que terminan: los GPT personalizados y el modo agente
+## Funciones que ya terminaron: los GPT personalizados y el modo agente
 
-De lo que se veía en guías o vídeos antiguos, dos funciones han terminado o van a terminar.
+Los GPT personalizados y el modo agente, que se veían en guías o vídeos antiguos, ya han terminado.
 
-Los **GPT personalizados** (custom GPTs, tu propio ChatGPT creado con instrucciones y archivos) **está previsto que terminen el 2026-12-11**. Después se pasan a los complementos. Los Enterprise aprobados tienen una prórroga hasta el 2027-02-11. Aunque terminen, se conserva el historial de las conversaciones con los GPT.[^gpts]
-En los planes personales (Free, Go, Plus y Pro) **ya no se pueden crear ni publicar GPT nuevos.** Si no ves el botón de crear, no es un error.
-Además, los GPT no usan mi memoria, mis instrucciones personalizadas ni mis conversaciones anteriores. Si un GPT está conectado a un servicio externo, parte de lo que escribo puede pasar a esa empresa. OpenAI no vigila cómo trata esa empresa los datos. Por eso, usa solo GPT creados por quien sea de fiar.[^gpt-help]
+Los **GPT personalizados** (custom GPTs) eran tu propio ChatGPT, creado con instrucciones y archivos. Esta función **terminó el 2026-12-11.** Algunos espacios de trabajo de empresa (Enterprise) aprobados tienen una prórroga hasta el 2027-02-28. Aunque la función haya terminado, se conserva el historial de las conversaciones con los GPT.[^gpts]
+Aunque una guía o un vídeo antiguo te diga que crees un GPT personalizado, ya no se puede.
 
-Si tienes un GPT que hiciste tú, prepárate así antes de que termine.
+Si usabas un GPT personalizado, haz lo siguiente.
 
-1. **Copia el texto de las instrucciones** que escribiste al crear el GPT y guárdalo en el bloc de notas, y guarda aparte en tu computadora también los **archivos de consulta** que habías metido.
-2. Comprueba el método oficial para trasladarlo en la ayuda «Custom GPT retirement and migration FAQ»[^gpts].
-3. Si el GPT lo usabas solo tú, también puedes crear un **proyecto** con las instrucciones y los archivos guardados y usarlo de forma parecida (es una sugerencia de esta guía).
-
-![Pestaña «Configurar» (구성) de la pantalla de edición de un GPT. Con números rojos: ① la casilla «Instrucciones» (지침) y ② «Subir archivos» (파일 업로드) de «Conocimiento» (지식). Todas las casillas están en gris y bloqueadas](../../../guide/11-chatgpt/assets/shot-gpt-config-marked.png)
-
-Es la pantalla web del plan Plus. **Los números rojos señalan los mismos sitios que los números de la lista de abajo.** Cuando abras tu GPT en la pantalla de edición, basta con fijarte en estos dos sitios.
-
-- ① **«Instrucciones»** (지침): es la casilla donde está el texto de instrucciones que escribiste al crear el GPT. Copia este texto y guárdalo.[^screen-gpt]
-- ② **«Conocimiento»** (지식): es donde se ven los archivos de consulta que metiste.[^screen-gpt]
-
-En la pantalla de edición que se abre para un GPT nuevo, todas las casillas estaban bloqueadas y no se podía escribir nada.[^screen-gpt]
+1. Si usabas un GPT hecho por otra persona, pregúntale si hay algo que lo sustituya.
+2. Si tienes las instrucciones y los archivos de consulta, crea un **proyecto** nuevo. Pon el texto en las instrucciones del proyecto y sube los archivos, y podrás usarlo de forma parecida. Las conversaciones antiguas con el GPT no se pueden pasar a un proyecto.
 
 El **modo agente** (agent mode, la antigua función con la que ChatGPT resolvía por sí mismo tareas de varios pasos) **ya no se puede usar.** Su lugar lo ocupa Work.[^agent]
 Aunque en la parte de abajo de la ayuda quede el modo de uso antiguo, no lo sigas.
@@ -206,7 +195,7 @@ Es un vídeo de presentación hecho por la propia empresa. La pantalla y los nom
 - Los complementos se buscan en «Complementos» del menú lateral y se usan preguntando, con `@`, con el botón + o con «Plugins».
 - Chat es para conversar; Work, para trabajos largos y resultados terminados. Work en la web y en el teléfono se usa en los planes de pago, excepto Free y Go.
 - Los permisos predeterminados de las aplicaciones conectadas se eligen en «Configuración» → «Complementos». De la tarjeta de aprobación lee la aplicación, la cuenta y lo que va a hacer antes de pulsar, y aunque cortes la conexión, lo que ya ha entrado se queda.
-- Los GPT personalizados está previsto que terminen el 2026-12-11, así que guarda antes las instrucciones y los archivos. Los planes personales ya no pueden crear GPT nuevos. El modo agente, Sora y Atlas ya han terminado.
+- Los GPT personalizados terminaron el 2026-12-11. Puedes crear un proyecto con las instrucciones y los archivos que tengas. El modo agente, Sora y Atlas también han terminado.
 
 ## Glosario
 
@@ -217,7 +206,7 @@ Es un vídeo de presentación hecho por la propia empresa. La pantalla y los nom
 | Skill | Skill (habilidad) | Instrucciones que describen una forma de trabajar definida. Una parte del complemento |
 | Plugin Directory | Directorio de complementos | Pantalla con la lista donde se buscan e instalan los complementos |
 | ChatGPT Work | ChatGPT Work | Función que se encarga de trabajos largos de varios pasos y crea un resultado terminado |
-| Custom GPTs | GPT personalizados | Tu propio ChatGPT creado con instrucciones y archivos. Previsto que termine el 2026-12-11 |
+| Custom GPTs | GPT personalizados | Tu propio ChatGPT creado con instrucciones y archivos. Terminó el 2026-12-11 |
 | Agent Mode | Modo agente | Antigua función que resolvía por sí misma tareas de varios pasos. Ahora la sustituye Work |
 | Approval | Tarjeta de aprobación | Cuadro con el que ChatGPT pide permiso antes de cambiar algo con una aplicación |
 | Permission | Permiso | El margen de lo que ChatGPT puede hacer sin preguntar en una aplicación conectada |
@@ -232,9 +221,8 @@ Siguiente capítulo: [Capítulo 8. Privacidad y gestión de datos](08-privacy.md
 [^work]: Ayuda de OpenAI, «ChatGPT Work and Codex». https://help.openai.com/en/articles/20001275 (consultado el 2026-10-23)
 [^rn]: Ayuda de OpenAI, «ChatGPT release notes», entrada del 2026-07-09. https://help.openai.com/en/articles/6825453 (consultado el 2026-10-23)
 [^pricing]: OpenAI, «Planes y precios». https://openai.com/chatgpt/pricing (consultado el 2026-10-23)
-[^gpts]: Ayuda de OpenAI, «Custom GPT retirement and migration FAQ». https://help.openai.com/en/articles/20001519 (consultado el 2026-10-23)
+[^gpts]: Ayuda de OpenAI, «Custom GPT retirement and migration FAQ». https://help.openai.com/en/articles/20001519 (consultado el 2026-12-26)
 
-[^screen-gpt]: Comprobado directamente en la pantalla web de ChatGPT (plan Plus, en coreano). Pestaña «구성» (Configurar) de `chatgpt.com/gpts/editor`: "지침" (Instrucciones) / "지식" (Conocimiento) / "사용자의 GPT와 대화를 나누면 업로드한 파일 내용의 일부 또는 전체가 공개될 수 있습니다" (Al conversar con tu GPT, puede revelarse parte o todo el contenido de los archivos subidos) / "파일 업로드" (Subir archivos). En la pantalla de edición de un GPT nuevo, todas las casillas y botones estaban desactivados (disabled) (consultado el 2026-12-07)
 [^agent]: Ayuda de OpenAI, «ChatGPT agent». "ChatGPT agent is no longer available. Use ChatGPT Work" https://help.openai.com/en/articles/11752874 (consultado el 2026-10-23)
 [^screen]: Comprobado directamente en la pantalla web de ChatGPT (plan Plus, en coreano). El menú lateral y el menú + del cuadro de escritura (consultado el 2026-10-23)
 [^screen-plugin]: Comprobado directamente en la lista de «Configuración» → «Complementos» → «Permisos predeterminados» de la web de ChatGPT (plan Plus, en coreano). "항상 묻기 — 읽거나 변경하기 전에 묻기" (Preguntar siempre: pregunta antes de leer o cambiar) / "읽기 전용 도구 허용 — 묻지 않고 읽되, 변경 전에는 확인하기" (Permitir herramientas de solo lectura: lee sin preguntar, pero confirma antes de cambiar) / "위험도가 낮은 도구 허용 — 위험도가 낮은 도구를 자동으로 승인하되, 민감한 도구는 거부될 수 있습니다" (Permitir herramientas de bajo riesgo: aprueba automáticamente las de bajo riesgo, pero las delicadas pueden rechazarse) (consultado el 2026-10-24)
@@ -244,7 +232,6 @@ Siguiente capítulo: [Capítulo 8. Privacidad y gestión de datos](08-privacy.md
 [^troubleshoot]: Ayuda de OpenAI, «Troubleshooting plugins and apps in ChatGPT». "plugin extensions are not available to these plans." / "An app can appear as Connected without being available in the current chat, model, or ChatGPT surface." https://help.openai.com/en/articles/20001497 (consultado el 2026-10-24)
 [^browser]: Ayuda de OpenAI, «Using the built-in browser in the ChatGPT desktop app». "Enter credentials only in the browser, never in the chat." / "Treat website content as untrusted." https://help.openai.com/en/articles/20001277 (consultado el 2026-10-24)
 [^sitetools]: Ayuda de OpenAI, «Using site tools in the ChatGPT desktop app». "Instructions from a website or site tool cannot authorize ChatGPT to share information or take sensitive actions on your behalf." https://help.openai.com/en/articles/20001423 (consultado el 2026-10-24)
-[^gpt-help]: Ayuda de OpenAI, «GPTs in ChatGPT». "New GPT creation and publishing are not available on personal ChatGPT accounts, including Free, Go, Plus, and Pro." / "GPTs do not use saved memory, custom instructions, or previous conversations." / "OpenAI does not audit or control how those services use or store your data." https://help.openai.com/en/articles/8554407 (consultado el 2026-10-24)
 [^sora]: Ayuda de OpenAI, «What to know about the Sora discontinuation». "The Sora web and app experiences were discontinued on April 26, 2026." https://help.openai.com/en/articles/20001152 (consultado el 2026-10-24)
 [^atlas]: Ayuda de OpenAI, «ChatGPT Atlas retirement». "ChatGPT Atlas has been retired and no longer receives updates." / "To cancel a subscription, follow Canceling your ChatGPT subscription for the platform that billed you." https://help.openai.com/en/articles/20001371 (consultado el 2026-10-24)
 [^academy-content]: OpenAI Academy, texto del curso «Agents and Workflows» 3.1 (requiere iniciar sesión y registrarse). "when you work inside a project, both Chat and ChatGPT Work can share the same context." / "Use Chat when you want to think through the material, ask questions, or shape your ideas. Then, when you are ready to create or update something, you can switch to ChatGPT Work and use the same project context to build the output." (consultado el 2026-10-26)
