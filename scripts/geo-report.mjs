@@ -15,6 +15,7 @@ import { pathToFileURL } from 'node:url'
 
 const SITE_URL = 'https://amecoder.github.io/hello-llm/'
 const GOATCOUNTER_SITE = 'https://hello-ai.goatcounter.com'
+const SITE_UTC_OFFSET = '+09:00'
 const DEFAULT_KEY_FILE = join(homedir(), '.config/hello-llm/gsc-service-account.json')
 const OUT_DIR = '.geo-reports'
 const INSPECT_CONCURRENCY = 8
@@ -91,9 +92,11 @@ export function reportRange(today) {
   return { start: day(7), end: day(1) }
 }
 
-// Dates only: GoatCounter then counts whole days in the site's own time zone, as its dashboard does
+// GoatCounter reads a bare date as 00:00 UTC, which cuts the last day short at 09:00 in Seoul.
+// Send the exact start and end of the days in the time zone set for the site (Asia/Seoul, no DST).
 export function goatcounterQuery(range) {
-  return `start=${range.start}&end=${range.end}`
+  const utc = (day, time) => new Date(`${day}T${time}${SITE_UTC_OFFSET}`).toISOString().replace('.000Z', 'Z')
+  return `start=${utc(range.start, '00:00:00')}&end=${utc(range.end, '23:59:59')}`
 }
 
 export function isMain(moduleUrl, scriptPath) {

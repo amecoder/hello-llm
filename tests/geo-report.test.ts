@@ -95,9 +95,16 @@ test('reportRange is the seven full days before today', () => {
   assert.deepEqual(reportRange(new Date(2026, 0, 2, 0, 30)), { start: '2025-12-26', end: '2026-01-01' })
 })
 
-test('goatcounterQuery sends dates only, so GoatCounter counts whole days in the site time zone', () => {
-  // with UTC times GoatCounter returned 29 visits for 11-27~12-03; the dashboard and the date-only query say 26
-  assert.equal(goatcounterQuery({ start: '2026-11-27', end: '2026-12-03' }), 'start=2026-11-27&end=2026-12-03')
+test('goatcounterQuery covers whole days in the site time zone (Seoul), whatever zone this machine is in', () => {
+  // GoatCounter reads bare dates as 00:00 UTC, so the last day stopped at 09:00 in Seoul: 11-27~12-03 gave 26 visits, not 28
+  assert.equal(
+    goatcounterQuery({ start: '2026-11-27', end: '2026-12-03' }),
+    'start=2026-11-26T15:00:00Z&end=2026-12-03T14:59:59Z',
+  )
+  assert.equal(
+    goatcounterQuery({ start: '2026-01-01', end: '2026-01-01' }),
+    'start=2025-12-31T15:00:00Z&end=2026-01-01T14:59:59Z',
+  )
 })
 
 test('isMain is true only when the script itself is run, and never throws without a script path', () => {
